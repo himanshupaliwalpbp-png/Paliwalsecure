@@ -1,6 +1,10 @@
-// Paliwal Secure AI — Service Worker v4
-const CACHE_NAME = 'paliwal-secure-v6';
-const STATIC_CACHE_NAME = 'paliwal-static-v6';
+// Paliwal Secure AI — Service Worker v5
+// v7 caches (network-first navigations): online users ALWAYS get the latest
+// deployment; cache is an offline fallback only. This replaces v4's
+// stale-while-revalidate navigations, which could keep serving a previous
+// design for up to a day after a redesign shipped.
+const CACHE_NAME = 'paliwal-secure-v7';
+const STATIC_CACHE_NAME = 'paliwal-static-v7';
 const OFFLINE_URL = '/offline.html';
 
 // Static assets to precache on install
@@ -26,8 +30,10 @@ self.addEventListener('install', (event) => {
       });
     })
   );
-  // Don't force skipWaiting — let the new SW wait for old tabs to close
-  // This prevents sudden cache inconsistencies
+  // v7: take over immediately. With network-first navigations and
+  // content-hashed chunks there is no mixed-version risk, and this lets a
+  // redesigned site replace the old SW without waiting for every tab to close.
+  self.skipWaiting();
 });
 
 // Activate event — clean old caches
@@ -110,9 +116,10 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Page navigations: stale-while-revalidate (instant from cache, update in background)
+  // Page navigations: network-first (v7) — fresh HTML whenever online;
+  // cached copy only if the network fails. Redesigns are visible instantly.
   if (event.request.mode === 'navigate') {
-    event.respondWith(staleWhileRevalidate(event.request));
+    event.respondWith(networkFirstNavigation(event.request));
     return;
   }
 
@@ -140,23 +147,28 @@ async function cacheFirst(request) {
   }
 }
 
-// Stale-while-revalidate strategy (for page navigations — instant load from cache)
-async function staleWhileRevalidate(request) {
+// Network-first strategy (for page navigations — v7)
+// Online: always the latest deployment. Offline: cached page, then offline page.
+async function networkFirstNavigation(request) {
   const cache = await caches.open(CACHE_NAME);
-  const cachedResponse = await cache.match(request);
-
-  // Fetch in background to update cache for next visit
-  const fetchPromise = fetch(request).then((response) => {
+  try {
+    const response = await fetch(request);
     if (response && response.status === 200 && response.type === 'basic') {
       cache.put(request, response.clone());
     }
     return response;
-  }).catch(() => {
-    // Network failed — that's OK, we already served from cache
-  });
-
-  // Return cached version immediately if available, otherwise wait for network
-  return cachedResponse || fetchPromise;
+  } catch {
+    // Network failed — serve the last-seen page, then the offline fallback
+    const cachedResponse = await cache.match(request);
+    if (cachedResponse) {
+      return cachedResponse;
+    }
+    const offlineResponse = await caches.match(OFFLINE_URL);
+    if (offlineResponse) {
+      return offlineResponse;
+    }
+    return new Response('Offline', { status: 503, statusText: 'Service Unavailable' });
+  }
 }
 
 // Network-first strategy (for non-navigation dynamic content)

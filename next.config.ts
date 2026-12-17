@@ -58,6 +58,28 @@ const nextConfig: NextConfig = {
         source: '/(.*)',
         headers: securityHeaders,
       },
+      // ── Cache-Control policy (v7 freshness fix) ─────────────────────────
+      // Reusable public media (no content hash) — moderate browser cache.
+      {
+        source: '/images/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=14400, s-maxage=86400' },
+        ],
+      },
+      // HTML documents & everything else (excluding hashed build assets, APIs
+      // that manage their own caching, and the media folder above):
+      // browsers must ALWAYS revalidate, so a new deployment is visible on
+      // the very next visit instead of being masked by a stale copy for an
+      // hour (the default `max-age=3600, stale-while-revalidate` caused
+      // users to see an old design after a redesign shipped). The edge
+      // (s-maxage) keeps serving fast, and ETag revalidation makes fresh
+      // checks cheap (304s).
+      {
+        source: '/((?!_next|api|images|openapi\\.json|feed\\.xml|auth\\.md|llms\\.txt|sitemap).*)',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=0, must-revalidate, s-maxage=86400' },
+        ],
+      },
     ];
   },
 };

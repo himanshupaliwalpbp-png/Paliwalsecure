@@ -385,11 +385,32 @@ function addHeaders(
   const isStaticAsset = STATIC_EXTENSIONS.some((ext) => pathname.endsWith(ext));
   const isNextStatic = pathname.startsWith("/_next/static/");
   const hasCacheParam = searchParams.has("v") || searchParams.has("ver");
+  const isServiceWorker = pathname === "/sw.js";
 
-  if (isStaticAsset || isNextStatic || hasCacheParam) {
+  if (isNextStatic || hasCacheParam) {
+    // Content-hashed build assets / explicit ?v= versioned URLs — safely
+    // immutable: the filename (or version param) changes with every build.
     response.headers.set(
       "Cache-Control",
       "public, max-age=31536000, immutable"
+    );
+  } else if (isServiceWorker) {
+    // Service worker must always revalidate so updates propagate on the
+    // next navigation (most browsers bypass the HTTP cache for SW scripts
+    // anyway — this keeps the policy correct everywhere).
+    response.headers.set(
+      "Cache-Control",
+      "public, max-age=0, must-revalidate"
+    );
+  } else if (isStaticAsset) {
+    // Public-folder media (images, fonts, icons, json, xml) — NOT
+    // content-hashed: a redesign replaces these files under the same name.
+    // A year-long immutable cache kept showing users the OLD images inside
+    // the NEW design after v21 shipped. Moderate cache instead so updated
+    // media surfaces within hours.
+    response.headers.set(
+      "Cache-Control",
+      "public, max-age=14400, s-maxage=86400"
     );
   } else if (pathname.startsWith("/api/")) {
     // API routes: no cache (dynamic data)
@@ -402,16 +423,21 @@ function addHeaders(
     pathname === "/robots.txt" ||
     pathname === "/sitemap.xml"
   ) {
-    // Core pages: short cache, stale-while-revalidate
+    // Core HTML documents: browsers must ALWAYS revalidate so a new
+    // deployment is visible on the very next visit. Previously
+    // max-age=3600 + stale-while-revalidate let browsers keep showing the
+    // OLD design for up to an hour (or a day) after a redesign shipped.
+    // ETag 304s make revalidation cheap; the edge stays fast via s-maxage,
+    // which Vercel scopes per deployment (new deploy = fresh edge instantly).
     response.headers.set(
       "Cache-Control",
-      "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400"
+      "public, max-age=0, must-revalidate, s-maxage=86400"
     );
   } else {
-    // Other pages: moderate cache
+    // All other HTML pages: same freshness guarantee (edge caches 1h).
     response.headers.set(
       "Cache-Control",
-      "public, max-age=60, s-maxage=3600, stale-while-revalidate=3600"
+      "public, max-age=0, must-revalidate, s-maxage=3600"
     );
   }
 
