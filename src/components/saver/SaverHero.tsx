@@ -94,7 +94,7 @@ export default function SaverHero() {
             initial={reduced ? { opacity: 1 } : { opacity: 0, y: 26 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.08, ease: [0.21, 0.47, 0.32, 0.98] }}
-            className="mt-6 font-display text-[2.6rem] leading-[1.05] tracking-tight text-[#FAF7F2] sm:text-6xl lg:text-[4.2rem]"
+            className="mt-6 font-display text-[2.6rem] leading-[1.05] tracking-tight text-[#F5F4ED] sm:text-6xl lg:text-[4.2rem]"
           >
             How much business money can you{" "}
             <em className="saver-gold-text font-semibold italic">legally</em> save?
@@ -180,7 +180,7 @@ export default function SaverHero() {
                 { v: "0", l: "Evasion routes" },
               ].map((s) => (
                 <div key={s.l}>
-                  <div className="font-mono text-xl font-semibold tabular-nums text-[#FAF7F2]">{s.v}</div>
+                  <div className="font-mono text-xl font-semibold tabular-nums text-[#F5F4ED]">{s.v}</div>
                   <div className="mt-0.5 text-[10px] uppercase tracking-[0.14em] text-[#7A8290]">{s.l}</div>
                 </div>
               ))}

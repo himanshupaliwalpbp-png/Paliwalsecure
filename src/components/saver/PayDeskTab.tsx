@@ -40,7 +40,7 @@ function ScenarioRow({ s }: { s: FeeScenario }) {
   return (
     <div className="grid grid-cols-[1fr_auto] items-center gap-3 border-b border-white/[0.06] px-4 py-3.5 last:border-0 sm:grid-cols-[1.4fr_1fr_1fr_auto]">
       <div>
-        <p className="text-[13px] font-semibold text-[#FAF7F2]">{s.label}</p>
+        <p className="text-[13px] font-semibold text-[#F5F4ED]">{s.label}</p>
         <p className="mt-0.5 text-[11px] text-[#7A8290]">
           {s.ruleName ?? "No configured rule"} · {s.dateISO}
         </p>
@@ -50,7 +50,7 @@ function ScenarioRow({ s }: { s: FeeScenario }) {
         <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">rate</p>
       </div>
       <div className="text-right">
-        <p className={`font-mono text-sm font-semibold tabular-nums ${s.fee > 0 ? "text-[#F09A91]" : "text-[#6FDDB9]"}`}>
+        <p className={`font-mono text-sm font-semibold tabular-nums ${s.fee > 0 ? "text-[#6FDDB9]" : "text-[#6FDDB9]"}`}>
           {formatINR(s.fee, { decimals: 2 })}
         </p>
         <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">fee</p>
@@ -105,7 +105,7 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
       {/* ── Form ── */}
       <GlassCard className="p-6 sm:p-7" hover={false}>
         <div className="flex items-center justify-between">
-          <h3 className="font-display text-xl text-[#FAF7F2]">PayDesk — UPI fee finder</h3>
+          <h3 className="font-display text-xl text-[#F5F4ED]">PayDesk — UPI fee finder</h3>
           <Chip tone="gold">P2M · 0.4% &gt; ₹2,000</Chip>
         </div>
 
@@ -167,7 +167,7 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
               className="saver-input h-12 w-full appearance-none rounded-xl pl-4 pr-10 text-sm"
             >
               {CLASSIFICATIONS.map((c) => (
-                <option key={c.value} value={c.value} className="bg-[#161A21] text-[#FAF7F2]">
+                <option key={c.value} value={c.value} className="bg-[#161A21] text-[#F5F4ED]">
                   {c.label}
                 </option>
               ))}
@@ -188,9 +188,9 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
       {/* ── Results ── */}
       <div aria-live="polite">
         {error ? (
-          <GlassCard className="flex items-start gap-3 border-[#E86A5E]/30 p-5" hover={false}>
-            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#E86A5E]" aria-hidden />
-            <p className="text-sm text-[#F09A91]">{error}</p>
+          <GlassCard className="flex items-start gap-3 border-[#12A878]/30 p-5" hover={false}>
+            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#12A878]" aria-hidden />
+            <p className="text-sm text-[#6FDDB9]">{error}</p>
           </GlassCard>
         ) : null}
 
@@ -240,13 +240,13 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
                 ) : null}
                 <div className="mt-4 grid grid-cols-2 gap-4">
                     <div>
-                      <p className="font-mono text-lg font-semibold tabular-nums text-[#F09A91]">
+                      <p className="font-mono text-lg font-semibold tabular-nums text-[#6FDDB9]">
                         {formatINR(result.monthlyImpact)}
                       </p>
                       <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">monthly fees</p>
                     </div>
                     <div>
-                      <p className="font-mono text-lg font-semibold tabular-nums text-[#F09A91]">
+                      <p className="font-mono text-lg font-semibold tabular-nums text-[#6FDDB9]">
                         {formatINR(result.annualImpact)}
                       </p>
                       <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">annual fees</p>
@@ -274,7 +274,7 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
                   aria-expanded={showWhy}
                   className="flex w-full items-center justify-between px-5 py-4 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853]"
                 >
-                  <span className="flex items-center gap-2 text-sm font-semibold text-[#FAF7F2]">
+                  <span className="flex items-center gap-2 text-sm font-semibold text-[#F5F4ED]">
                     <Info className="h-4 w-4 text-[#D4A853]" aria-hidden />
                     Why this is legal — rules, sources &amp; version
                   </span>

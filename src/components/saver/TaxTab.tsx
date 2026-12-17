@@ -71,7 +71,7 @@ function Bar({ pct, tone }: { pct: number; tone: "gold" | "emerald" | "red" | "m
   const tones = {
     gold: "from-[#E8C97E] to-[#B8863B]",
     emerald: "from-[#2DD4A8] to-[#0E9E7C]",
-    red: "from-[#E86A5E] to-[#B84A40]",
+    red: "from-[#12A878] to-[#B84A40]",
     muted: "from-white/25 to-white/10",
   } as const;
   return (
@@ -89,8 +89,8 @@ function Bar({ pct, tone }: { pct: number; tone: "gold" | "emerald" | "red" | "m
 function TaxLine({ label, value, strong }: { label: string; value: string; strong?: boolean }) {
   return (
     <div className="flex items-baseline justify-between gap-4 py-1">
-      <span className={`text-[13px] ${strong ? "font-semibold text-[#FAF7F2]" : "text-[#8B93A1]"}`}>{label}</span>
-      <span className={`font-mono text-[13px] tabular-nums ${strong ? "font-semibold text-[#FAF7F2]" : "text-[#C7CCD4]"}`}>{value}</span>
+      <span className={`text-[13px] ${strong ? "font-semibold text-[#F5F4ED]" : "text-[#8B93A1]"}`}>{label}</span>
+      <span className={`font-mono text-[13px] tabular-nums ${strong ? "font-semibold text-[#F5F4ED]" : "text-[#C7CCD4]"}`}>{value}</span>
     </div>
   );
 }
@@ -117,7 +117,7 @@ function RegimeCard({
         </span>
       ) : null}
       <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#8B93A1]">{title}</p>
-      <p className={`mt-2 font-mono text-2xl font-bold tabular-nums ${best ? "text-[#2DD4A8]" : "text-[#FAF7F2]"}`}>
+      <p className={`mt-2 font-mono text-2xl font-bold tabular-nums ${best ? "text-[#2DD4A8]" : "text-[#F5F4ED]"}`}>
         {formatINR(r.totalTax)}
       </p>
       <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">total tax · {r.fy}</p>
@@ -202,7 +202,7 @@ function SmartCompare({ onImpact }: { onImpact: (annual: number | null) => void 
     <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
       <GlassCard className="p-6 sm:p-7" hover={false}>
         <div className="flex items-center justify-between">
-          <h3 className="font-display text-xl text-[#FAF7F2]">Smart Compare</h3>
+          <h3 className="font-display text-xl text-[#F5F4ED]">Smart Compare</h3>
           <Chip tone="sienna">44AD · 44ADA · slabs</Chip>
         </div>
         <div className="mt-6 space-y-5">
@@ -269,9 +269,9 @@ function SmartCompare({ onImpact }: { onImpact: (annual: number | null) => void 
 
       <div aria-live="polite">
         {error ? (
-          <GlassCard className="flex items-start gap-3 border-[#E86A5E]/30 p-5" hover={false}>
-            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#E86A5E]" aria-hidden />
-            <p className="text-sm text-[#F09A91]">{error}</p>
+          <GlassCard className="flex items-start gap-3 border-[#12A878]/30 p-5" hover={false}>
+            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#12A878]" aria-hidden />
+            <p className="text-sm text-[#6FDDB9]">{error}</p>
           </GlassCard>
         ) : null}
 
@@ -318,7 +318,7 @@ function SmartCompare({ onImpact }: { onImpact: (annual: number | null) => void 
                     <div key={c.key}>
                       <div className="mb-1.5 flex items-baseline justify-between gap-3">
                         <span className={`text-[13px] ${c.key === bestKey ? "font-semibold text-[#6FDDB9]" : "text-[#C7CCD4]"}`}>{c.title}</span>
-                        <span className="font-mono text-[13px] font-semibold tabular-nums text-[#FAF7F2]">
+                        <span className="font-mono text-[13px] font-semibold tabular-nums text-[#F5F4ED]">
                           {c.tax == null ? "not eligible" : formatINR(c.tax)}
                         </span>
                       </div>
@@ -332,16 +332,16 @@ function SmartCompare({ onImpact }: { onImpact: (annual: number | null) => void 
               {result.presumptiveOptions.map((o, i) => (
                 <GlassCard key={i} className="p-5" hover={false}>
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <p className="text-sm font-semibold text-[#FAF7F2]">Section {o.section} — presumptive</p>
+                    <p className="text-sm font-semibold text-[#F5F4ED]">Section {o.section} — presumptive</p>
                     <Chip tone={o.eligible ? "emerald" : "red"}>{o.eligible ? "Eligible" : "Not eligible"}</Chip>
                   </div>
                   <div className="mt-3 grid grid-cols-3 gap-3 text-center">
                     <div>
-                      <p className="font-mono text-base font-semibold tabular-nums text-[#FAF7F2]">{formatINR(o.deemedIncome)}</p>
+                      <p className="font-mono text-base font-semibold tabular-nums text-[#F5F4ED]">{formatINR(o.deemedIncome)}</p>
                       <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">deemed income</p>
                     </div>
                     <div>
-                      <p className="font-mono text-base font-semibold tabular-nums text-[#FAF7F2]">{formatINR(o.deemedTax?.totalTax)}</p>
+                      <p className="font-mono text-base font-semibold tabular-nums text-[#F5F4ED]">{formatINR(o.deemedTax?.totalTax)}</p>
                       <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">tax on deemed</p>
                     </div>
                     <div>
@@ -424,7 +424,7 @@ function QuickRegime({ onImpact }: { onImpact: (annual: number | null) => void }
     <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
       <GlassCard className="p-6 sm:p-7" hover={false}>
         <div className="flex items-center justify-between">
-          <h3 className="font-display text-xl text-[#FAF7F2]">Quick Regime Check</h3>
+          <h3 className="font-display text-xl text-[#F5F4ED]">Quick Regime Check</h3>
           <Chip tone="gold">New vs Old</Chip>
         </div>
         <div className="mt-6 space-y-5">
@@ -447,9 +447,9 @@ function QuickRegime({ onImpact }: { onImpact: (annual: number | null) => void }
 
       <div aria-live="polite">
         {error ? (
-          <GlassCard className="flex items-start gap-3 border-[#E86A5E]/30 p-5" hover={false}>
-            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#E86A5E]" aria-hidden />
-            <p className="text-sm text-[#F09A91]">{error}</p>
+          <GlassCard className="flex items-start gap-3 border-[#12A878]/30 p-5" hover={false}>
+            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#12A878]" aria-hidden />
+            <p className="text-sm text-[#6FDDB9]">{error}</p>
           </GlassCard>
         ) : null}
         {!newR && !error && !loading ? (
@@ -508,7 +508,7 @@ export default function TaxTab({ onImpact }: { onImpact: (annual: number | null)
             aria-selected={sub === m}
             onClick={() => setSub(m)}
             className={`relative min-h-[40px] rounded-lg px-4 py-2 text-[13px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] ${
-              sub === m ? "text-[#17130A]" : "text-[#9BA3AE] hover:text-[#FAF7F2]"
+              sub === m ? "text-[#17130A]" : "text-[#9BA3AE] hover:text-[#F5F4ED]"
             }`}
           >
             {sub === m ? (

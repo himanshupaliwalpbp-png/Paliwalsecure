@@ -10,7 +10,7 @@ type ButtonProps = React.ComponentProps<'button'> & VariantProps<typeof buttonVa
 
 /** Gold and navy themed confetti colors */
 const CONFETTI_COLORS = [
-  '#0A1330', // navy
+  '#06140E', // navy
   '#0F1C40', // navy-700
   '#C98A1C', // gold
   '#C98A1C', // light gold

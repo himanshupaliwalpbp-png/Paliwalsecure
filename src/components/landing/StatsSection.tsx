@@ -82,7 +82,7 @@ function StatItem({
           {suffix}
         </span>
       </div>
-      <span className={`text-[10px] sm:text-xs lg:text-xl font-medium tracking-[0.15em] uppercase text-center ${isDark ? 'text-white/90' : 'text-[#0A1330]/80'}`}>
+      <span className={`text-[10px] sm:text-xs lg:text-xl font-medium tracking-[0.15em] uppercase text-center ${isDark ? 'text-white/90' : 'text-[#06140E]/80'}`}>
         {label}
       </span>
     </motion.div>
@@ -101,8 +101,8 @@ export default function StatsSection() {
       className={`relative py-16 sm:py-20 lg:py-24 overflow-hidden ${isDark ? 'bg-[#050B18]' : 'bg-[#FAFAF8]'}`}
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #050B18 0%, #0A1330 50%, #0F1D30 100%)'
-          : 'linear-gradient(180deg, #FAFAF8 0%, #F0F4FF 50%, #FAFAF8 100%)',
+          ? 'linear-gradient(180deg, #050B18 0%, #06140E 50%, #0F1D30 100%)'
+          : 'linear-gradient(180deg, #FAFAF8 0%, #EFF6F1 50%, #FAFAF8 100%)',
       }}
     >
       {/* Subtle radial glow */}

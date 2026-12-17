@@ -43,10 +43,10 @@ function InsurerPill({ insurer }: { insurer: Insurer }) {
   return (
     <div className="group relative flex-shrink-0 mx-2">
       {/* Gradient border wrapper */}
-      <div className="absolute -inset-[1px] rounded-full bg-gradient-to-r from-[#071B3B] via-[#F4B400] to-[#2563EB] opacity-30 group-hover:opacity-70 transition-opacity duration-300" />
+      <div className="absolute -inset-[1px] rounded-full bg-gradient-to-r from-[#07231A] via-[#F4B400] to-[#0C6B4F] opacity-30 group-hover:opacity-70 transition-opacity duration-300" />
       <div className="relative flex items-center gap-2 bg-white dark:bg-slate-800/80 rounded-full px-4 py-2.5 border border-slate-100 dark:border-slate-700/50 shadow-sm group-hover:shadow-md group-hover:shadow-[#F4B400]/10 transition-all duration-300">
-        <ShieldCheck className="w-3.5 h-3.5 text-[#071B3B] dark:text-[#F4B400] flex-shrink-0" />
-        <span className="text-sm font-semibold text-[#071B3B] dark:text-white whitespace-nowrap">
+        <ShieldCheck className="w-3.5 h-3.5 text-[#07231A] dark:text-[#F4B400] flex-shrink-0" />
+        <span className="text-sm font-semibold text-[#07231A] dark:text-white whitespace-nowrap">
           {insurer.name}
         </span>
         <span className="text-[10px] font-medium text-[#F4B400] dark:text-amber-400 bg-amber-50 dark:bg-amber-900/30 px-1.5 py-0.5 rounded-full whitespace-nowrap">
@@ -72,10 +72,10 @@ export default function PartnerLogos() {
       aria-label="Insurance partner companies"
     >
       {/* Subtle decorative elements */}
-      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#071B3B]/10 dark:via-[#F4B400]/15 to-transparent" />
-      <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#071B3B]/10 dark:via-[#F4B400]/15 to-transparent" />
+      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#07231A]/10 dark:via-[#F4B400]/15 to-transparent" />
+      <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#07231A]/10 dark:via-[#F4B400]/15 to-transparent" />
       <div className="absolute top-1/2 left-1/4 w-72 h-72 bg-[#F4B400]/[0.03] rounded-full blur-3xl pointer-events-none -translate-y-1/2" />
-      <div className="absolute top-1/2 right-1/4 w-72 h-72 bg-[#071B3B]/[0.03] rounded-full blur-3xl pointer-events-none -translate-y-1/2" />
+      <div className="absolute top-1/2 right-1/4 w-72 h-72 bg-[#07231A]/[0.03] rounded-full blur-3xl pointer-events-none -translate-y-1/2" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* ── Section Header ──────────────────────────────────────────── */}
@@ -83,7 +83,7 @@ export default function PartnerLogos() {
           <Badge className="mb-4 bg-amber-50 text-amber-700 border-amber-200 dark:bg-[#F4B400]/15 dark:text-[#F4B400] dark:border-[#F4B400]/30 px-4 py-1.5 text-xs sm:text-sm font-medium rounded-full badge-shimmer">
             🏢 {t('partners.badge')}
           </Badge>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight font-heading text-[#071B3B] dark:text-white">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight font-heading text-[#07231A] dark:text-white">
             {t('partners.heading')}
           </h2>
           <p className="mt-2 text-base sm:text-lg text-muted-foreground dark:text-white/60 font-medium">

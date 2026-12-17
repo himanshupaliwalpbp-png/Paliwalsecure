@@ -85,7 +85,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
       {/* ── Form ── */}
       <GlassCard className="p-6 sm:p-7" hover={false}>
         <div className="flex items-center justify-between">
-          <h3 className="font-display text-xl text-[#FAF7F2]">GST ITC Scanner</h3>
+          <h3 className="font-display text-xl text-[#F5F4ED]">GST ITC Scanner</h3>
           <Chip tone="emerald">Section 16/17(5)</Chip>
         </div>
 
@@ -135,7 +135,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
                     onClick={() => setEntries((rows) => rows.filter((_, j) => j !== i))}
                     disabled={entries.length <= 1}
                     aria-label={`Remove expense ${i + 1}`}
-                    className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/10 text-[#7A8290] transition-colors hover:border-[#E86A5E]/50 hover:text-[#E86A5E] disabled:opacity-30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E86A5E]"
+                    className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/10 text-[#7A8290] transition-colors hover:border-[#12A878]/50 hover:text-[#12A878] disabled:opacity-30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#12A878]"
                   >
                     <Trash2 className="h-4 w-4" aria-hidden />
                   </button>
@@ -185,9 +185,9 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
       {/* ── Results ── */}
       <div aria-live="polite">
         {error ? (
-          <GlassCard className="flex items-start gap-3 border-[#E86A5E]/30 p-5" hover={false}>
-            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#E86A5E]" aria-hidden />
-            <p className="text-sm text-[#F09A91]">{error}</p>
+          <GlassCard className="flex items-start gap-3 border-[#12A878]/30 p-5" hover={false}>
+            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#12A878]" aria-hidden />
+            <p className="text-sm text-[#6FDDB9]">{error}</p>
           </GlassCard>
         ) : null}
 
@@ -228,7 +228,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
                     <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">needs review</p>
                   </div>
                   <div>
-                    <p className={`font-mono text-base font-semibold tabular-nums ${result.totals.missingDocumentCount > 0 ? "text-[#F09A91]" : "text-[#C7CCD4]"}`}>
+                    <p className={`font-mono text-base font-semibold tabular-nums ${result.totals.missingDocumentCount > 0 ? "text-[#6FDDB9]" : "text-[#C7CCD4]"}`}>
                       {result.totals.missingDocumentCount}
                     </p>
                     <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">missing docs</p>
@@ -245,7 +245,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
                   <div key={i} className="border-b border-white/[0.06] px-4 py-4 last:border-0">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div>
-                        <p className="text-[13px] font-semibold text-[#FAF7F2]">{it.label}</p>
+                        <p className="text-[13px] font-semibold text-[#F5F4ED]">{it.label}</p>
                         <p className="mt-0.5 font-mono text-[11px] tabular-nums text-[#7A8290]">
                           {formatINR(it.monthlyAmount)}/mo · GST {it.gstRate}% · {formatINR(it.gstPaidAnnual)}/yr paid
                         </p>

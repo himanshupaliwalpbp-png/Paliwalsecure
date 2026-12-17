@@ -18,9 +18,9 @@ const pageText = {
     title2: { en: "Comparison", hi: "तुलना", hinglish: "Comparison" },
     titleSuffix: { en: "— Save with NCB", hi: "— NCB के साथ बचत करें", hinglish: "— NCB ke saath Bachat karein" },
     desc: {
-      en: "Compare car insurance plans from India's top insurers. Understand IDV, NCB, zero depreciation, and TP vs Comprehensive. Save up to 50% on your renewal with AI-powered recommendations from PaliwalSecure.in.",
-      hi: "भारत के शीर्ष बीमाकर्ताओं से कार बीमा योजनाओं की तुलना करें। IDV, NCB, ज़ीरो डेप्रिसिएशन, और TP बनाम कॉम्प्रिहेंसिव समझें। PaliwalSecure.in की AI-संचालित सिफारिशों से अपने नवीनीकरण पर 50% तक की बचत करें।",
-      hinglish: "India ke top insurers se car insurance plans compare karein. IDV, NCB, zero depreciation, aur TP vs Comprehensive samjhiye. Apne renewal pe 50% tak bachat karein PaliwalSecure.in ke AI-powered recommendations se."
+      en: "Compare car insurance plans from India's top insurers. Understand IDV, NCB, zero depreciation, and TP vs Comprehensive. Save up to 50% on your renewal with AI-powered recommendations from Paliwal Secure.in.",
+      hi: "भारत के शीर्ष बीमाकर्ताओं से कार बीमा योजनाओं की तुलना करें। IDV, NCB, ज़ीरो डेप्रिसिएशन, और TP बनाम कॉम्प्रिहेंसिव समझें। Paliwal Secure.in की AI-संचालित सिफारिशों से अपने नवीनीकरण पर 50% तक की बचत करें।",
+      hinglish: "India ke top insurers se car insurance plans compare karein. IDV, NCB, zero depreciation, aur TP vs Comprehensive samjhiye. Apne renewal pe 50% tak bachat karein Paliwal Secure.in ke AI-powered recommendations se."
     },
     ctaCompare: { en: "Compare & Save Now", hi: "तुलना करें और अभी बचत करें", hinglish: "Compare & Save Now" },
     ctaWhatsApp: { en: "💬 Chat on WhatsApp", hi: "💬 WhatsApp पर चैट करें", hinglish: "💬 WhatsApp pe Chat Karein" },
@@ -141,13 +141,13 @@ const pageText = {
     headingHighlight: { en: "Renewal", hi: "नवीनीकरण", hinglish: "Renewal" },
     headingSuffix: { en: "Process — Step by Step", hi: "प्रक्रिया — चरण दर चरण", hinglish: "Process — Step by Step" },
     desc: {
-      en: "Renewing your car insurance has never been easier. With PaliwalSecure.in's AI-powered platform, you can compare, customize, and renew your policy in under 5 minutes — all from your phone. Don't let your policy lapse; you'll lose your valuable NCB and risk driving uninsured. Also check our Car Insurance Renewal Guide for detailed information.",
-      hi: "कार बीमा नवीनीकरण इतना आसान कभी नहीं था। PaliwalSecure.in के AI-संचालित प्लेटफ़ॉर्म से, आप 5 मिनट से कम समय में तुलना, अनुकूलन और नवीनीकरण कर सकते हैं — सब अपने फ़ोन से। अपनी पॉलिसी समाप्त मत होने दें; आप अपना मूल्यवान NCB खो देंगे और बिना बीमे गाड़ी चलाने का जोखिम उठाएंगे। विस्तृत जानकारी के लिए हमारी कार बीमा नवीनीकरण गाइड भी देखें।",
-      hinglish: "Car insurance renewal itna aasan kabhi nahi tha. PaliwalSecure.in ke AI-powered platform se, aap 5 minute se kam time mein compare, customize aur renew kar sakte hain — sab apne phone se. Apni policy lapse mat hone dein; aap apna valuable NCB khoyenge aur bina insurance ke gaadi chalane ka risk uthayenge. Detailed info ke liye hamari Car Insurance Renewal Guide bhi dekhein."
+      en: "Renewing your car insurance has never been easier. With Paliwal Secure.in's AI-powered platform, you can compare, customize, and renew your policy in under 5 minutes — all from your phone. Don't let your policy lapse; you'll lose your valuable NCB and risk driving uninsured. Also check our Car Insurance Renewal Guide for detailed information.",
+      hi: "कार बीमा नवीनीकरण इतना आसान कभी नहीं था। Paliwal Secure.in के AI-संचालित प्लेटफ़ॉर्म से, आप 5 मिनट से कम समय में तुलना, अनुकूलन और नवीनीकरण कर सकते हैं — सब अपने फ़ोन से। अपनी पॉलिसी समाप्त मत होने दें; आप अपना मूल्यवान NCB खो देंगे और बिना बीमे गाड़ी चलाने का जोखिम उठाएंगे। विस्तृत जानकारी के लिए हमारी कार बीमा नवीनीकरण गाइड भी देखें।",
+      hinglish: "Car insurance renewal itna aasan kabhi nahi tha. Paliwal Secure.in ke AI-powered platform se, aap 5 minute se kam time mein compare, customize aur renew kar sakte hain — sab apne phone se. Apni policy lapse mat hone dein; aap apna valuable NCB khoyenge aur bina insurance ke gaadi chalane ka risk uthayenge. Detailed info ke liye hamari Car Insurance Renewal Guide bhi dekhein."
     },
     renewalLink: { en: "Car Insurance Renewal Guide", hi: "कार बीमा नवीनीकरण गाइड", hinglish: "Car Insurance Renewal Guide" },
     step1Title: { en: "Enter Your Car Details", hi: "अपनी कार का विवरण दर्ज करें", hinglish: "Apni Car ka Detail Enter Karein" },
-    step1Desc: { en: "Visit PaliwalSecure.in and enter your car registration number or previous policy number. Our AI instantly fetches your vehicle and policy details.", hi: "PaliwalSecure.in पर जाएँ और अपनी कार पंजीकरण संख्या या पिछली पॉलिसी संख्या दर्ज करें। हमारा AI तुरंत आपका वाहन और पॉलिसी विवरण प्राप्त करता है।", hinglish: "PaliwalSecure.in pe jayein aur apni car registration number ya previous policy number enter karein. Hamaara AI instantly aapka vehicle aur policy details fetch karta hai." },
+    step1Desc: { en: "Visit Paliwal Secure.in and enter your car registration number or previous policy number. Our AI instantly fetches your vehicle and policy details.", hi: "Paliwal Secure.in पर जाएँ और अपनी कार पंजीकरण संख्या या पिछली पॉलिसी संख्या दर्ज करें। हमारा AI तुरंत आपका वाहन और पॉलिसी विवरण प्राप्त करता है।", hinglish: "Paliwal Secure.in pe jayein aur apni car registration number ya previous policy number enter karein. Hamaara AI instantly aapka vehicle aur policy details fetch karta hai." },
     step2Title: { en: "Compare Quotes from 10+ Insurers", hi: "10+ बीमाकर्ताओं से कोटेशन की तुलना करें", hinglish: "10+ Insurers se Quotes Compare Karein" },
     step2Desc: { en: "View side-by-side comparisons of premiums, IDV, claim settlement ratios, add-on options, and network garages. Our AI highlights the best-value plan for your needs.", hi: "प्रीमियम, IDV, क्लेम निपटान अनुपात, ऐड-ऑन विकल्प और नेटवर्क गैराज की समानांतर तुलना देखें। हमारा AI आपकी आवश्यकताओं के लिए सर्वोत्तम मूल्य योजना दिखाता है।", hinglish: "Premium, IDV, claim settlement ratio, add-on options aur network garages ki side-by-side comparison dekhein. Hamaara AI aapki needs ke liye best-value plan highlight karta hai." },
     step3Title: { en: "Select Add-ons & Customize", hi: "ऐड-ऑन चुनें और अनुकूलित करें", hinglish: "Add-ons Select Karein & Customize Karein" },
@@ -249,7 +249,7 @@ const pageText = {
     },
     {
       q: { en: "How do I renew my car insurance online?", hi: "मैं अपना कार बीमा ऑनलाइन कैसे नवीनीकरण करूँ?", hinglish: "Main apna car insurance online kaise renew karoon?" },
-      a: { en: "Renewing car insurance online is simple: (1) Visit PaliwalSecure.in and enter your car number or previous policy details. (2) Compare quotes from 10+ insurers side by side. (3) Select add-ons like zero dep, RSA, engine protect. (4) Make payment via UPI, card, or net banking. (5) Policy is issued instantly and sent to your email. The entire process takes under 5 minutes. Always renew before expiry to retain your NCB discount.", hi: "कार बीमा ऑनलाइन नवीनीकरण आसान है: (1) PaliwalSecure.in पर जाएँ और अपनी कार नंबर या पिछली पॉलिसी विवरण दर्ज करें। (2) 10+ बीमाकर्ताओं से कोटेशन समानांतर तुलना करें। (3) ज़ीरो डेप, RSA, इंजन प्रोटेक्ट जैसे ऐड-ऑन चुनें। (4) UPI, कार्ड या नेट बैंकिंग से भुगतान करें। (5) पॉलिसी तुरंत जारी होती है और ईमेल पर भेजी जाती है। पूरी प्रक्रिया 5 मिनट से कम में होती है। हमेशा समाप्ति से पहले नवीनीकरण करें ताकि NCB छूट बनी रहे।", hinglish: "Car insurance online renew karna aasan hai: (1) PaliwalSecure.in pe jayein aur apni car number ya previous policy details enter karein. (2) 10+ insurers se quotes side by side compare karein. (3) Zero dep, RSA, engine protect jaise add-ons choose karein. (4) UPI, card ya net banking se payment karein. (5) Policy instantly issue hoti hai aur email pe bheji jaati hai. Poori process 5 minute se kam mein hoti hai. Hamesha expiry se pehle renew karein taaki NCB discount bani rahe." },
+      a: { en: "Renewing car insurance online is simple: (1) Visit Paliwal Secure.in and enter your car number or previous policy details. (2) Compare quotes from 10+ insurers side by side. (3) Select add-ons like zero dep, RSA, engine protect. (4) Make payment via UPI, card, or net banking. (5) Policy is issued instantly and sent to your email. The entire process takes under 5 minutes. Always renew before expiry to retain your NCB discount.", hi: "कार बीमा ऑनलाइन नवीनीकरण आसान है: (1) Paliwal Secure.in पर जाएँ और अपनी कार नंबर या पिछली पॉलिसी विवरण दर्ज करें। (2) 10+ बीमाकर्ताओं से कोटेशन समानांतर तुलना करें। (3) ज़ीरो डेप, RSA, इंजन प्रोटेक्ट जैसे ऐड-ऑन चुनें। (4) UPI, कार्ड या नेट बैंकिंग से भुगतान करें। (5) पॉलिसी तुरंत जारी होती है और ईमेल पर भेजी जाती है। पूरी प्रक्रिया 5 मिनट से कम में होती है। हमेशा समाप्ति से पहले नवीनीकरण करें ताकि NCB छूट बनी रहे।", hinglish: "Car insurance online renew karna aasan hai: (1) Paliwal Secure.in pe jayein aur apni car number ya previous policy details enter karein. (2) 10+ insurers se quotes side by side compare karein. (3) Zero dep, RSA, engine protect jaise add-ons choose karein. (4) UPI, card ya net banking se payment karein. (5) Policy instantly issue hoti hai aur email pe bheji jaati hai. Poori process 5 minute se kam mein hoti hai. Hamesha expiry se pehle renew karein taaki NCB discount bani rahe." },
     },
     {
       q: { en: "Can I switch my car insurance company during renewal?", hi: "क्या मैं नवीनीकरण के दौरान अपनी कार बीमा कंपनी बदल सकता हूँ?", hinglish: "Kya main renewal ke dauraan apni car insurance company badal sakta hoon?" },
@@ -332,12 +332,12 @@ export default function ClientContent() {
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
             <span>{pt(T.hero.badge, language)}</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
+          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
             {pt(T.hero.title1, language)}{' '}
-            <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">{pt(T.hero.title2, language)}</span>{' '}
+            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(T.hero.title2, language)}</span>{' '}
             {pt(T.hero.titleSuffix, language)}
           </h1>
-          <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             {pt(T.hero.desc, language)}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 nl-rise nl-rise-4">
@@ -365,7 +365,7 @@ export default function ClientContent() {
               { icon: '⚡', text: pt(T.hero.trustBadge3, language) },
               { icon: '🤝', text: pt(T.hero.trustBadge4, language) },
             ].map((badge, i) => (
-              <div key={i} className="nl-chip dark:bg-[#1A1F27]! dark:text-[#A8B0C2]! dark:border-[rgba(232,200,114,0.18)]!">
+              <div key={i} className="nl-chip dark:bg-[#12201A]! dark:text-[#9DB4A8]! dark:border-[rgba(232,200,114,0.18)]!">
                 <span>{badge.icon}</span>
                 <span>{badge.text}</span>
               </div>

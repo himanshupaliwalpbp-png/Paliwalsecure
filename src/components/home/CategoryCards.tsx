@@ -38,20 +38,20 @@ const categories: CategoryItem[] = [
       { en: 'Family Floater', hi: 'फैमिली फ्लोटर', hg: 'Family Floater' },
       { en: 'Pre & Post Hospitalization', hi: 'अस्पताल से पहले और बाद', hg: 'Hospital ke pehle aur baad ka kharcha' },
     ] },
-  { key: 'termLife', icon: Shield, href: '/life-insurance', price: '₹489/mo', emoji: '', quickStat: 'Starting ₹16/day', color: '#1B4D4A', badgeVariant: 'blue', image: '/images/category-cards/life-insurance-hero.png',
+  { key: 'termLife', icon: Shield, href: '/life-insurance', price: '₹489/mo', emoji: '', quickStat: 'Starting ₹16/day', color: '#0F5A44', badgeVariant: 'blue', image: '/images/category-cards/life-insurance-hero.png',
     features: [
       { en: 'Term Plans', hi: 'टर्म प्लान', hg: 'Term Plans' },
       { en: 'Investment Plans', hi: 'निवेश योजनाएं', hg: 'Investment Plans' },
       { en: 'Critical Illness Cover', hi: 'गंभीर बीमारी कवर', hg: 'Bimari Cover' },
     ] },
   // 🟠 Sienna = Action (car, bike) — energy, movement
-  { key: 'car', icon: Car, href: '/car-insurance', price: '₹2,094/yr', emoji: '', quickStat: 'Starting ₹5.7/day', color: '#B8482C', badgeVariant: 'green', image: '/images/category-cards/car-insurance-hero-v2.png',
+  { key: 'car', icon: Car, href: '/car-insurance', price: '₹2,094/yr', emoji: '', quickStat: 'Starting ₹5.7/day', color: '#0C6B4F', badgeVariant: 'green', image: '/images/category-cards/car-insurance-hero-v2.png',
     features: [
       { en: 'Comprehensive Cover', hi: 'व्यापक कवर', hg: 'Poori Cover' },
       { en: 'Zero Depreciation', hi: 'ज़ीरो डेप्रिसिएशन', hg: 'Zero Depreciation' },
       { en: 'Roadside Assistance', hi: 'रोडसाइड सहायता', hg: 'Roadside Help' },
     ] },
-  { key: 'bike', icon: Bike, href: '/bike-insurance', price: '₹714/yr', emoji: '', quickStat: 'Starting ₹2/day', color: '#B8482C', badgeVariant: 'gold', image: '/images/category-cards/bike-insurance-hero.png',
+  { key: 'bike', icon: Bike, href: '/bike-insurance', price: '₹714/yr', emoji: '', quickStat: 'Starting ₹2/day', color: '#0C6B4F', badgeVariant: 'gold', image: '/images/category-cards/bike-insurance-hero.png',
     features: [
       { en: 'Third Party Cover', hi: 'थर्ड पार्टी कवर', hg: 'Third Party Cover' },
       { en: 'Comprehensive Plan', hi: 'व्यापक प्लान', hg: 'Poori Plan' },
@@ -132,7 +132,7 @@ function ScrollRevealCard({
   const description = isHindi ? categoryDescriptions[cat.key]?.hi : isEnglish ? categoryDescriptions[cat.key]?.en : categoryDescriptions[cat.key]?.hg;
 
   // 3-tone color system
-  const colorFamily = cat.color === '#2D6A4F' || cat.color === '#1B4D4A'
+  const colorFamily = cat.color === '#2D6A4F' || cat.color === '#0F5A44'
     ? 'emerald'
     : cat.color === '#B8860B'
       ? 'gold'
@@ -141,26 +141,26 @@ function ScrollRevealCard({
   const tintBg = colorFamily === 'emerald'
     ? 'bg-[#E6F4EF] dark:bg-[#0F2A28]'
     : colorFamily === 'gold'
-      ? 'bg-[#FBF3DD] dark:bg-[#2A2310]'
-      : 'bg-[#FBE8E1] dark:bg-[#3A1E14]';
+      ? 'bg-[#FBF3DD] dark:bg-[#10261C]'
+      : 'bg-[#E0F1E8] dark:bg-[#0E2A20]';
 
   const iconColor = colorFamily === 'emerald'
     ? '#2D6A4F'
     : colorFamily === 'gold'
       ? '#B8860B'
-      : '#B8482C';
+      : '#0C6B4F';
 
   const checkBg = colorFamily === 'emerald'
     ? 'rgba(45,106,79,0.12)'
     : colorFamily === 'gold'
       ? 'rgba(184,134,11,0.12)'
-      : 'rgba(184,72,44,0.12)';
+      : 'rgba(12,107,79,0.12)';
 
   const badgeBg = colorFamily === 'emerald'
     ? 'bg-[#E6F4EF] text-[#2D6A4F]'
     : colorFamily === 'gold'
       ? 'bg-[#FBF3DD] text-[#8B6508]'
-      : 'bg-[#FBE8E1] text-[#8B3520]';
+      : 'bg-[#E0F1E8] text-[#094A36]';
 
   const isFirst = index === 0;
 
@@ -264,7 +264,7 @@ function ScrollRevealCard({
             </ul>
 
             {/* Price + AI Pick badge */}
-            <div className="pt-4 border-t border-[rgba(15,19,32,0.08)] dark:border-[rgba(201,168,76,0.15)] flex items-center justify-between gap-3">
+            <div className="pt-4 border-t border-[rgba(6,20,15,0.08)] dark:border-[rgba(201,168,76,0.15)] flex items-center justify-between gap-3">
               <span className="font-display text-vault-accent dark:text-brass-accent tabular-nums text-lg md:text-xl" style={{ fontWeight: 500 }}>
                 {cat.price}
               </span>
@@ -299,7 +299,7 @@ export default function CategoryCards() {
   return (
     <section
       ref={sectionRef}
-      className="section-premium bg-[#FAF7F2] dark:bg-[#0E1116]"
+      className="section-premium bg-[#F5F4ED] dark:bg-[#0C1712]"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -315,11 +315,11 @@ export default function CategoryCards() {
               {eyebrow}
             </span>
           </div>
-          <h2 className="nl-h2 dark:text-[#FAF7F2]! mb-4">
+          <h2 className="nl-h2 dark:text-[#F5F4ED]! mb-4">
             {heading.replace(headingAccent, '')}
             <span className="text-accent-gradient"> {headingAccent}</span>
           </h2>
-          <p className="text-lead-premium text-[#4A4F57] dark:text-[#B8BCC2] max-w-3xl mx-auto">
+          <p className="text-lead-premium text-[#3A463F] dark:text-[#A9B5AD] max-w-3xl mx-auto">
             {subtitle}
           </p>
         </motion.div>

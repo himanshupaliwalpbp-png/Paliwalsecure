@@ -26,8 +26,8 @@ export default function PillarPage() {
             <Shield className="w-3.5 h-3.5 shrink-0" />
             <span>Pillar Guide</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">{title2}</h1>
-          <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">{title2}</h1>
+          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             India&apos;s most comprehensive {text2} guide. 27+ articles. Real IRDAI data, expert insights.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 nl-rise nl-rise-4">

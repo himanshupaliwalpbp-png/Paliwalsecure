@@ -70,7 +70,7 @@ const pageText = {
     advisorName: { en: "Himanshu Paliwal", hi: "हिमांशु पालीवाल", hinglish: "Himanshu Paliwal" },
     advisorPOSP: { en: "POSP Code: IP429834", hi: "POSP कोड: IP429834", hinglish: "POSP Code: IP429834" },
     advisorCert: { en: "IRDAI Certified Insurance Advisor", hi: "IRDAI प्रमाणित बीमा सलाहकार", hinglish: "IRDAI Certified Insurance Advisor" },
-    advisorSite: { en: "PaliwalSecure.in", hi: "PaliwalSecure.in", hinglish: "PaliwalSecure.in" },
+    advisorSite: { en: "Paliwal Secure.in", hi: "Paliwal Secure.in", hinglish: "Paliwal Secure.in" },
   },
 };
 
@@ -170,10 +170,10 @@ export default function BestHealthInsuranceClientContent() {
               <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
               <span>{pt(t.hero.badge, language)}</span>
             </div>
-            <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
-              {pt(t.hero.title1, language)} <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">{pt(t.hero.titleHighlight, language)}</span>
+            <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+              {pt(t.hero.title1, language)} <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(t.hero.titleHighlight, language)}</span>
             </h1>
-            <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">{pt(t.hero.desc, language)}</p>
+            <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">{pt(t.hero.desc, language)}</p>
             <div className="flex flex-wrap items-center justify-center gap-4 nl-rise nl-rise-4">
               <a href="https://wa.me/919257877312?text=Hi%20Himanshu%2C%20I%20need%20help%20choosing%20the%20best%20health%20insurance%20plan" target="_blank" rel="noopener noreferrer">
                 <ShinyButton variant="blue"><span>{pt(t.hero.ctaRecommend, language)}</span></ShinyButton>

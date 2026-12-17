@@ -129,7 +129,7 @@ function ProductCard({
       </div>
 
       {/* ─── Product Name ─── */}
-      <h3 className={`relative z-10 text-lg sm:text-xl lg:text-xl font-bold mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>
+      <h3 className={`relative z-10 text-lg sm:text-xl lg:text-xl font-bold mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
         {t(product.titleKey)}
       </h3>
 
@@ -166,8 +166,8 @@ export default function ProductsGrid() {
       className="relative py-16 sm:py-20 lg:py-28 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #0F1D30 0%, #0A1330 50%, #0F1D30 100%)'
-          : 'linear-gradient(180deg, #F0F4FF 0%, #FAFAF8 50%, #F0F4FF 100%)',
+          ? 'linear-gradient(180deg, #0F1D30 0%, #06140E 50%, #0F1D30 100%)'
+          : 'linear-gradient(180deg, #EFF6F1 0%, #FAFAF8 50%, #EFF6F1 100%)',
       }}
     >
       {/* ─── Background Glow ─── */}
@@ -188,7 +188,7 @@ export default function ProductsGrid() {
           transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
           <motion.h2
-            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#0A1330]'}`}
+            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

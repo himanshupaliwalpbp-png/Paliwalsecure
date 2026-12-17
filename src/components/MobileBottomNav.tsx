@@ -14,7 +14,7 @@ import { useLanguage } from '@/lib/i18n';
 
 /* ═══════════════════════════════════════════════════════════════════════════
    MobileBottomNav — Premium Floating Pill Navigation Bar
-   PaliwalSecure Edition: FloatingNav-style floating pill + spring animations
+   Paliwal Secure Edition: FloatingNav-style floating pill + spring animations
 
    Features:
    - Floating centered pill shape (not full-width)

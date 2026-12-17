@@ -46,17 +46,17 @@ export default function ClaimSettlementRatioClientContent() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero */}
-      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#0A1330] to-background overflow-hidden">
+      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#06140E] to-background overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
           <div className="nl-eyebrow nl-eyebrow-center text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
             <Award className="w-3.5 h-3.5 shrink-0" />
             IRDAI Data 2026
           </div>
-          <h1 className="nl-h2 text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
-            <span className="bg-gradient-to-r from-[#F0A88B] via-[#E8A06B] to-[#E8C872] bg-clip-text text-transparent">Claim Settlement Ratio</span>{' '}
+          <h1 className="nl-h2 text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+            <span className="bg-gradient-to-r from-[#6FEFC9] via-[#4FD8A8] to-[#E8C872] bg-clip-text text-transparent">Claim Settlement Ratio</span>{' '}
             <span>Explained</span>
           </h1>
-          <p className="nl-sub text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             {lang === 'hi'
               ? 'क्लेम सेटलमेंट रेश्यो (CSR) एक बीमाकर्ता की विश्वसनीयता का सबसे महत्वपूर्ण माप है। IRDAI के नवीनतम डेटा के साथ, सभी भारतीय बीमाकर्ताओं का CSR समझें।'
               : lang === 'hinglish'
@@ -203,7 +203,7 @@ export default function ClaimSettlementRatioClientContent() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-b from-[#0A1330] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
             {lang === 'hi' ? 'CSR को लेकर confused?' : lang === 'hinglish' ? 'CSR ke baare mein confused?' : 'Confused about CSR?'}

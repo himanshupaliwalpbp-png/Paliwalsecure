@@ -225,7 +225,7 @@ function generateVehicleInsuranceArticle(input: AutoArticleInput): GeneratedMark
     },
     {
       question: `${vehicleName} insurance renewal kaise karein online?`,
-      answer: `${vehicleName} insurance renewal 5 minute mein online ho jata hai: 1) PaliwalSecure.in pe jayen, 2) Registration number daalen, 3) Quotes compare karein, 4) Payment karein. NCB transfer automatically ho jayega. Expired policy 90 din tak renew ho sakti hai.`,
+      answer: `${vehicleName} insurance renewal 5 minute mein online ho jata hai: 1) Paliwal Secure.in pe jayen, 2) Registration number daalen, 3) Quotes compare karein, 4) Payment karein. NCB transfer automatically ho jayega. Expired policy 90 din tak renew ho sakti hai.`,
     },
     {
       question: `${vehicleName} mein kaun se add-ons zaroori hain?`,
@@ -280,7 +280,7 @@ ${vehicleName} ${year} ke liye insurance premium kai factors pe depend karta hai
 |---|---|---|---|---|
 ${topInsurers.map((ins) => `| ${ins.name} | ₹${ins.premium.toLocaleString('en-IN')}/yr | ${ins.claimSettlement} | ${ins.specialFeature} | ${ins.name === 'Digit Insurance' ? 'Budget conscious' : ins.name === 'Tata AIG' ? 'Quick claims' : 'Overall value'} |`).join('\n')}
 
-> **Pro Tip**: Kam premium nahi, claim settlement ratio aur network garages dekhke insurer choose karein. PaliwalSecure.in pe 15+ insurers compare karein — FREE!
+> **Pro Tip**: Kam premium nahi, claim settlement ratio aur network garages dekhke insurer choose karein. Paliwal Secure.in pe 15+ insurers compare karein — FREE!
 
 ## ${vehicleName} ke liye Zaroori Add-Ons
 
@@ -321,7 +321,7 @@ ${faqs.map((faq) => `### ${faq.question}\n\n${faq.answer}`).join('\n\n')}
 
 ## Expert Advice
 
-**Himanshu Paliwal** (IRDAI POSP Code: IP429834): "${vehicleName} ke liye comprehensive policy with zero dep lena smart choice hai. ${isEV ? 'EV ke liye battery cover add-on bilkul zaroori hai — battery cost sabse biggest risk hai.' : 'Premium bachane ke liye NCB aur voluntary deductible ka combination use karein.'} PaliwalSecure.in pe free comparison karein aur WhatsApp pe personalized advice lein."
+**Himanshu Paliwal** (IRDAI POSP Code: IP429834): "${vehicleName} ke liye comprehensive policy with zero dep lena smart choice hai. ${isEV ? 'EV ke liye battery cover add-on bilkul zaroori hai — battery cost sabse biggest risk hai.' : 'Premium bachane ke liye NCB aur voluntary deductible ka combination use karein.'} Paliwal Secure.in pe free comparison karein aur WhatsApp pe personalized advice lein."
 
 ---
 
@@ -474,7 +474,7 @@ ${faqs.map((faq) => `### ${faq.question}\n\n${faq.answer}`).join('\n\n')}
 
 ## Expert Advice
 
-**Himanshu Paliwal** (IRDAI POSP Code: IP429834): "Health insurance sabse pehle buy karna chahiye — medical emergency kisi bhi time aa sakti hai. Base plan + Super Top-Up ka combination sabse smart choice hai. PaliwalSecure.in pe free comparison karein."
+**Himanshu Paliwal** (IRDAI POSP Code: IP429834): "Health insurance sabse pehle buy karna chahiye — medical emergency kisi bhi time aa sakti hai. Base plan + Super Top-Up ka combination sabse smart choice hai. Paliwal Secure.in pe free comparison karein."
 
 ---
 
@@ -610,7 +610,7 @@ ${faqs.map((faq) => `### ${faq.question}\n\n${faq.answer}`).join('\n\n')}
 
 ## Expert Advice
 
-**Himanshu Paliwal** (IRDAI POSP Code: IP429834): "Claim process pehle se samajh lein — emergency mein confusion nahi hona chahiye. Honest declaration aur time pe intimation se 90%+ claims smoothly settle ho jaate hain. PaliwalSecure.in pe free claim guidance lein."
+**Himanshu Paliwal** (IRDAI POSP Code: IP429834): "Claim process pehle se samajh lein — emergency mein confusion nahi hona chahiye. Honest declaration aur time pe intimation se 90%+ claims smoothly settle ho jaate hain. Paliwal Secure.in pe free claim guidance lein."
 
 ---
 
@@ -674,7 +674,7 @@ function generateNewsArticle(input: AutoArticleInput): GeneratedMarkdownArticle 
     },
     {
       question: `Kya purani policy mein ye changes apply honge?`,
-      answer: `IRDAI ke most guidelines existing policies pe bhi apply hote hain, lekin kuch rules sirf naye policies pe lagu hote hain. Apne insurer se confirm karein ya PaliwalSecure.in pe free consultation lein.`,
+      answer: `IRDAI ke most guidelines existing policies pe bhi apply hote hain, lekin kuch rules sirf naye policies pe lagu hote hain. Apne insurer se confirm karein ya Paliwal Secure.in pe free consultation lein.`,
     },
     {
       question: `Insurance advisor se baat karni chahiye?`,
@@ -719,7 +719,7 @@ Ye change ka direct impact Indian insurance policyholders pe hoga. Ab insurance 
 2. **Check for new benefits** — automatically add hua hai ya nahi
 3. **Compare plans** — naye rules ke baad better plans available hain
 4. **Port if needed** — agar current insurer naye benefits nahi de raha toh switch karein
-5. **Stay informed** — PaliwalSecure.in pe latest insurance news padhein
+5. **Stay informed** — Paliwal Secure.in pe latest insurance news padhein
 
 ## Important Dates
 
@@ -733,7 +733,7 @@ ${faqs.map((faq) => `### ${faq.question}\n\n${faq.answer}`).join('\n\n')}
 
 ## Expert Advice
 
-**Himanshu Paliwal** (IRDAI POSP Code: IP429834): "IRDAI ke naye changes policyholders ke liye positive hain. Apni policy review zaroor karein — naye rules se better coverage mil sakti hai. PaliwalSecure.in pe free comparison karein."
+**Himanshu Paliwal** (IRDAI POSP Code: IP429834): "IRDAI ke naye changes policyholders ke liye positive hain. Apni policy review zaroor karein — naye rules se better coverage mil sakti hai. Paliwal Secure.in pe free comparison karein."
 
 ---
 
@@ -786,7 +786,7 @@ function generateGlossaryArticle(input: AutoArticleInput): GeneratedMarkdownArti
     },
     {
       question: `Hindi mein insurance terms kahan padh sakte hain?`,
-      answer: `PaliwalSecure.in ke glossary page pe 25+ insurance terms Hindi/Hinglish mein explain hain. Har term ke saath example aur practical tip bhi diya gaya hai.`,
+      answer: `Paliwal Secure.in ke glossary page pe 25+ insurance terms Hindi/Hinglish mein explain hain. Har term ke saath example aur practical tip bhi diya gaya hai.`,
     },
     {
       question: `Deductible aur Co-payment mein kya fark hai?`,

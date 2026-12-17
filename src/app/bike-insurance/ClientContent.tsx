@@ -17,9 +17,9 @@ const pageText = {
     title2: { en: "India", hi: "भारत", hinglish: "India" },
     titleSuffix: { en: "— Compare & Save", hi: "— तुलना करें और बचत करें", hinglish: "— Compare & Save Karein" },
     desc: {
-      en: "Compare two-wheeler insurance plans from India's top insurers. IRDAI TP rates from ₹538/year. Comprehensive from ₹799/year. Get AI-powered recommendations from PaliwalSecure.in.",
-      hi: "भारत के शीर्ष बीमाकर्ताओं से दो-पहिया बीमा योजनाओं की तुलना करें। IRDAI TP दरें ₹538/वर्ष से। कॉम्प्रिहेंसिव ₹799/वर्ष से। PaliwalSecure.in की AI-संचालित सिफारिशें प्राप्त करें।",
-      hinglish: "India ke top insurers se two-wheeler insurance plans compare karein. IRDAI TP rates ₹538/year se. Comprehensive ₹799/year se. PaliwalSecure.in ke AI-powered recommendations paayein."
+      en: "Compare two-wheeler insurance plans from India's top insurers. IRDAI TP rates from ₹538/year. Comprehensive from ₹799/year. Get AI-powered recommendations from Paliwal Secure.in.",
+      hi: "भारत के शीर्ष बीमाकर्ताओं से दो-पहिया बीमा योजनाओं की तुलना करें। IRDAI TP दरें ₹538/वर्ष से। कॉम्प्रिहेंसिव ₹799/वर्ष से। Paliwal Secure.in की AI-संचालित सिफारिशें प्राप्त करें।",
+      hinglish: "India ke top insurers se two-wheeler insurance plans compare karein. IRDAI TP rates ₹538/year se. Comprehensive ₹799/year se. Paliwal Secure.in ke AI-powered recommendations paayein."
     },
     ctaCompare: { en: "Compare & Buy Now", hi: "तुलना करें और अभी खरीदें", hinglish: "Compare & Buy Now" },
     ctaWhatsApp: { en: "💬 Chat on WhatsApp", hi: "💬 WhatsApp पर चैट करें", hinglish: "💬 WhatsApp pe Chat Karein" },
@@ -49,9 +49,9 @@ const pageText = {
       hinglish: "Bike insurance (two-wheeler insurance) aap aur insurance company ke beech ek contract hai jo aapke motorcycle ya scooter ke loss ya damage se financially protect karta hai. India mein, Motor Vehicles Act 1988 ke tahat kam se kam Third-Party bike insurance mandatory hai. Iske bawajood, India ke 200+ crore two-wheelers mein se lagbhag 75% ya toh uninsured hain ya unki policy expire ho chuki hai. Bina valid insurance ke riding karne pe ₹2,000 (first offence) aur ₹4,000 (repeat) ka fine ho sakta hai."
     },
     desc2: {
-      en: "Two-wheelers are India's most popular mode of transport, and they are also the most vulnerable on the road. In 2023, two-wheeler riders accounted for over 40% of all road fatalities in India. A comprehensive bike insurance policy not only keeps you legal but also protects you from hefty repair bills, theft losses, and third-party liability claims. PaliwalSecure.in helps you compare plans from 5+ insurers to find the best coverage for your ride.",
-      hi: "दो-पहिया वाहन भारत का सबसे लोकप्रिय परिवहन साधन हैं, और सड़क पर सबसे असुरक्षित भी। 2023 में, दो-पहिया सवारों ने भारत में सभी सड़क दुर्घटनाओं के 40% से अधिक में हिस्सा लिया। एक कॉम्प्रिहेंसिव बाइक बीमा पॉलिसी न केवल आपको कानूनी रखती है बल्कि भारी मरम्मत बिल, चोरी के नुकसान और थर्ड-पार्टी देयता दावों से भी सुरक्षित करती है। PaliwalSecure.in आपकी सवारी के लिए सर्वोत्तम कवरेज खोजने में मदद करता है।",
-      hinglish: "Two-wheelers India ka sabse popular transport mode hai, aur road pe sabse vulnerable bhi. 2023 mein, two-wheeler riders ne India ke saare road fatalities ka 40% se zyada hissa liya. Ek comprehensive bike insurance policy na sirf aapko legal rakhti hai balki hefty repair bills, theft losses aur third-party liability claims se bhi protect karti hai. PaliwalSecure.in aapki ride ke liye best coverage dhoondhne mein madad karta hai."
+      en: "Two-wheelers are India's most popular mode of transport, and they are also the most vulnerable on the road. In 2023, two-wheeler riders accounted for over 40% of all road fatalities in India. A comprehensive bike insurance policy not only keeps you legal but also protects you from hefty repair bills, theft losses, and third-party liability claims. Paliwal Secure.in helps you compare plans from 5+ insurers to find the best coverage for your ride.",
+      hi: "दो-पहिया वाहन भारत का सबसे लोकप्रिय परिवहन साधन हैं, और सड़क पर सबसे असुरक्षित भी। 2023 में, दो-पहिया सवारों ने भारत में सभी सड़क दुर्घटनाओं के 40% से अधिक में हिस्सा लिया। एक कॉम्प्रिहेंसिव बाइक बीमा पॉलिसी न केवल आपको कानूनी रखती है बल्कि भारी मरम्मत बिल, चोरी के नुकसान और थर्ड-पार्टी देयता दावों से भी सुरक्षित करती है। Paliwal Secure.in आपकी सवारी के लिए सर्वोत्तम कवरेज खोजने में मदद करता है।",
+      hinglish: "Two-wheelers India ka sabse popular transport mode hai, aur road pe sabse vulnerable bhi. 2023 mein, two-wheeler riders ne India ke saare road fatalities ka 40% se zyada hissa liya. Ek comprehensive bike insurance policy na sirf aapko legal rakhti hai balki hefty repair bills, theft losses aur third-party liability claims se bhi protect karti hai. Paliwal Secure.in aapki ride ke liye best coverage dhoondhne mein madad karta hai."
     },
     carLink: { en: "Car Insurance", hi: "कार बीमा", hinglish: "Car Insurance" },
     healthLink: { en: "Health Insurance", hi: "हेल्थ इंश्योरेंस", hinglish: "Health Insurance" },
@@ -299,12 +299,12 @@ export default function BikeInsuranceClientContent() {
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
             <span>{pt(pageText.hero.badge, language)}</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
+          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
             {pt(pageText.hero.title1, language)}{' '}
-            <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">{pt(pageText.hero.title2, language)}</span>{' '}
+            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(pageText.hero.title2, language)}</span>{' '}
             {pt(pageText.hero.titleSuffix, language)}
           </h1>
-          <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             {pt(pageText.hero.desc, language)}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 nl-rise nl-rise-4">
@@ -327,7 +327,7 @@ export default function BikeInsuranceClientContent() {
               { text: pageText.hero.trustBadge3, icon: "✓" },
               { text: pageText.hero.trustBadge4, icon: "✓" },
             ].map((b, i) => (
-              <div key={i} className="nl-chip dark:bg-[#1A1F27]! dark:text-[#A8B0C2]! dark:border-[rgba(232,200,114,0.18)]!">
+              <div key={i} className="nl-chip dark:bg-[#12201A]! dark:text-[#9DB4A8]! dark:border-[rgba(232,200,114,0.18)]!">
                 <svg className="w-4 h-4 nl-chip-ico" fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" /></svg>
                 {pt(b.text, language)}
               </div>

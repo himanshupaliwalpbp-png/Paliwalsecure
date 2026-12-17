@@ -72,10 +72,10 @@ function HinglishToggleButton() {
   return (
     <button
       onClick={handleCycle}
-      className={`group relative flex items-center gap-1.5 h-8 px-3 rounded-full text-xs font-semibold transition-all duration-300 border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8482C]/40 focus-visible:ring-offset-1 ${
+      className={`group relative flex items-center gap-1.5 h-8 px-3 rounded-full text-xs font-semibold transition-all duration-300 border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0C6B4F]/40 focus-visible:ring-offset-1 ${
         isLight
-          ? 'bg-[#FAF7F2] border-[rgba(14,17,22,0.08)] text-[#4A4F57] hover:border-[rgba(14,17,22,0.16)] hover:text-[#0E1116]'
-          : 'bg-white/[0.04] border-[rgba(250,247,242,0.10)] text-[#8B9099] hover:bg-white/[0.08] hover:border-[rgba(250,247,242,0.20)] hover:text-[#FAF7F2]'
+          ? 'bg-[#F5F4ED] border-[rgba(12,23,18,0.08)] text-[#3A463F] hover:border-[rgba(12,23,18,0.16)] hover:text-[#0C1712]'
+          : 'bg-white/[0.04] border-[rgba(245,244,237,0.10)] text-[#68756D] hover:bg-white/[0.08] hover:border-[rgba(245,244,237,0.20)] hover:text-[#F5F4ED]'
       }`}
       aria-label={`Language: ${currentLabel}. Click to switch.`}
     >
@@ -271,8 +271,8 @@ export default function SiteHeader() {
         isLight
           ? 'nl-nav'
           : scrolled
-            ? 'bg-[#0E1116]/90 backdrop-blur-md border-b border-[rgba(250,247,242,0.10)]'
-            : 'bg-[#0E1116]/70 backdrop-blur-md border-b border-[rgba(250,247,242,0.08)]'
+            ? 'bg-[#0C1712]/90 backdrop-blur-md border-b border-[rgba(245,244,237,0.10)]'
+            : 'bg-[#0C1712]/70 backdrop-blur-md border-b border-[rgba(245,244,237,0.08)]'
       }`}
       role="banner"
     >
@@ -297,29 +297,29 @@ export default function SiteHeader() {
               <div className="relative">
                 <div className={`absolute inset-0 blur-lg rounded-full transition-all duration-500 ${
                   isLight
-                    ? 'bg-[#B8482C] opacity-0 group-hover:opacity-15'
-                    : 'bg-[#D4633F] opacity-0 group-hover:opacity-20'
+                    ? 'bg-[#0C6B4F] opacity-0 group-hover:opacity-15'
+                    : 'bg-[#12A878] opacity-0 group-hover:opacity-20'
                 }`} />
                 <div className={`relative flex items-center justify-center h-9 w-9 rounded-xl transition-all duration-300 ${
                   isLight
-                    ? 'bg-[#0E1116] group-hover:bg-[#1B4D4A]'
-                    : 'bg-white/[0.06] group-hover:bg-white/[0.10] border border-[rgba(250,247,242,0.10)]'
+                    ? 'bg-[#0C1712] group-hover:bg-[#0F5A44]'
+                    : 'bg-white/[0.06] group-hover:bg-white/[0.10] border border-[rgba(245,244,237,0.10)]'
                 }`}>
                   <Shield className={`h-5 w-5 transition-colors duration-300 ${
-                    isLight ? 'text-[#FAF7F2]' : 'text-[#FAF7F2]'
+                    isLight ? 'text-[#F5F4ED]' : 'text-[#F5F4ED]'
                   }`} strokeWidth={2.2} />
                 </div>
               </div>
               {/* Logo text */}
               <div className="flex flex-col">
                 <span className={`font-display text-lg font-semibold tracking-[-0.02em] leading-tight transition-colors duration-300 ${
-                  isLight ? 'text-[#0E1116]' : 'text-[#FAF7F2]'
+                  isLight ? 'text-[#0C1712]' : 'text-[#F5F4ED]'
                 }`}>
                   Paliwal{' '}
                   <span className="text-accent-gradient">Secure</span>
                 </span>
                 <span className={`text-[10px] font-medium tracking-[0.08em] uppercase leading-tight transition-colors duration-300 pr-[0.08em] whitespace-nowrap ${
-                  isLight ? 'text-[#8B9099]' : 'text-[#8B9099]'
+                  isLight ? 'text-[#68756D]' : 'text-[#68756D]'
                 }`}>
                   Financial Intelligence
                 </span>
@@ -343,8 +343,8 @@ export default function SiteHeader() {
                     rel="noopener noreferrer"
                     className={`relative flex items-center gap-1.5 px-3 py-1.5 text-[13px] font-medium rounded-lg transition-all duration-200 whitespace-nowrap ${
                       isLight
-                        ? 'text-[#4A4F57] hover:text-[#0E1116]'
-                        : 'text-[#8B9099] hover:text-[#FAF7F2]'
+                        ? 'text-[#3A463F] hover:text-[#0C1712]'
+                        : 'text-[#68756D] hover:text-[#F5F4ED]'
                     }`}
                   >
                     <LinkIcon className="w-3.5 h-3.5 shrink-0 opacity-50" />
@@ -360,15 +360,15 @@ export default function SiteHeader() {
                   className={`relative flex items-center gap-1.5 px-3 py-1.5 text-[13px] rounded-lg transition-all duration-200 whitespace-nowrap ${
                     active
                       ? isLight
-                        ? 'font-semibold text-[#0E1116]'
-                        : 'font-semibold text-[#FAF7F2]'
+                        ? 'font-semibold text-[#0C1712]'
+                        : 'font-semibold text-[#F5F4ED]'
                       : link.highlight
                         ? isLight
-                          ? 'font-medium text-[#B8863B] hover:text-[#8B3520] hover:bg-[#D4A853]/10'
-                          : 'font-medium text-[#E8C97E] hover:text-[#FAF7F2] hover:bg-[#D4A853]/10'
+                          ? 'font-medium text-[#B8863B] hover:text-[#094A36] hover:bg-[#D4A853]/10'
+                          : 'font-medium text-[#E8C97E] hover:text-[#F5F4ED] hover:bg-[#D4A853]/10'
                         : isLight
-                          ? 'font-medium text-[#4A4F57] hover:text-[#0E1116] hover:bg-[#F4E5DD]/60'
-                          : 'font-medium text-[#8B9099] hover:text-[#FAF7F2] hover:bg-white/[0.05]'
+                          ? 'font-medium text-[#3A463F] hover:text-[#0C1712] hover:bg-[#E0F1E8]/60'
+                          : 'font-medium text-[#68756D] hover:text-[#F5F4ED] hover:bg-white/[0.05]'
                   }`}
                   aria-current={active ? 'page' : undefined}
                 >
@@ -378,7 +378,7 @@ export default function SiteHeader() {
                   <span className="nl-link">{t(link.labelKey) || link.label}</span>
                   {link.highlight && (
                     <span className={`ml-0.5 rounded-full px-1.5 py-px text-[9px] font-bold uppercase tracking-wider ${
-                      isLight ? 'bg-[#D4A853]/20 text-[#8B3520]' : 'bg-[#D4A853]/20 text-[#E8C97E]'
+                      isLight ? 'bg-[#D4A853]/20 text-[#094A36]' : 'bg-[#D4A853]/20 text-[#E8C97E]'
                     }`}>
                       New
                     </span>
@@ -389,8 +389,8 @@ export default function SiteHeader() {
                       layoutId="activeNavIndicator"
                       className={`absolute -bottom-[1px] left-2 right-2 h-[2px] rounded-full ${
                         isLight
-                          ? 'bg-[#B8482C]'
-                          : 'bg-[#D4633F]'
+                          ? 'bg-[#0C6B4F]'
+                          : 'bg-[#12A878]'
                       }`}
                       transition={{
                         type: "spring",
@@ -434,7 +434,7 @@ export default function SiteHeader() {
 
             {/* Separator — desktop */}
             <div className={`hidden xl:block h-5 w-px mx-0.5 ${
-              isLight ? 'bg-[rgba(14,17,22,0.08)]' : 'bg-[rgba(250,247,242,0.10)]'
+              isLight ? 'bg-[rgba(12,23,18,0.08)]' : 'bg-[rgba(245,244,237,0.10)]'
             }`} />
 
             {/* HinglishToggleButton — Desktop */}
@@ -452,7 +452,7 @@ export default function SiteHeader() {
               onClick={() => openInsureGPT()}
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.97 }}
-              className="hidden lg:flex items-center gap-1.5 h-9 px-3.5 rounded-full text-[13px] font-semibold transition-all duration-300 cursor-pointer bg-[#B8482C] hover:bg-[#8B3520] text-white shadow-[0_1px_3px_rgba(184,72,44,0.3),inset_0_1px_0_rgba(255,255,255,0.15)] hover:shadow-[0_2px_8px_rgba(184,72,44,0.4),inset_0_1px_0_rgba(255,255,255,0.15)]"
+              className="hidden lg:flex items-center gap-1.5 h-9 px-3.5 rounded-full text-[13px] font-semibold transition-all duration-300 cursor-pointer bg-[#0C6B4F] hover:bg-[#094A36] text-white shadow-[0_1px_3px_rgba(12,107,79,0.3),inset_0_1px_0_rgba(255,255,255,0.15)] hover:shadow-[0_2px_8px_rgba(12,107,79,0.4),inset_0_1px_0_rgba(255,255,255,0.15)]"
               aria-label="Open InsureGPT AI Chat"
             >
               <Sparkles className="w-3.5 h-3.5" />
@@ -463,7 +463,7 @@ export default function SiteHeader() {
             <motion.button
               onClick={() => openInsureGPT()}
               whileTap={{ scale: 0.92 }}
-              className="lg:hidden flex items-center justify-center w-9 h-9 rounded-full transition-all duration-200 cursor-pointer bg-[#B8482C] hover:bg-[#8B3520] text-white shadow-sm"
+              className="lg:hidden flex items-center justify-center w-9 h-9 rounded-full transition-all duration-200 cursor-pointer bg-[#0C6B4F] hover:bg-[#094A36] text-white shadow-sm"
               aria-label="Open InsureGPT AI Chat"
             >
               <Sparkles className="w-4 h-4" />
@@ -473,8 +473,8 @@ export default function SiteHeader() {
             <button
               className={`xl:hidden flex items-center justify-center w-9 h-9 rounded-lg transition-all duration-200 ${
                 isLight
-                  ? 'text-[#4A4F57] hover:text-[#0E1116] hover:bg-[#F4E5DD]'
-                  : 'text-[#8B9099] hover:text-[#FAF7F2] hover:bg-white/[0.05]'
+                  ? 'text-[#3A463F] hover:text-[#0C1712] hover:bg-[#E0F1E8]'
+                  : 'text-[#68756D] hover:text-[#F5F4ED] hover:bg-white/[0.05]'
               }`}
               onClick={() => setSheetOpen(true)}
               aria-label={t('v2.header.openMenu')}
@@ -491,29 +491,29 @@ export default function SiteHeader() {
           side="right"
           className={`w-[304px] sm:max-w-sm p-0 flex flex-col ${
             isLight
-              ? 'bg-[#FAF7F2] border-l border-[rgba(14,17,22,0.08)]'
-              : 'bg-[#0E1116] border-l border-[rgba(250,247,242,0.10)]'
+              ? 'bg-[#F5F4ED] border-l border-[rgba(12,23,18,0.08)]'
+              : 'bg-[#0C1712] border-l border-[rgba(245,244,237,0.10)]'
           }`}
         >
           {/* Sheet Header — Logo */}
           <SheetHeader className={`px-5 py-5 border-b ${
-            isLight ? 'border-[rgba(14,17,22,0.08)]' : 'border-[rgba(250,247,242,0.10)]'
+            isLight ? 'border-[rgba(12,23,18,0.08)]' : 'border-[rgba(245,244,237,0.10)]'
           }`}>
             <SheetTitle className="flex items-center gap-2.5">
               <div className={`flex items-center justify-center h-8 w-8 rounded-lg ${
-                isLight ? 'bg-[#0E1116]' : 'bg-white/[0.06] border border-[rgba(250,247,242,0.10)]'
+                isLight ? 'bg-[#0C1712]' : 'bg-white/[0.06] border border-[rgba(245,244,237,0.10)]'
               }`}>
-                <Shield className={`h-4.5 w-4.5 ${isLight ? 'text-[#FAF7F2]' : 'text-[#FAF7F2]'}`} strokeWidth={2.2} />
+                <Shield className={`h-4.5 w-4.5 ${isLight ? 'text-[#F5F4ED]' : 'text-[#F5F4ED]'}`} strokeWidth={2.2} />
               </div>
               <div>
                 <span className={`font-display font-semibold tracking-[-0.02em] text-base ${
-                  isLight ? 'text-[#0E1116]' : 'text-[#FAF7F2]'
+                  isLight ? 'text-[#0C1712]' : 'text-[#F5F4ED]'
                 }`}>
                   Paliwal{' '}
                   <span className="text-accent-gradient">Secure</span>
                 </span>
                 <div className={`text-[10px] font-medium tracking-[0.08em] uppercase pr-[0.08em] whitespace-nowrap ${
-                  isLight ? 'text-[#8B9099]' : 'text-[#8B9099]'
+                  isLight ? 'text-[#68756D]' : 'text-[#68756D]'
                 }`}>
                   Financial Intelligence
                 </div>
@@ -543,12 +543,12 @@ export default function SiteHeader() {
                         rel="noopener noreferrer"
                         className={`flex items-center w-full px-3 py-2.5 text-sm font-medium rounded-xl transition-all duration-200 gap-3 min-h-[44px] ${
                           isLight
-                            ? 'text-[#4A4F57] hover:text-[#0E1116] hover:bg-[#F4E5DD]/60'
-                            : 'text-[#8B9099] hover:text-[#FAF7F2] hover:bg-white/[0.04]'
+                            ? 'text-[#3A463F] hover:text-[#0C1712] hover:bg-[#E0F1E8]/60'
+                            : 'text-[#68756D] hover:text-[#F5F4ED] hover:bg-white/[0.04]'
                         }`}
                       >
                         <span className={`flex items-center justify-center w-8 h-8 rounded-lg transition-colors duration-200 ${
-                          isLight ? 'bg-[#F4E5DD]/60' : 'bg-white/[0.04]'
+                          isLight ? 'bg-[#E0F1E8]/60' : 'bg-white/[0.04]'
                         }`}>
                           <LinkIcon className="w-4 h-4 opacity-60" />
                         </span>
@@ -572,30 +572,30 @@ export default function SiteHeader() {
                       className={`flex items-center w-full px-3 py-2.5 text-sm font-medium rounded-xl transition-all duration-200 gap-3 min-h-[44px] ${
                         active
                           ? isLight
-                            ? 'bg-[#F4E5DD] text-[#0E1116] font-semibold'
-                            : 'bg-white/[0.06] text-[#FAF7F2] font-semibold'
+                            ? 'bg-[#E0F1E8] text-[#0C1712] font-semibold'
+                            : 'bg-white/[0.06] text-[#F5F4ED] font-semibold'
                           : link.highlight
                             ? isLight
-                              ? 'text-[#B8863B] hover:text-[#8B3520] hover:bg-[#D4A853]/10 font-semibold'
-                              : 'text-[#E8C97E] hover:text-[#FAF7F2] hover:bg-[#D4A853]/10 font-semibold'
+                              ? 'text-[#B8863B] hover:text-[#094A36] hover:bg-[#D4A853]/10 font-semibold'
+                              : 'text-[#E8C97E] hover:text-[#F5F4ED] hover:bg-[#D4A853]/10 font-semibold'
                             : isLight
-                              ? 'text-[#4A4F57] hover:text-[#0E1116] hover:bg-[#F4E5DD]/60'
-                              : 'text-[#8B9099] hover:text-[#FAF7F2] hover:bg-white/[0.04]'
+                              ? 'text-[#3A463F] hover:text-[#0C1712] hover:bg-[#E0F1E8]/60'
+                              : 'text-[#68756D] hover:text-[#F5F4ED] hover:bg-white/[0.04]'
                       }`}
                       aria-current={active ? 'page' : undefined}
                     >
                       <span className={`flex items-center justify-center w-8 h-8 rounded-lg transition-colors duration-200 ${
                         active
                           ? isLight
-                            ? 'bg-[#B8482C]/10'
-                            : 'bg-[#D4633F]/15'
+                            ? 'bg-[#0C6B4F]/10'
+                            : 'bg-[#12A878]/15'
                           : isLight
-                            ? 'bg-[#F4E5DD]/60'
+                            ? 'bg-[#E0F1E8]/60'
                             : 'bg-white/[0.04]'
                       }`}>
                         <LinkIcon className={`w-4 h-4 transition-colors duration-200 ${
                           active
-                            ? isLight ? 'text-[#B8482C]' : 'text-[#D4633F]'
+                            ? isLight ? 'text-[#0C6B4F]' : 'text-[#12A878]'
                             : 'opacity-60'
                         }`} />
                       </span>
@@ -608,7 +608,7 @@ export default function SiteHeader() {
 
             {/* ── Divider ────────────────────────────────────────────────────── */}
             <div className={`my-2 mx-3 h-px ${
-              isLight ? 'bg-[rgba(14,17,22,0.08)]' : 'bg-[rgba(250,247,242,0.10)]'
+              isLight ? 'bg-[rgba(12,23,18,0.08)]' : 'bg-[rgba(245,244,237,0.10)]'
             }`} />
 
             {/* Extra links in mobile: InsureGPT, WhatsApp, Phone */}
@@ -625,14 +625,14 @@ export default function SiteHeader() {
                   }}
                   className={`flex items-center w-full px-3 py-2.5 text-sm font-medium rounded-xl transition-all duration-200 gap-3 min-h-[44px] ${
                     isLight
-                      ? 'text-[#B8482C] hover:bg-[#F4E5DD]/60'
-                      : 'text-[#D4633F] hover:bg-white/[0.06]'
+                      ? 'text-[#0C6B4F] hover:bg-[#E0F1E8]/60'
+                      : 'text-[#12A878] hover:bg-white/[0.06]'
                   }`}
                 >
                   <span className={`flex items-center justify-center w-8 h-8 rounded-lg ${
-                    isLight ? 'bg-[#B8482C]/10' : 'bg-[#D4633F]/15'
+                    isLight ? 'bg-[#0C6B4F]/10' : 'bg-[#12A878]/15'
                   }`}>
-                    <Sparkles className={`w-4 h-4 ${isLight ? 'text-[#B8482C]' : 'text-[#D4633F]'}`} />
+                    <Sparkles className={`w-4 h-4 ${isLight ? 'text-[#0C6B4F]' : 'text-[#12A878]'}`} />
                   </span>
                   <span className="flex-1 text-left">InsureGPT AI</span>
                 </button>
@@ -669,12 +669,12 @@ export default function SiteHeader() {
                   href="https://wa.me/919257877312"
                   className={`flex items-center w-full px-3 py-2.5 text-sm font-medium rounded-xl transition-all duration-200 gap-3 min-h-[44px] ${
                     isLight
-                      ? 'text-[#4A4F57] hover:text-[#1B4D4A] hover:bg-[#E6EFEE]/60'
-                      : 'text-[#8B9099] hover:text-[#FAF7F2] hover:bg-white/[0.04]'
+                      ? 'text-[#3A463F] hover:text-[#0F5A44] hover:bg-[#E3F2EC]/60'
+                      : 'text-[#68756D] hover:text-[#F5F4ED] hover:bg-white/[0.04]'
                   }`}
                 >
                   <span className={`flex items-center justify-center w-8 h-8 rounded-lg ${
-                    isLight ? 'bg-[#E6EFEE]/60' : 'bg-white/[0.04]'
+                    isLight ? 'bg-[#E3F2EC]/60' : 'bg-white/[0.04]'
                   }`}>
                     <Phone className="w-4 h-4 opacity-60" />
                   </span>
@@ -686,12 +686,12 @@ export default function SiteHeader() {
 
           {/* ── Bottom section — Language + Theme + CTA ──────────────────────── */}
           <div className={`border-t p-5 space-y-4 ${
-            isLight ? 'border-[rgba(14,17,22,0.08)]' : 'border-[rgba(250,247,242,0.10)]'
+            isLight ? 'border-[rgba(12,23,18,0.08)]' : 'border-[rgba(245,244,237,0.10)]'
           }`}>
             {/* Language Toggle + Theme Toggle */}
             <div className="flex items-center gap-2.5">
-              <Globe className={`w-4 h-4 ${isLight ? 'text-[#8B9099]' : 'text-[#8B9099]'}`} />
-              <span className={`text-xs font-medium ${isLight ? 'text-[#8B9099]' : 'text-[#8B9099]'}`}>{t('insureGPT.language')}</span>
+              <Globe className={`w-4 h-4 ${isLight ? 'text-[#68756D]' : 'text-[#68756D]'}`} />
+              <span className={`text-xs font-medium ${isLight ? 'text-[#68756D]' : 'text-[#68756D]'}`}>{t('insureGPT.language')}</span>
               <div className="ml-auto flex items-center gap-2">
                 <HinglishToggleButton />
                 <SkyToggle />
@@ -701,7 +701,7 @@ export default function SiteHeader() {
             {/* Get Quote CTA — Premium ink button (sienna hover) */}
             <SheetClose asChild>
               <Button
-                className="w-full rounded-xl font-bold h-12 text-sm transition-all duration-300 active:scale-[0.98] bg-[#0E1116] text-[#FAF7F2] hover:bg-[#B8482C] shadow-[0_1px_3px_rgba(0,0,0,0.1),inset_0_1px_0_rgba(255,255,255,0.06)] hover:shadow-[0_2px_8px_rgba(184,72,44,0.3),inset_0_1px_0_rgba(255,255,255,0.06)]"
+                className="w-full rounded-xl font-bold h-12 text-sm transition-all duration-300 active:scale-[0.98] bg-[#0C1712] text-[#F5F4ED] hover:bg-[#0C6B4F] shadow-[0_1px_3px_rgba(0,0,0,0.1),inset_0_1px_0_rgba(255,255,255,0.06)] hover:shadow-[0_2px_8px_rgba(12,107,79,0.3),inset_0_1px_0_rgba(255,255,255,0.06)]"
                 onClick={() => {
                   setSheetOpen(false);
                   setTimeout(() => {

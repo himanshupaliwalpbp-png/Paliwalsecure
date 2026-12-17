@@ -35,8 +35,8 @@ const ALL_OFFERS = [
       'Find a variety of Fashion, Footwear, Accessories, Personal Care & Lifestyle products for Men, Women & Kids. International brands at your doorstep: Tommy Hilfiger, Kelenji, US Polo, H&M, Forever 21, etc.',
     link: 'https://myntr.it/OuSsbCW',
     buttonText: '🛍️ Shop Myntra Now',
-    color: '#B8482C',
-    bgColor: 'rgba(184, 72, 44, 0.08)',
+    color: '#0C6B4F',
+    bgColor: 'rgba(12, 107, 79, 0.08)',
     active: true,
     date: 'June 2026',
   },
@@ -63,8 +63,8 @@ const ALL_OFFERS = [
       'Apna Insurance IQ test karein — 10 questions, 2 minutes. Score ke hisaab se exclusive insurance offers aur discounts paayein. SEO friendly quiz for better insurance decisions.',
     link: '/#insurance-beast-quiz',
     buttonText: '🧠 Play Quiz Now',
-    color: '#1B4D4A',
-    bgColor: 'rgba(27, 77, 74, 0.08)',
+    color: '#0F5A44',
+    bgColor: 'rgba(15, 90, 68, 0.08)',
     active: true,
     date: 'Ongoing',
   },
@@ -103,19 +103,19 @@ export default function OffersPage() {
   const totalOffers = ALL_OFFERS.length;
 
   return (
-    <main className="flex-1 bg-[#FAF7F2] dark:bg-[#0E1116]">
+    <main className="flex-1 bg-[#F5F4ED] dark:bg-[#0C1712]">
       {/* Hero */}
       <section className="py-16 md:py-24 text-center px-4">
         <div className="max-w-4xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F4E5DD] dark:bg-[#3A1E14]/30 text-[#B8482C] text-sm font-medium mb-6">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#E0F1E8] dark:bg-[#0E2A20]/30 text-[#0C6B4F] text-sm font-medium mb-6">
             <span className="w-2 h-2 rounded-full bg-[#2D6A4F] animate-pulse" />
             {totalOffers} Active Offers
           </div>
-          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-semibold text-[#0E1116] dark:text-[#FAF7F2] tracking-tight mb-4">
+          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-semibold text-[#0C1712] dark:text-[#F5F4ED] tracking-tight mb-4">
             Hamne Ab Tak{' '}
-            <span className="text-[#B8482C]">{totalOffers} Offers</span> Diye!
+            <span className="text-[#0C6B4F]">{totalOffers} Offers</span> Diye!
           </h1>
-          <p className="text-lg sm:text-xl text-[#4A4F57] dark:text-[#A8B0C2] font-body max-w-2xl mx-auto leading-relaxed">
+          <p className="text-lg sm:text-xl text-[#3A463F] dark:text-[#9DB4A8] font-body max-w-2xl mx-auto leading-relaxed">
             Paliwal Secure AI ne aapke liye {totalOffers} exclusive offers banaye hain.
             Quiz khelke, Myntra pe shop karke, ya free consultation leke — sab kuch ek jagah.
           </p>
@@ -127,8 +127,8 @@ export default function OffersPage() {
         <div className="max-w-3xl mx-auto">
           <div className="rounded-2xl p-6 sm:p-8 text-center"
             style={{
-              background: 'linear-gradient(135deg, #B8482C 0%, #8B3520 100%)',
-              boxShadow: '0 8px 32px rgba(184, 72, 44, 0.2)',
+              background: 'linear-gradient(135deg, #0C6B4F 0%, #094A36 100%)',
+              boxShadow: '0 8px 32px rgba(12, 107, 79, 0.2)',
             }}
           >
             <h2 className="text-white font-display text-xl sm:text-2xl font-semibold mb-2">
@@ -141,7 +141,7 @@ export default function OffersPage() {
               href="https://wa.me/919257877312?text=Hi%20Himanshu,%20I%20want%20to%20make%20a%20payment"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#B8482C] font-semibold text-sm hover:scale-105 transition-transform"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#0C6B4F] font-semibold text-sm hover:scale-105 transition-transform"
             >
               💬 Pay via WhatsApp
             </a>
@@ -169,16 +169,16 @@ export default function OffersPage() {
                   >
                     #{idx + 1} · {offer.brand}
                   </span>
-                  <h3 className="font-display text-lg sm:text-xl font-semibold text-[#0E1116] dark:text-[#FAF7F2]">
+                  <h3 className="font-display text-lg sm:text-xl font-semibold text-[#0C1712] dark:text-[#F5F4ED]">
                     {offer.title}
                   </h3>
                   <p className="font-semibold text-sm mt-1" style={{ color: offer.color }}>
                     {offer.offer}
                   </p>
                 </div>
-                <span className="text-xs text-[#8B9099] shrink-0">{offer.date}</span>
+                <span className="text-xs text-[#68756D] shrink-0">{offer.date}</span>
               </div>
-              <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2] leading-relaxed mb-4">
+              <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8] leading-relaxed mb-4">
                 {offer.description}
               </p>
               <a
@@ -197,7 +197,7 @@ export default function OffersPage() {
 
       {/* SEO Quiz CTA */}
       <section className="px-4 pb-20">
-        <div className="max-w-3xl mx-auto text-center rounded-2xl p-8 sm:p-10 bg-[#0E1116] dark:bg-[#161A24]">
+        <div className="max-w-3xl mx-auto text-center rounded-2xl p-8 sm:p-10 bg-[#0C1712] dark:bg-[#161A24]">
           <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white mb-4">
             🧠 Insurance IQ Quiz Khelna Bhool Gaya?
           </h2>
@@ -206,7 +206,7 @@ export default function OffersPage() {
           </p>
           <Link
             href="/#insurance-beast-quiz"
-            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#E8C872] text-[#0E1116] font-semibold text-sm hover:scale-105 transition-transform"
+            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#E8C872] text-[#0C1712] font-semibold text-sm hover:scale-105 transition-transform"
           >
             🧠 Play Quiz Now →
           </Link>

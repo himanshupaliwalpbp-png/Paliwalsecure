@@ -97,7 +97,7 @@ export function SectionHeading({
         </p>
       </Reveal>
       <Reveal index={1}>
-        <h2 className="font-display text-3xl font-medium leading-[1.08] tracking-tight text-[#FAF7F2] sm:text-4xl md:text-[2.75rem]">
+        <h2 className="font-display text-3xl font-medium leading-[1.08] tracking-tight text-[#F5F4ED] sm:text-4xl md:text-[2.75rem]">
           {title}
         </h2>
       </Reveal>
@@ -141,7 +141,7 @@ export type ChipTone = "gold" | "emerald" | "red" | "muted";
 const CHIP_TONES: Record<ChipTone, string> = {
   gold: "border-[#D4A853]/35 bg-[#D4A853]/10 text-[#E8C97E]",
   emerald: "border-[#2DD4A8]/35 bg-[#2DD4A8]/10 text-[#6FF0C8]",
-  red: "border-[#E86A5E]/35 bg-[#E86A5E]/10 text-[#F1998F]",
+  red: "border-[#12A878]/35 bg-[#12A878]/10 text-[#F1998F]",
   muted: "border-white/12 bg-white/[0.05] text-[#9BA3AE]",
 };
 

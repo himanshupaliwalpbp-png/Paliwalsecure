@@ -30,7 +30,7 @@ const CATEGORY_ENGLISH: Record<string, string> = {
 const generateMessage = (category: string, quote: any, userDetails: any) => {
   const catHindi = CATEGORY_LABELS[category] ?? category;
   const catEnglish = CATEGORY_ENGLISH[category] ?? category;
-  const baseMsg = `नमस्ते! 🙏 PaliwalSecure पर ${catHindi} तुलना की।`;
+  const baseMsg = `नमस्ते! 🙏 Paliwal Secure पर ${catHindi} तुलना की।`;
 
   // Add user details if available
   let userDetailsStr = '';
@@ -61,7 +61,7 @@ const generateMessage = (category: string, quote: any, userDetails: any) => {
       categoryMsg = `कृपया सबसे अच्छे विकल्प के बारे में बताएं।`;
   }
 
-  const fullMessage = `${baseMsg} ${categoryMsg}${userDetailsStr}\n\n📞 Call/WhatsApp: +91 9257877312\n— Sent from PaliwalSecure Compare Tool`;
+  const fullMessage = `${baseMsg} ${categoryMsg}${userDetailsStr}\n\n📞 Call/WhatsApp: +91 9257877312\n— Sent from Paliwal Secure Compare Tool`;
   return encodeURIComponent(fullMessage);
 };
 

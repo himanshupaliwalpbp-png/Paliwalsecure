@@ -17,7 +17,7 @@ import {
 } from '@/components/ui/select';
 
 /* ── Design Tokens ──────────────────────────────────────────────────────── */
-const NAVY = '#0A1330';
+const NAVY = '#06140E';
 const GOLD = '#C98A1C';
 const GOLD_400 = '#C98A1C';
 const MUTED = '#8A96A8';
@@ -374,7 +374,7 @@ export default function ReviewsSection() {
     <section
       id="reviews"
       dir="ltr"
-      className="relative py-16 sm:py-20 lg:py-24 overflow-hidden dark:bg-gradient-to-b dark:from-[#060B1E] dark:via-[#0A1330] dark:to-[#060B1E] bg-gradient-to-b from-amber-50/50 via-cream to-amber-50/50"
+      className="relative py-16 sm:py-20 lg:py-24 overflow-hidden dark:bg-gradient-to-b dark:from-[#060B1E] dark:via-[#06140E] dark:to-[#060B1E] bg-gradient-to-b from-amber-50/50 via-cream to-amber-50/50"
       aria-label="Customer reviews"
     >
       {/* Decorative orbs */}
@@ -406,7 +406,7 @@ export default function ReviewsSection() {
 
           {/* Heading with gold italic on "Kehte Hain" */}
           <h2
-            className="nl-h2 dark:text-[#FAF7F2]! mb-6"
+            className="nl-h2 dark:text-[#F5F4ED]! mb-6"
             style={{ fontFamily: 'var(--font-heading)' }}
           >
             {t('testimonials.v2.heading').split(' ').map((word, i, arr) => {

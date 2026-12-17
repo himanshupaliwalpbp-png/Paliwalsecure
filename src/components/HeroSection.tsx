@@ -299,7 +299,7 @@ function FloatingPolicyCard() {
 
 /* ═══════════════════════════════════════════════════════════════════════════
    Main HeroSection Component — Design Bible v2.0
-   Navy #0A1330 × Gold #C98A1C Premium Fintech Design
+   Navy #06140E × Gold #C98A1C Premium Fintech Design
    ═══════════════════════════════════════════════════════════════════════════ */
 export default function HeroSection() {
   const { t } = useLanguage();

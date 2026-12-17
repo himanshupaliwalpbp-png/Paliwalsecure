@@ -36,7 +36,7 @@ function SpeechBubble({ message, visible }: { message: string; visible: boolean 
               background: 'linear-gradient(135deg, #00A9A6, #00838F)',
               color: 'white',
               border: '1px solid rgba(255,255,255,0.2)',
-              boxShadow: '0 8px 32px rgba(0,169,166,0.4), 0 0 60px rgba(0,169,166,0.15)',
+              boxShadow: '0 8px 32px rgba(16,185,129,0.4), 0 0 60px rgba(16,185,129,0.15)',
             }}
           >
             {message}
@@ -101,8 +101,8 @@ function FloatingRing({ size }: { size: number }) {
       style={{
         width: size * 1.6,
         height: size * 1.6,
-        border: '2px solid rgba(0,169,166,0.15)',
-        boxShadow: '0 0 20px rgba(0,169,166,0.08), inset 0 0 20px rgba(0,169,166,0.05)',
+        border: '2px solid rgba(16,185,129,0.15)',
+        boxShadow: '0 0 20px rgba(16,185,129,0.08), inset 0 0 20px rgba(16,185,129,0.05)',
       }}
       animate={{
         scale: [1, 1.15, 1],
@@ -201,7 +201,7 @@ export default function FormCharacter3D({
               className="w-full h-full rounded-full"
               style={{
                 background: 'linear-gradient(135deg, #00D4D2, #008B8A)',
-                boxShadow: 'inset -3px -3px 8px rgba(0,0,0,0.2), 3px 3px 12px rgba(0,0,0,0.15), 0 0 20px rgba(0,169,166,0.3)',
+                boxShadow: 'inset -3px -3px 8px rgba(0,0,0,0.2), 3px 3px 12px rgba(0,0,0,0.15), 0 0 20px rgba(16,185,129,0.3)',
               }}
             />
             <div
@@ -226,7 +226,7 @@ export default function FormCharacter3D({
               className="w-full h-full rounded-full"
               style={{
                 background: 'linear-gradient(135deg, #00D4D2, #008B8A)',
-                boxShadow: 'inset 3px -3px 8px rgba(0,0,0,0.2), -3px 3px 12px rgba(0,0,0,0.15), 0 0 20px rgba(0,169,166,0.3)',
+                boxShadow: 'inset 3px -3px 8px rgba(0,0,0,0.2), -3px 3px 12px rgba(0,0,0,0.15), 0 0 20px rgba(16,185,129,0.3)',
               }}
             />
             <div
@@ -247,7 +247,7 @@ export default function FormCharacter3D({
             whileHover={{ scale: 1.08, rotateY: 8 }}
             transition={{ type: 'spring' as const, stiffness: 300, damping: 20 }}
           >
-            <svg viewBox="0 0 100 115" width={s.body} height={s.body * 1.15} style={{ filter: 'drop-shadow(0 12px 32px rgba(0,169,166,0.4)) drop-shadow(0 0 60px rgba(0,169,166,0.15))' }}>
+            <svg viewBox="0 0 100 115" width={s.body} height={s.body * 1.15} style={{ filter: 'drop-shadow(0 12px 32px rgba(16,185,129,0.4)) drop-shadow(0 0 60px rgba(16,185,129,0.15))' }}>
               <defs>
                 <linearGradient id="shieldGrad3D" x1="0%" y1="0%" x2="100%" y2="100%">
                   <stop offset="0%" stopColor="#00E5E2" />
@@ -267,7 +267,7 @@ export default function FormCharacter3D({
               </defs>
 
               {/* Outer glow ring */}
-              <path d="M 50 3 L 92 18 L 92 55 Q 92 92 50 112 Q 8 92 8 55 L 8 18 Z" fill="none" stroke="rgba(0,169,166,0.2)" strokeWidth="1.5" />
+              <path d="M 50 3 L 92 18 L 92 55 Q 92 92 50 112 Q 8 92 8 55 L 8 18 Z" fill="none" stroke="rgba(16,185,129,0.2)" strokeWidth="1.5" />
 
               {/* Shield main body */}
               <path d="M 50 5 L 90 20 L 90 55 Q 90 90 50 110 Q 10 90 10 55 L 10 20 Z" fill="url(#shieldGrad3D)" stroke="#004D40" strokeWidth="1.5" />
@@ -345,7 +345,7 @@ export default function FormCharacter3D({
                 width: s.armWidth * 1.2,
                 height: s.armWidth * 0.65,
                 background: 'linear-gradient(135deg, #00838F, #004D40)',
-                boxShadow: '0 4px 12px rgba(0,0,0,0.2), 0 0 16px rgba(0,169,166,0.2)',
+                boxShadow: '0 4px 12px rgba(0,0,0,0.2), 0 0 16px rgba(16,185,129,0.2)',
               }}
               animate={mood === 'excited' ? { y: [0, -4, 0, -4, 0] } : mood === 'happy' ? { y: [0, -3, 0] } : { y: 0 }}
               transition={mood === 'excited' ? { duration: 0.35, repeat: Infinity } : { duration: 2, repeat: Infinity, ease: 'easeInOut' as const }}
@@ -356,7 +356,7 @@ export default function FormCharacter3D({
                 width: s.armWidth * 1.2,
                 height: s.armWidth * 0.65,
                 background: 'linear-gradient(135deg, #00838F, #004D40)',
-                boxShadow: '0 4px 12px rgba(0,0,0,0.2), 0 0 16px rgba(0,169,166,0.2)',
+                boxShadow: '0 4px 12px rgba(0,0,0,0.2), 0 0 16px rgba(16,185,129,0.2)',
               }}
               animate={mood === 'excited' ? { y: [0, -4, 0, -4, 0] } : mood === 'happy' ? { y: [0, -3, 0] } : { y: 0 }}
               transition={mood === 'excited' ? { duration: 0.35, repeat: Infinity, delay: 0.15 } : { duration: 2, repeat: Infinity, ease: 'easeInOut' as const, delay: 0.3 }}
@@ -385,7 +385,7 @@ export default function FormCharacter3D({
           background: 'linear-gradient(135deg, #00A9A6, #00D4D2)',
           WebkitBackgroundClip: 'text',
           WebkitTextFillColor: 'transparent',
-          filter: 'drop-shadow(0 0 8px rgba(0,169,166,0.3))',
+          filter: 'drop-shadow(0 0 8px rgba(16,185,129,0.3))',
         }}
         animate={mood === 'excited' ? { scale: [1, 1.12, 1] } : {}}
         transition={{ duration: 0.5, repeat: mood === 'excited' ? Infinity : 0 }}

@@ -11,7 +11,7 @@ import { useSafeTheme } from '@/lib/safe-theme-provider';
    physics-based fly-off animations, auto-play cycling, and full dark/light
    mode support.
 
-   Dark mode:  Glass cards on navy (#0A1330) with gold (#C98A1C) accents
+   Dark mode:  Glass cards on navy (#06140E) with gold (#C98A1C) accents
    Light mode: White/cream (#FAFAF8) cards with warm gold borders
    ═══════════════════════════════════════════════════════════════════════════ */
 
@@ -54,7 +54,7 @@ const AVATAR_PALETTE = [
   'linear-gradient(135deg, #059669 0%, #34D399 100%)',
   'linear-gradient(135deg, #C98A1C 0%, #C98A1C 100%)',
   'linear-gradient(135deg, #DC2626 0%, #F87171 100%)',
-  'linear-gradient(135deg, #0A1330 0%, #162D5A 100%)',
+  'linear-gradient(135deg, #06140E 0%, #162D5A 100%)',
   'linear-gradient(135deg, #D97706 0%, #FBBF24 100%)',
   'linear-gradient(135deg, #C98A1C 0%, #C98A1C 100%)',
   'linear-gradient(135deg, #BE185D 0%, #F472B6 100%)',
@@ -240,7 +240,7 @@ function SwipeCard({
             <div className="min-w-0 flex-1">
               <h4
                 className={`font-semibold text-base truncate ${
-                  isDark ? 'text-white' : 'text-[#0A1330]'
+                  isDark ? 'text-white' : 'text-[#06140E]'
                 }`}
               >
                 {testimonial.name}
@@ -449,7 +449,7 @@ export default function TestimonialCards({
         <div className="flex items-center gap-2">
           <span
             className={`text-sm font-semibold tabular-nums ${
-              isDark ? 'text-white/80' : 'text-[#0A1330]'
+              isDark ? 'text-white/80' : 'text-[#06140E]'
             }`}
           >
             {currentIndex + 1}

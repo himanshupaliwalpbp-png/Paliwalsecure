@@ -24,7 +24,7 @@ const pageText = {
     badge: { en: "IRDAI Mandated Rates", hi: "IRDAI अनिवार्य दरें", hinglish: "IRDAI Mandated Rates" },
     title1: { en: "Motor Insurance", hi: "मोटर बीमा", hinglish: "Motor Insurance" },
     title2: { en: "Compare", hi: "तुलना", hinglish: "Compare" },
-    subtitle: { en: "Car & Bike Insurance Compare — IRDAI Rates 2026 | PaliwalSecure", hi: "कार और बाइक बीमा तुलना — IRDAI दरें 2026 | PaliwalSecure", hinglish: "Car & Bike Insurance Compare — IRDAI Rates 2026 | PaliwalSecure" },
+    subtitle: { en: "Car & Bike Insurance Compare — IRDAI Rates 2026 | Paliwal Secure", hi: "कार और बाइक बीमा तुलना — IRDAI दरें 2026 | Paliwal Secure", hinglish: "Car & Bike Insurance Compare — IRDAI Rates 2026 | Paliwal Secure" },
     description: {
       en: "Compare car, bike & EV insurance premiums from 8 IRDAI-registered insurers. Get accurate rates with NCB & IDV calculators built-in.",
       hi: "8 IRDAI-पंजीकृत बीमाकर्ताओं से कार, बाइक और EV बीमा प्रीमियम की तुलना करें। NCB और IDV कैलकुलेटर के साथ सटीक दरें प्राप्त करें।",
@@ -39,7 +39,7 @@ const pageText = {
   },
   header: {
     title: { en: "🚘 Motor Insurance Compare", hi: "🚘 मोटर बीमा तुलना", hinglish: "🚘 Motor Insurance Compare" },
-    subtitle: { en: "Car & Bike Insurance Compare — IRDAI Rates 2026 | PaliwalSecure", hi: "कार और बाइक बीमा तुलना — IRDAI दरें 2026 | PaliwalSecure", hinglish: "Car & Bike Insurance Compare — IRDAI Rates 2026 | PaliwalSecure" },
+    subtitle: { en: "Car & Bike Insurance Compare — IRDAI Rates 2026 | Paliwal Secure", hi: "कार और बाइक बीमा तुलना — IRDAI दरें 2026 | Paliwal Secure", hinglish: "Car & Bike Insurance Compare — IRDAI Rates 2026 | Paliwal Secure" },
     back: { en: "Back", hi: "वापस", hinglish: "Back" },
     newComparison: { en: "New Comparison", hi: "नई तुलना", hinglish: "New Comparison" },
   },
@@ -232,7 +232,7 @@ export default function MotorCompareClient() {
       {/* Hero Section (when not showing results) */}
       {!showResults && (
         <section className="nl-dark-hero relative overflow-hidden pt-8 sm:pt-12 pb-12 sm:pb-16">
-          <div className="absolute inset-0 bg-gradient-to-br from-[#1A130C] via-[#8B3520]/60 to-[#0E1116]" />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#06140E] via-[#094A36]/60 to-[#0C1712]" />
           <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(201,138,28,0.08)_50%,transparent_70%)] bg-[length:200%_100%]" />
           <div className="orb orb-1" />
           <div className="orb orb-2" />
@@ -244,7 +244,7 @@ export default function MotorCompareClient() {
               <span className="text-xs font-semibold text-[#F7E8B8]">{tr(pageText.hero.badge)}</span>
             </div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight mb-3 leading-[1.25]">
-              <span className="text-white drop-shadow-[0_2px_14px_rgba(14,17,22,0.4)]">{tr(pageText.hero.title2)}</span>{' '}
+              <span className="text-white drop-shadow-[0_2px_14px_rgba(12,23,18,0.4)]">{tr(pageText.hero.title2)}</span>{' '}
               <span className="gradient-text-amber">{tr(pageText.hero.title1)}</span>
             </h1>
             <p className="text-sm text-white/80 max-w-2xl mx-auto mb-6 leading-relaxed">

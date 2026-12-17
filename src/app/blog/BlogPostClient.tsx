@@ -321,7 +321,7 @@ export default function BlogPostClient({
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mt-6 pt-6 border-t border-border/50">
             <div className="flex items-center gap-3">
               <div
-                className="w-10 h-10 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#0A1330] flex items-center justify-center text-sm font-bold text-white"
+                className="w-10 h-10 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#06140E] flex items-center justify-center text-sm font-bold text-white"
                 aria-hidden="true"
               >
                 HP
@@ -369,7 +369,7 @@ export default function BlogPostClient({
         </div>
 
         {/* Inline CTA after content */}
-        <div className="mt-10 p-6 rounded-xl bg-gradient-to-r from-[#C98A1C]/5 to-[#0A1330]/5 border border-primary/20">
+        <div className="mt-10 p-6 rounded-xl bg-gradient-to-r from-[#C98A1C]/5 to-[#06140E]/5 border border-primary/20">
           <div className="flex items-start gap-3">
             <ShieldCheck className="w-6 h-6 text-primary shrink-0 mt-0.5" />
             <div>
@@ -382,7 +382,7 @@ export default function BlogPostClient({
               <div className="flex flex-wrap gap-3">
                 <Link
                   href="/insuregpt"
-                  className="inline-block bg-gradient-to-r from-[#C98A1C] to-[#0A1330] text-white px-6 py-2.5 rounded-full font-semibold hover:shadow-lg transition text-sm"
+                  className="inline-block bg-gradient-to-r from-[#C98A1C] to-[#06140E] text-white px-6 py-2.5 rounded-full font-semibold hover:shadow-lg transition text-sm"
                 >
                   🤖 {askInsureGPT}
                 </Link>
@@ -404,7 +404,7 @@ export default function BlogPostClient({
         <div className="mt-10 p-6 rounded-xl bg-card border border-border">
           <div className="flex items-start gap-4">
             <div
-              className="w-14 h-14 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#0A1330] flex items-center justify-center text-lg font-bold text-white shrink-0"
+              className="w-14 h-14 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#06140E] flex items-center justify-center text-lg font-bold text-white shrink-0"
               aria-hidden="true"
             >
               HP
@@ -506,7 +506,7 @@ export default function BlogPostClient({
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               href="/free-audit"
-              className="inline-block bg-gradient-to-r from-[#C98A1C] to-[#0A1330] text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition"
+              className="inline-block bg-gradient-to-r from-[#C98A1C] to-[#06140E] text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition"
             >
               {startAudit}
             </Link>

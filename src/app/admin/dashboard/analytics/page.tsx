@@ -238,8 +238,8 @@ export default function AnalyticsPage() {
                 <AreaChart data={data.dailyTraffic} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
                   <defs>
                     <linearGradient id="usersGradient" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor="#3b82f6" stopOpacity={0.5} />
-                      <stop offset="100%" stopColor="#3b82f6" stopOpacity={0} />
+                      <stop offset="0%" stopColor="#0F8A62" stopOpacity={0.5} />
+                      <stop offset="100%" stopColor="#0F8A62" stopOpacity={0} />
                     </linearGradient>
                     <linearGradient id="sessionsGradient" x1="0" y1="0" x2="0" y2="1">
                       <stop offset="0%" stopColor="#f59e0b" stopOpacity={0.4} />
@@ -268,7 +268,7 @@ export default function AnalyticsPage() {
                       boxShadow: '0 4px 16px rgba(0,0,0,0.08)',
                     }}
                   />
-                  <Area type="monotone" dataKey="users" name="Users" stroke="#3b82f6" strokeWidth={2.5} fill="url(#usersGradient)" />
+                  <Area type="monotone" dataKey="users" name="Users" stroke="#0F8A62" strokeWidth={2.5} fill="url(#usersGradient)" />
                   <Area type="monotone" dataKey="sessions" name="Sessions" stroke="#f59e0b" strokeWidth={2.5} fill="url(#sessionsGradient)" />
                 </AreaChart>
               </ResponsiveContainer>
@@ -387,7 +387,7 @@ export default function AnalyticsPage() {
                         {data.deviceBreakdown.map((d, i) => (
                           <Cell key={i} fill={
                             d.device === 'mobile' ? '#8b5cf6'
-                            : d.device === 'desktop' ? '#3b82f6'
+                            : d.device === 'desktop' ? '#0F8A62'
                             : '#10b981'
                           } />
                         ))}

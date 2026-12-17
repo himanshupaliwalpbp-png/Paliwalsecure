@@ -379,7 +379,7 @@ export function MotorForm({ onCompare, loading = false }: MotorFormProps) {
               </div>
               {exShowroomPrice > 0 && (
                 <div className="flex items-center gap-2">
-                  <Badge className="bg-[#C98A1C]/15 text-[#8B3520] border border-[#C98A1C]/30 dark:bg-[#C98A1C]/15 dark:text-[#E8C97E] dark:border-[#C98A1C]/30 text-[10px]">
+                  <Badge className="bg-[#C98A1C]/15 text-[#094A36] border border-[#C98A1C]/30 dark:bg-[#C98A1C]/15 dark:text-[#E8C97E] dark:border-[#C98A1C]/30 text-[10px]">
                     {t('motorCompare.estimatedIDV')} {formatINR(idvEstimate)}
                   </Badge>
                   <span className="text-[10px] text-muted-foreground">
@@ -501,7 +501,7 @@ export function MotorForm({ onCompare, loading = false }: MotorFormProps) {
             <Button
               onClick={handleSubmit}
               disabled={!isFormValid || loading}
-              className="w-full h-12 text-base font-bold bg-gradient-to-r from-[#C98A1C] to-[#0A1330] hover:from-[#0A1330] hover:to-[#0F1C40] text-white shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full h-12 text-base font-bold bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#0F1C40] text-white shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {loading ? (
                 <span className="flex items-center gap-2">

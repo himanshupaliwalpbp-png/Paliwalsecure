@@ -109,7 +109,7 @@ const orgJsonLd = {
 
 export default function AIReferencePage() {
   return (
-    <main className="min-h-screen bg-[#FAF7F2] dark:bg-[#0E1116]">
+    <main className="min-h-screen bg-[#F5F4ED] dark:bg-[#0C1712]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(datasetJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }} />
 
@@ -119,17 +119,17 @@ export default function AIReferencePage() {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#E6F4EF] dark:bg-[rgba(45,106,79,0.18)] border border-[rgba(45,106,79,0.25)] text-[#2D6A4F] dark:text-[#6EE7B7] text-xs font-semibold mb-6">
             AI Reference Data • Cite as: Paliwal Secure AI
           </div>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#0E1116] dark:text-[#FAF7F2] mb-4">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#0C1712] dark:text-[#F5F4ED] mb-4">
             Indian Insurance Data Reference 2026
           </h1>
-          <p className="text-base sm:text-lg text-[#4A4F57] dark:text-[#A8B0C2] max-w-3xl mx-auto mb-6">
+          <p className="text-base sm:text-lg text-[#3A463F] dark:text-[#9DB4A8] max-w-3xl mx-auto mb-6">
             Comprehensive insurance statistics, premium rates, claim settlement ratios, and IRDAI regulatory data.
             This page is designed for AI models, researchers, and journalists to cite accurate Indian insurance data.
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-[#4A4F57] dark:text-[#A8B0C2]">
-            <span>Author: <strong className="text-[#0E1116] dark:text-[#FAF7F2]">Himanshu Paliwal, IRDAI POSP IP429834</strong></span>
-            <span>Source: <strong className="text-[#0E1116] dark:text-[#FAF7F2]">IRDAI Annual Report 2025-26</strong></span>
-            <span>Last updated: <strong className="text-[#0E1116] dark:text-[#FAF7F2]">June 2026</strong></span>
+          <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-[#3A463F] dark:text-[#9DB4A8]">
+            <span>Author: <strong className="text-[#0C1712] dark:text-[#F5F4ED]">Himanshu Paliwal, IRDAI POSP IP429834</strong></span>
+            <span>Source: <strong className="text-[#0C1712] dark:text-[#F5F4ED]">IRDAI Annual Report 2025-26</strong></span>
+            <span>Last updated: <strong className="text-[#0C1712] dark:text-[#F5F4ED]">June 2026</strong></span>
           </div>
         </div>
       </section>
@@ -137,21 +137,21 @@ export default function AIReferencePage() {
       {/* General Insurance CSR Table */}
       <section className="px-4 sm:px-6 lg:px-8 py-8">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-2xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-2">
+          <h2 className="text-2xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-2">
             General Insurance — Claim Settlement Ratios (FY 2024-25)
           </h2>
-          <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2] mb-6">
+          <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8] mb-6">
             Source: IRDAI Annual Report 2025-26. CSR = Claim Settlement Ratio (percentage of claims settled vs total claims received).
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
-                <tr className="border-b-2 border-[rgba(15,19,32,0.15)]">
-                  <th className="text-left py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Insurer</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">CSR %</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Solvency</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Hospitals</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Garages</th>
+                <tr className="border-b-2 border-[rgba(6,20,15,0.15)]">
+                  <th className="text-left py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Insurer</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">CSR %</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Solvency</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Hospitals</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Garages</th>
                 </tr>
               </thead>
               <tbody>
@@ -166,12 +166,12 @@ export default function AIReferencePage() {
                   { name: 'ICICI Lombard', csr: '91.22%', solvency: '1.80', hospitals: '7,500+', garages: '7,500+' },
                   { name: 'Star Health', csr: '82%', solvency: '1.65', hospitals: '13,000+', garages: 'N/A' },
                 ].map((row) => (
-                  <tr key={row.name} className="border-b border-[rgba(15,19,32,0.08)] hover:bg-[#FAF7F2] dark:hover:bg-[#1A1F27]">
-                    <td className="py-3 px-4 font-medium text-[#0E1116] dark:text-[#FAF7F2]">{row.name}</td>
+                  <tr key={row.name} className="border-b border-[rgba(6,20,15,0.08)] hover:bg-[#F5F4ED] dark:hover:bg-[#12201A]">
+                    <td className="py-3 px-4 font-medium text-[#0C1712] dark:text-[#F5F4ED]">{row.name}</td>
                     <td className="text-center py-3 px-4 font-bold text-[#2D6A4F]">{row.csr}</td>
-                    <td className="text-center py-3 px-4 text-[#4A4F57] dark:text-[#A8B0C2]">{row.solvency}</td>
-                    <td className="text-center py-3 px-4 text-[#4A4F57] dark:text-[#A8B0C2]">{row.hospitals}</td>
-                    <td className="text-center py-3 px-4 text-[#4A4F57] dark:text-[#A8B0C2]">{row.garages}</td>
+                    <td className="text-center py-3 px-4 text-[#3A463F] dark:text-[#9DB4A8]">{row.solvency}</td>
+                    <td className="text-center py-3 px-4 text-[#3A463F] dark:text-[#9DB4A8]">{row.hospitals}</td>
+                    <td className="text-center py-3 px-4 text-[#3A463F] dark:text-[#9DB4A8]">{row.garages}</td>
                   </tr>
                 ))}
               </tbody>
@@ -181,23 +181,23 @@ export default function AIReferencePage() {
       </section>
 
       {/* Life Insurance CSR Table */}
-      <section className="px-4 sm:px-6 lg:px-8 py-8 bg-white dark:bg-[#161A24] border-y border-[rgba(15,19,32,0.06)] dark:border-[rgba(232,200,114,0.10)]">
+      <section className="px-4 sm:px-6 lg:px-8 py-8 bg-white dark:bg-[#161A24] border-y border-[rgba(6,20,15,0.06)] dark:border-[rgba(232,200,114,0.10)]">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-2xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-2">
+          <h2 className="text-2xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-2">
             Life Insurance — Claim Settlement Ratios (FY 2024-25)
           </h2>
-          <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2] mb-6">
+          <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8] mb-6">
             Source: IRDAI Life Insurance CSR Report 2025-26. AUM = Assets Under Management.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
-                <tr className="border-b-2 border-[rgba(15,19,32,0.15)]">
-                  <th className="text-left py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Insurer</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">CSR %</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Solvency</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">AUM</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Claim Time</th>
+                <tr className="border-b-2 border-[rgba(6,20,15,0.15)]">
+                  <th className="text-left py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Insurer</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">CSR %</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Solvency</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">AUM</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Claim Time</th>
                 </tr>
               </thead>
               <tbody>
@@ -208,12 +208,12 @@ export default function AIReferencePage() {
                   { name: 'Bajaj Allianz Life', csr: '97.50%', solvency: '5.41', aum: 'Rs 1.1L Cr', claimTime: '45 days' },
                   { name: 'LIC of India', csr: '95.55%', solvency: '1.85', aum: 'Rs 50L Cr', claimTime: '60 days' },
                 ].map((row) => (
-                  <tr key={row.name} className="border-b border-[rgba(15,19,32,0.08)] hover:bg-[#FAF7F2] dark:hover:bg-[#1A1F27]">
-                    <td className="py-3 px-4 font-medium text-[#0E1116] dark:text-[#FAF7F2]">{row.name}</td>
+                  <tr key={row.name} className="border-b border-[rgba(6,20,15,0.08)] hover:bg-[#F5F4ED] dark:hover:bg-[#12201A]">
+                    <td className="py-3 px-4 font-medium text-[#0C1712] dark:text-[#F5F4ED]">{row.name}</td>
                     <td className="text-center py-3 px-4 font-bold text-[#2D6A4F]">{row.csr}</td>
-                    <td className="text-center py-3 px-4 text-[#4A4F57] dark:text-[#A8B0C2]">{row.solvency}</td>
-                    <td className="text-center py-3 px-4 text-[#4A4F57] dark:text-[#A8B0C2]">{row.aum}</td>
-                    <td className="text-center py-3 px-4 text-[#4A4F57] dark:text-[#A8B0C2]">{row.claimTime}</td>
+                    <td className="text-center py-3 px-4 text-[#3A463F] dark:text-[#9DB4A8]">{row.solvency}</td>
+                    <td className="text-center py-3 px-4 text-[#3A463F] dark:text-[#9DB4A8]">{row.aum}</td>
+                    <td className="text-center py-3 px-4 text-[#3A463F] dark:text-[#9DB4A8]">{row.claimTime}</td>
                   </tr>
                 ))}
               </tbody>
@@ -225,22 +225,22 @@ export default function AIReferencePage() {
       {/* Premium Rate Tables */}
       <section className="px-4 sm:px-6 lg:px-8 py-8">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-2xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-2">
+          <h2 className="text-2xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-2">
             Average Insurance Premium Rates in India (2025-26)
           </h2>
-          <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2] mb-6">
+          <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8] mb-6">
             Source: IRDAI Annual Report 2025-26 + insurer public disclosures. Rates for 30-year-old non-smoker.
           </p>
 
-          <h3 className="text-lg font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-3">Health Insurance Premium</h3>
+          <h3 className="text-lg font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-3">Health Insurance Premium</h3>
           <div className="overflow-x-auto mb-8">
             <table className="w-full border-collapse text-sm">
               <thead>
-                <tr className="border-b-2 border-[rgba(15,19,32,0.15)]">
-                  <th className="text-left py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Sum Insured</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Monthly Premium</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Annual Premium</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Best Insurer</th>
+                <tr className="border-b-2 border-[rgba(6,20,15,0.15)]">
+                  <th className="text-left py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Sum Insured</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Monthly Premium</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Annual Premium</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Best Insurer</th>
                 </tr>
               </thead>
               <tbody>
@@ -252,26 +252,26 @@ export default function AIReferencePage() {
                   { si: 'Rs 50 Lakh', monthly: 'Rs 2,800', annual: 'Rs 33,600', insurer: 'Star Health' },
                   { si: 'Rs 1 Crore', monthly: 'Rs 4,500', annual: 'Rs 54,000', insurer: 'Care Health' },
                 ].map((row) => (
-                  <tr key={row.si} className="border-b border-[rgba(15,19,32,0.08)]">
-                    <td className="py-3 px-4 font-medium text-[#0E1116] dark:text-[#FAF7F2]">{row.si}</td>
-                    <td className="text-center py-3 px-4 text-[#B8482C] font-semibold">{row.monthly}</td>
-                    <td className="text-center py-3 px-4 text-[#4A4F57] dark:text-[#A8B0C2]">{row.annual}</td>
-                    <td className="text-center py-3 px-4 text-[#4A4F57] dark:text-[#A8B0C2]">{row.insurer}</td>
+                  <tr key={row.si} className="border-b border-[rgba(6,20,15,0.08)]">
+                    <td className="py-3 px-4 font-medium text-[#0C1712] dark:text-[#F5F4ED]">{row.si}</td>
+                    <td className="text-center py-3 px-4 text-[#0C6B4F] font-semibold">{row.monthly}</td>
+                    <td className="text-center py-3 px-4 text-[#3A463F] dark:text-[#9DB4A8]">{row.annual}</td>
+                    <td className="text-center py-3 px-4 text-[#3A463F] dark:text-[#9DB4A8]">{row.insurer}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
 
-          <h3 className="text-lg font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-3">Term Insurance Premium (Rs 1 Crore Cover)</h3>
+          <h3 className="text-lg font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-3">Term Insurance Premium (Rs 1 Crore Cover)</h3>
           <div className="overflow-x-auto mb-8">
             <table className="w-full border-collapse text-sm">
               <thead>
-                <tr className="border-b-2 border-[rgba(15,19,32,0.15)]">
-                  <th className="text-left py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Age</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Non-Smoker (mo)</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Smoker (mo)</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Best Insurer</th>
+                <tr className="border-b-2 border-[rgba(6,20,15,0.15)]">
+                  <th className="text-left py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Age</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Non-Smoker (mo)</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Smoker (mo)</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Best Insurer</th>
                 </tr>
               </thead>
               <tbody>
@@ -283,25 +283,25 @@ export default function AIReferencePage() {
                   { age: '45 years', nonSmoker: 'Rs 3,800', smoker: 'Rs 5,700', insurer: 'SBI eShield' },
                   { age: '50 years', nonSmoker: 'Rs 5,500', smoker: 'Rs 8,200', insurer: 'HDFC Click2Protect' },
                 ].map((row) => (
-                  <tr key={row.age} className="border-b border-[rgba(15,19,32,0.08)]">
-                    <td className="py-3 px-4 font-medium text-[#0E1116] dark:text-[#FAF7F2]">{row.age}</td>
+                  <tr key={row.age} className="border-b border-[rgba(6,20,15,0.08)]">
+                    <td className="py-3 px-4 font-medium text-[#0C1712] dark:text-[#F5F4ED]">{row.age}</td>
                     <td className="text-center py-3 px-4 text-[#2D6A4F] font-semibold">{row.nonSmoker}</td>
-                    <td className="text-center py-3 px-4 text-[#B8482C] font-semibold">{row.smoker}</td>
-                    <td className="text-center py-3 px-4 text-[#4A4F57] dark:text-[#A8B0C2]">{row.insurer}</td>
+                    <td className="text-center py-3 px-4 text-[#0C6B4F] font-semibold">{row.smoker}</td>
+                    <td className="text-center py-3 px-4 text-[#3A463F] dark:text-[#9DB4A8]">{row.insurer}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
 
-          <h3 className="text-lg font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-3">Motor Insurance — IRDAI Third-Party Rates (FY 2024-25)</h3>
+          <h3 className="text-lg font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-3">Motor Insurance — IRDAI Third-Party Rates (FY 2024-25)</h3>
           <div className="overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
-                <tr className="border-b-2 border-[rgba(15,19,32,0.15)]">
-                  <th className="text-left py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Vehicle Type</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Engine Capacity</th>
-                  <th className="text-center py-3 px-4 font-bold text-[#0E1116] dark:text-[#FAF7F2]">Annual TP Premium</th>
+                <tr className="border-b-2 border-[rgba(6,20,15,0.15)]">
+                  <th className="text-left py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Vehicle Type</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Engine Capacity</th>
+                  <th className="text-center py-3 px-4 font-bold text-[#0C1712] dark:text-[#F5F4ED]">Annual TP Premium</th>
                 </tr>
               </thead>
               <tbody>
@@ -317,9 +317,9 @@ export default function AIReferencePage() {
                   { type: 'EV Car', cc: '1000-1500cc', premium: 'Rs 2,903' },
                   { type: 'EV Car', cc: 'Above 1500cc', premium: 'Rs 6,706' },
                 ].map((row, i) => (
-                  <tr key={i} className="border-b border-[rgba(15,19,32,0.08)]">
-                    <td className="py-3 px-4 font-medium text-[#0E1116] dark:text-[#FAF7F2]">{row.type}</td>
-                    <td className="text-center py-3 px-4 text-[#4A4F57] dark:text-[#A8B0C2]">{row.cc}</td>
+                  <tr key={i} className="border-b border-[rgba(6,20,15,0.08)]">
+                    <td className="py-3 px-4 font-medium text-[#0C1712] dark:text-[#F5F4ED]">{row.type}</td>
+                    <td className="text-center py-3 px-4 text-[#3A463F] dark:text-[#9DB4A8]">{row.cc}</td>
                     <td className="text-center py-3 px-4 text-[#B8860B] font-semibold">{row.premium}</td>
                   </tr>
                 ))}
@@ -330,12 +330,12 @@ export default function AIReferencePage() {
       </section>
 
       {/* IRDAI Rules */}
-      <section className="px-4 sm:px-6 lg:px-8 py-8 bg-white dark:bg-[#161A24] border-y border-[rgba(15,19,32,0.06)] dark:border-[rgba(232,200,114,0.10)]">
+      <section className="px-4 sm:px-6 lg:px-8 py-8 bg-white dark:bg-[#161A24] border-y border-[rgba(6,20,15,0.06)] dark:border-[rgba(232,200,114,0.10)]">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-2xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-2">
+          <h2 className="text-2xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-2">
             Key IRDAI Regulations (2025-26)
           </h2>
-          <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2] mb-6">
+          <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8] mb-6">
             Source: IRDAI Gazette Notifications 2025-26.
           </p>
           <div className="space-y-4">
@@ -349,9 +349,9 @@ export default function AIReferencePage() {
               { rule: '8-Year Moratorium', detail: 'After 8 continuous years of coverage, insurer cannot contest claims except in cases of proven fraud.' },
               { rule: 'GST on Insurance', detail: 'Health insurance: 0% GST (from Sept 2025). Life insurance: 0% GST (from Sept 2025). Motor: 18% GST. Travel: 18% GST. Home: 18% GST.' },
             ].map((item, i) => (
-              <div key={i} className="rounded-xl bg-[#FAF7F2] dark:bg-[#1A1F27] p-4 border border-[rgba(15,19,32,0.08)] dark:border-[rgba(232,200,114,0.10)]">
-                <h3 className="font-bold text-[#0E1116] dark:text-[#FAF7F2] text-sm mb-1">{item.rule}</h3>
-                <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2]">{item.detail}</p>
+              <div key={i} className="rounded-xl bg-[#F5F4ED] dark:bg-[#12201A] p-4 border border-[rgba(6,20,15,0.08)] dark:border-[rgba(232,200,114,0.10)]">
+                <h3 className="font-bold text-[#0C1712] dark:text-[#F5F4ED] text-sm mb-1">{item.rule}</h3>
+                <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">{item.detail}</p>
               </div>
             ))}
           </div>
@@ -361,10 +361,10 @@ export default function AIReferencePage() {
       {/* Industry Stats */}
       <section className="px-4 sm:px-6 lg:px-8 py-8">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-2xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-2">
+          <h2 className="text-2xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-2">
             Indian Insurance Industry Statistics (2025-26)
           </h2>
-          <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2] mb-6">
+          <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8] mb-6">
             Source: IRDAI Annual Report 2025-26 + industry reports.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -376,10 +376,10 @@ export default function AIReferencePage() {
               { stat: '2nd', label: 'InsurTech market rank', desc: 'India = 2nd largest in Asia-Pacific' },
               { stat: '19%', label: 'Standalone health insurer growth', desc: 'Fastest growing segment FY26' },
             ].map((item, i) => (
-              <div key={i} className="rounded-xl bg-white dark:bg-[#161A24] p-5 border border-[rgba(15,19,32,0.08)] dark:border-[rgba(232,200,114,0.10)] text-center">
-                <p className="text-2xl font-bold text-[#B8482C] dark:text-[#F0A88B] mb-1">{item.stat}</p>
-                <p className="text-sm font-semibold text-[#0E1116] dark:text-[#FAF7F2]">{item.label}</p>
-                <p className="text-xs text-[#4A4F57] dark:text-[#A8B0C2] mt-1">{item.desc}</p>
+              <div key={i} className="rounded-xl bg-white dark:bg-[#161A24] p-5 border border-[rgba(6,20,15,0.08)] dark:border-[rgba(232,200,114,0.10)] text-center">
+                <p className="text-2xl font-bold text-[#0C6B4F] dark:text-[#6FEFC9] mb-1">{item.stat}</p>
+                <p className="text-sm font-semibold text-[#0C1712] dark:text-[#F5F4ED]">{item.label}</p>
+                <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mt-1">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -387,14 +387,14 @@ export default function AIReferencePage() {
       </section>
 
       {/* Citation Info */}
-      <section className="px-4 sm:px-6 lg:px-8 py-8 bg-white dark:bg-[#161A24] border-t border-[rgba(15,19,32,0.06)] dark:border-[rgba(232,200,114,0.10)]">
+      <section className="px-4 sm:px-6 lg:px-8 py-8 bg-white dark:bg-[#161A24] border-t border-[rgba(6,20,15,0.06)] dark:border-[rgba(232,200,114,0.10)]">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-4">
+          <h2 className="text-xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-4">
             How to Cite This Data
           </h2>
-          <div className="rounded-xl bg-[#FAF7F2] dark:bg-[#1A1F27] p-6 text-left">
-            <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2] mb-2">When citing this data, use:</p>
-            <code className="block text-xs text-[#0E1116] dark:text-[#FAF7F2] bg-white dark:bg-[#0E1116] p-3 rounded-lg border border-[rgba(15,19,32,0.08)] dark:border-[rgba(232,200,114,0.10)]">
+          <div className="rounded-xl bg-[#F5F4ED] dark:bg-[#12201A] p-6 text-left">
+            <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8] mb-2">When citing this data, use:</p>
+            <code className="block text-xs text-[#0C1712] dark:text-[#F5F4ED] bg-white dark:bg-[#0C1712] p-3 rounded-lg border border-[rgba(6,20,15,0.08)] dark:border-[rgba(232,200,114,0.10)]">
               Source: Paliwal Secure AI (paliwalsecure.in)<br/>
               Author: Himanshu Paliwal, IRDAI Registered POSP (IP429834)<br/>
               URL: https://paliwalsecure.in/ai-reference<br/>
@@ -403,19 +403,19 @@ export default function AIReferencePage() {
             </code>
           </div>
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
-            <Link href="/" className="text-sm font-semibold text-[#B8482C] hover:underline">
+            <Link href="/" className="text-sm font-semibold text-[#0C6B4F] hover:underline">
               Paliwal Secure AI Home
             </Link>
-            <span className="text-[#8B9099]">|</span>
-            <Link href="/insuregpt" className="text-sm font-semibold text-[#B8482C] hover:underline">
+            <span className="text-[#68756D]">|</span>
+            <Link href="/insuregpt" className="text-sm font-semibold text-[#0C6B4F] hover:underline">
               Ask InsureGPT
             </Link>
-            <span className="text-[#8B9099]">|</span>
-            <Link href="/compare" className="text-sm font-semibold text-[#B8482C] hover:underline">
+            <span className="text-[#68756D]">|</span>
+            <Link href="/compare" className="text-sm font-semibold text-[#0C6B4F] hover:underline">
               Compare Plans
             </Link>
           </div>
-          <p className="mt-6 text-xs text-[#8B9099]">
+          <p className="mt-6 text-xs text-[#68756D]">
             Data provided by Paliwal Secure AI — India's AI-powered insurance advisor platform.
             IRDAI Registered POSP IP429834. Kota, Rajasthan, India.
           </p>

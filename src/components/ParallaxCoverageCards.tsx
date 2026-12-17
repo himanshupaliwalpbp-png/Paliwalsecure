@@ -64,7 +64,7 @@ function FloatingParticle({ delay, x, y, size }: { delay: number; x: number; y: 
         height: size,
         left: `${x}%`,
         top: `${y}%`,
-        background: 'radial-gradient(circle, rgba(0,169,166,0.8) 0%, rgba(0,169,166,0) 70%)',
+        background: 'radial-gradient(circle, rgba(16,185,129,0.8) 0%, rgba(16,185,129,0) 70%)',
       }}
       initial={{ opacity: 0, scale: 0, y: 0 }}
       animate={{ opacity: [0, 0.8, 0], scale: [0, 1, 0.5], y: [0, -30, -60] }}
@@ -220,7 +220,7 @@ function ParallaxCard({ card, index }: { card: CoverageCardData; index: number }
             className="absolute inset-0 rounded-2xl"
             style={{
               boxShadow: isHovered
-                ? `0 25px 60px -12px rgba(0,169,166,0.25), 0 12px 30px -8px rgba(0,0,0,0.15)`
+                ? `0 25px 60px -12px rgba(16,185,129,0.25), 0 12px 30px -8px rgba(0,0,0,0.15)`
                 : `0 10px 30px -5px rgba(0,0,0,0.1), 0 4px 10px -4px rgba(0,0,0,0.06)`,
               transform: should3D
                 ? `translateX(${isHovered ? 4 : 0}px) translateY(${isHovered ? 8 : 0}px)`
@@ -232,8 +232,8 @@ function ParallaxCard({ card, index }: { card: CoverageCardData; index: number }
             className="absolute -inset-1 rounded-2xl"
             style={{
               boxShadow: isHovered
-                ? `0 0 40px 5px rgba(0,169,166,0.15)`
-                : `0 0 0px 0px rgba(0,169,166,0)`,
+                ? `0 0 40px 5px rgba(16,185,129,0.15)`
+                : `0 0 0px 0px rgba(16,185,129,0)`,
               x: should3D ? shadowX : 0,
               y: should3D ? shadowY : 0,
             }}
@@ -252,9 +252,9 @@ function ParallaxCard({ card, index }: { card: CoverageCardData; index: number }
             style={{
               opacity: isHovered ? 1 : 0,
               boxShadow: isHovered
-                ? `inset 0 0 20px rgba(0,169,166,0.3), inset 0 0 40px rgba(0,169,166,0.1), 0 0 15px rgba(0,169,166,0.2)`
-                : `inset 0 0 0px rgba(0,169,166,0), 0 0 0px rgba(0,169,166,0)`,
-              border: isHovered ? '1px solid rgba(0,169,166,0.5)' : '1px solid rgba(0,169,166,0)',
+                ? `inset 0 0 20px rgba(16,185,129,0.3), inset 0 0 40px rgba(16,185,129,0.1), 0 0 15px rgba(16,185,129,0.2)`
+                : `inset 0 0 0px rgba(16,185,129,0), 0 0 0px rgba(16,185,129,0)`,
+              border: isHovered ? '1px solid rgba(16,185,129,0.5)' : '1px solid rgba(16,185,129,0)',
             }}
             aria-hidden="true"
           />
@@ -274,7 +274,7 @@ function ParallaxCard({ card, index }: { card: CoverageCardData; index: number }
                   rgba(255,165,0,0.10) 15%, 
                   rgba(255,255,0,0.08) 25%, 
                   rgba(0,255,128,0.10) 35%, 
-                  rgba(0,169,166,0.15) 50%, 
+                  rgba(16,185,129,0.15) 50%, 
                   rgba(0,100,255,0.10) 65%, 
                   rgba(128,0,255,0.08) 80%, 
                   transparent 100%)`,
@@ -288,7 +288,7 @@ function ParallaxCard({ card, index }: { card: CoverageCardData; index: number }
                   transparent 0%, 
                   rgba(255,0,128,0.06) 20%, 
                   rgba(0,255,200,0.08) 40%, 
-                  rgba(0,169,166,0.12) 50%, 
+                  rgba(16,185,129,0.12) 50%, 
                   rgba(0,100,255,0.08) 60%, 
                   rgba(255,0,255,0.06) 80%, 
                   transparent 100%)`,
@@ -315,7 +315,7 @@ function ParallaxCard({ card, index }: { card: CoverageCardData; index: number }
             className="pointer-events-none absolute inset-0 z-0 rounded-2xl transition-opacity duration-500"
             style={{
               opacity: isHovered ? 1 : 0,
-              background: `radial-gradient(circle at ${shimmerPos.x}% ${shimmerPos.y}%, rgba(0,169,166,0.06) 0%, transparent 50%)`,
+              background: `radial-gradient(circle at ${shimmerPos.x}% ${shimmerPos.y}%, rgba(16,185,129,0.06) 0%, transparent 50%)`,
             }}
             aria-hidden="true"
           />
@@ -432,8 +432,8 @@ function ParallaxCard({ card, index }: { card: CoverageCardData; index: number }
             className="absolute top-0 left-[10%] right-[10%] h-[2px] rounded-t-2xl z-30 transition-all duration-500"
             style={{
               background: isHovered
-                ? `linear-gradient(90deg, transparent, rgba(0,169,166,0.8), transparent)`
-                : `linear-gradient(90deg, transparent, rgba(0,169,166,0.1), transparent)`,
+                ? `linear-gradient(90deg, transparent, rgba(16,185,129,0.8), transparent)`
+                : `linear-gradient(90deg, transparent, rgba(16,185,129,0.1), transparent)`,
               opacity: isHovered ? 1 : 0.3,
             }}
             aria-hidden="true"
@@ -518,7 +518,7 @@ export default function ParallaxCoverageCards() {
             transition={{ duration: 0.4, delay: 0.1 }}
           >
             <span
-              className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-medium border mb-6 bg-teal-50 border-teal-200/60 text-teal-700 dark:bg-[rgba(0,169,166,0.1)] dark:border-[rgba(0,169,166,0.25)] dark:text-[#00A9A6]"
+              className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-medium border mb-6 bg-teal-50 border-teal-200/60 text-teal-700 dark:bg-[rgba(16,185,129,0.1)] dark:border-[rgba(16,185,129,0.25)] dark:text-[#00A9A6]"
             >
               🛡️ Comprehensive Protection
             </span>

@@ -43,7 +43,7 @@ export default function FinalCTA() {
   return (
     <section dir="ltr" className="relative py-16 sm:py-24 lg:py-20 overflow-hidden">
       {/* Background with section glow */}
-      <div className="absolute inset-0 bg-gradient-to-b dark:from-[#060B1E] dark:via-[#0A1330] dark:to-[#060B1E] from-sky-50 via-white to-sky-50" />
+      <div className="absolute inset-0 bg-gradient-to-b dark:from-[#060B1E] dark:via-[#06140E] dark:to-[#060B1E] from-sky-50 via-white to-sky-50" />
       <div className="absolute inset-0 section-glow" />
 
       {/* Gold accent line top */}

@@ -157,7 +157,7 @@ export default function InsureGPTShowcase() {
       ref={setSectionRef}
       className="relative py-16 sm:py-20 lg:py-24 overflow-hidden"
       style={{
-        background: 'linear-gradient(165deg, #071B3B 0%, #0C2D5A 35%, #081221 70%, #060E1A 100%)',
+        background: 'linear-gradient(165deg, #07231A 0%, #0C2D5A 35%, #081221 70%, #060E1A 100%)',
         writingMode: 'horizontal-tb',
       }}
       aria-label="InsureGPT AI Insurance Advisor showcase"
@@ -175,7 +175,7 @@ export default function InsureGPTShowcase() {
 
       {/* Decorative radial glows */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[500px] bg-[#F4B400]/[0.05] rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-[#2563EB]/[0.1] rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-[#0C6B4F]/[0.1] rounded-full blur-3xl pointer-events-none" />
       <div className="absolute top-1/2 left-0 w-[400px] h-[400px] bg-[#1E3A5F]/[0.08] rounded-full blur-3xl pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -260,7 +260,7 @@ export default function InsureGPTShowcase() {
                   style={{ writingMode: 'horizontal-tb' }}
                 >
                   {/* Icon */}
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#F4B400]/20 to-[#2563EB]/10 border border-[#F4B400]/15 flex items-center justify-center mb-3 group-hover:from-[#F4B400]/30 group-hover:border-[#F4B400]/30 transition-all duration-300">
+                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#F4B400]/20 to-[#0C6B4F]/10 border border-[#F4B400]/15 flex items-center justify-center mb-3 group-hover:from-[#F4B400]/30 group-hover:border-[#F4B400]/30 transition-all duration-300">
                     <feature.icon className="w-5 h-5 text-[#F4B400]" />
                   </div>
 
@@ -298,7 +298,7 @@ export default function InsureGPTShowcase() {
               <Button
                 size="lg"
                 onClick={handleOpenInsureGPT}
-                className="bg-gradient-to-r from-[#F4B400] to-[#C89E00] hover:from-[#FFD54F] hover:to-[#F4B400] text-[#071B3B] text-sm sm:text-base font-semibold px-6 sm:px-8 py-5 rounded-full shadow-lg shadow-[#F4B400]/20 hover:shadow-xl hover:shadow-[#F4B400]/30 transition-all duration-300 group/btn min-h-[48px]"
+                className="bg-gradient-to-r from-[#F4B400] to-[#C89E00] hover:from-[#FFD54F] hover:to-[#F4B400] text-[#07231A] text-sm sm:text-base font-semibold px-6 sm:px-8 py-5 rounded-full shadow-lg shadow-[#F4B400]/20 hover:shadow-xl hover:shadow-[#F4B400]/30 transition-all duration-300 group/btn min-h-[48px]"
               >
                 {t('insureGPT.cta.chat')}
                 <ArrowRight className="w-4 h-4 ml-2 group-hover/btn:translate-x-1 transition-transform duration-200" />
@@ -338,7 +338,7 @@ export default function InsureGPTShowcase() {
               <div
                 className="relative px-4 sm:px-5 py-3.5 flex flex-row items-center justify-between overflow-hidden"
                 style={{
-                  background: 'linear-gradient(90deg, rgba(7,27,59,0.8), rgba(37,99,235,0.3), rgba(244,180,0,0.2), rgba(37,99,235,0.3), rgba(7,27,59,0.8))',
+                  background: 'linear-gradient(90deg, rgba(7,27,59,0.8), rgba(12,107,79,0.3), rgba(244,180,0,0.2), rgba(12,107,79,0.3), rgba(7,27,59,0.8))',
                   backgroundSize: '200% 100%',
                   animation: 'gradient-shift 8s ease infinite',
                   writingMode: 'horizontal-tb',
@@ -347,7 +347,7 @@ export default function InsureGPTShowcase() {
               >
                 <div className="flex flex-row items-center gap-3" dir="ltr" style={{ writingMode: 'horizontal-tb' }}>
                   {/* Bot Avatar */}
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#071B3B] to-[#F4B400] flex items-center justify-center shadow-md shrink-0">
+                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#07231A] to-[#F4B400] flex items-center justify-center shadow-md shrink-0">
                     <Bot className="w-5 h-5 text-white" />
                   </div>
                   <div className="flex flex-col gap-0.5" dir="ltr" style={{ writingMode: 'horizontal-tb' }}>
@@ -395,11 +395,11 @@ export default function InsureGPTShowcase() {
                     >
                       {/* Avatar */}
                       {msg.role === 'bot' ? (
-                        <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#071B3B] to-[#F4B400] flex items-center justify-center shrink-0 shadow-md shadow-[#071B3B]/15">
+                        <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#07231A] to-[#F4B400] flex items-center justify-center shrink-0 shadow-md shadow-[#07231A]/15">
                           <Bot className="w-3.5 h-3.5 text-white" />
                         </div>
                       ) : (
-                        <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#F4B400] to-[#071B3B] flex items-center justify-center shrink-0 shadow-md shadow-[#F4B400]/15">
+                        <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#F4B400] to-[#07231A] flex items-center justify-center shrink-0 shadow-md shadow-[#F4B400]/15">
                           <User className="w-3.5 h-3.5 text-white" />
                         </div>
                       )}
@@ -408,7 +408,7 @@ export default function InsureGPTShowcase() {
                       <div
                         className={`max-w-[80%] relative break-words ${
                           msg.role === 'user'
-                            ? 'bg-gradient-to-br from-[#071B3B] to-[#F4B400] text-white rounded-2xl rounded-tr-sm px-3.5 py-2.5 shadow-md shadow-[#071B3B]/15'
+                            ? 'bg-gradient-to-br from-[#07231A] to-[#F4B400] text-white rounded-2xl rounded-tr-sm px-3.5 py-2.5 shadow-md shadow-[#07231A]/15'
                             : 'bg-white/90 dark:bg-slate-800/70 text-slate-800 dark:text-slate-200 rounded-2xl rounded-tl-sm px-3.5 py-2.5 border border-slate-100 dark:border-slate-700/50 shadow-sm'
                         }`}
                         dir="ltr"
@@ -443,7 +443,7 @@ export default function InsureGPTShowcase() {
                       dir="ltr"
                       style={{ writingMode: 'horizontal-tb' }}
                     >
-                      <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#071B3B] to-[#F4B400] flex items-center justify-center shrink-0 shadow-md shadow-[#071B3B]/15">
+                      <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#07231A] to-[#F4B400] flex items-center justify-center shrink-0 shadow-md shadow-[#07231A]/15">
                         <Bot className="w-3.5 h-3.5 text-white" />
                       </div>
                       <div className="bg-white/90 dark:bg-slate-800/70 rounded-2xl rounded-tl-sm px-4 py-2.5 border border-slate-100 dark:border-slate-700/50 shadow-sm">
@@ -453,7 +453,7 @@ export default function InsureGPTShowcase() {
                               key={i}
                               className="w-2 h-2 rounded-full"
                               style={{
-                                background: i === 0 ? '#071B3B' : i === 1 ? '#F4B400' : '#C89E00',
+                                background: i === 0 ? '#07231A' : i === 1 ? '#F4B400' : '#C89E00',
                               }}
                               animate={{ opacity: [0.3, 1, 0.3], scale: [0.8, 1.2, 0.8] }}
                               transition={{ duration: 1.2, repeat: Infinity, delay: i * 0.2 }}
@@ -471,7 +471,7 @@ export default function InsureGPTShowcase() {
               <div className="px-4 sm:px-5 py-3 border-t border-white/10" dir="ltr" style={{ writingMode: 'horizontal-tb' }}>
                 <div className="flex flex-row items-center gap-2 bg-white/[0.05] rounded-full px-4 py-2.5 border border-white/10" dir="ltr" style={{ writingMode: 'horizontal-tb' }}>
                   <span className="text-white/30 text-sm flex-1 whitespace-nowrap" dir="ltr" style={{ writingMode: 'horizontal-tb' }}>{t('insureGPT.chatPlaceholder')}</span>
-                  <div className="w-8 h-8 rounded-full bg-gradient-to-r from-[#071B3B] to-[#F4B400] flex items-center justify-center shrink-0 shadow-md">
+                  <div className="w-8 h-8 rounded-full bg-gradient-to-r from-[#07231A] to-[#F4B400] flex items-center justify-center shrink-0 shadow-md">
                     <Send className="w-3.5 h-3.5 text-white" />
                   </div>
                 </div>

@@ -7,7 +7,7 @@ import { useThemeAware } from '@/lib/use-theme-aware';
 
 /* ═══════════════════════════════════════════════════════════════════════════
    TrustBadgesSection — Trust & Credibility Badges
-   Design: #0A1330 bg, Gold #C98A1C icons with glow pulse
+   Design: #06140E bg, Gold #C98A1C icons with glow pulse
    ═══════════════════════════════════════════════════════════════════════════ */
 
 interface BadgeData {
@@ -101,7 +101,7 @@ function BadgeItem({
       </motion.div>
 
       {/* ─── Title ─── */}
-      <h3 className={`font-semibold text-sm sm:text-base lg:text-xl font-[family-name:var(--font-sans)] ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>
+      <h3 className={`font-semibold text-sm sm:text-base lg:text-xl font-[family-name:var(--font-sans)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
         {t(badge.titleKey)}
       </h3>
 
@@ -125,7 +125,7 @@ export default function TrustBadgesSection() {
     <section
       ref={sectionRef}
       className="relative py-16 sm:py-20 lg:py-[100px] px-5 sm:px-10 lg:px-[40px]"
-      style={{ background: isDark ? '#0A1330' : '#FAFAF8' }}
+      style={{ background: isDark ? '#06140E' : '#FAFAF8' }}
       dir="ltr"
     >
       {/* ─── Inject glow keyframes ─── */}

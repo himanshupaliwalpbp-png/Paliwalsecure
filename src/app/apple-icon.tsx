@@ -13,7 +13,7 @@ export default function AppleIcon() {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          backgroundColor: '#071B3B',
+          backgroundColor: '#07231A',
           borderRadius: '36px',
         }}
       >
@@ -48,7 +48,7 @@ export default function AppleIcon() {
             style={{
               fontSize: '56px',
               fontWeight: 'bold',
-              color: '#071B3B',
+              color: '#07231A',
               lineHeight: 1,
               letterSpacing: '1px',
             }}

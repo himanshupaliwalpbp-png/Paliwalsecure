@@ -592,7 +592,7 @@ export default function MotorComparisonTool() {
               <Sparkles className="w-3 h-3 mr-1" />
               {t('motor.header.badge')}
             </Badge>
-            <h2 className={`text-2xl sm:text-3xl lg:text-5xl xl:text-6xl font-bold ${isDark ? 'text-white' : 'text-[#0A1330]'} mb-2`}>
+            <h2 className={`text-2xl sm:text-3xl lg:text-5xl xl:text-6xl font-bold ${isDark ? 'text-white' : 'text-[#06140E]'} mb-2`}>
               {t('motor.header.title')}
             </h2>
             <p className={`${isDark ? 'text-[#8A96A8]' : 'text-[#6B7280]'} text-sm sm:text-base lg:text-lg xl:text-xl max-w-xl mx-auto`}>

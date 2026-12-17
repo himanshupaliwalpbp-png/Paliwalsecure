@@ -126,12 +126,12 @@ function MiniDemo({ demoTitle, demoNote }: { demoTitle: string; demoNote: string
       </div>
       <div className="mt-4 space-y-2.5">
         <div className="flex items-center justify-between rounded-xl border border-[#2DD4A8]/25 bg-[#2DD4A8]/8 px-3.5 py-2.5">
-          <span className="font-mono text-sm tabular-nums text-[#FAF7F2]">₹1,500</span>
+          <span className="font-mono text-sm tabular-nums text-[#F5F4ED]">₹1,500</span>
           <span className="text-[11px] font-semibold text-[#6FDDB9]">ZERO MDR ✓</span>
         </div>
-        <div className="flex items-center justify-between rounded-xl border border-[#E86A5E]/25 bg-[#E86A5E]/8 px-3.5 py-2.5">
-          <span className="font-mono text-sm tabular-nums text-[#FAF7F2]">₹2,500</span>
-          <span className="font-mono text-[11px] font-semibold text-[#F09A91]">₹10 fee · 0.4%</span>
+        <div className="flex items-center justify-between rounded-xl border border-[#12A878]/25 bg-[#12A878]/8 px-3.5 py-2.5">
+          <span className="font-mono text-sm tabular-nums text-[#F5F4ED]">₹2,500</span>
+          <span className="font-mono text-[11px] font-semibold text-[#6FDDB9]">₹10 fee · 0.4%</span>
         </div>
       </div>
       <p className="mt-3.5 text-[11px] leading-relaxed text-[#7A8290]">{demoNote}</p>
@@ -154,7 +154,7 @@ export default function SaverShowcase() {
           initial={reduced ? { opacity: 1 } : { opacity: 0, y: 32 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.75, ease: [0.21, 0.47, 0.32, 0.98] }}
-          className="saver-canvas relative overflow-hidden rounded-3xl border border-white/[0.08] shadow-[0_24px_80px_-32px_rgba(14,17,22,0.5)]"
+          className="saver-canvas relative overflow-hidden rounded-3xl border border-white/[0.08] shadow-[0_24px_80px_-32px_rgba(12,23,18,0.5)]"
         >
           {/* glows + grid */}
           <div className="saver-grid-bg absolute inset-0" aria-hidden />
@@ -171,7 +171,7 @@ export default function SaverShowcase() {
 
               <h2
                 id="saver-showcase"
-                className="mt-5 font-display text-3xl leading-[1.1] tracking-tight text-[#FAF7F2] sm:text-4xl lg:text-[2.9rem] nl-rise nl-rise-2"
+                className="mt-5 font-display text-3xl leading-[1.1] tracking-tight text-[#F5F4ED] sm:text-4xl lg:text-[2.9rem] nl-rise nl-rise-2"
               >
                 {L.headlineA}{" "}
                 <em className="saver-gold-text font-semibold italic">{L.headlineEm}</em>{" "}
@@ -201,7 +201,7 @@ export default function SaverShowcase() {
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Link
                   href="/saver"
-                  className="saver-gold-btn inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl px-7 py-3 text-sm font-bold tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0E1116]"
+                  className="saver-gold-btn inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl px-7 py-3 text-sm font-bold tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0C1712]"
                 >
                   <BadgeIndianRupee className="h-4 w-4" aria-hidden />
                   {L.cta1}
@@ -209,7 +209,7 @@ export default function SaverShowcase() {
                 </Link>
                 <Link
                   href="/saver#saver-ai"
-                  className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.03] px-7 py-3 text-sm font-semibold text-[#FAF7F2] transition-all hover:border-[#2DD4A8]/50 hover:bg-[#2DD4A8]/10 hover:text-[#7CE8C9] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2DD4A8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0E1116]"
+                  className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.03] px-7 py-3 text-sm font-semibold text-[#F5F4ED] transition-all hover:border-[#2DD4A8]/50 hover:bg-[#2DD4A8]/10 hover:text-[#7CE8C9] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2DD4A8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0C1712]"
                 >
                   <MessageCircleQuestion className="h-4 w-4" aria-hidden />
                   {L.cta2}
@@ -233,7 +233,7 @@ export default function SaverShowcase() {
               <div className="saver-glass flex items-center justify-between rounded-2xl px-5 py-4">
                 <div>
                   <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#8B93A1]">{L.s44ad}</p>
-                  <p className="mt-1 font-mono text-xl font-bold tabular-nums text-[#FAF7F2]">
+                  <p className="mt-1 font-mono text-xl font-bold tabular-nums text-[#F5F4ED]">
                     6% <span className="text-sm font-medium text-[#9BA3AE]">{L.s44adSub}</span>
                   </p>
                 </div>

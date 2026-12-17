@@ -17,7 +17,7 @@ interface DynamicMeshGradientBackgroundProps {
  */
 const DynamicMeshGradientBackground: React.FC<DynamicMeshGradientBackgroundProps> = ({
   className = '',
-  colors = ['#0A1330', '#162D5A', '#C98A1C', '#C98A1C'],
+  colors = ['#06140E', '#162D5A', '#C98A1C', '#C98A1C'],
   animationSpeed = 8,
   reducedMotion = false,
 }) => {

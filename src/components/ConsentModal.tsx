@@ -141,7 +141,7 @@ export default function ConsentModal() {
               WebkitBackdropFilter: 'blur(24px) saturate(1.4)',
               boxShadow: isDark
                 ? '0 -12px 48px -12px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255,255,255,0.08) inset'
-                : '0 -12px 48px -12px rgba(20, 15, 10, 0.18), 0 0 0 1px rgba(15,19,32,0.06) inset',
+                : '0 -12px 48px -12px rgba(20, 15, 10, 0.18), 0 0 0 1px rgba(6,20,15,0.06) inset',
             }}
           >
             {/* Top accent line — subtle gold */}
@@ -181,7 +181,7 @@ export default function ConsentModal() {
                   <p
                     className="text-[12px] sm:text-[13px] leading-relaxed"
                     style={{
-                      color: isDark ? '#A8B0C2' : '#3F4A5A',
+                      color: isDark ? '#9DB4A8' : '#3F4A5A',
                       fontFamily:
                         'var(--font-sans), Inter, system-ui, sans-serif',
                     }}

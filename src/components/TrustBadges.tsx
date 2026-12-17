@@ -68,7 +68,7 @@ export default function TrustBadges() {
               >
                 {/* Gold icon circle */}
                 <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0 group-hover:shadow-[0_0_20px_rgba(201,138,28,0.4)] transition-shadow duration-300">
-                  <IconComp className="w-5 h-5 sm:w-6 sm:h-6 text-[#0A1330]" />
+                  <IconComp className="w-5 h-5 sm:w-6 sm:h-6 text-[#06140E]" />
                 </div>
 
                 {/* Label */}

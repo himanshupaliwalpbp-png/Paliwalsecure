@@ -60,17 +60,17 @@ export default function IDVCalculationClientContent() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero */}
-      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#0A1330] to-background overflow-hidden">
+      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#06140E] to-background overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
           <div className="nl-eyebrow nl-eyebrow-center text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
             <Car className="w-3.5 h-3.5 shrink-0" />
             {lang === 'hi' ? 'मोटर इंश्योरेंस गाइड 2026' : 'Motor Insurance Guide 2026'}
           </div>
-          <h1 className="nl-h2 text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
-            <span className="bg-gradient-to-r from-[#F0A88B] via-[#E8A06B] to-[#E8C872] bg-clip-text text-transparent">IDV Calculation</span>{' '}
+          <h1 className="nl-h2 text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+            <span className="bg-gradient-to-r from-[#6FEFC9] via-[#4FD8A8] to-[#E8C872] bg-clip-text text-transparent">IDV Calculation</span>{' '}
             <span>{lang === 'hi' ? 'आपकी कार का मूल्य कैसे तय होता है' : "How Your Car's Value is Decided"}</span>
           </h1>
-          <p className="nl-sub text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             {lang === 'hi'
               ? 'IDV (इंश्योर्ड डिक्लेयर्ड वैल्यू) आपकी कार का अधिकतम बीमा मूल्य है। समझें कि यह कैसे गणना होता है, डेप्रिसिएशन दरें, और सही IDV कैसे सेट करें।'
               : 'IDV (Insured Declared Value) is the maximum insured value of your car. Understand how it\'s calculated, depreciation rates, and how to set the right IDV.'}
@@ -261,7 +261,7 @@ export default function IDVCalculationClientContent() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-b from-[#0A1330] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
             {lang === 'hi' ? 'सही IDV सेट करने में मदद चाहिए?' : 'Need help setting the right IDV?'}

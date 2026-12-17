@@ -64,7 +64,7 @@ function QuickPill({
       onClick={onClick}
       disabled={disabled}
       className="flex items-center gap-1 px-3 py-1.5 rounded-full text-[11px] font-medium
-                 dark:bg-[#0A1330] bg-sky-50 dark:text-[#8A96A8] text-slate-600 border border-[#C98A1C]/15
+                 dark:bg-[#06140E] bg-sky-50 dark:text-[#8A96A8] text-slate-600 border border-[#C98A1C]/15
                  hover:bg-[#C98A1C]/10 hover:border-[#C98A1C]/30 hover:text-[#C98A1C]
                  transition-all duration-200 shrink-0
                  disabled:opacity-40 disabled:cursor-not-allowed
@@ -208,12 +208,12 @@ export default function ChatButtonWrapper() {
       {/* ── Chat Dialog ─────────────────────────────────────────────────── */}
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent
-          className="glass-card border-[#C98A1C]/30 dark:bg-[#0A1330]/95 bg-white/95 backdrop-blur-xl dark:text-white text-slate-900 p-0 gap-0 overflow-hidden flex flex-col top-auto left-0 right-0 bottom-0 translate-x-0 translate-y-0 h-[85dvh] max-w-full rounded-t-2xl rounded-b-none sm:top-[50%] sm:left-[50%] sm:right-auto sm:bottom-auto sm:translate-x-[-50%] sm:translate-y-[-50%] sm:h-auto sm:max-h-[80vh] sm:max-w-lg sm:rounded-2xl"
+          className="glass-card border-[#C98A1C]/30 dark:bg-[#06140E]/95 bg-white/95 backdrop-blur-xl dark:text-white text-slate-900 p-0 gap-0 overflow-hidden flex flex-col top-auto left-0 right-0 bottom-0 translate-x-0 translate-y-0 h-[85dvh] max-w-full rounded-t-2xl rounded-b-none sm:top-[50%] sm:left-[50%] sm:right-auto sm:bottom-auto sm:translate-x-[-50%] sm:translate-y-[-50%] sm:h-auto sm:max-h-[80vh] sm:max-w-lg sm:rounded-2xl"
           showCloseButton={false}
         >
           {/* ── Chat Header ── */}
           <DialogHeader className="p-0">
-            <div className="relative bg-gradient-to-r from-slate-100 via-sky-50 to-slate-100 dark:from-[#0A1330] dark:via-[#0F1C40] dark:to-[#0A1330] px-4 py-3 border-b border-[#C98A1C]/20">
+            <div className="relative bg-gradient-to-r from-slate-100 via-sky-50 to-slate-100 dark:from-[#06140E] dark:via-[#0F1C40] dark:to-[#06140E] px-4 py-3 border-b border-[#C98A1C]/20">
               {/* Decorative circles */}
               <div className="absolute -top-8 -right-8 w-24 h-24 bg-[#C98A1C]/5 rounded-full" />
               <div className="absolute -bottom-6 -left-6 w-20 h-20 bg-[#C98A1C]/5 rounded-full" />
@@ -226,7 +226,7 @@ export default function ChatButtonWrapper() {
                       <Bot className="w-5 h-5 text-[#060B1E]" />
                     </div>
                     {/* Online status indicator */}
-                    <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-[#22C55E] rounded-full border-2 dark:border-[#0A1330] border-white" />
+                    <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-[#22C55E] rounded-full border-2 dark:border-[#06140E] border-white" />
                   </div>
                   <div>
                     <DialogTitle className="text-base font-bold dark:text-white text-slate-900 leading-tight">
@@ -304,7 +304,7 @@ export default function ChatButtonWrapper() {
                     className={`max-w-[80%] break-words rounded-2xl px-4 py-2.5 text-[13.5px] leading-relaxed ${
                       msg.role === 'user'
                         ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#060B1E] rounded-tr-sm shadow-md shadow-[#C98A1C]/15'
-                        : 'dark:bg-[#0A1330] bg-sky-50 border border-[#C98A1C]/15 dark:text-[#8A96A8] text-slate-600 rounded-tl-sm'
+                        : 'dark:bg-[#06140E] bg-sky-50 border border-[#C98A1C]/15 dark:text-[#8A96A8] text-slate-600 rounded-tl-sm'
                     }`}
                   >
                     {msg.content}
@@ -318,7 +318,7 @@ export default function ChatButtonWrapper() {
                   <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0 shadow-md shadow-[#C98A1C]/15">
                     <Bot className="w-4 h-4 text-[#060B1E]" />
                   </div>
-                  <div className="dark:bg-[#0A1330] bg-sky-50 border border-[#C98A1C]/15 rounded-2xl rounded-tl-sm px-4 py-3">
+                  <div className="dark:bg-[#06140E] bg-sky-50 border border-[#C98A1C]/15 rounded-2xl rounded-tl-sm px-4 py-3">
                     <div className="flex items-center gap-1.5">
                       {[0, 1, 2].map((i) => (
                         <motion.span
@@ -342,7 +342,7 @@ export default function ChatButtonWrapper() {
           </div>
 
           {/* ── Input Area ── */}
-          <div className="px-4 py-3 border-t border-[#C98A1C]/15 dark:bg-[#0A1330]/80 bg-white/80">
+          <div className="px-4 py-3 border-t border-[#C98A1C]/15 dark:bg-[#06140E]/80 bg-white/80">
             <form onSubmit={handleSubmit} className="flex items-center gap-2">
               <Input
                 ref={inputRef}

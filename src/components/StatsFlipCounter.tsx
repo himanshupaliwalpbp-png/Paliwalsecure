@@ -73,8 +73,8 @@ function AnimatedGridBackground() {
         className="absolute inset-0"
         style={{
           backgroundImage: `
-            linear-gradient(rgba(0,169,166,0.8) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(0,169,166,0.8) 1px, transparent 1px)
+            linear-gradient(rgba(16,185,129,0.8) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(16,185,129,0.8) 1px, transparent 1px)
           `,
           backgroundSize: '24px 24px',
           opacity: 0.04,
@@ -172,7 +172,7 @@ function FlipDigit({
           transition={{ duration: 0.7, ease: 'easeOut' as const }}
           style={{
             background:
-              'radial-gradient(ellipse at center, rgba(0,169,166,0.5), transparent 70%)',
+              'radial-gradient(ellipse at center, rgba(16,185,129,0.5), transparent 70%)',
           }}
         />
       )}
@@ -216,7 +216,7 @@ function StatCard({
       whileHover={{
         y: -8,
         boxShadow:
-          '0 14px 44px rgba(0,169,166,0.3), 0 0 24px rgba(0,169,166,0.12)',
+          '0 14px 44px rgba(16,185,129,0.3), 0 0 24px rgba(16,185,129,0.12)',
       }}
       className="relative bg-white/90 border-slate-200/60 shadow-md backdrop-blur-xl dark:bg-white/10 dark:border-white/20 dark:shadow-none border rounded-2xl p-6 sm:p-8 min-h-[170px] sm:min-h-[190px] flex flex-col items-center justify-center gap-3 sm:gap-4 overflow-hidden cursor-default group"
     >
@@ -228,7 +228,7 @@ function StatCard({
         className="absolute top-0 left-0 right-0 h-[1px] pointer-events-none z-10"
         style={{
           background:
-            'linear-gradient(90deg, transparent 10%, rgba(0,169,166,0.4) 50%, transparent 90%)',
+            'linear-gradient(90deg, transparent 10%, rgba(16,185,129,0.4) 50%, transparent 90%)',
         }}
       />
 
@@ -238,9 +238,9 @@ function StatCard({
           className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl flex items-center justify-center transition-colors duration-300 group-hover:border-[#00A9A6]/60"
           style={{
             background:
-              'linear-gradient(135deg, rgba(0,169,166,0.2), rgba(0,169,166,0.05))',
-            border: '1px solid rgba(0,169,166,0.3)',
-            boxShadow: '0 0 12px rgba(0,169,166,0.1)',
+              'linear-gradient(135deg, rgba(16,185,129,0.2), rgba(16,185,129,0.05))',
+            border: '1px solid rgba(16,185,129,0.3)',
+            boxShadow: '0 0 12px rgba(16,185,129,0.1)',
           }}
         >
           <Icon className="w-5 h-5 sm:w-6 sm:h-6 text-[#00A9A6]" />
@@ -252,7 +252,7 @@ function StatCard({
         className="relative z-10 flex items-center text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-[#00A9A6] leading-none"
         style={{
           textShadow:
-            '0 0 20px rgba(0,169,166,0.6), 0 0 40px rgba(0,169,166,0.3), 0 0 80px rgba(0,169,166,0.15)',
+            '0 0 20px rgba(16,185,129,0.6), 0 0 40px rgba(16,185,129,0.3), 0 0 80px rgba(16,185,129,0.15)',
           color: '#00A9A6',
         }}
         aria-label={`${stat.chars.map((c) => (c.type === 'digit' ? c.value : c.value)).join('')}${stat.suffix}`}

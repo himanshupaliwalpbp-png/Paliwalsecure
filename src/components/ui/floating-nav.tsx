@@ -6,7 +6,7 @@ import { Home, Search, Bell, User, Settings, Bookmark, Shield, GitCompare, Messa
 
 /* ═══════════════════════════════════════════════════════════════════════════
    FloatingNav — Premium Animated Bottom Navigation Bar
-   PaliwalSecure Edition: Dark blue bg + gold accents + spring animations
+   Paliwal Secure Edition: Dark blue bg + gold accents + spring animations
    
    Features:
    - Sliding active indicator with spring physics
@@ -86,7 +86,7 @@ const FloatingNav: React.FC<FloatingNavProps> = ({
         ref={containerRef}
         className="relative flex items-center justify-between rounded-2xl px-2 py-2.5 shadow-2xl"
         style={{
-          background: 'linear-gradient(135deg, #0A1330 0%, #0F1C40 100%)',
+          background: 'linear-gradient(135deg, #06140E 0%, #0F1C40 100%)',
           border: '1px solid rgba(201, 138, 28, 0.25)',
           boxShadow: '0 8px 32px rgba(0, 0, 0, 0.4), 0 0 20px rgba(201, 138, 28, 0.08)',
         }}

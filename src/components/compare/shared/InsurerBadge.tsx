@@ -17,7 +17,7 @@ interface InsurerBadgeProps {
 const TYPE_CONFIG: Record<string, { label: string; color: string; darkColor: string; icon: typeof Building2 }> = {
   general: {
     label: 'Private',
-    color: 'bg-[#C98A1C]/15 text-[#8B3520] border-[#C98A1C]/35',
+    color: 'bg-[#C98A1C]/15 text-[#094A36] border-[#C98A1C]/35',
     darkColor: 'dark:bg-[#C98A1C]/15 dark:text-[#E8C97E] dark:border-[#C98A1C]/35',
     icon: Building2,
   },

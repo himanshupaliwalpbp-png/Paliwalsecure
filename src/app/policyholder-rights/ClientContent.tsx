@@ -156,10 +156,10 @@ export default function ClientContent() {
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
             <span>{pt(pageText.hero.badge, language)}</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
-            {pt(pageText.hero.title1, language)} <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">{pt(pageText.hero.titleHighlight, language)}</span>
+          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+            {pt(pageText.hero.title1, language)} <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(pageText.hero.titleHighlight, language)}</span>
           </h1>
-          <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             {pt(pageText.hero.desc, language)}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 nl-rise nl-rise-4">
@@ -361,7 +361,7 @@ export default function ClientContent() {
               <p className="font-semibold text-sm">Himanshu Paliwal</p>
               <p className="text-xs text-muted-foreground">POSP Code: IP429834</p>
               <p className="text-xs text-muted-foreground">IRDAI Certified Insurance Advisor</p>
-              <p className="text-xs text-muted-foreground">PaliwalSecure.in</p>
+              <p className="text-xs text-muted-foreground">Paliwal Secure.in</p>
             </div>
           </div>
         </div>

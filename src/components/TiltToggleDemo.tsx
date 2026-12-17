@@ -89,9 +89,9 @@ function GlowBorder() {
       style={{ zIndex: 1 }}
       animate={{
         boxShadow: [
-          'inset 0 0 0 1px rgba(0,169,166,0.4), 0 0 20px rgba(0,169,166,0.1)',
-          'inset 0 0 0 2px rgba(0,169,166,0.7), 0 0 40px rgba(0,169,166,0.3)',
-          'inset 0 0 0 1px rgba(0,169,166,0.4), 0 0 20px rgba(0,169,166,0.1)',
+          'inset 0 0 0 1px rgba(16,185,129,0.4), 0 0 20px rgba(16,185,129,0.1)',
+          'inset 0 0 0 2px rgba(16,185,129,0.7), 0 0 40px rgba(16,185,129,0.3)',
+          'inset 0 0 0 1px rgba(16,185,129,0.4), 0 0 20px rgba(16,185,129,0.1)',
         ],
       }}
       transition={{
@@ -398,7 +398,7 @@ export default function TiltToggleDemo() {
                   <Switch
                     checked={isToggled}
                     onCheckedChange={handleToggle}
-                    className="h-8 w-[3.5rem] data-[state=checked]:bg-[#00A9A6] data-[state=unchecked]:bg-slate-300 dark:data-[state=unchecked]:bg-slate-600 cursor-pointer shadow-lg data-[state=checked]:shadow-[0_0_20px_rgba(0,169,166,0.5)]"
+                    className="h-8 w-[3.5rem] data-[state=checked]:bg-[#00A9A6] data-[state=unchecked]:bg-slate-300 dark:data-[state=unchecked]:bg-slate-600 cursor-pointer shadow-lg data-[state=checked]:shadow-[0_0_20px_rgba(16,185,129,0.5)]"
                   />
                 </motion.div>
               </div>

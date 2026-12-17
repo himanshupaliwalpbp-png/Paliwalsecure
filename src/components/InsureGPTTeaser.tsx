@@ -46,7 +46,7 @@ export default function InsureGPTTeaser() {
   return (
     <section dir="ltr" className="relative py-16 sm:py-24 lg:py-20 overflow-hidden">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-b dark:from-[#060B1E] dark:via-[#0A1330] dark:to-[#060B1E] from-sky-50 via-sky-100 to-sky-50" />
+      <div className="absolute inset-0 bg-gradient-to-b dark:from-[#060B1E] dark:via-[#06140E] dark:to-[#060B1E] from-sky-50 via-sky-100 to-sky-50" />
       <div className="absolute inset-0 section-glow" />
 
       {/* Decorative orbs */}
@@ -80,7 +80,7 @@ export default function InsureGPTTeaser() {
             <div className="px-4 sm:px-5 py-3 flex items-center justify-between border-b border-[#C98A1C]/15">
               <div className="flex items-center gap-3">
                 <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center">
-                  <Bot className="w-4 h-4 text-[#0A1330]" />
+                  <Bot className="w-4 h-4 text-[#06140E]" />
                 </div>
                 <div>
                   <span className="text-sm font-bold dark:text-white text-slate-900">InsureGPT</span>
@@ -103,7 +103,7 @@ export default function InsureGPTTeaser() {
                 className="flex items-start gap-2.5"
               >
                 <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0">
-                  <Bot className="w-3.5 h-3.5 text-[#0A1330]" />
+                  <Bot className="w-3.5 h-3.5 text-[#06140E]" />
                 </div>
                 <div className="dark:bg-white/[0.08] bg-sky-50 dark:border-white/10 border border-sky-200/50 rounded-2xl rounded-tl-sm px-3.5 py-2.5 max-w-[85%]">
                   <p className="text-sm dark:text-white/90 text-slate-700 leading-relaxed whitespace-pre-line">
@@ -142,7 +142,7 @@ export default function InsureGPTTeaser() {
                   <User className="w-3.5 h-3.5 text-[#C98A1C]" />
                 </div>
                 <div className="bg-gradient-to-br from-[#C98A1C] to-[#E0A830] rounded-2xl rounded-tr-sm px-3.5 py-2.5 max-w-[85%]">
-                  <p className="text-sm text-[#0A1330] font-medium leading-relaxed">
+                  <p className="text-sm text-[#06140E] font-medium leading-relaxed">
                     {t('insureGPTTeaser.v2.userMsg')}
                   </p>
                 </div>
@@ -157,7 +157,7 @@ export default function InsureGPTTeaser() {
                 className="flex items-start gap-2.5"
               >
                 <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0">
-                  <Bot className="w-3.5 h-3.5 text-[#0A1330]" />
+                  <Bot className="w-3.5 h-3.5 text-[#06140E]" />
                 </div>
                 <div className="dark:bg-white/[0.08] bg-sky-50 dark:border-white/10 border border-sky-200/50 rounded-2xl rounded-tl-sm px-3.5 py-2.5 max-w-[85%]">
                   <p className="text-sm dark:text-white/90 text-slate-700 leading-relaxed whitespace-pre-line font-mono">
@@ -178,7 +178,7 @@ export default function InsureGPTTeaser() {
                   className="w-8 h-8 rounded-full bg-gradient-to-r from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0 hover:shadow-[0_0_15px_rgba(201,138,28,0.4)] transition-shadow duration-300"
                   aria-label="Send message"
                 >
-                  <Send className="w-3.5 h-3.5 text-[#0A1330]" />
+                  <Send className="w-3.5 h-3.5 text-[#06140E]" />
                 </button>
               </div>
             </div>

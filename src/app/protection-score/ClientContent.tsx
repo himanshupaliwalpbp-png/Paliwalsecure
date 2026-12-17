@@ -38,11 +38,11 @@ const WA = 'https://wa.me/919257877312';
 const TEL = 'tel:+919257877312';
 
 /* ── Palette (SAFFRON DAWN) ───────────────────────────────────────────── */
-const SIENNA = '#B8482C';
-const MAROON = '#8B3520';
+const SIENNA = '#0C6B4F';
+const MAROON = '#094A36';
 const GOLD = '#C98A1C';
 const GOLD_L = '#E8C97E';
-const INK = '#0E1116';
+const INK = '#0C1712';
 
 /* ── Question model ───────────────────────────────────────────────────── */
 type Option = { label: string; sub?: string; score: number };
@@ -190,7 +190,7 @@ export default function ClientContent() {
       {/* ═══════════ HERO ═══════════ */}
       <section
         className="nl-dark-hero relative overflow-hidden py-14 md:py-20"
-        style={{ background: `linear-gradient(135deg, #1A130C 0%, ${MAROON} 55%, ${INK} 100%)` }}
+        style={{ background: `linear-gradient(135deg, #06140E 0%, ${MAROON} 55%, ${INK} 100%)` }}
       >
         <div className="orb orb-1" />
         <div className="orb orb-2" />
@@ -451,9 +451,9 @@ export default function ClientContent() {
       </section>
 
       {/* ═══════════ WHY IT MATTERS ═══════════ */}
-      <section className="py-14 md:py-16" style={{ background: 'rgba(184,72,44,0.05)' }}>
+      <section className="py-14 md:py-16" style={{ background: 'rgba(12,107,79,0.05)' }}>
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(184,72,44,0.1)', color: SIENNA, border: '1px solid rgba(184,72,44,0.25)' }}>
+          <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(12,107,79,0.1)', color: SIENNA, border: '1px solid rgba(12,107,79,0.25)' }}>
             <Lightbulb className="w-3.5 h-3.5 shrink-0" />
             <span>WHY THIS NUMBER MATTERS</span>
           </div>

@@ -203,7 +203,7 @@ export default function StatsSection() {
       className="relative py-20 sm:py-24 lg:py-28 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(165deg, #071B3B 0%, #0A1F3D 40%, #081221 100%)'
+          ? 'linear-gradient(165deg, #07231A 0%, #0A1F3D 40%, #081221 100%)'
           : 'linear-gradient(165deg, #F5F1E6 0%, #FDF0D5 40%, #FEF7E8 100%)',
       }}
     >
@@ -229,7 +229,7 @@ export default function StatsSection() {
         <div
           className="absolute bottom-0 left-0 w-[500px] h-[300px] opacity-8"
           style={{
-            background: 'radial-gradient(ellipse at center, rgba(37, 99, 235, 0.15) 0%, transparent 70%)',
+            background: 'radial-gradient(ellipse at center, rgba(12, 107, 79, 0.15) 0%, transparent 70%)',
           }}
         />
         <div
@@ -254,7 +254,7 @@ export default function StatsSection() {
             <span className="text-xs sm:text-sm text-white/70 dark:text-white/70 text-[#6B7280] font-medium">{t('stats.badge')}</span>
           </div>
           <h2
-            className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white dark:text-white text-[#0A1330] tracking-tight font-heading"
+            className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white dark:text-white text-[#06140E] tracking-tight font-heading"
           >
             Paliwal Secure{' '}
             <span

@@ -46,7 +46,7 @@ const AnimatedBadge = ({
         ease: "easeInOut",
       }}
       viewport={{ once: true }}
-      className="group relative flex max-w-fit items-center justify-center gap-3 rounded-full border border-neutral-300 bg-white px-4 py-1.5 text-neutral-700 transition-colors dark:border-[#C98A1C]/30 dark:bg-[#0A1330] dark:text-zinc-300"
+      className="group relative flex max-w-fit items-center justify-center gap-3 rounded-full border border-neutral-300 bg-white px-4 py-1.5 text-neutral-700 transition-colors dark:border-[#C98A1C]/30 dark:bg-[#06140E] dark:text-zinc-300"
     >
       <div className="pointer-events-none absolute inset-x-0 bottom-full h-20 w-[165px]">
         <svg

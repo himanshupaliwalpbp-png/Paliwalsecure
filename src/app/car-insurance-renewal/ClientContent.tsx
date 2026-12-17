@@ -289,7 +289,7 @@ const pageText = {
     advisorName: { en: "Himanshu Paliwal", hi: "हिमांशु पालीवाल", hinglish: "Himanshu Paliwal" },
     advisorPOSP: { en: "POSP Code: IP429834", hi: "POSP कोड: IP429834", hinglish: "POSP Code: IP429834" },
     advisorCert: { en: "IRDAI Certified Insurance Advisor", hi: "IRDAI प्रमाणित बीमा सलाहकार", hinglish: "IRDAI Certified Insurance Advisor" },
-    advisorWebsite: { en: "PaliwalSecure.in", hi: "PaliwalSecure.in", hinglish: "PaliwalSecure.in" },
+    advisorWebsite: { en: "Paliwal Secure.in", hi: "Paliwal Secure.in", hinglish: "Paliwal Secure.in" },
   },
 };
 
@@ -348,10 +348,10 @@ export default function ClientContent() {
               <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
               <span>{t(pageText.hero.badge)}</span>
             </div>
-            <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
-              {t(pageText.hero.title)} – <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">{t(pageText.hero.titleHighlight)}</span>
+            <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+              {t(pageText.hero.title)} – <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{t(pageText.hero.titleHighlight)}</span>
             </h1>
-            <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+            <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
               {t(pageText.hero.description)}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4 nl-rise nl-rise-4">

@@ -24,11 +24,11 @@ import {
 import { ShinyButton } from '@/components/ui/shiny-button';
 
 const WA = 'https://wa.me/919257877312';
-const SIENNA = '#B8482C';
-const MAROON = '#8B3520';
+const SIENNA = '#0C6B4F';
+const MAROON = '#094A36';
 const GOLD = '#C98A1C';
 const GOLD_L = '#E8C97E';
-const INK = '#0E1116';
+const INK = '#0C1712';
 
 /* ── Featured deep-dives (full articles under /insurance-news/irdai-…) ── */
 const FEATURED = [
@@ -70,7 +70,7 @@ export default function ClientContent() {
       {/* ═══════════ HERO ═══════════ */}
       <section
         className="nl-dark-hero relative overflow-hidden py-14 md:py-20"
-        style={{ background: `linear-gradient(135deg, #1A130C 0%, ${MAROON} 55%, ${INK} 100%)` }}
+        style={{ background: `linear-gradient(135deg, #06140E 0%, ${MAROON} 55%, ${INK} 100%)` }}
       >
         <div className="orb orb-1" />
         <div className="orb orb-2" />
@@ -128,7 +128,7 @@ export default function ClientContent() {
 
       {/* ═══════════ FEATURED DEEP-DIVES ═══════════ */}
       <section id="featured" className="max-w-6xl mx-auto px-4 sm:px-6 py-14 md:py-16 scroll-mt-24">
-        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(184,72,44,0.1)', color: SIENNA, border: '1px solid rgba(184,72,44,0.25)' }}>
+        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(12,107,79,0.1)', color: SIENNA, border: '1px solid rgba(12,107,79,0.25)' }}>
           <Shield className="w-3.5 h-3.5 shrink-0" />
           <span>FEATURED DEEP-DIVES</span>
         </div>

@@ -69,7 +69,7 @@ export default function CalculatorsSection({
                   id={`saver-tab-${t.id}`}
                   onClick={() => onTabChange(t.id)}
                   className={`relative flex min-h-[56px] flex-1 items-center justify-center gap-2.5 rounded-xl px-4 py-3 text-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] ${
-                    active ? "text-[#17130A]" : "text-[#9BA3AE] hover:text-[#FAF7F2]"
+                    active ? "text-[#17130A]" : "text-[#9BA3AE] hover:text-[#F5F4ED]"
                   }`}
                 >
                   {active ? (
@@ -123,7 +123,7 @@ export default function CalculatorsSection({
                 <div className="flex flex-wrap gap-2.5">
                   {parts.map((p) => (
                     <span key={p.label} className="rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2 text-[12px] text-[#C7CCD4]">
-                      {p.label}: <span className="font-mono font-semibold tabular-nums text-[#FAF7F2]">{new Intl.NumberFormat("en-IN").format(Math.round(p.value))}</span>
+                      {p.label}: <span className="font-mono font-semibold tabular-nums text-[#F5F4ED]">{new Intl.NumberFormat("en-IN").format(Math.round(p.value))}</span>
                     </span>
                   ))}
                 </div>

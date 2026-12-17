@@ -5,8 +5,8 @@
    text/colour/background combinations perfect. India's top insurance advisor."
 
    Design language — quiet authority meets warm craft:
-   • Canvas: warm ivory #FAF7F2 · ink #17130E (heritage serif)
-   • Authority: deep navy ledger panels #0E2140→#081226 with champagne gold
+   • Canvas: warm ivory #F5F4ED · ink #0D1A13 (heritage serif)
+   • Authority: deep navy ledger panels #0A2418→#081226 with champagne gold
    • Accent: oxblood→gold gradient (brand), gold hairline rules everywhere
    • Type discipline: display serif, tighter scale (no wall-of-text heroes)
    • CTAs: ink-navy primary w/ gold sweep + gold hairline ghost
@@ -19,11 +19,11 @@
   font-size: clamp(2.35rem, 1.05rem + 4.3vw, 4.1rem);
   line-height: 1.1;
   letter-spacing: -0.022em;
-  color: #191410;
+  color: #0C1A12;
   font-weight: 580;
 }
 .nl-headline .nl-accent {
-  background: linear-gradient(100deg, #9A3521 0%, #C05A2E 42%, #C98A1C 100%);
+  background: linear-gradient(100deg, #0A5741 0%, #0D7A58 42%, #C98A1C 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -31,10 +31,10 @@
 .nl-headline .nl-accent::after {
   height: 0.1em;
   bottom: 0.04em;
-  background: linear-gradient(90deg, rgba(154, 53, 33, 0.26), rgba(201, 138, 28, 0.38));
+  background: linear-gradient(90deg, rgba(10, 87, 65, 0.26), rgba(201, 138, 28, 0.38));
 }
 .nl-sub {
-  color: #5A5344;
+  color: #4E5C52;
   line-height: 1.7;
   max-width: 34rem;
 }
@@ -43,7 +43,7 @@
   font-size: clamp(1.9rem, 1.15rem + 2.5vw, 2.9rem);
   letter-spacing: -0.015em;
   line-height: 1.16;
-  color: #191410;
+  color: #0C1A12;
 }
 .dark .nl-headline, .dark .nl-h2 { color: #F5EFE2; }
 
@@ -57,7 +57,7 @@
   position: relative;
   background:
     radial-gradient(120% 140% at 85% -10%, rgba(201, 138, 28, 0.16), transparent 55%),
-    linear-gradient(165deg, #10233F 0%, #0A1830 55%, #071020 100%);
+    linear-gradient(165deg, #0B2A1E 0%, #082318 55%, #051A12 100%);
   border: 1px solid rgba(201, 138, 28, 0.32);
   border-radius: 1.5rem;
   box-shadow:
@@ -78,20 +78,20 @@
   background: linear-gradient(90deg, transparent, rgba(232, 201, 126, 0.75), transparent);
 }
 /* Ledger inner text harmonisation (overrides hardcoded ink classes) */
-.nl-ledger .text-\[\#0E1116\] { color: #F5EFE2 !important; }
-.nl-ledger .text-\[\#8B9099\] { color: #93A3BE !important; }
-.nl-ledger .text-\[\#4A4F57\] { color: #A9B5CB !important; }
-.nl-ledger .text-\[\#1B4D4A\] { color: #7BD8B8 !important; }
-.nl-ledger .text-\[\#8A8272\] { color: #93A3BE !important; }
-.nl-ledger [class*="bg-[rgba(14,17,22,0.06)]"] { background-color: rgba(255, 255, 255, 0.12) !important; }
+.nl-ledger .text-\[\#0C1712\] { color: #F5EFE2 !important; }
+.nl-ledger .text-\[\#68756D\] { color: #93A3BE !important; }
+.nl-ledger .text-\[\#3A463F\] { color: #A9B5CB !important; }
+.nl-ledger .text-\[\#0F5A44\] { color: #7BD8B8 !important; }
+.nl-ledger .text-\[\#7C867D\] { color: #93A3BE !important; }
+.nl-ledger [class*="bg-[rgba(12,23,18,0.06)]"] { background-color: rgba(255, 255, 255, 0.12) !important; }
 .nl-ledger .text-caption-premium { color: #C9B37A !important; letter-spacing: 0.14em; }
-.nl-ledger [class*="text-[rgba(14,17,22,0.06)]"] { color: rgba(255, 255, 255, 0.14) !important; }
+.nl-ledger [class*="text-[rgba(12,23,18,0.06)]"] { color: rgba(255, 255, 255, 0.14) !important; }
 /* Bar tracks + values inside ledger */
 .nl-ledger .h-1\.5 { border-radius: 99px; }
 
 /* ── 3. INK-NAVY PRIMARY CTA — the trust action ──────────────────────────── */
 .nl-cta {
-  background: linear-gradient(150deg, #16294A 0%, #0E1E3A 55%, #0A1730 100%);
+  background: linear-gradient(150deg, #0D3526 0%, #0A2A1E 55%, #072319 100%);
   color: #F5EFE2;
   border: 1px solid rgba(201, 138, 28, 0.38);
   box-shadow:
@@ -133,23 +133,23 @@
   flex: 1 1 0;
 }
 .nl-stat + .nl-stat {
-  border-left: 1px solid rgba(25, 20, 16, 0.12);
+  border-left: 1px solid rgba(12, 26, 18, 0.12);
   padding-left: 1.4rem;
 }
-.nl-stat:hover { transform: none; border-color: rgba(25, 20, 16, 0.12); }
+.nl-stat:hover { transform: none; border-color: rgba(12, 26, 18, 0.12); }
 .nl-stat-value {
   font-size: clamp(1.5rem, 1.2rem + 0.9vw, 1.9rem);
-  color: #191410;
+  color: #0C1A12;
   font-weight: 620;
 }
 .nl-stat-value em {
-  background: linear-gradient(120deg, #9A3521, #C98A1C);
+  background: linear-gradient(120deg, #0A5741, #C98A1C);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 .nl-stat-label {
-  color: #8A8272;
+  color: #7C867D;
   letter-spacing: 0.12em;
   font-size: 0.68rem;
 }
@@ -160,7 +160,7 @@
 .nl-hero .btn-pill-dot {
   background: transparent;
   padding: 0;
-  color: #8A8272;
+  color: #7C867D;
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -189,15 +189,15 @@
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.9) inset,
     0 0 0 1px rgba(255, 255, 255, 0.45) inset,
-    0 20px 50px -26px rgba(25, 20, 16, 0.3),
-    0 6px 16px -10px rgba(25, 20, 16, 0.12);
+    0 20px 50px -26px rgba(12, 26, 18, 0.3),
+    0 6px 16px -10px rgba(12, 26, 18, 0.12);
 }
 .nl-glass:hover {
   border-color: rgba(201, 138, 28, 0.5);
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.95) inset,
     0 0 0 1px rgba(255, 255, 255, 0.5) inset,
-    0 28px 64px -28px rgba(25, 20, 16, 0.34),
+    0 28px 64px -28px rgba(12, 26, 18, 0.34),
     0 10px 24px -12px rgba(201, 138, 28, 0.18);
 }
 .glass-card {
@@ -206,21 +206,21 @@
   border-radius: 1.25rem;
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.85) inset,
-    0 16px 40px -24px rgba(25, 20, 16, 0.25),
-    0 4px 12px -8px rgba(25, 20, 16, 0.1);
+    0 16px 40px -24px rgba(12, 26, 18, 0.25),
+    0 4px 12px -8px rgba(12, 26, 18, 0.1);
 }
 .glass-card:hover {
   border-color: rgba(201, 138, 28, 0.38);
 }
 
 /* Adviser form header — navy chip instead of sienna (ledger harmony) */
-#quick-adviser-card [class*="from-[#C24E2E]"] {
-  background: linear-gradient(140deg, #16294A 0%, #0E1E3A 60%, #0A1730 100%) !important;
+#quick-adviser-card [class*="from-[#0D7A58]"] {
+  background: linear-gradient(140deg, #0D3526 0%, #0A2A1E 60%, #072319 100%) !important;
   box-shadow: 0 4px 14px -4px rgba(10, 23, 48, 0.55) !important;
 }
 /* Adviser form Next/Submit — ink navy to match the CTA system */
 #quick-adviser-card .btn-stripe {
-  background: linear-gradient(150deg, #16294A 0%, #0E1E3A 55%, #0A1730 100%) !important;
+  background: linear-gradient(150deg, #0D3526 0%, #0A2A1E 55%, #072319 100%) !important;
   color: #F5EFE2 !important;
   border: 1px solid rgba(201, 138, 28, 0.35);
   box-shadow: 0 10px 24px -10px rgba(10, 23, 48, 0.55);
@@ -231,16 +231,16 @@
 
 /* ── 8. NAVBAR — ivory glass + gold hairline ──────────────────────────────── */
 .nl-nav {
-  background: rgba(250, 247, 242, 0.86);
+  background: rgba(245, 244, 237, 0.86);
   backdrop-filter: blur(18px) saturate(1.5);
   -webkit-backdrop-filter: blur(18px) saturate(1.5);
   border-bottom: 1px solid rgba(201, 138, 28, 0.28);
-  box-shadow: 0 8px 30px -18px rgba(25, 20, 16, 0.25);
+  box-shadow: 0 8px 30px -18px rgba(12, 26, 18, 0.25);
 }
 
 /* ── 9. EYEBROW REFINEMENT — gold tick, oxblood caps ──────────────────────── */
 .nl-eyebrow {
-  color: #8B3520;
+  color: #094A36;
   letter-spacing: 0.24em;
   font-size: 0.72rem;
 }
@@ -279,7 +279,7 @@
   box-shadow: 0 0 26px rgba(201, 138, 28, 0.25);
 }
 .dark .nl-cta {
-  background: linear-gradient(150deg, #1D3459 0%, #14294A 60%, #0E1E3A 100%);
+  background: linear-gradient(150deg, #0F4030 0%, #0C3024 60%, #0A2A1E 100%);
   color: #F5EFE2;
 }
 .dark .nl-cta-ghost {
@@ -305,5 +305,5 @@
 }
 @media print {
   .nl-ledger { background: #fff !important; border-color: #ccc !important; }
-  .nl-ledger .text-\[\#0E1116\] { color: #111 !important; }
+  .nl-ledger .text-\[\#0C1712\] { color: #111 !important; }
 }

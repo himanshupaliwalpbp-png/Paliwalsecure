@@ -7,7 +7,7 @@ import { useSyncExternalStore, useState, useCallback } from 'react';
 
 /* ────────────────────────────────────────────────────────────────────────────
    AnimatedThemeToggler — MagicUI-inspired theme toggle
-   PaliwalSecure brand colors: Gold (#C98A1C) & Navy (#0A1330)
+   Paliwal Secure brand colors: Gold (#C98A1C) & Navy (#06140E)
 
    - variant="rectangle": pill-shaped toggle with sliding indicator
    - variant="circle": circular toggle with 3D flip animation
@@ -140,7 +140,7 @@ function CircleVariant({ className = '' }: { className?: string }) {
               style={{ transformStyle: 'preserve-3d' }}
             >
               <Moon
-                className="w-5 h-5 text-[#0A1330]"
+                className="w-5 h-5 text-[#06140E]"
                 style={{ filter: 'drop-shadow(0 0 4px rgba(10,19,48,0.2))' }}
                 strokeWidth={2}
               />
@@ -236,7 +236,7 @@ function RectangleVariant({ className = '' }: { className?: string }) {
         <Sun
           className={`w-3.5 h-3.5 transition-colors duration-300 ${
             isDark
-              ? 'text-[#0A1330]'
+              ? 'text-[#06140E]'
               : 'text-[#9CA3AF]/40'
           }`}
           style={isDark ? { filter: 'drop-shadow(0 0 2px rgba(10,19,48,0.3))' } : undefined}
@@ -250,7 +250,7 @@ function RectangleVariant({ className = '' }: { className?: string }) {
           className={`w-3.5 h-3.5 transition-colors duration-300 ${
             isDark
               ? 'text-[#9CA3AF]/40'
-              : 'text-[#0A1330]'
+              : 'text-[#06140E]'
           }`}
           style={!isDark ? { filter: 'drop-shadow(0 0 2px rgba(10,19,48,0.2))' } : undefined}
           strokeWidth={2.5}

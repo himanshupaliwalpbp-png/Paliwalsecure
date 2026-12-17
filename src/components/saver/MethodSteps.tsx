@@ -63,7 +63,7 @@ export default function MethodSteps() {
                 <div className={`inline-flex h-14 w-14 items-center justify-center rounded-2xl border ${TONE_CLS[s.tone].icon}`}>
                   <s.icon className="h-6 w-6" aria-hidden />
                 </div>
-                <h3 className="mt-5 text-lg font-semibold text-[#FAF7F2]">{s.title}</h3>
+                <h3 className="mt-5 text-lg font-semibold text-[#F5F4ED]">{s.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#8B93A1]">{s.body}</p>
               </div>
             </Reveal>

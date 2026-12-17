@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import ClientContent from './ClientContent';
 
 export const metadata: Metadata = {
-  title: 'Insurance Compare — Motor, Health, Life, Travel, Home | PaliwalSecure',
+  title: 'Insurance Compare — Motor, Health, Life, Travel, Home | Paliwal Secure',
   description:
     'Compare insurance rates from IRDAI-registered insurers. Motor, Health, Life, Travel & Home insurance with accurate FY 2024-25 rates. Save up to 18% GST on Health & Life via POSP route.',
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     'Paliwal Secure compare',
   ],
   openGraph: {
-    title: 'Insurance Compare — Motor, Health, Life, Travel, Home | PaliwalSecure',
+    title: 'Insurance Compare — Motor, Health, Life, Travel, Home | Paliwal Secure',
     description:
       'Compare insurance rates from IRDAI-registered insurers with accurate FY 2024-25 rates. Save up to 18% GST on Health & Life via POSP route.',
     url: 'https://paliwalsecure.in/compare',

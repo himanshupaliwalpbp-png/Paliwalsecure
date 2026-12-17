@@ -106,8 +106,8 @@ export default function ComparisonSlider() {
       className="relative py-16 sm:py-20 lg:py-28 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #0F1D30 0%, #0A1330 50%, #0F1D30 100%)'
-          : 'linear-gradient(180deg, #F0F4FF 0%, #FAFAF8 50%, #F0F4FF 100%)',
+          ? 'linear-gradient(180deg, #0F1D30 0%, #06140E 50%, #0F1D30 100%)'
+          : 'linear-gradient(180deg, #EFF6F1 0%, #FAFAF8 50%, #EFF6F1 100%)',
       }}
     >
       {/* ─── Wave Pattern Background Overlay ─── */}
@@ -139,7 +139,7 @@ export default function ComparisonSlider() {
           transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
           <motion.h2
-            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#0A1330]'}`}
+            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -191,7 +191,7 @@ export default function ComparisonSlider() {
             <div
               className="absolute inset-0 flex flex-col items-center justify-center p-8"
               style={{
-                background: 'linear-gradient(135deg, rgba(239,68,68,0.08) 0%, rgba(10,22,40,0.6) 100%)',
+                background: 'linear-gradient(135deg, rgba(239,68,68,0.08) 0%, rgba(8,26,19,0.6) 100%)',
               }}
             >
               <h3
@@ -224,7 +224,7 @@ export default function ComparisonSlider() {
               className="absolute inset-0 flex flex-col items-center justify-center p-8"
               style={{
                 clipPath: `inset(0 0 0 ${sliderPosition}%)`,
-                background: 'linear-gradient(135deg, rgba(201,138,28,0.12) 0%, rgba(10,22,40,0.8) 100%)',
+                background: 'linear-gradient(135deg, rgba(201,138,28,0.12) 0%, rgba(8,26,19,0.8) 100%)',
               }}
             >
               <h3
@@ -282,8 +282,8 @@ export default function ComparisonSlider() {
                   cursor: 'col-resize',
                 }}
               >
-                <ChevronLeft className="w-4 h-4 text-[#0A1330]" aria-hidden="true" />
-                <ChevronRight className="w-4 h-4 text-[#0A1330]" aria-hidden="true" />
+                <ChevronLeft className="w-4 h-4 text-[#06140E]" aria-hidden="true" />
+                <ChevronRight className="w-4 h-4 text-[#06140E]" aria-hidden="true" />
               </div>
             </div>
           </div>
@@ -295,7 +295,7 @@ export default function ComparisonSlider() {
           <motion.div
             className="rounded-3xl p-6 sm:p-8"
             style={{
-              background: 'linear-gradient(135deg, rgba(239,68,68,0.08) 0%, rgba(10,22,40,0.6) 100%)',
+              background: 'linear-gradient(135deg, rgba(239,68,68,0.08) 0%, rgba(8,26,19,0.6) 100%)',
               border: '1px solid rgba(239,68,68,0.2)',
             }}
             initial={{ opacity: 0, y: 24 }}
@@ -325,7 +325,7 @@ export default function ComparisonSlider() {
           <motion.div
             className="rounded-3xl p-6 sm:p-8"
             style={{
-              background: 'linear-gradient(135deg, rgba(201,138,28,0.12) 0%, rgba(10,22,40,0.8) 100%)',
+              background: 'linear-gradient(135deg, rgba(201,138,28,0.12) 0%, rgba(8,26,19,0.8) 100%)',
               border: '1px solid rgba(201,138,28,0.25)',
             }}
             initial={{ opacity: 0, y: 24 }}

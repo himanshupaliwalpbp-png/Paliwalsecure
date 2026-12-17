@@ -66,14 +66,14 @@ const colorConfig = {
     glow: 'rgba(45,106,79,0.18)',
   },
   sienna: {
-    iconBg: 'bg-[#FBE8E1] dark:bg-[rgba(184,72,44,0.18)]',
-    iconBorder: 'border-[rgba(184,72,44,0.20)] dark:border-[rgba(184,72,44,0.32)]',
-    iconColor: 'text-[#B8482C] dark:text-[#F0A88B]',
-    iconHoverBg: 'group-hover:bg-[#F8DDD2] dark:group-hover:bg-[rgba(184,72,44,0.28)]',
-    accent: 'text-[#B8482C] dark:text-[#F0A88B]',
-    badgeBg: 'bg-[#FBE8E1] dark:bg-[rgba(184,72,44,0.18)]',
-    badgeText: 'text-[#B8482C] dark:text-[#F0A88B]',
-    glow: 'rgba(184,72,44,0.18)',
+    iconBg: 'bg-[#E0F1E8] dark:bg-[rgba(12,107,79,0.18)]',
+    iconBorder: 'border-[rgba(12,107,79,0.20)] dark:border-[rgba(12,107,79,0.32)]',
+    iconColor: 'text-[#0C6B4F] dark:text-[#6FEFC9]',
+    iconHoverBg: 'group-hover:bg-[#F8DDD2] dark:group-hover:bg-[rgba(12,107,79,0.28)]',
+    accent: 'text-[#0C6B4F] dark:text-[#6FEFC9]',
+    badgeBg: 'bg-[#E0F1E8] dark:bg-[rgba(12,107,79,0.18)]',
+    badgeText: 'text-[#0C6B4F] dark:text-[#6FEFC9]',
+    glow: 'rgba(12,107,79,0.18)',
   },
   gold: {
     iconBg: 'bg-[#FBF3DD] dark:bg-[rgba(184,134,11,0.18)]',
@@ -156,12 +156,12 @@ export default function InsuranceTypeCards() {
                 </div>
 
                 {/* Title */}
-                <h3 className="text-lg sm:text-xl lg:text-3xl font-bold text-[#0E1116] dark:text-[#FAF7F2] font-heading leading-tight">
+                <h3 className="text-lg sm:text-xl lg:text-3xl font-bold text-[#0C1712] dark:text-[#F5F4ED] font-heading leading-tight">
                   {t(card.titleKey)}
                 </h3>
 
                 {/* Description */}
-                <p className="text-sm lg:text-lg text-[#4A4F57] dark:text-[#A8B0C2] leading-relaxed flex-1">
+                <p className="text-sm lg:text-lg text-[#3A463F] dark:text-[#9DB4A8] leading-relaxed flex-1">
                   {t(card.descKey)}
                 </p>
 

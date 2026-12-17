@@ -19,7 +19,7 @@ function renderInline(text: string, keyBase: string): React.ReactNode[] {
   return parts.map((p, i) => {
     if (p.startsWith("**") && p.endsWith("**") && p.length > 4) {
       return (
-      <strong key={`${keyBase}-b${i}`} className="font-semibold text-[#FAF7F2]">
+      <strong key={`${keyBase}-b${i}`} className="font-semibold text-[#F5F4ED]">
         {p.slice(2, -2)}
       </strong>
       );
@@ -59,7 +59,7 @@ function MarkdownLite({ text }: { text: string }) {
       out.push(
         <div key={`tbl-${i}`} className="my-2 overflow-hidden rounded-lg border border-white/[0.08]">
           {rows.map((r, ri) => (
-            <div key={ri} className={`grid gap-2 px-3 py-2 text-[12px] ${ri === 0 ? "bg-white/[0.05] font-semibold text-[#FAF7F2]" : "border-t border-white/[0.06] text-[#C7CCD4]"}`} style={{ gridTemplateColumns: `repeat(${r.length}, minmax(0, 1fr))` }}>
+            <div key={ri} className={`grid gap-2 px-3 py-2 text-[12px] ${ri === 0 ? "bg-white/[0.05] font-semibold text-[#F5F4ED]" : "border-t border-white/[0.06] text-[#C7CCD4]"}`} style={{ gridTemplateColumns: `repeat(${r.length}, minmax(0, 1fr))` }}>
               {r.map((c, ci) => <span key={ci} className={ri > 0 && ci === r.length - 1 ? "font-mono tabular-nums text-[#6FDDB9]" : ""}>{renderInline(c, `${ri}-${ci}`)}</span>)}
             </div>
           ))}
@@ -129,7 +129,7 @@ function Bubble({ m }: { m: Msg }) {
       <div
         className={`max-w-[85%] rounded-2xl px-4 py-3 text-[13px] leading-relaxed ${
           isUser
-            ? "whitespace-pre-wrap rounded-br-md border border-[#D4A853]/30 bg-[#D4A853]/12 text-[#FAF7F2]"
+            ? "whitespace-pre-wrap rounded-br-md border border-[#D4A853]/30 bg-[#D4A853]/12 text-[#F5F4ED]"
             : "rounded-bl-md border border-white/[0.08] bg-white/[0.05] text-[#C7CCD4]"
         }`}
       >
@@ -214,7 +214,7 @@ export default function SaverAI() {
                     <c.icon className="h-5 w-5 text-[#E8C97E]" aria-hidden />
                   </div>
                   <div>
-                    <h3 className="text-[15px] font-semibold text-[#FAF7F2]">{c.title}</h3>
+                    <h3 className="text-[15px] font-semibold text-[#F5F4ED]">{c.title}</h3>
                     <p className="mt-1 text-[13px] leading-relaxed text-[#8B93A1]">{c.body}</p>
                   </div>
                 </GlassCard>
@@ -240,7 +240,7 @@ export default function SaverAI() {
                     <Sparkles className="h-4 w-4 text-[#17130A]" aria-hidden />
                   </div>
                   <div>
-                    <p className="text-sm font-bold text-[#FAF7F2]">Saver AI</p>
+                    <p className="text-sm font-bold text-[#F5F4ED]">Saver AI</p>
                     <p className="flex items-center gap-1.5 text-[10px] uppercase tracking-[0.14em] text-[#2DD4A8]">
                       <span className="h-1.5 w-1.5 rounded-full bg-[#2DD4A8]" aria-hidden /> rule engine v1
                     </p>
@@ -313,7 +313,7 @@ export default function SaverAI() {
                 </button>
               </form>
               <p className="px-5 pb-4 text-[10px] leading-relaxed text-[#5B6270]">
-                {error ? <span className="text-[#E86A5E]">{error} · </span> : null}
+                {error ? <span className="text-[#12A878]">{error} · </span> : null}
                 Estimates only — verify with a qualified professional before acting. Saver AI nevers asks for PINs/OTPs.
               </p>
             </div>

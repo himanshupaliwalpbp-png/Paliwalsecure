@@ -40,7 +40,7 @@ const pageText = {
   },
   header: {
     title: { en: "🏥 Health Insurance Compare", hi: "🏥 हेल्थ इंश्योरेंस तुलना", hinglish: "🏥 Health Insurance Compare" },
-    subtitle: { en: "Health Insurance Compare — 0% GST Save More | PaliwalSecure", hi: "हेल्थ इंश्योरेंस तुलना — 0% GST अधिक बचत | PaliwalSecure", hinglish: "Health Insurance Compare — 0% GST Save More | PaliwalSecure" },
+    subtitle: { en: "Health Insurance Compare — 0% GST Save More | Paliwal Secure", hi: "हेल्थ इंश्योरेंस तुलना — 0% GST अधिक बचत | Paliwal Secure", hinglish: "Health Insurance Compare — 0% GST Save More | Paliwal Secure" },
     back: { en: "Back", hi: "वापस", hinglish: "Back" },
     newComparison: { en: "New Comparison", hi: "नई तुलना", hinglish: "New Comparison" },
   },
@@ -285,7 +285,7 @@ export default function HealthCompareClient() {
       {/* Hero Section (when not showing results) */}
       {!showResults && (
         <section className="nl-dark-hero relative overflow-hidden pt-8 sm:pt-12 pb-12 sm:pb-16">
-          <div className="absolute inset-0 bg-gradient-to-br from-[#1A130C] via-[#8B3520]/60 to-[#0E1116]" />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#06140E] via-[#094A36]/60 to-[#0C1712]" />
           <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(201,138,28,0.08)_50%,transparent_70%)] bg-[length:200%_100%]" />
           <div className="orb orb-1" />
           <div className="orb orb-2" />
@@ -297,7 +297,7 @@ export default function HealthCompareClient() {
               <span className="text-xs font-semibold text-[#F7E8B8]">{tr(pageText.hero.badge)}</span>
             </div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight mb-3 leading-[1.25]">
-              <span className="text-white drop-shadow-[0_2px_14px_rgba(14,17,22,0.4)]">{tr(pageText.hero.title2)}</span>{' '}
+              <span className="text-white drop-shadow-[0_2px_14px_rgba(12,23,18,0.4)]">{tr(pageText.hero.title2)}</span>{' '}
               <span className="gradient-text-amber">{tr(pageText.hero.title1)}</span>
             </h1>
             <p className="text-sm text-white/80 max-w-2xl mx-auto mb-6 leading-relaxed">

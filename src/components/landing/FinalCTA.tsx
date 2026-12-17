@@ -8,7 +8,7 @@ import { useThemeAware } from '@/lib/use-theme-aware';
 
 /* ═══════════════════════════════════════════════════════════════════════════
    FinalCTA — Dramatic Call-to-Action Section
-   Design: #0A1330 → #162D5A gradient, Gold accent, pulse-glow
+   Design: #06140E → #162D5A gradient, Gold accent, pulse-glow
    ═══════════════════════════════════════════════════════════════════════════ */
 
 export default function FinalCTA() {
@@ -56,7 +56,7 @@ export default function FinalCTA() {
         style={{
           background: isDark
             ? 'linear-gradient(135deg, #050B18 0%, #162D5A 50%, #050B18 100%)'
-            : 'linear-gradient(135deg, #FAFAF8 0%, #F0F4FF 50%, #FAFAF8 100%)',
+            : 'linear-gradient(135deg, #FAFAF8 0%, #EFF6F1 50%, #FAFAF8 100%)',
         }}
       />
 
@@ -123,7 +123,7 @@ export default function FinalCTA() {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
-            <span className={isDark ? 'text-white' : 'text-[#0A1330]'}>{t('landing.finalCTA.heading1')}</span>
+            <span className={isDark ? 'text-white' : 'text-[#06140E]'}>{t('landing.finalCTA.heading1')}</span>
             <br />
             <span className="gradient-text-universal italic">{t('landing.finalCTA.heading2')}</span>
           </motion.h2>

@@ -10,42 +10,42 @@ const featuresData = [
   {
     key: 'aiPowered',
     icon: Brain,
-    color: '#B8482C',
+    color: '#0C6B4F',
     titles: { en: 'AI-Powered Insights', hi: 'AI-संचालित अंतर्दृष्टि', hg: 'AI-Powered Insights' },
     descriptions: { en: 'Get personalized recommendations based on your unique financial situation and goals.', hi: 'अपनी अनूठी वित्तीय स्थिति और लक्ष्यों के आधार पर व्यक्तिगत सिफारिशें प्राप्त करें।', hg: 'Aapki financial situation aur goals ke hisaab se personalized recommendations paayein.' },
   },
   {
     key: 'smartAnalytics',
     icon: LineChart,
-    color: '#1B4D4A',
+    color: '#0F5A44',
     titles: { en: 'Smart Analytics', hi: 'स्मार्ट एनालिटिक्स', hg: 'Smart Analytics' },
     descriptions: { en: 'Track your protection score and see how your coverage evolves over time.', hi: 'अपना सुरक्षा स्कोर ट्रैक करें और देखें कि आपका कवरेज समय के साथ कैसे बदलता है।', hg: 'Apna protection score track karein aur dekhein coverage kaise improve hota hai.' },
   },
   {
     key: 'comprehensiveProtection',
     icon: Shield,
-    color: '#B8482C',
+    color: '#0C6B4F',
     titles: { en: 'Comprehensive Protection', hi: 'व्यापक सुरक्षा', hg: 'Poori Suraksha' },
     descriptions: { en: 'Life, health, vehicle, and business insurance — all in one intelligent platform.', hi: 'जीवन, स्वास्थ्य, वाहन और व्यापार बीमा — एक ही बुद्धिमान प्लेटफॉर्म पर।', hg: 'Life, health, vehicle, aur business insurance — ek hi intelligent platform par.' },
   },
   {
     key: 'instantComparisons',
     icon: Zap,
-    color: '#1B4D4A',
+    color: '#0F5A44',
     titles: { en: 'Instant Comparisons', hi: 'तत्काल तुलना', hg: 'Turant Comparison' },
     descriptions: { en: 'Compare policies from top insurers in seconds with transparent pricing.', hi: 'पारदर्शी मूल्य निर्धारण के साथ सेकंड में शीर्ष बीमाकर्ताओं की नीतियों की तुलना करें।', hg: 'Transparent pricing ke saath seconds mein top insurers ki policies compare karein.' },
   },
   {
     key: 'securePrivate',
     icon: Lock,
-    color: '#B8482C',
+    color: '#0C6B4F',
     titles: { en: 'Secure & Private', hi: 'सुरक्षित और निजी', hg: 'Surakshit & Niji' },
     descriptions: { en: 'Bank-level security for your sensitive financial and personal information.', hi: 'आपकी संवेदनशील वित्तीय और व्यक्तिगत जानकारी के लिए बैंक-स्तरीय सुरक्षा।', hg: 'Aapki sensitive financial aur personal information ke liye bank-level security.' },
   },
   {
     key: 'expertAdvisors',
     icon: Users,
-    color: '#1B4D4A',
+    color: '#0F5A44',
     titles: { en: 'Expert Advisors', hi: 'विशेषज्ञ सलाहकार', hg: 'Expert Advisors' },
     descriptions: { en: 'Connect with certified advisors who understand your needs and priorities.', hi: 'प्रमाणित सलाहकारों से जुड़ें जो आपकी ज़रूरतों और प्राथमिकताओं को समझते हैं।', hg: 'Certified advisors se baat karein jo aapki zarooratein samajhte hain.' },
   },
@@ -94,10 +94,10 @@ export default function HowAIWorks() {
       : 'Hum cutting-edge technology ko human expertise ke saath jodte hain taaki best insurance experience de sakein.';
 
   return (
-    <section className="section-premium bg-[#FAF7F2] dark:bg-[#0E1116]">
+    <section className="section-premium bg-[#F5F4ED] dark:bg-[#0C1712]">
       {/* Subtle background accent — single sienna tint blob, premium = clean, not blobs */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
-        <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[#F4E5DD]/60 dark:bg-[#F4E5DD]/[0.05] rounded-full blur-[120px]" />
+        <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-[#E0F1E8]/60 dark:bg-[#E0F1E8]/[0.05] rounded-full blur-[120px]" />
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -112,14 +112,14 @@ export default function HowAIWorks() {
           {/* SAFFRON DAWN v19 eyebrow + display heading */}
           <div className="flex justify-center mb-5">
             <span className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C872]!">
-              <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#B8482C] dark:bg-[#D4633F]" aria-hidden="true" />
+              <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#0C6B4F] dark:bg-[#12A878]" aria-hidden="true" />
               <span className="font-body">{badgeText}</span>
             </span>
           </div>
-          <h2 className="nl-h2 dark:text-[#FAF7F2]! mb-5">
+          <h2 className="nl-h2 dark:text-[#F5F4ED]! mb-5">
             {heading} <span className="text-accent-gradient">{headingAccent}</span>
           </h2>
-          <p className="text-lead-premium text-[#4A4F57] dark:text-[#B8BCC2] max-w-2xl mx-auto">
+          <p className="text-lead-premium text-[#3A463F] dark:text-[#A9B5AD] max-w-2xl mx-auto">
             {subtitle}
           </p>
         </motion.div>
@@ -161,9 +161,9 @@ export default function HowAIWorks() {
                     {/* Icon in colored circular container — sienna tint or teal tint derived from feature.color */}
                     <div
                       className={`inline-flex items-center justify-center w-12 h-12 rounded-2xl transition-all duration-300 group-hover:scale-110 ${
-                        feature.color === '#1B4D4A'
-                          ? 'bg-[#E6EFEE] dark:bg-[#0F2A28]'
-                          : 'bg-[#F4E5DD] dark:bg-[#3A1E14]'
+                        feature.color === '#0F5A44'
+                          ? 'bg-[#E3F2EC] dark:bg-[#0F2A28]'
+                          : 'bg-[#E0F1E8] dark:bg-[#0E2A20]'
                       }`}
                     >
                       <Icon
@@ -180,15 +180,15 @@ export default function HowAIWorks() {
                   </div>
 
                   {/* Hairline connector between step badge and title */}
-                  <div className="relative h-px bg-[rgba(14,17,22,0.08)] dark:bg-white/[0.08] mb-5" />
+                  <div className="relative h-px bg-[rgba(12,23,18,0.08)] dark:bg-white/[0.08] mb-5" />
 
                   {/* Title */}
-                  <h3 className="relative font-display text-[#0E1116] dark:text-[#FAF7F2] text-xl md:text-2xl tracking-tight mb-2.5" style={{ fontWeight: 500 }}>
+                  <h3 className="relative font-display text-[#0C1712] dark:text-[#F5F4ED] text-xl md:text-2xl tracking-tight mb-2.5" style={{ fontWeight: 500 }}>
                     {title}
                   </h3>
 
                   {/* Description */}
-                  <p className="relative text-body-premium text-[#4A4F57] dark:text-[#B8BCC2] flex-1">
+                  <p className="relative text-body-premium text-[#3A463F] dark:text-[#A9B5AD] flex-1">
                     {desc}
                   </p>
 

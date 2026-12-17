@@ -9,7 +9,7 @@ import { useLanguage } from '@/lib/i18n';
 import { ShinyButton } from '@/components/ui/shiny-button';
 
 /* ── Design tokens ─────────────────────────────────────────────────────── */
-const NAVY_800 = '#0A1330';
+const NAVY_800 = '#06140E';
 const NAVY_600 = '#162D5A';
 const GOLD = '#C98A1C';
 

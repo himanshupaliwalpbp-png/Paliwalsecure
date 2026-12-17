@@ -11,11 +11,11 @@ export default function Error({
 }) {
   useEffect(() => {
     // Log the error for debugging
-    console.error('[PaliwalSecure] Page error:', error?.message, error?.digest, error?.stack);
+    console.error('[Paliwal Secure] Page error:', error?.message, error?.digest, error?.stack);
   }, [error]);
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-[#0A1330] p-4">
+    <div className="min-h-screen flex items-center justify-center bg-[#06140E] p-4">
       <div className="max-w-md w-full text-center space-y-6">
         {/* Logo */}
         <div className="flex items-center justify-center gap-3">
@@ -44,7 +44,7 @@ export default function Error({
         <div className="space-y-3">
           <button
             onClick={reset}
-            className="w-full py-3 rounded-xl bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#0A1330] font-semibold text-sm hover:shadow-[0_0_20px_rgba(201,138,28,0.3)] transition-shadow"
+            className="w-full py-3 rounded-xl bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#06140E] font-semibold text-sm hover:shadow-[0_0_20px_rgba(201,138,28,0.3)] transition-shadow"
           >
             Try Again
           </button>

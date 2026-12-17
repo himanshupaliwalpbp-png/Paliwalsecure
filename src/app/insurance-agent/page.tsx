@@ -40,7 +40,7 @@ export default function InsuranceAgentDirectory() {
   const tier3 = cities.filter((c) => c.tier === 'tier3');
 
   return (
-    <main className="min-h-screen bg-[#FAF7F2] dark:bg-[#0E1116]">
+    <main className="min-h-screen bg-[#F5F4ED] dark:bg-[#0C1712]">
       {/* Hero */}
       <section className="pt-20 pb-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto text-center">
@@ -49,23 +49,23 @@ export default function InsuranceAgentDirectory() {
             100+ Cities · IRDAI POSP IP429834
           </div>
 
-          <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
+          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
             Insurance Agents in{' '}
-            <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">100+ Indian Cities</span>
+            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">100+ Indian Cities</span>
           </h1>
-          <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             Find trusted IRDAI Registered POSP insurance advisor in your city.
             Compare 51+ insurers · Get free consultation · Lifetime claim support.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-6 text-sm text-muted-foreground">
-            <div className="nl-chip dark:bg-[#1A1F27]! dark:text-[#A8B0C2]! dark:border-[rgba(232,200,114,0.18)]!">
+            <div className="nl-chip dark:bg-[#12201A]! dark:text-[#9DB4A8]! dark:border-[rgba(232,200,114,0.18)]!">
               🏙️ {metros.length} Metro cities
             </div>
-            <div className="nl-chip dark:bg-[#1A1F27]! dark:text-[#A8B0C2]! dark:border-[rgba(232,200,114,0.18)]!">
+            <div className="nl-chip dark:bg-[#12201A]! dark:text-[#9DB4A8]! dark:border-[rgba(232,200,114,0.18)]!">
               🏘️ {tier2.length} Tier-2 cities
             </div>
-            <div className="nl-chip dark:bg-[#1A1F27]! dark:text-[#A8B0C2]! dark:border-[rgba(232,200,114,0.18)]!">
+            <div className="nl-chip dark:bg-[#12201A]! dark:text-[#9DB4A8]! dark:border-[rgba(232,200,114,0.18)]!">
               🌾 {tier3.length} Tier-3 cities
             </div>
           </div>
@@ -77,8 +77,8 @@ export default function InsuranceAgentDirectory() {
         <div className="max-w-6xl mx-auto space-y-12">
           {/* Metro Cities */}
           <div>
-            <h2 className="text-2xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-4 flex items-center gap-2">
-              <Building2 className="w-6 h-6 text-[#B8482C] dark:text-[#E8C872]" />
+            <h2 className="text-2xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-4 flex items-center gap-2">
+              <Building2 className="w-6 h-6 text-[#0C6B4F] dark:text-[#E8C872]" />
               Metro Cities
               <Badge variant="secondary" className="text-xs">{metros.length}</Badge>
             </h2>
@@ -90,10 +90,10 @@ export default function InsuranceAgentDirectory() {
                   className="group glass-card p-4 hover:scale-[1.03] transition-transform"
                 >
                   <div className="flex items-center justify-between mb-1">
-                    <span className="font-semibold text-sm text-[#0E1116] dark:text-[#FAF7F2]">{city.name}</span>
-                    <ArrowRight className="w-3.5 h-3.5 text-[#B8482C] dark:text-[#E8C872] opacity-0 group-hover:opacity-100 transition-opacity" />
+                    <span className="font-semibold text-sm text-[#0C1712] dark:text-[#F5F4ED]">{city.name}</span>
+                    <ArrowRight className="w-3.5 h-3.5 text-[#0C6B4F] dark:text-[#E8C872] opacity-0 group-hover:opacity-100 transition-opacity" />
                   </div>
-                  <p className="text-xs text-[#4A4F57] dark:text-[#A8B0C2]">{city.state}</p>
+                  <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8]">{city.state}</p>
                 </Link>
               ))}
             </div>
@@ -101,7 +101,7 @@ export default function InsuranceAgentDirectory() {
 
           {/* Tier-2 Cities */}
           <div>
-            <h2 className="text-2xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-4 flex items-center gap-2">
+            <h2 className="text-2xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-4 flex items-center gap-2">
               <Building2 className="w-6 h-6 text-[#2D6A4F] dark:text-[#6EE7B7]" />
               Tier-2 Cities
               <Badge variant="secondary" className="text-xs">{tier2.length}</Badge>
@@ -114,10 +114,10 @@ export default function InsuranceAgentDirectory() {
                   className="group glass-card p-4 hover:scale-[1.03] transition-transform"
                 >
                   <div className="flex items-center justify-between mb-1">
-                    <span className="font-semibold text-sm text-[#0E1116] dark:text-[#FAF7F2]">{city.name}</span>
+                    <span className="font-semibold text-sm text-[#0C1712] dark:text-[#F5F4ED]">{city.name}</span>
                     <ArrowRight className="w-3.5 h-3.5 text-[#2D6A4F] dark:text-[#6EE7B7] opacity-0 group-hover:opacity-100 transition-opacity" />
                   </div>
-                  <p className="text-xs text-[#4A4F57] dark:text-[#A8B0C2]">{city.state}</p>
+                  <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8]">{city.state}</p>
                 </Link>
               ))}
             </div>
@@ -125,7 +125,7 @@ export default function InsuranceAgentDirectory() {
 
           {/* Tier-3 Cities */}
           <div>
-            <h2 className="text-2xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-4 flex items-center gap-2">
+            <h2 className="text-2xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-4 flex items-center gap-2">
               <Building2 className="w-6 h-6 text-[#B8860B] dark:text-[#E8C872]" />
               Tier-3 Cities
               <Badge variant="secondary" className="text-xs">{tier3.length}</Badge>
@@ -138,10 +138,10 @@ export default function InsuranceAgentDirectory() {
                   className="group glass-card p-4 hover:scale-[1.03] transition-transform"
                 >
                   <div className="flex items-center justify-between mb-1">
-                    <span className="font-semibold text-sm text-[#0E1116] dark:text-[#FAF7F2]">{city.name}</span>
+                    <span className="font-semibold text-sm text-[#0C1712] dark:text-[#F5F4ED]">{city.name}</span>
                     <ArrowRight className="w-3.5 h-3.5 text-[#B8860B] dark:text-[#E8C872] opacity-0 group-hover:opacity-100 transition-opacity" />
                   </div>
-                  <p className="text-xs text-[#4A4F57] dark:text-[#A8B0C2]">{city.state}</p>
+                  <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8]">{city.state}</p>
                 </Link>
               ))}
             </div>
@@ -152,10 +152,10 @@ export default function InsuranceAgentDirectory() {
       {/* CTA */}
       <section className="px-4 sm:px-6 lg:px-8 pb-16">
         <div className="max-w-3xl mx-auto text-center glass-card p-8">
-          <h2 className="text-2xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-3">
+          <h2 className="text-2xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-3">
             Can't find your city?
           </h2>
-          <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2] mb-6">
+          <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8] mb-6">
             We serve all Indian cities — even if your city isn't listed, contact us for free consultation.
             Online consultation available pan-India via WhatsApp + InsureGPT AI.
           </p>
@@ -170,7 +170,7 @@ export default function InsuranceAgentDirectory() {
             </a>
             <Link
               href="/insuregpt"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#B8482C] text-[#B8482C] dark:text-[#E8C872] hover:bg-[#FBE8E1] dark:hover:bg-[rgba(184,72,44,0.10)] text-sm font-semibold"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#0C6B4F] text-[#0C6B4F] dark:text-[#E8C872] hover:bg-[#E0F1E8] dark:hover:bg-[rgba(12,107,79,0.10)] text-sm font-semibold"
             >
               Ask InsureGPT
             </Link>

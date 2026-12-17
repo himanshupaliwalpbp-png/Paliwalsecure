@@ -51,7 +51,7 @@ export default function SaverFaq() {
                 value={`faq-${i}`}
                 className="saver-glass rounded-2xl border-white/[0.08] px-5 transition-colors data-[state=open]:border-[#D4A853]/35"
               >
-                <AccordionTrigger className="py-4 text-left text-[15px] font-semibold text-[#FAF7F2] hover:text-[#E8C97E] hover:no-underline [&[data-state=open]>svg]:text-[#D4A853]">
+                <AccordionTrigger className="py-4 text-left text-[15px] font-semibold text-[#F5F4ED] hover:text-[#E8C97E] hover:no-underline [&[data-state=open]>svg]:text-[#D4A853]">
                   {f.q}
                 </AccordionTrigger>
                 <AccordionContent className="pb-5 pt-0 text-[13px] leading-relaxed text-[#9BA3AE]">
@@ -70,10 +70,10 @@ export default function SaverFaq() {
                 <span className="font-semibold text-[#6FDDB9]">We do:</span> rule-matched legal savings with sources.
               </p>
             </div>
-            <div className="flex items-center gap-3 rounded-xl border border-[#E86A5E]/25 bg-[#E86A5E]/8 px-4 py-3">
-              <Ban className="h-5 w-5 shrink-0 text-[#E86A5E]" aria-hidden />
+            <div className="flex items-center gap-3 rounded-xl border border-[#12A878]/25 bg-[#12A878]/8 px-4 py-3">
+              <Ban className="h-5 w-5 shrink-0 text-[#12A878]" aria-hidden />
               <p className="text-[12px] leading-relaxed text-[#9BA3AE]">
-                <span className="font-semibold text-[#F09A91]">We never:</span> splitting, suppression, off-books — refused on the spot.
+                <span className="font-semibold text-[#6FDDB9]">We never:</span> splitting, suppression, off-books — refused on the spot.
               </p>
             </div>
           </div>

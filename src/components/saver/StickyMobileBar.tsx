@@ -36,7 +36,7 @@ export function StickyMobileBar() {
           transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
           className="fixed inset-x-0 bottom-0 z-40 lg:hidden"
         >
-          <div className="saver-mobile-bar border-t border-white/[0.08] bg-[#0E1116]/92 px-4 pt-3 backdrop-blur-xl">
+          <div className="saver-mobile-bar border-t border-white/[0.08] bg-[#0C1712]/92 px-4 pt-3 backdrop-blur-xl">
             <button
               type="button"
               onClick={() => smoothScrollTo("#saver-calculators")}

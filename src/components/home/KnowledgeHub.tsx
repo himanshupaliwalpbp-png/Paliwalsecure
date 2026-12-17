@@ -24,7 +24,7 @@ const articles: ArticleData[] = [
     articleKey: 'article1',
     icon: <Shield className="w-5 h-5" />,
     slug: 'term-insurance-guide-india',
-    color: '#1B4D4A',
+    color: '#0F5A44',
     badgeVariant: 'blue',
     titles: { en: 'Term vs Whole Life — explained in 3 min', hi: 'Term vs Whole Life — 3 minute mein samjhein', hg: 'Term vs Whole Life — 3 minute mein samjhein' },
     categories: { en: 'Insurance Guide', hi: 'बीमा गाइड', hg: 'Insurance Guide' },
@@ -96,50 +96,50 @@ function ArticleCard({ article, isHindi, isEnglish, isInView, index }: { article
     >
       {/* Top: Icon + Category Badge + Read in Hindi */}
       <div className="flex items-center gap-2.5 mb-5 flex-wrap">
-        <span className="w-9 h-9 rounded-lg flex items-center justify-center bg-[#F4E5DD] text-[#B8482C] transition-transform duration-300 group-hover:scale-110">
+        <span className="w-9 h-9 rounded-lg flex items-center justify-center bg-[#E0F1E8] text-[#0C6B4F] transition-transform duration-300 group-hover:scale-110">
           {article.icon}
         </span>
-        <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F4E5DD] text-[#8B3520] text-[0.8125rem] font-medium tracking-[0.01em] font-body">
-          <span className="w-1.5 h-1.5 rounded-full bg-[#B8482C]" />
+        <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#E0F1E8] text-[#094A36] text-[0.8125rem] font-medium tracking-[0.01em] font-body">
+          <span className="w-1.5 h-1.5 rounded-full bg-[#0C6B4F]" />
           {category}
         </span>
-        <span className="text-[11px] tracking-[0.08em] uppercase font-medium text-[#8B9099] ml-auto flex items-center gap-1 font-body tabular-nums">
+        <span className="text-[11px] tracking-[0.08em] uppercase font-medium text-[#68756D] ml-auto flex items-center gap-1 font-body tabular-nums">
           <Languages className="w-3 h-3" />
           {readHindiLabel}
         </span>
       </div>
 
       {/* Title */}
-      <h3 className="font-display text-lg lg:text-xl font-medium leading-snug mb-3 tracking-tight text-[#0E1116]">
+      <h3 className="font-display text-lg lg:text-xl font-medium leading-snug mb-3 tracking-tight text-[#0C1712]">
         {title}
       </h3>
 
       {/* Summary */}
-      <p className="text-body-premium text-[#4A4F57] mb-5">
+      <p className="text-body-premium text-[#3A463F] mb-5">
         {summary}
       </p>
 
       {/* Key Takeaways */}
       <div className="space-y-2.5 mb-5 flex-1">
-        <p className="text-caption-premium text-[#8B3520] flex items-center gap-1.5">
+        <p className="text-caption-premium text-[#094A36] flex items-center gap-1.5">
           <TrendingUp className="w-3 h-3" />
           {keyTakeawayLabel}
         </p>
         {keyPoints.slice(0, 3).map((point, i) => (
           <div key={i} className="flex items-start gap-2.5">
-            <CheckCircle2 className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#B8482C] opacity-70" />
-            <span className="text-body-premium text-[#4A4F57] leading-snug">{point}</span>
+            <CheckCircle2 className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#0C6B4F] opacity-70" />
+            <span className="text-body-premium text-[#3A463F] leading-snug">{point}</span>
           </div>
         ))}
       </div>
 
       {/* Footer */}
       <div className="flex items-center justify-between pt-4 hairline-top">
-        <span className="link-underline-reveal inline-flex items-center gap-1.5 text-sm font-medium text-[#B8482C] font-body transition-all duration-300 group-hover:gap-2.5">
+        <span className="link-underline-reveal inline-flex items-center gap-1.5 text-sm font-medium text-[#0C6B4F] font-body transition-all duration-300 group-hover:gap-2.5">
           {readGuide}
           <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
         </span>
-        <span className="text-caption-premium text-[#8B9099] flex items-center gap-1 tabular-nums normal-case tracking-normal">
+        <span className="text-caption-premium text-[#68756D] flex items-center gap-1 tabular-nums normal-case tracking-normal">
           <Clock className="w-3 h-3" />
           {readTime}
         </span>
@@ -167,7 +167,7 @@ export default function KnowledgeHub() {
   const cta = isHindi ? 'सभी गाइड देखें' : isEnglish ? 'Browse all guides' : 'Sab guides dekhein';
 
   return (
-    <section ref={sectionRef} className="section-premium bg-[#FAF7F2]">
+    <section ref={sectionRef} className="section-premium bg-[#F5F4ED]">
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -186,7 +186,7 @@ export default function KnowledgeHub() {
           <h2 className="nl-h2">
             {heading} <span className="text-accent-gradient">{headingAccent}</span>
           </h2>
-          <p className="text-lead-premium text-[#4A4F57] max-w-lg mx-auto mt-4">
+          <p className="text-lead-premium text-[#3A463F] max-w-lg mx-auto mt-4">
             {subtitle}
           </p>
         </motion.div>

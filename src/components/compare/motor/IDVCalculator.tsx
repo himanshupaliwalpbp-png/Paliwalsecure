@@ -69,11 +69,11 @@ export function IDVCalculator({ exShowroomPrice, registrationYear }: IDVCalculat
         </CardHeader>
         <CardContent className="space-y-5">
           {/* Current IDV Highlight */}
-          <div className="rounded-lg bg-gradient-to-br from-[#C98A1C]/[0.07] to-[#B8482C]/[0.06] dark:from-[#C98A1C]/10 dark:to-[#B8482C]/10 p-4 text-center">
+          <div className="rounded-lg bg-gradient-to-br from-[#C98A1C]/[0.07] to-[#0C6B4F]/[0.06] dark:from-[#C98A1C]/10 dark:to-[#0C6B4F]/10 p-4 text-center">
             <p className="text-[10px] uppercase tracking-wider text-muted-foreground mb-1">
               {t('motorCompare.yourCurrentIDV')}
             </p>
-            <p className="text-2xl sm:text-3xl font-bold text-[#8B3520] dark:text-[#E8C97E]">
+            <p className="text-2xl sm:text-3xl font-bold text-[#094A36] dark:text-[#E8C97E]">
               {formatINR(currentIDV)}
             </p>
             <div className="flex items-center justify-center gap-2 mt-2">
@@ -114,14 +114,14 @@ export function IDVCalculator({ exShowroomPrice, registrationYear }: IDVCalculat
                     <div
                       className={`absolute left-[11px] w-3 h-3 rounded-full border-2 ${
                         item.isCurrent
-                          ? 'bg-[#B8482C] border-[#E8C97E] dark:bg-[#E8C97E] dark:border-[#F7E8B8]'
+                          ? 'bg-[#0C6B4F] border-[#E8C97E] dark:bg-[#E8C97E] dark:border-[#F7E8B8]'
                           : 'bg-background border-muted-foreground/30'
                       }`}
                     />
 
                     {/* Age label */}
                     <span className={`text-[10px] w-10 shrink-0 ${
-                      item.isCurrent ? 'font-bold text-[#8B3520] dark:text-[#E8C97E]' : 'text-muted-foreground'
+                      item.isCurrent ? 'font-bold text-[#094A36] dark:text-[#E8C97E]' : 'text-muted-foreground'
                     }`}>
                       {item.ageLabel}
                     </span>
@@ -134,7 +134,7 @@ export function IDVCalculator({ exShowroomPrice, registrationYear }: IDVCalculat
                         transition={{ duration: 0.5, delay: idx * 0.08 }}
                         className={`h-full rounded-full ${
                           item.isCurrent
-                            ? 'bg-[#B8482C] dark:bg-[#B8482C]'
+                            ? 'bg-[#0C6B4F] dark:bg-[#0C6B4F]'
                             : 'bg-[#C98A1C]/50 dark:bg-[#C98A1C]/40'
                         }`}
                       />
@@ -142,7 +142,7 @@ export function IDVCalculator({ exShowroomPrice, registrationYear }: IDVCalculat
 
                     {/* Value */}
                     <span className={`text-[10px] w-24 shrink-0 text-right tabular-nums ${
-                      item.isCurrent ? 'font-bold text-[#8B3520] dark:text-[#E8C97E]' : 'text-muted-foreground'
+                      item.isCurrent ? 'font-bold text-[#094A36] dark:text-[#E8C97E]' : 'text-muted-foreground'
                     }`}>
                       {formatINR(item.idv)}
                     </span>

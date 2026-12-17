@@ -263,7 +263,7 @@ export default function HomepageEnhancer({ children }: { children: React.ReactNo
       {/* Dynamic Mesh Gradient Background behind hero — absolute so it doesn't push content */}
       <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
         <DynamicMeshGradientBackground
-          colors={['#0A1330', '#162D5A', '#C98A1C', '#C98A1C']}
+          colors={['#06140E', '#162D5A', '#C98A1C', '#C98A1C']}
           animationSpeed={8}
           reducedMotion={reducedMotion}
           className="absolute inset-0 min-h-[92vh] sm:min-h-[88vh] lg:min-h-screen"

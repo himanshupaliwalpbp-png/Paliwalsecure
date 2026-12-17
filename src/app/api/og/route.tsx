@@ -45,7 +45,7 @@ const TYPE_COLORS: Record<string, string> = {
   vehicle: '#059669',
   product: '#7c3aed',
   calculator: '#db2777',
-  ai: '#2563eb',
+  ai: '#0C6B4F',
   knowledge: '#9333ea',
   claim: '#dc2626',
   news: '#ea580c',

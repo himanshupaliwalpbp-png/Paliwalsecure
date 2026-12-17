@@ -284,7 +284,7 @@ function getDayOfYear(): number {
 // ── Helper: Share to WhatsApp ────────────────────────────────────────────────
 function shareToWhatsApp(term: InsuranceTerm, lang: Language) {
   const explanation = lang === 'hinglish' ? term.hinglish : lang === 'hi' ? term.hindi : term.short;
-  const text = `📖 *Insurance Word of the Day*\n\n📌 *${term.term}*\n${explanation}\n\n💡 ${term.example}\n\n— Shared from PaliwalSecure.in`;
+  const text = `📖 *Insurance Word of the Day*\n\n📌 *${term.term}*\n${explanation}\n\n💡 ${term.example}\n\n— Shared from Paliwal Secure.in`;
   const url = `https://wa.me/?text=${encodeURIComponent(text)}`;
   window.open(url, '_blank');
 }

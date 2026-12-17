@@ -107,14 +107,14 @@ function StarRating({ rating }: { rating: number }) {
           key={i}
           className={`w-3.5 h-3.5 ${
             i < fullStars
-              ? 'text-[#B8482C] fill-[#B8482C]'
+              ? 'text-[#0C6B4F] fill-[#0C6B4F]'
               : i === fullStars && hasHalf
-              ? 'text-[#B8482C] fill-[#B8482C]/50'
-              : 'text-[#8B9099]/30'
+              ? 'text-[#0C6B4F] fill-[#0C6B4F]/50'
+              : 'text-[#68756D]/30'
           }`}
         />
       ))}
-      <span className="ml-1 text-xs text-[#4A4F57] font-body tabular-nums">{rating.toFixed(1)}</span>
+      <span className="ml-1 text-xs text-[#3A463F] font-body tabular-nums">{rating.toFixed(1)}</span>
     </div>
   );
 }
@@ -136,7 +136,7 @@ function AnimatedScoreCircle({ score, size = 120 }: { score: number; size?: numb
           fill="none"
           stroke="currentColor"
           strokeWidth="6"
-          className="text-[rgba(14,17,22,0.06)]"
+          className="text-[rgba(12,23,18,0.06)]"
         />
         {/* Progress — burnt sienna → forest teal */}
         <motion.circle
@@ -154,21 +154,21 @@ function AnimatedScoreCircle({ score, size = 120 }: { score: number; size?: numb
         />
         <defs>
           <linearGradient id="scoreGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#B8482C" />
-            <stop offset="100%" stopColor="#1B4D4A" />
+            <stop offset="0%" stopColor="#0C6B4F" />
+            <stop offset="100%" stopColor="#0F5A44" />
           </linearGradient>
         </defs>
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
         <motion.span
-          className="text-3xl font-medium font-display text-[#0E1116] tracking-tight tabular-nums"
+          className="text-3xl font-medium font-display text-[#0C1712] tracking-tight tabular-nums"
           initial={{ opacity: 0, scale: 0.5 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.5, delay: 0.8, ease: easeOutQuart }}
         >
           {score}
         </motion.span>
-        <span className="text-[10px] font-semibold tracking-widest uppercase text-[#8B9099]">
+        <span className="text-[10px] font-semibold tracking-widest uppercase text-[#68756D]">
           /100
         </span>
       </div>
@@ -333,24 +333,24 @@ export default function HeroAdvisor() {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, ease: easeOutQuart }}
-      className="bg-white rounded-2xl p-6 sm:p-8 border border-[rgba(14,17,22,0.08)] shadow-premium"
+      className="bg-white rounded-2xl p-6 sm:p-8 border border-[rgba(12,23,18,0.08)] shadow-premium"
     >
       {/* Header */}
       <div className="flex items-center gap-3.5 mb-6">
-        <div className="w-11 h-11 rounded-2xl bg-[#E6EFEE] flex items-center justify-center">
-          <Sparkles className="w-5 h-5 text-[#1B4D4A]" />
+        <div className="w-11 h-11 rounded-2xl bg-[#E3F2EC] flex items-center justify-center">
+          <Sparkles className="w-5 h-5 text-[#0F5A44]" />
         </div>
         <div>
-          <h2 className="text-xl font-medium text-[#0E1116] font-display">{resultsTitle}</h2>
-          <p className="text-xs text-[#4A4F57] font-body mt-0.5">{resultsSubtitle}</p>
+          <h2 className="text-xl font-medium text-[#0C1712] font-display">{resultsTitle}</h2>
+          <p className="text-xs text-[#3A463F] font-body mt-0.5">{resultsSubtitle}</p>
         </div>
       </div>
 
       {/* Content */}
       {isSubmitting && !result && (
         <div className="flex flex-col items-center py-12 gap-4">
-          <div className="w-12 h-12 border-4 border-[rgba(184,72,44,0.15)] border-t-[#B8482C] rounded-full animate-spin" />
-          <p className="text-sm text-[#4A4F57] font-body">Analyzing...</p>
+          <div className="w-12 h-12 border-4 border-[rgba(12,107,79,0.15)] border-t-[#0C6B4F] rounded-full animate-spin" />
+          <p className="text-sm text-[#3A463F] font-body">Analyzing...</p>
         </div>
       )}
 
@@ -363,31 +363,31 @@ export default function HeroAdvisor() {
               variants={cardVariants}
               initial="hidden"
               animate="visible"
-              className="p-5 rounded-xl premium-card bg-[#FAF7F2] hover:border-[rgba(14,17,22,0.16)] transition-all duration-300"
+              className="p-5 rounded-xl premium-card bg-[#F5F4ED] hover:border-[rgba(12,23,18,0.16)] transition-all duration-300"
             >
               <div className="flex items-start justify-between mb-3">
                 <div>
-                  <h3 className="font-semibold text-[#0E1116] font-display">{plan.insurer}</h3>
-                  <p className="text-sm text-[#4A4F57] font-body">{plan.plan}</p>
+                  <h3 className="font-semibold text-[#0C1712] font-display">{plan.insurer}</h3>
+                  <p className="text-sm text-[#3A463F] font-body">{plan.plan}</p>
                 </div>
                 <StarRating rating={plan.rating} />
               </div>
               <div className="grid grid-cols-2 gap-3 text-sm">
                 <div>
-                  <span className="text-[#8B9099] font-body text-caption-premium">{sumInsuredLabel}</span>
-                  <p className="font-semibold text-[#0E1116] font-body tabular-nums">{plan.sumInsured}</p>
+                  <span className="text-[#68756D] font-body text-caption-premium">{sumInsuredLabel}</span>
+                  <p className="font-semibold text-[#0C1712] font-body tabular-nums">{plan.sumInsured}</p>
                 </div>
                 <div>
-                  <span className="text-[#8B9099] font-body text-caption-premium">{premiumLabel}</span>
-                  <p className="font-semibold text-[#0E1116] font-body tabular-nums">{plan.monthlyPremium}</p>
+                  <span className="text-[#68756D] font-body text-caption-premium">{premiumLabel}</span>
+                  <p className="font-semibold text-[#0C1712] font-body tabular-nums">{plan.monthlyPremium}</p>
                 </div>
               </div>
-              <div className="mt-3 pt-3 border-t border-[rgba(14,17,22,0.08)] space-y-1.5">
-                <p className="text-xs text-[#4A4F57] font-body">
-                  <span className="font-medium text-[#0E1116]">{whyFitsLabel}:</span> {plan.whyItFits}
+              <div className="mt-3 pt-3 border-t border-[rgba(12,23,18,0.08)] space-y-1.5">
+                <p className="text-xs text-[#3A463F] font-body">
+                  <span className="font-medium text-[#0C1712]">{whyFitsLabel}:</span> {plan.whyItFits}
                 </p>
-                <p className="text-xs text-[#4A4F57] font-body">
-                  <span className="font-medium text-[#0E1116]">{claimRatioLabel}:</span> {plan.claimRatio}
+                <p className="text-xs text-[#3A463F] font-body">
+                  <span className="font-medium text-[#0C1712]">{claimRatioLabel}:</span> {plan.claimRatio}
                 </p>
               </div>
             </motion.div>
@@ -396,22 +396,22 @@ export default function HeroAdvisor() {
       )}
 
       {result && result.advisorMessage && (
-        <div className="mt-4 p-4 bg-[#E6EFEE] rounded-xl border border-[rgba(27,77,74,0.15)]">
-          <p className="text-sm font-medium text-[#0E1116] font-body mb-1">{advisorMessageLabel}</p>
-          <p className="text-sm text-[#4A4F57] font-body">{result.advisorMessage}</p>
+        <div className="mt-4 p-4 bg-[#E3F2EC] rounded-xl border border-[rgba(15,90,68,0.15)]">
+          <p className="text-sm font-medium text-[#0C1712] font-body mb-1">{advisorMessageLabel}</p>
+          <p className="text-sm text-[#3A463F] font-body">{result.advisorMessage}</p>
         </div>
       )}
 
       {result && result.followUpQuestion && (
-        <div className="mt-3 p-4 bg-[#F4E5DD] rounded-xl border border-[rgba(184,72,44,0.15)]">
-          <p className="text-sm font-medium text-[#8B3520] font-body mb-1">{followUpLabel}</p>
-          <p className="text-sm text-[#4A4F57] font-body">{result.followUpQuestion}</p>
+        <div className="mt-3 p-4 bg-[#E0F1E8] rounded-xl border border-[rgba(12,107,79,0.15)]">
+          <p className="text-sm font-medium text-[#094A36] font-body mb-1">{followUpLabel}</p>
+          <p className="text-sm text-[#3A463F] font-body">{result.followUpQuestion}</p>
         </div>
       )}
 
       {result && (!result.plans || result.plans.length === 0) && (
         <div className="text-center py-8">
-          <p className="text-[#4A4F57] font-body">{noPlansMsg}</p>
+          <p className="text-[#3A463F] font-body">{noPlansMsg}</p>
         </div>
       )}
 
@@ -428,7 +428,7 @@ export default function HeroAdvisor() {
         </a>
         <button
           onClick={handleStartOver}
-          className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl border border-[rgba(14,17,22,0.15)] text-[#0E1116] font-medium text-sm hover:bg-[#0E1116] hover:text-[#FAF7F2] transition-colors font-body"
+          className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl border border-[rgba(12,23,18,0.15)] text-[#0C1712] font-medium text-sm hover:bg-[#0C1712] hover:text-[#F5F4ED] transition-colors font-body"
         >
           {startOverLabel}
         </button>
@@ -439,7 +439,7 @@ export default function HeroAdvisor() {
   return (
     <section
       id="advisor-form"
-      className="nl-hero relative overflow-hidden section-premium bg-[#FAF7F2] dark:bg-[#050816] ps-gradient-mesh"
+      className="nl-hero relative overflow-hidden section-premium bg-[#F5F4ED] dark:bg-[#06110C] ps-gradient-mesh"
     >
       {/* ── Warm Bone Canvas — Design Bible v8.0 "Quiet Confidence" ─────────────────── */}
 
@@ -467,8 +467,8 @@ export default function HeroAdvisor() {
       <div className="nl-grain" aria-hidden="true" />
 
       {/* Hairline top/bottom edge fades */}
-      <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-[rgba(14,17,22,0.08)] to-transparent" />
-      <div className="absolute bottom-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-[rgba(14,17,22,0.08)] to-transparent" />
+      <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-[rgba(12,23,18,0.08)] to-transparent" />
+      <div className="absolute bottom-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-[rgba(12,23,18,0.08)] to-transparent" />
 
       {/* ── Main Content ──────────────────────────────────────── */}
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -534,10 +534,10 @@ export default function HeroAdvisor() {
                 />
               </picture>
               {/* Premium gradient overlay for depth */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#07111F]/40 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#06140E]/40 via-transparent to-transparent pointer-events-none" />
               {/* Brand badge */}
               <div className="absolute bottom-4 left-4">
-                <span className="px-3 py-1.5 rounded-full bg-[#07111F]/80 backdrop-blur-sm text-[#C89B3C] text-xs font-bold tracking-wider uppercase border border-[#C89B3C]/20">
+                <span className="px-3 py-1.5 rounded-full bg-[#06140E]/80 backdrop-blur-sm text-[#C89B3C] text-xs font-bold tracking-wider uppercase border border-[#C89B3C]/20">
                   Paliwal Secure AI
                 </span>
               </div>
@@ -601,9 +601,9 @@ export default function HeroAdvisor() {
                 <div className="flex items-center gap-6 mb-6">
                   <AnimatedScoreCircle score={87} size={110} />
                   <div className="flex-1">
-                    <div className="text-caption-premium text-[#8B9099] mb-1.5">{isHindi ? 'सुरक्षा स्कोर' : isEnglish ? 'Protection Score' : 'Protection Score'}</div>
-                    <div className="text-3xl font-medium font-display text-[#0E1116] tracking-tight tabular-nums">87/100</div>
-                    <div className="flex items-center gap-1.5 mt-2 text-sm font-medium text-[#1B4D4A]">
+                    <div className="text-caption-premium text-[#68756D] mb-1.5">{isHindi ? 'सुरक्षा स्कोर' : isEnglish ? 'Protection Score' : 'Protection Score'}</div>
+                    <div className="text-3xl font-medium font-display text-[#0C1712] tracking-tight tabular-nums">87/100</div>
+                    <div className="flex items-center gap-1.5 mt-2 text-sm font-medium text-[#0F5A44]">
                       <TrendingUp className="h-4 w-4" />
                       {isHindi ? 'इस साल आपका सुरक्षा 23% बेहतर हुआ' : isEnglish ? 'Your protection improved by 23% this year' : 'Aapki protection 23% better hui is saal'}
                     </div>
@@ -612,14 +612,14 @@ export default function HeroAdvisor() {
 
                 <div className="space-y-3.5">
                   {[
-                    { label: isHindi ? 'जीवन कवरेज' : isEnglish ? 'Life Coverage' : 'Jeevan Coverage', pct: 90, color: 'from-[#1B4D4A] to-[#2D7A77]' },
-                    { label: isHindi ? 'स्वास्थ्य सुरक्षा' : isEnglish ? 'Health Protection' : 'Swasthya Suraksha', pct: 85, color: 'from-[#B8482C] to-[#8B3520]' },
-                    { label: isHindi ? 'वाहन बीमा' : isEnglish ? 'Vehicle Insurance' : 'Vahan Insurance', pct: 95, color: 'from-[#B8482C] to-[#1B4D4A]' },
+                    { label: isHindi ? 'जीवन कवरेज' : isEnglish ? 'Life Coverage' : 'Jeevan Coverage', pct: 90, color: 'from-[#0F5A44] to-[#12967E]' },
+                    { label: isHindi ? 'स्वास्थ्य सुरक्षा' : isEnglish ? 'Health Protection' : 'Swasthya Suraksha', pct: 85, color: 'from-[#0C6B4F] to-[#094A36]' },
+                    { label: isHindi ? 'वाहन बीमा' : isEnglish ? 'Vehicle Insurance' : 'Vahan Insurance', pct: 95, color: 'from-[#0C6B4F] to-[#0F5A44]' },
                   ].map((item) => (
                     <div key={item.label} className="flex items-center justify-between gap-4">
-                      <span className="text-sm text-[#4A4F57] font-body min-w-[120px]">{item.label}</span>
+                      <span className="text-sm text-[#3A463F] font-body min-w-[120px]">{item.label}</span>
                       <div className="flex items-center gap-3 flex-1">
-                        <div className="flex-1 h-1.5 bg-[rgba(14,17,22,0.06)] rounded-full overflow-hidden">
+                        <div className="flex-1 h-1.5 bg-[rgba(12,23,18,0.06)] rounded-full overflow-hidden">
                           <motion.div
                             className={`h-full rounded-full bg-gradient-to-r ${item.color}`}
                             initial={{ width: 0 }}
@@ -627,7 +627,7 @@ export default function HeroAdvisor() {
                             transition={{ duration: 1, ease: easeOutQuart, delay: 0.8 }}
                           />
                         </div>
-                        <span className="text-sm font-semibold text-[#0E1116] font-body w-9 text-right tabular-nums">{item.pct}%</span>
+                        <span className="text-sm font-semibold text-[#0C1712] font-body w-9 text-right tabular-nums">{item.pct}%</span>
                       </div>
                     </div>
                   ))}
@@ -641,7 +641,7 @@ export default function HeroAdvisor() {
               transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
               className="nl-float-card absolute -top-2 -right-2 hidden lg:block z-10"
             >
-              <div className="text-xs text-[#8A8272] font-body mb-0.5">Savings This Year</div>
+              <div className="text-xs text-[#7C867D] font-body mb-0.5">Savings This Year</div>
               <div className="text-xl font-medium text-accent-gradient font-display tabular-nums">₹45,000</div>
             </motion.div>
 
@@ -651,12 +651,12 @@ export default function HeroAdvisor() {
               className="nl-float-card absolute bottom-20 -left-2 hidden lg:block z-10"
             >
               <div className="flex items-center gap-3">
-                <div className="p-2 bg-[#E6EFEE] rounded-lg">
-                  <ShieldCheck className="h-4 w-4 text-[#1B4D4A]" />
+                <div className="p-2 bg-[#E3F2EC] rounded-lg">
+                  <ShieldCheck className="h-4 w-4 text-[#0F5A44]" />
                 </div>
                 <div>
-                  <div className="text-[10px] text-[#8A8272] font-body uppercase tracking-wider">Claims Settled</div>
-                  <div className="text-lg font-medium text-[#0E1116] font-display tabular-nums">100%</div>
+                  <div className="text-[10px] text-[#7C867D] font-body uppercase tracking-wider">Claims Settled</div>
+                  <div className="text-lg font-medium text-[#0C1712] font-display tabular-nums">100%</div>
                 </div>
               </div>
             </motion.div>
@@ -685,24 +685,24 @@ export default function HeroAdvisor() {
                   <div id="quick-adviser-card" className="nl-glass overflow-hidden">
                     {/* Card header */}
                     <div className="flex items-center gap-3 px-6 sm:px-7 py-5 hairline-bottom">
-                      <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#C24E2E] to-[#6E1628] flex items-center justify-center shadow-[0_4px_12px_-4px_rgba(184,72,44,0.5)]">
+                      <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#0D7A58] to-[#083826] flex items-center justify-center shadow-[0_4px_12px_-4px_rgba(12,107,79,0.5)]">
                         <Sparkles className="w-4 h-4 text-[#FFF7EC]" />
                       </div>
-                      <span className="text-sm font-medium tracking-[0.08em] text-[#0E1116] uppercase font-body">
+                      <span className="text-sm font-medium tracking-[0.08em] text-[#0C1712] uppercase font-body">
                         AI Quick Adviser
                       </span>
-                      <span className="ml-1 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#F4E5DD] text-[10px] font-medium text-[#8B3520] border border-[rgba(184,72,44,0.15)]">
+                      <span className="ml-1 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#E0F1E8] text-[10px] font-medium text-[#094A36] border border-[rgba(12,107,79,0.15)]">
                         <Sparkles className="w-2.5 h-2.5" />
                         AI
                       </span>
-                      <div className="ml-auto text-xs text-[#8B9099] font-body tabular-nums">
+                      <div className="ml-auto text-xs text-[#68756D] font-body tabular-nums">
                         {step}/4
                       </div>
                     </div>
 
                     {/* Progress bar */}
                     <div className="px-6 sm:px-7 pt-3">
-                      <Progress value={progressPercent} className="h-1 bg-[rgba(14,17,22,0.06)]" />
+                      <Progress value={progressPercent} className="h-1 bg-[rgba(12,23,18,0.06)]" />
                     </div>
 
                     {/* Step content */}
@@ -718,7 +718,7 @@ export default function HeroAdvisor() {
                             exit="exit"
                             className="flex flex-col gap-5"
                           >
-                            <label className="text-xl font-medium text-[#0E1116] tracking-tight font-display">
+                            <label className="text-xl font-medium text-[#0C1712] tracking-tight font-display">
                               {stepLabels[1]}
                             </label>
                             <div className="relative">
@@ -732,9 +732,9 @@ export default function HeroAdvisor() {
                                 }
                                 onKeyDown={(e) => e.key === 'Enter' && handleNext()}
                                 placeholder="25 - 65"
-                                className="input-premium h-14 text-xl bg-transparent border-0 border-b border-[rgba(14,17,22,0.16)] rounded-none focus:border-[#B8482C] focus:ring-0 px-0 text-[#0E1116] placeholder:text-[#8B9099] transition-colors duration-300 font-body"
+                                className="input-premium h-14 text-xl bg-transparent border-0 border-b border-[rgba(12,23,18,0.16)] rounded-none focus:border-[#0C6B4F] focus:ring-0 px-0 text-[#0C1712] placeholder:text-[#68756D] transition-colors duration-300 font-body"
                               />
-                              <span className="absolute right-0 top-1/2 -translate-y-1/2 text-[#8B9099] text-sm font-body">
+                              <span className="absolute right-0 top-1/2 -translate-y-1/2 text-[#68756D] text-sm font-body">
                                 yrs
                               </span>
                             </div>
@@ -751,7 +751,7 @@ export default function HeroAdvisor() {
                             exit="exit"
                             className="flex flex-col gap-5"
                           >
-                            <label className="text-xl font-medium text-[#0E1116] tracking-tight font-display">
+                            <label className="text-xl font-medium text-[#0C1712] tracking-tight font-display">
                               {stepLabels[2]}
                             </label>
                             <div className="flex gap-2.5 flex-wrap">
@@ -763,8 +763,8 @@ export default function HeroAdvisor() {
                                   }
                                   className={`flex items-center gap-2 px-5 py-3.5 rounded-xl border transition-all duration-300 font-body ${
                                     formData.familySize === size
-                                      ? 'border-[#0E1116] bg-[#0E1116] text-[#FAF7F2] scale-[1.03] shadow-premium-sm'
-                                      : 'border-[rgba(14,17,22,0.12)] bg-transparent text-[#4A4F57] hover:border-[#0E1116] hover:bg-[#FAF7F2] hover:scale-[1.02]'
+                                      ? 'border-[#0C1712] bg-[#0C1712] text-[#F5F4ED] scale-[1.03] shadow-premium-sm'
+                                      : 'border-[rgba(12,23,18,0.12)] bg-transparent text-[#3A463F] hover:border-[#0C1712] hover:bg-[#F5F4ED] hover:scale-[1.02]'
                                   }`}
                                 >
                                   <Users className="w-4 h-4" />
@@ -785,11 +785,11 @@ export default function HeroAdvisor() {
                             exit="exit"
                             className="flex flex-col gap-5 relative"
                           >
-                            <label className="text-xl font-medium text-[#0E1116] tracking-tight font-display">
+                            <label className="text-xl font-medium text-[#0C1712] tracking-tight font-display">
                               {stepLabels[3]}
                             </label>
                             <div className="relative">
-                              <MapPin className="absolute left-0 top-1/2 -translate-y-1/2 w-4 h-4 text-[#8B9099]" />
+                              <MapPin className="absolute left-0 top-1/2 -translate-y-1/2 w-4 h-4 text-[#68756D]" />
                               <Input
                                 type="text"
                                 value={formData.city}
@@ -800,19 +800,19 @@ export default function HeroAdvisor() {
                                 onBlur={() => setTimeout(() => setShowSuggestions(false), 200)}
                                 onKeyDown={(e) => e.key === 'Enter' && handleNext()}
                                 placeholder="Type your city..."
-                                className="input-premium input-premium-icon h-14 text-xl bg-transparent border-0 border-b border-[rgba(14,17,22,0.16)] rounded-none focus:border-[#B8482C] focus:ring-0 pl-7 px-0 text-[#0E1116] placeholder:text-[#8B9099] transition-colors duration-300 font-body"
+                                className="input-premium input-premium-icon h-14 text-xl bg-transparent border-0 border-b border-[rgba(12,23,18,0.16)] rounded-none focus:border-[#0C6B4F] focus:ring-0 pl-7 px-0 text-[#0C1712] placeholder:text-[#68756D] transition-colors duration-300 font-body"
                               />
                             </div>
                             {/* City suggestions dropdown */}
                             {showSuggestions && (
-                              <div className="absolute top-full left-0 right-0 mt-2 z-20 rounded-xl border border-[rgba(14,17,22,0.08)] bg-white overflow-hidden shadow-premium-lg">
+                              <div className="absolute top-full left-0 right-0 mt-2 z-20 rounded-xl border border-[rgba(12,23,18,0.08)] bg-white overflow-hidden shadow-premium-lg">
                                 {citySuggestions.map((city) => (
                                   <button
                                     key={city}
                                     onClick={() => selectCity(city)}
-                                    className="w-full px-5 py-3 text-left text-sm text-[#4A4F57] hover:bg-[#F4E5DD] hover:text-[#0E1116] transition-colors duration-200 font-body"
+                                    className="w-full px-5 py-3 text-left text-sm text-[#3A463F] hover:bg-[#E0F1E8] hover:text-[#0C1712] transition-colors duration-200 font-body"
                                   >
-                                    <MapPin className="w-3.5 h-3.5 inline mr-2.5 text-[#8B9099]" />
+                                    <MapPin className="w-3.5 h-3.5 inline mr-2.5 text-[#68756D]" />
                                     {city}
                                   </button>
                                 ))}
@@ -831,11 +831,11 @@ export default function HeroAdvisor() {
                             exit="exit"
                             className="flex flex-col gap-6"
                           >
-                            <label className="text-xl font-medium text-[#0E1116] tracking-tight font-display">
+                            <label className="text-xl font-medium text-[#0C1712] tracking-tight font-display">
                               {stepLabels[4]}
                             </label>
                             <div className="flex items-center gap-3">
-                              <IndianRupee className="w-5 h-5 text-[#8B9099] shrink-0" />
+                              <IndianRupee className="w-5 h-5 text-[#68756D] shrink-0" />
                               <Slider
                                 min={500}
                                 max={10000}
@@ -848,11 +848,11 @@ export default function HeroAdvisor() {
                               />
                             </div>
                             <div className="flex items-center justify-between text-sm">
-                              <span className="text-[#8B9099] text-xs font-body tabular-nums">₹500</span>
-                              <span className="text-2xl font-medium text-[#0E1116] font-display tracking-tight tabular-nums">
+                              <span className="text-[#68756D] text-xs font-body tabular-nums">₹500</span>
+                              <span className="text-2xl font-medium text-[#0C1712] font-display tracking-tight tabular-nums">
                                 ₹{formData.budget.toLocaleString('en-IN')}
                               </span>
-                              <span className="text-[#8B9099] text-xs font-body tabular-nums">₹10,000</span>
+                              <span className="text-[#68756D] text-xs font-body tabular-nums">₹10,000</span>
                             </div>
                           </motion.div>
                         )}
@@ -863,7 +863,7 @@ export default function HeroAdvisor() {
                         {step > 1 ? (
                           <button
                             onClick={handleBack}
-                            className="text-sm text-[#4A4F57] hover:text-[#0E1116] transition-all duration-200 hover:-translate-x-0.5 font-body"
+                            className="text-sm text-[#3A463F] hover:text-[#0C1712] transition-all duration-200 hover:-translate-x-0.5 font-body"
                           >
                             ← {isHindi ? 'पीछे' : isEnglish ? 'Back' : 'Back'}
                           </button>
@@ -894,10 +894,10 @@ export default function HeroAdvisor() {
 
                     {/* Divider + WhatsApp link */}
                     <div className="px-6 sm:px-7 pb-6">
-                      <div className="flex items-center gap-3 text-[#8B9099] text-xs font-body">
-                        <div className="flex-1 h-px bg-gradient-to-r from-transparent via-[rgba(14,17,22,0.08)] to-transparent" />
+                      <div className="flex items-center gap-3 text-[#68756D] text-xs font-body">
+                        <div className="flex-1 h-px bg-gradient-to-r from-transparent via-[rgba(12,23,18,0.08)] to-transparent" />
                         {orDivider}
-                        <div className="flex-1 h-px bg-gradient-to-r from-transparent via-[rgba(14,17,22,0.08)] to-transparent" />
+                        <div className="flex-1 h-px bg-gradient-to-r from-transparent via-[rgba(12,23,18,0.08)] to-transparent" />
                       </div>
                       <a
                         href="https://wa.me/919257877312"

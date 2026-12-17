@@ -60,14 +60,14 @@ export default function InsuranceMistakesClientContent() {
         <div className="orb orb-1" /><div className="orb orb-2" /><div className="orb orb-3" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
           <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
-            <AlertTriangle className="w-3.5 h-3.5 shrink-0 text-[#B8482C] dark:text-[#E8C97E]!" />
+            <AlertTriangle className="w-3.5 h-3.5 shrink-0 text-[#0C6B4F] dark:text-[#E8C97E]!" />
             <span>{lang === 'hi' ? 'चेतावनी गाइड 2026' : 'Warning Guide 2026'}</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
-            <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">15 Insurance Mistakes</span>{' '}
+          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">15 Insurance Mistakes</span>{' '}
             <span>{lang === 'hi' ? 'जो आपको लाखों चुकाती हैं' : 'That Cost You Lakhs'}</span>
           </h1>
-          <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             {lang === 'hi'
               ? 'ये 15 आम गलतियाँ ₹50,000 से ₹5,00,000 तक का नुकसान करा सकती हैं। हर गलती के समाधान के साथ पूरी गाइड पढ़ें।'
               : 'These 15 common mistakes can cost you ₹50,000 to ₹5,00,000 or more. Read the complete guide with fixes for each mistake.'}
@@ -140,7 +140,7 @@ export default function InsuranceMistakesClientContent() {
       <AuthorBio />
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-b from-[#0A1330] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
             {lang === 'hi' ? 'इन गलतियों से बचें!' : 'Avoid These Mistakes!'}

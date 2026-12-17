@@ -404,7 +404,7 @@ export default function DiseasePremiumCalculator() {
         </div>
 
         {/* Calculate Button */}
-        <Button onClick={handleCalculate} className="w-full bg-[#B8482C] hover:bg-[#8B3520] text-white" size="lg">
+        <Button onClick={handleCalculate} className="w-full bg-[#0C6B4F] hover:bg-[#094A36] text-white" size="lg">
           <Calculator className="w-4 h-4 mr-2" />
           Calculate My Premium
         </Button>
@@ -421,21 +421,21 @@ export default function DiseasePremiumCalculator() {
               <Separator />
 
               {/* Main Result */}
-              <div className="rounded-xl bg-gradient-to-br from-[#FBE8E1] to-[#F4E5DD] dark:from-[rgba(184,72,44,0.15)] dark:to-[rgba(184,72,44,0.05)] p-5 border border-[rgba(184,72,44,0.20)]">
+              <div className="rounded-xl bg-gradient-to-br from-[#E0F1E8] to-[#E0F1E8] dark:from-[rgba(12,107,79,0.15)] dark:to-[rgba(12,107,79,0.05)] p-5 border border-[rgba(12,107,79,0.20)]">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="text-2xl">{result.diseaseEmoji}</span>
-                  <span className="text-sm font-semibold text-[#B8482C] dark:text-[#F0A88B]">
+                  <span className="text-sm font-semibold text-[#0C6B4F] dark:text-[#6FEFC9]">
                     Estimated Premium
                   </span>
                 </div>
                 <div className="space-y-2">
                   <div className="flex items-baseline gap-2">
-                    <span className="text-3xl sm:text-4xl font-bold text-[#0E1116] dark:text-[#FAF7F2]">
+                    <span className="text-3xl sm:text-4xl font-bold text-[#0C1712] dark:text-[#F5F4ED]">
                       {formatCurrencyFull(Math.round(result.loadedPremiumMonthly))}
                     </span>
-                    <span className="text-sm text-[#4A4F57] dark:text-[#A8B0C2]">/month</span>
+                    <span className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">/month</span>
                   </div>
-                  <div className="text-sm text-[#4A4F57] dark:text-[#A8B0C2]">
+                  <div className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">
                     Annual: <span className="font-semibold">{formatCurrencyFull(Math.round(result.loadedPremiumAnnual))}</span>
                   </div>
                   <div className="text-xs text-[#2D6A4F] dark:text-[#6EE7B7] font-medium">
@@ -445,30 +445,30 @@ export default function DiseasePremiumCalculator() {
               </div>
 
               {/* Loading Breakdown */}
-              <div className="rounded-xl bg-[#FAF7F2] dark:bg-[#1A1F27] p-4 space-y-2">
-                <h4 className="text-sm font-semibold mb-2 text-[#0E1116] dark:text-[#FAF7F2]">Premium Breakdown</h4>
+              <div className="rounded-xl bg-[#F5F4ED] dark:bg-[#12201A] p-4 space-y-2">
+                <h4 className="text-sm font-semibold mb-2 text-[#0C1712] dark:text-[#F5F4ED]">Premium Breakdown</h4>
                 <div className="flex justify-between text-sm">
-                  <span className="text-[#4A4F57] dark:text-[#A8B0C2]">Base premium (annual)</span>
-                  <span className="font-medium text-[#0E1116] dark:text-[#FAF7F2]">{formatCurrencyFull(result.basePremiumAnnual)}</span>
+                  <span className="text-[#3A463F] dark:text-[#9DB4A8]">Base premium (annual)</span>
+                  <span className="font-medium text-[#0C1712] dark:text-[#F5F4ED]">{formatCurrencyFull(result.basePremiumAnnual)}</span>
                 </div>
                 <div className="flex justify-between text-sm">
-                  <span className="text-[#4A4F57] dark:text-[#A8B0C2]">+ Age loading ({age} yrs)</span>
+                  <span className="text-[#3A463F] dark:text-[#9DB4A8]">+ Age loading ({age} yrs)</span>
                   <span className="font-medium text-orange-600 dark:text-orange-400">+{formatCurrencyFull(result.ageLoading)}</span>
                 </div>
                 <div className="flex justify-between text-sm">
-                  <span className="text-[#4A4F57] dark:text-[#A8B0C2]">+ Disease loading ({DISEASE_CONFIG[disease].label})</span>
+                  <span className="text-[#3A463F] dark:text-[#9DB4A8]">+ Disease loading ({DISEASE_CONFIG[disease].label})</span>
                   <span className="font-medium text-red-600 dark:text-red-400">+{formatCurrencyFull(result.diseaseLoading)}</span>
                 </div>
                 <div className="flex justify-between text-sm">
-                  <span className="text-[#4A4F57] dark:text-[#A8B0C2]">+ City adjustment</span>
+                  <span className="text-[#3A463F] dark:text-[#9DB4A8]">+ City adjustment</span>
                   <span className={`font-medium ${result.cityLoading >= 0 ? 'text-orange-600 dark:text-orange-400' : 'text-green-600 dark:text-green-400'}`}>
                     {result.cityLoading >= 0 ? '+' : ''}{formatCurrencyFull(result.cityLoading)}
                   </span>
                 </div>
                 <Separator className="my-2" />
                 <div className="flex justify-between text-sm font-semibold">
-                  <span className="text-[#0E1116] dark:text-[#FAF7F2]">Total annual premium</span>
-                  <span className="text-[#B8482C] dark:text-[#F0A88B]">{formatCurrencyFull(Math.round(result.loadedPremiumAnnual))}</span>
+                  <span className="text-[#0C1712] dark:text-[#F5F4ED]">Total annual premium</span>
+                  <span className="text-[#0C6B4F] dark:text-[#6FEFC9]">{formatCurrencyFull(Math.round(result.loadedPremiumAnnual))}</span>
                 </div>
               </div>
 
@@ -481,16 +481,16 @@ export default function DiseasePremiumCalculator() {
                   </h4>
                   <div className="space-y-1.5 text-sm">
                     <div className="flex justify-between">
-                      <span className="text-[#4A4F57] dark:text-[#A8B0C2]">PED Waiting Period</span>
-                      <span className="font-medium text-[#0E1116] dark:text-[#FAF7F2]">{result.pedWaitingMonths} months</span>
+                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">PED Waiting Period</span>
+                      <span className="font-medium text-[#0C1712] dark:text-[#F5F4ED]">{result.pedWaitingMonths} months</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#4A4F57] dark:text-[#A8B0C2]">Best insurer for this disease</span>
-                      <span className="font-medium text-[#0E1116] dark:text-[#FAF7F2]">{result.recommendedInsurer}</span>
+                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Best insurer for this disease</span>
+                      <span className="font-medium text-[#0C1712] dark:text-[#F5F4ED]">{result.recommendedInsurer}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#4A4F57] dark:text-[#A8B0C2]">Insurer CSR</span>
-                      <span className="font-medium text-[#0E1116] dark:text-[#FAF7F2]">{result.recommendedCsr}</span>
+                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Insurer CSR</span>
+                      <span className="font-medium text-[#0C1712] dark:text-[#F5F4ED]">{result.recommendedCsr}</span>
                     </div>
                   </div>
                 </div>
@@ -526,13 +526,13 @@ export default function DiseasePremiumCalculator() {
                   href="/compare/health"
                   className="flex-1"
                 >
-                  <Button variant="outline" className="w-full border-[#B8482C] text-[#B8482C] hover:bg-[#FBE8E1]" size="sm">
+                  <Button variant="outline" className="w-full border-[#0C6B4F] text-[#0C6B4F] hover:bg-[#E0F1E8]" size="sm">
                     Compare Health Plans
                   </Button>
                 </a>
               </div>
 
-              <p className="text-[10px] text-center text-[#8B9099] dark:text-[#A8B0C2] mt-2">
+              <p className="text-[10px] text-center text-[#68756D] dark:text-[#9DB4A8] mt-2">
                 * Estimates based on IRDAI Annual Report 2025-26 rates. Actual premium may vary based on medical underwriting.
               </p>
             </motion.div>

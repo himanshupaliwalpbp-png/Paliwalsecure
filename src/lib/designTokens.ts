@@ -113,7 +113,7 @@ export const colors = {
     400: '#E0A830',
     500: '#C98A1C',
     600: '#0F1C40',
-    700: '#0A1330',
+    700: '#06140E',
     800: '#162D5A',
     900: '#1E3A8A',
     950: '#172554',
@@ -140,11 +140,11 @@ export const colors = {
     100: '#C8C9D8',
     200: '#8A8CA8',
     300: '#5C5E78',
-    400: '#2E3048',  // subtle highlight
-    500: '#24253A',  // mid graphite
-    600: '#1A1B2E',  // primary graphite
-    700: '#13141F',  // deep graphite
-    800: '#0E0F1A',  // darkest graphite
+    400: '#1C3A2C',  // subtle highlight
+    500: '#163024',  // mid graphite
+    600: '#10241B',  // primary graphite
+    700: '#0D1D15',  // deep graphite
+    800: '#0A1610',  // darkest graphite
     900: '#080912',
     950: '#040508',
   },
@@ -174,7 +174,7 @@ export const colors = {
   /** Gradient definitions */
   gradient: {
     /** Hero / hero section background */
-    hero: 'linear-gradient(135deg, #0A1330 0%, #C98A1C 50%, #00A9A6 100%)',
+    hero: 'linear-gradient(135deg, #06140E 0%, #C98A1C 50%, #00A9A6 100%)',
     /** CTA button gradient */
     cta: 'linear-gradient(135deg, #F59E0B 0%, #D97706 100%)',
     /** CTA button hover gradient */
@@ -184,7 +184,7 @@ export const colors = {
     /** Trust badge / subtle bg */
     trust: 'linear-gradient(135deg, #EFF6FF 0%, #F0FDFA 100%)',
     /** Dark mode hero */
-    heroDark: 'linear-gradient(135deg, #0A1330 0%, #162D5A 50%, #042F2E 100%)',
+    heroDark: 'linear-gradient(135deg, #06140E 0%, #162D5A 50%, #042F2E 100%)',
     /** Warm glow for feature cards */
     warm: 'linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 50%, #F0FDFA 100%)',
   },
@@ -610,7 +610,7 @@ export const components = {
     primary: {
       bg:             '#C98A1C',
       bgHover:        '#0F1C40',
-      bgActive:       '#0A1330',
+      bgActive:       '#06140E',
       text:           '#FFFFFF',
       borderRadius:   '12px',
       paddingX:       '24px',

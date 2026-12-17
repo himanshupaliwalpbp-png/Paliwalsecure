@@ -1,5 +1,5 @@
 /**
- * IRDAI Verified Insurance Rate Data for PaliwalSecure.in
+ * IRDAI Verified Insurance Rate Data for Paliwal Secure.in
  *
  * Sources:
  * - Third-Party Motor Rates: MoRTH GSR 354(E) dated 28.03.2024

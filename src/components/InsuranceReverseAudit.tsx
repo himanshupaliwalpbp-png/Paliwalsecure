@@ -706,7 +706,7 @@ export default function InsuranceReverseAudit() {
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.4 }} className="mt-8">
             <div className="flex flex-col sm:flex-row gap-3">
               <Button size="lg" onClick={() => setPhase('form')}
-                className="rounded-full gap-2 h-14 px-10 text-base font-bold shadow-2xl shadow-[#C98A1C]/30 bg-gradient-to-r from-[#C98A1C] to-[#0A1330] hover:from-[#0A1330] hover:to-[#0F1C40] text-white text-lg">
+                className="rounded-full gap-2 h-14 px-10 text-base font-bold shadow-2xl shadow-[#C98A1C]/30 bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#0F1C40] text-white text-lg">
                 Start Free Audit <ArrowRight className="w-5 h-5" />
               </Button>
               <a href="https://wa.me/919257877312?text=Hi%20I%20want%20to%20compare%20insurance%20plans" target="_blank" rel="noopener noreferrer">

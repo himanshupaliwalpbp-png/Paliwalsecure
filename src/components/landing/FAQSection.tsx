@@ -7,7 +7,7 @@ import { useThemeAware } from '@/lib/use-theme-aware';
 
 /* ═══════════════════════════════════════════════════════════════════════════
    FAQSection — Accordion FAQ with Animated Expand/Collapse
-   Design: Dark Premium #0A1330 × Gold #C98A1C, glass-card style
+   Design: Dark Premium #06140E × Gold #C98A1C, glass-card style
    ═══════════════════════════════════════════════════════════════════════════ */
 
 const faqKeys = [
@@ -138,7 +138,7 @@ export default function FAQSection() {
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
           transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
-          <h2 className={`text-3xl sm:text-4xl lg:text-4xl font-bold tracking-tight mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>
+          <h2 className={`text-3xl sm:text-4xl lg:text-4xl font-bold tracking-tight mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
             <span className="gradient-text-universal">{t('landing.faq.heading')}</span>
           </h2>
           <p className={`text-base sm:text-lg font-[family-name:var(--font-sans)] ${isDark ? 'text-[#D0D8E0]' : 'text-[#6B7280]'}`}>

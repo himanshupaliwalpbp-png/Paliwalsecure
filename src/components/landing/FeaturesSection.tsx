@@ -108,7 +108,7 @@ function FeatureCard({
       {/* Title */}
       <h3
         className={`relative z-10 text-lg sm:text-xl lg:text-2xl font-bold mb-2 font-[family-name:var(--font-heading)] ${
-          isDark ? 'text-white' : 'text-[#0A1330]'
+          isDark ? 'text-white' : 'text-[#06140E]'
         }`}
       >
         {title}
@@ -143,8 +143,8 @@ export default function FeaturesSection() {
       }`}
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #050B18 0%, #0A1330 50%, #0F1D30 100%)'
-          : 'linear-gradient(180deg, #FAFAF8 0%, #F0F4FF 50%, #FAFAF8 100%)',
+          ? 'linear-gradient(180deg, #050B18 0%, #06140E 50%, #0F1D30 100%)'
+          : 'linear-gradient(180deg, #FAFAF8 0%, #EFF6F1 50%, #FAFAF8 100%)',
       }}
     >
       {/* Subtle background glow — mode-aware intensity */}
@@ -165,7 +165,7 @@ export default function FeaturesSection() {
         style={{
           backgroundImage: isDark
             ? `linear-gradient(rgba(201,138,28,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(201,138,28,0.3) 1px, transparent 1px)`
-            : `linear-gradient(rgba(10,22,40,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(10,22,40,0.15) 1px, transparent 1px)`,
+            : `linear-gradient(rgba(8,26,19,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(8,26,19,0.15) 1px, transparent 1px)`,
           backgroundSize: '60px 60px',
         }}
       />
@@ -180,7 +180,7 @@ export default function FeaturesSection() {
         >
           <motion.h2
             className={`text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${
-              isDark ? 'text-white' : 'text-[#0A1330]'
+              isDark ? 'text-white' : 'text-[#06140E]'
             }`}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

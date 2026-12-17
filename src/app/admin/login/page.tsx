@@ -134,20 +134,20 @@ export default function AdminLoginPage() {
   // ── MFA Verification Step ───────────────────────────────────────────────────
   if (mfaRequired) {
     return (
-      <div className="min-h-screen relative overflow-hidden bg-[#1A130C] flex items-center justify-center px-4 py-8">
+      <div className="min-h-screen relative overflow-hidden bg-[#06140E] flex items-center justify-center px-4 py-8">
         {/* Warm background composition */}
         <div aria-hidden className="absolute inset-0 pointer-events-none">
-          <div className="absolute inset-0 bg-[linear-gradient(135deg,#1A130C_0%,#8B3520_55%,#0E1116_100%)] opacity-80" />
-          <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#B8482C]/25 blur-3xl" />
+          <div className="absolute inset-0 bg-[linear-gradient(135deg,#06140E_0%,#094A36_55%,#0C1712_100%)] opacity-80" />
+          <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#0C6B4F]/25 blur-3xl" />
           <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#C98A1C]/20 blur-3xl" />
         </div>
 
         <div className="relative w-full max-w-md">
-          <div className="bg-[#0E1116]/80 backdrop-blur-xl border border-[#E8C97E]/25 rounded-2xl shadow-2xl p-8">
+          <div className="bg-[#0C1712]/80 backdrop-blur-xl border border-[#E8C97E]/25 rounded-2xl shadow-2xl p-8">
             {/* Logo & Heading */}
             <div className="flex flex-col items-center mb-8">
               <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#E8C97E] to-[#C98A1C] flex items-center justify-center shadow-lg shadow-[#C98A1C]/30 mb-4">
-                <Key className="w-8 h-8 text-[#1A130C]" />
+                <Key className="w-8 h-8 text-[#06140E]" />
               </div>
               <h1 className="text-2xl font-bold text-white tracking-tight">
                 Two-Factor Authentication
@@ -207,7 +207,7 @@ export default function AdminLoginPage() {
               <Button
                 type="submit"
                 disabled={isMfaSubmitting || totpCode.length !== 6}
-                className="w-full h-11 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#B8482C] text-[#1A130C] font-bold shadow-lg shadow-[#C98A1C]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full h-11 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#0C6B4F] text-[#06140E] font-bold shadow-lg shadow-[#C98A1C]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {isMfaSubmitting ? (
                   <>
@@ -255,21 +255,21 @@ export default function AdminLoginPage() {
   // ── Owner Recovery Mode ─────────────────────────────────────────────────────
   if (recoveryMode) {
     return (
-      <div className="min-h-screen relative overflow-hidden bg-[#1A130C] flex items-center justify-center px-4 py-8">
+      <div className="min-h-screen relative overflow-hidden bg-[#06140E] flex items-center justify-center px-4 py-8">
         <div aria-hidden className="absolute inset-0 pointer-events-none">
-          <div className="absolute inset-0 bg-[linear-gradient(135deg,#1A130C_0%,#8B3520_55%,#0E1116_100%)] opacity-80" />
-          <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#B8482C]/25 blur-3xl" />
+          <div className="absolute inset-0 bg-[linear-gradient(135deg,#06140E_0%,#094A36_55%,#0C1712_100%)] opacity-80" />
+          <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#0C6B4F]/25 blur-3xl" />
           <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#C98A1C]/20 blur-3xl" />
         </div>
 
         <div className="relative w-full max-w-md">
-          <div className="bg-[#0E1116]/80 backdrop-blur-xl border border-[#E8C97E]/25 rounded-2xl shadow-2xl p-8">
+          <div className="bg-[#0C1712]/80 backdrop-blur-xl border border-[#E8C97E]/25 rounded-2xl shadow-2xl p-8">
             {/* Gold top edge */}
             <div className="absolute top-0 left-8 right-8 h-px bg-gradient-to-r from-transparent via-[#C98A1C]/70 to-transparent rounded-full" />
 
             <div className="flex flex-col items-center mb-8">
               <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#E8C97E] to-[#C98A1C] flex items-center justify-center shadow-lg shadow-[#C98A1C]/30 mb-4">
-                <Key className="w-8 h-8 text-[#1A130C]" />
+                <Key className="w-8 h-8 text-[#06140E]" />
               </div>
               <h1 className="text-2xl font-bold text-white tracking-tight">Owner Recovery</h1>
               <p className="text-[#E8C97E]/70 text-sm mt-1">
@@ -346,7 +346,7 @@ export default function AdminLoginPage() {
               <Button
                 type="submit"
                 disabled={recoverySubmitting}
-                className="w-full h-11 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#B8482C] text-[#1A130C] font-bold shadow-lg shadow-[#C98A1C]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full h-11 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#0C6B4F] text-[#06140E] font-bold shadow-lg shadow-[#C98A1C]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {recoverySubmitting ? (
                   <>
@@ -382,24 +382,24 @@ export default function AdminLoginPage() {
 
   // ── Regular Login Form ──────────────────────────────────────────────────────
   return (
-    <div className="min-h-screen relative overflow-hidden bg-[#1A130C] flex items-center justify-center px-4 py-8">
+    <div className="min-h-screen relative overflow-hidden bg-[#06140E] flex items-center justify-center px-4 py-8">
       {/* Warm background composition — SAFFRON DAWN */}
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,#1A130C_0%,#8B3520_55%,#0E1116_100%)] opacity-80" />
-        <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#B8482C]/25 blur-3xl" />
+        <div className="absolute inset-0 bg-[linear-gradient(135deg,#06140E_0%,#094A36_55%,#0C1712_100%)] opacity-80" />
+        <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#0C6B4F]/25 blur-3xl" />
         <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#C98A1C]/20 blur-3xl" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[34rem] h-[34rem] rounded-full bg-[#8B3520]/15 blur-3xl" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[34rem] h-[34rem] rounded-full bg-[#094A36]/15 blur-3xl" />
       </div>
 
       <div className="relative w-full max-w-md">
-        <div className="relative bg-[#0E1116]/80 backdrop-blur-xl border border-[#E8C97E]/25 rounded-2xl shadow-2xl p-8 overflow-hidden">
+        <div className="relative bg-[#0C1712]/80 backdrop-blur-xl border border-[#E8C97E]/25 rounded-2xl shadow-2xl p-8 overflow-hidden">
           {/* Gold top edge — lit from above */}
           <div className="absolute top-0 left-8 right-8 h-px bg-gradient-to-r from-transparent via-[#C98A1C]/70 to-transparent rounded-full" />
 
           {/* Logo & Heading */}
           <div className="flex flex-col items-center mb-8">
             <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#E8C97E] to-[#C98A1C] flex items-center justify-center shadow-lg shadow-[#C98A1C]/30 mb-4">
-              <ShieldCheck className="w-8 h-8 text-[#1A130C]" />
+              <ShieldCheck className="w-8 h-8 text-[#06140E]" />
             </div>
             <h1 className="text-2xl font-bold text-white tracking-tight">Paliwal Secure</h1>
             <p className="text-[#E8C97E] text-sm mt-1 tracking-[0.14em] uppercase font-semibold">
@@ -471,7 +471,7 @@ export default function AdminLoginPage() {
             <Button
               type="submit"
               disabled={isSubmitting || isLoading}
-              className="w-full h-11 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#B8482C] text-[#1A130C] font-bold shadow-lg shadow-[#C98A1C]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full h-11 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#0C6B4F] text-[#06140E] font-bold shadow-lg shadow-[#C98A1C]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {isSubmitting ? (
                 <>

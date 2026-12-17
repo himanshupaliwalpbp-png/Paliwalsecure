@@ -103,7 +103,7 @@ export default function InsuranceGlossarySection() {
     <section className="relative py-16 md:py-24 lg:py-28 overflow-hidden">
       {/* Background */}
       <div className={`absolute inset-0 ${isDark ? 'bg-[#0a1628]' : 'bg-[#FAFAF8]'}`} />
-      <div className={`absolute inset-0 ${isDark ? 'bg-gradient-to-b from-[#0F1D30]/50 via-transparent to-[#0a1628]' : 'bg-gradient-to-b from-[#F0F4FF]/50 via-transparent to-[#FAFAF8]'}`} />
+      <div className={`absolute inset-0 ${isDark ? 'bg-gradient-to-b from-[#0F1D30]/50 via-transparent to-[#0a1628]' : 'bg-gradient-to-b from-[#EFF6F1]/50 via-transparent to-[#FAFAF8]'}`} />
 
       {/* Subtle grid pattern */}
       <div
@@ -131,7 +131,7 @@ export default function InsuranceGlossarySection() {
             </span>
           </div>
 
-          <h2 className={`text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold ${isDark ? 'text-white' : 'text-[#0A1330]'} mb-4`}>
+          <h2 className={`text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold ${isDark ? 'text-white' : 'text-[#06140E]'} mb-4`}>
             {t('glossary.titleInsurance', language)}{' '}
             <span className="text-[#c8922a]">{t('glossary.titleDictionary', language)}</span>
           </h2>
@@ -160,7 +160,7 @@ export default function InsuranceGlossarySection() {
               style={{
                 backgroundColor: isDark ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.03)',
                 borderColor: isDark ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.1)',
-                color: isDark ? 'white' : '#0A1330',
+                color: isDark ? 'white' : '#06140E',
               }}
             />
             {searchQuery && (
@@ -273,7 +273,7 @@ export default function InsuranceGlossarySection() {
                       {/* Header: Name + Badge */}
                       <div className="flex items-start justify-between gap-3 mb-2">
                         <div className="flex-1 min-w-0">
-                          <h3 className={`text-lg lg:text-xl font-bold ${isDark ? 'text-white' : 'text-[#0A1330]'} leading-tight truncate`}>
+                          <h3 className={`text-lg lg:text-xl font-bold ${isDark ? 'text-white' : 'text-[#06140E]'} leading-tight truncate`}>
                             {name}
                           </h3>
                           <p className="text-[#c8922a] text-sm font-medium mt-0.5">

@@ -31,7 +31,7 @@ const LiquidButton: React.FC<LiquidButtonProps> = ({
   const buttonRef = useRef<HTMLButtonElement>(null);
 
   const variantStyles = {
-    primary: 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#0A1330] hover:shadow-lg hover:shadow-[#C98A1C]/40',
+    primary: 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#06140E] hover:shadow-lg hover:shadow-[#C98A1C]/40',
     secondary: 'bg-[#162D5A] text-white border border-[#C98A1C]/30 hover:border-[#C98A1C]',
     ghost: 'bg-transparent text-[#C98A1C] border border-[#C98A1C]/50 hover:bg-[#C98A1C]/10',
   };

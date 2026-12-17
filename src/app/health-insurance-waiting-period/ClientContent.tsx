@@ -99,11 +99,11 @@ export default function WaitingPeriodClientContent() {
             <BookOpen className="w-3.5 h-3.5 shrink-0" />
             <span>{pt(pageText.hero.badge, lang)}</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
-            <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">{pt(pageText.hero.title, lang)}</span>{' '}
+          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(pageText.hero.title, lang)}</span>{' '}
             <span>{pt(pageText.hero.subtitle, lang)}</span>
           </h1>
-          <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             {pt(pageText.hero.desc, lang)}
           </p>
           <div className="mt-8 nl-rise nl-rise-4">
@@ -125,7 +125,7 @@ export default function WaitingPeriodClientContent() {
         <div className="grid sm:grid-cols-2 gap-6">
           {waitTypes.map((w, i) => {
             const Icon = w.icon;
-            const colorMap: Record<string, string> = { blue: '#3B82F6', red: '#EF4444', amber: '#F59E0B', green: '#22C55E' };
+            const colorMap: Record<string, string> = { blue: '#0F8A62', red: '#EF4444', amber: '#F59E0B', green: '#22C55E' };
             return (
               <Card key={i} className="rounded-2xl">
                 <CardContent className="p-5">
@@ -255,7 +255,7 @@ export default function WaitingPeriodClientContent() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-b from-[#1A130C] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
             {pt(pageText.cta.heading, lang)}

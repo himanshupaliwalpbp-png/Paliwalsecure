@@ -13,7 +13,7 @@ export default function Icon() {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          backgroundColor: '#071B3B',
+          backgroundColor: '#07231A',
           borderRadius: '6px',
         }}
       >
@@ -47,7 +47,7 @@ export default function Icon() {
             style={{
               fontSize: '11px',
               fontWeight: 'bold',
-              color: '#071B3B',
+              color: '#07231A',
               lineHeight: 1,
               letterSpacing: '0.5px',
             }}

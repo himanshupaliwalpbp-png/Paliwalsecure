@@ -157,7 +157,7 @@ const faqs: { cat: string; q: TEntry; a: TEntry }[] = [
   {
     cat: 'claims',
     q: { en: "What should I do if my insurance claim is rejected?", hi: "यदि मेरा बीमा क्लेम अस्वीकृत हो जाए तो क्या करूँ?", hinglish: "Agar mera insurance claim reject ho jaaye toh kya karoon?" },
-    a: { en: "Don't panic. Follow this escalation path: (1) Get the rejection letter with reason. (2) Contact insurer's grievance cell within 30 days. (3) If unsatisfied, file complaint on IRDAI Bima Bharosa portal (bimabharosa.irda.gov.in) or call 155255. (4) Approach Insurance Ombudsman — free, for claims up to ₹50 lakh. (5) Consumer Court as last resort. You can also get free claim assistance from PaliwalSecure on WhatsApp.", hi: "घबराएँ नहीं। यह एस्कलेशन पाथ फ़ॉलो करें: (1) कारण के साथ अस्वीकृति पत्र लें। (2) 30 दिन के भीतर बीमाकर्ता की शिकायत सेल से संपर्क करें। (3) असंतुष्ट हों तो IRDAI बीमा भरोसा पोर्टल पर शिकायत करें। (4) बीमा लोकपाल से संपर्क करें — ₹50 लाख तक मुफ़्त। (5) उपभोक्ता न्यायालय। PaliwalSecure से WhatsApp पर मुफ़्त क्लेम सहायता भी लें।", hinglish: "Ghabraayein nahi. Yeh escalation path follow karein: (1) Reason ke saath rejection letter lein. (2) 30 din ke bheetar insurer ki grievance cell se contact karein. (3) Unsatisfied ho toh IRDAI Bima Bharosa portal pe complaint karein. (4) Insurance Ombudsman se contact karein — free, ₹50 lakh tak. (5) Consumer Court. PaliwalSecure se WhatsApp pe free claim assistance bhi le sakte hain." },
+    a: { en: "Don't panic. Follow this escalation path: (1) Get the rejection letter with reason. (2) Contact insurer's grievance cell within 30 days. (3) If unsatisfied, file complaint on IRDAI Bima Bharosa portal (bimabharosa.irda.gov.in) or call 155255. (4) Approach Insurance Ombudsman — free, for claims up to ₹50 lakh. (5) Consumer Court as last resort. You can also get free claim assistance from Paliwal Secure on WhatsApp.", hi: "घबराएँ नहीं। यह एस्कलेशन पाथ फ़ॉलो करें: (1) कारण के साथ अस्वीकृति पत्र लें। (2) 30 दिन के भीतर बीमाकर्ता की शिकायत सेल से संपर्क करें। (3) असंतुष्ट हों तो IRDAI बीमा भरोसा पोर्टल पर शिकायत करें। (4) बीमा लोकपाल से संपर्क करें — ₹50 लाख तक मुफ़्त। (5) उपभोक्ता न्यायालय। Paliwal Secure से WhatsApp पर मुफ़्त क्लेम सहायता भी लें।", hinglish: "Ghabraayein nahi. Yeh escalation path follow karein: (1) Reason ke saath rejection letter lein. (2) 30 din ke bheetar insurer ki grievance cell se contact karein. (3) Unsatisfied ho toh IRDAI Bima Bharosa portal pe complaint karein. (4) Insurance Ombudsman se contact karein — free, ₹50 lakh tak. (5) Consumer Court. Paliwal Secure se WhatsApp pe free claim assistance bhi le sakte hain." },
   },
   {
     cat: 'claims',
@@ -188,7 +188,7 @@ const faqs: { cat: string; q: TEntry; a: TEntry }[] = [
   {
     cat: 'general',
     q: { en: "Can I buy insurance online or should I use an agent?", hi: "क्या मैं ऑनलाइन बीमा खरीद सकता हूँ या एजेंट का उपयोग करूँ?", hinglish: "Kya main online insurance khareed sakta hoon ya agent use karoon?" },
-    a: { en: "Both options work: Online is cheaper (5-15% lower premium), convenient, and transparent. Agent provides personalized guidance, claim assistance, and helps with paperwork. Best approach: Use an IRDAI-certified advisor like PaliwalSecure for recommendations and comparison, then buy online or through them. You get both — expert advice AND competitive pricing. Claims assistance is crucial — that's where advisors add the most value.", hi: "दोनों विकल्प काम करते हैं: ऑनलाइन सस्ता (5-15% कम प्रीमियम), सुविधाजनक। एजेंट व्यक्तिगत मार्गदर्शन, क्लेम सहायता प्रदान करता है। सबसे अच्छा तरीका: PaliwalSecure जैसे IRDAI-प्रमाणित सलाहकार से सिफारिश और तुलना करें। क्लेम सहायता सबसे महत्वपूर्ण है।", hinglish: "Dono options kaam karte hain: Online sasta (5-15% kam premium), convenient. Agent personalized guidance, claim assistance deta hai. Best approach: PaliwalSecure jaise IRDAI-certified advisor se recommendations aur comparison lein. Claim assistance sabse important hai." },
+    a: { en: "Both options work: Online is cheaper (5-15% lower premium), convenient, and transparent. Agent provides personalized guidance, claim assistance, and helps with paperwork. Best approach: Use an IRDAI-certified advisor like Paliwal Secure for recommendations and comparison, then buy online or through them. You get both — expert advice AND competitive pricing. Claims assistance is crucial — that's where advisors add the most value.", hi: "दोनों विकल्प काम करते हैं: ऑनलाइन सस्ता (5-15% कम प्रीमियम), सुविधाजनक। एजेंट व्यक्तिगत मार्गदर्शन, क्लेम सहायता प्रदान करता है। सबसे अच्छा तरीका: Paliwal Secure जैसे IRDAI-प्रमाणित सलाहकार से सिफारिश और तुलना करें। क्लेम सहायता सबसे महत्वपूर्ण है।", hinglish: "Dono options kaam karte hain: Online sasta (5-15% kam premium), convenient. Agent personalized guidance, claim assistance deta hai. Best approach: Paliwal Secure jaise IRDAI-certified advisor se recommendations aur comparison lein. Claim assistance sabse important hai." },
   },
   {
     cat: 'general',
@@ -243,10 +243,10 @@ export default function ClientContent() {
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse" />
             <span>{pt(pageText.hero.badge, language)}</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
-            {pt(pageText.hero.title1, language)} <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">{pt(pageText.hero.titleHighlight, language)}</span>
+          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+            {pt(pageText.hero.title1, language)} <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(pageText.hero.titleHighlight, language)}</span>
           </h1>
-          <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             {pt(pageText.hero.desc, language)}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 nl-rise nl-rise-4">

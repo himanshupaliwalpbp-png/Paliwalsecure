@@ -48,7 +48,7 @@ const STACK_ITEMS: StackItem[] = [
     price: '₹499/mo',
     image: '/images/category-cards/health-stack.jpg',
     href: '/health-insurance',
-    accentColor: '#4ADE80',
+    accentColor: '#2BD4A0',
   },
   {
     key: 'life',
@@ -58,7 +58,7 @@ const STACK_ITEMS: StackItem[] = [
     price: '₹489/mo',
     image: '/images/category-cards/life-stack.jpg',
     href: '/life-insurance',
-    accentColor: '#FBBF24',
+    accentColor: '#E8C97E',
   },
   {
     key: 'car',
@@ -68,7 +68,7 @@ const STACK_ITEMS: StackItem[] = [
     price: '₹2,094/yr',
     image: '/images/category-cards/car-stack.jpg',
     href: '/car-insurance',
-    accentColor: '#FB923C',
+    accentColor: '#14A374',
   },
   {
     key: 'bike',
@@ -78,7 +78,7 @@ const STACK_ITEMS: StackItem[] = [
     price: '₹714/yr',
     image: '/images/category-cards/bike-stack.jpg',
     href: '/bike-insurance',
-    accentColor: '#F87171',
+    accentColor: '#C9A24B',
   },
   {
     key: 'travel',
@@ -88,7 +88,7 @@ const STACK_ITEMS: StackItem[] = [
     price: '₹256/trip',
     image: '/images/category-cards/travel-stack.jpg',
     href: '/travel-insurance',
-    accentColor: '#22D3EE',
+    accentColor: '#6FEFC9',
   },
   {
     key: 'home',
@@ -98,7 +98,7 @@ const STACK_ITEMS: StackItem[] = [
     price: '₹1,500/yr',
     image: '/images/category-cards/home-stack.jpg',
     href: '/home-insurance',
-    accentColor: '#A78BFA',
+    accentColor: '#0F8A62',
   },
 ];
 
@@ -160,7 +160,7 @@ function StackPanel({
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
-          background: 'linear-gradient(180deg, transparent 0%, transparent 50%, rgba(0,0,0,0.4) 75%, rgba(0,0,0,0.85) 100%)',
+          background: 'linear-gradient(180deg, transparent 0%, transparent 38%, rgba(6,20,14,0.42) 64%, rgba(6,20,14,0.80) 84%, rgba(6,20,14,0.92) 100%)',
         }}
       />
 
@@ -176,8 +176,14 @@ function StackPanel({
               style={{ background: item.accentColor, boxShadow: `0 0 12px ${item.accentColor}` }}
             />
             <span
-              className="font-mono text-xs tracking-widest uppercase shrink-0"
-              style={{ color: item.accentColor }}
+              className="font-mono text-xs tracking-widest uppercase shrink-0 px-2 py-1 rounded-md"
+              style={{
+                color: item.accentColor,
+                background: 'rgba(6, 20, 14, 0.55)',
+                backdropFilter: 'blur(6px)',
+                WebkitBackdropFilter: 'blur(6px)',
+                border: `1px solid ${item.accentColor}55`,
+              }}
             >
               {String(index + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}
             </span>
@@ -257,7 +263,7 @@ export default function StackingImageSections() {
       {/* ═══ SECTION HEADER — ABOVE the stacking area (NOT on image) ═══
           Normal flow, dark premium background like Apple's product pages.
           This is where "Complete Protection Package" title lives. */}
-      <section className="relative w-full py-20 md:py-28 text-center bg-[#FAF7F2] dark:bg-[#0E1116]"
+      <section className="relative w-full py-20 md:py-28 text-center bg-[#F5F4ED] dark:bg-[#0C1712]"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -277,7 +283,7 @@ export default function StackingImageSections() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.1 }}
-            className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-[#0E1116] dark:text-white tracking-tight mb-5"
+            className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-[#0C1712] dark:text-white tracking-tight mb-5"
           >
             Complete Protection{' '}
             <span style={{ color: '#E8C872' }}>Package</span>
@@ -287,7 +293,7 @@ export default function StackingImageSections() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-base sm:text-lg md:text-xl text-[#4A4F57] dark:text-white/60 font-body max-w-2xl mx-auto"
+            className="text-base sm:text-lg md:text-xl text-[#3A463F] dark:text-white/60 font-body max-w-2xl mx-auto"
           >
             Har zaroorat ke liye insurance — 51+ insurers se AI ki salah par plan
           </motion.p>

@@ -123,8 +123,8 @@ export default function InsuranceStorySection() {
       className="relative py-12 sm:py-16 lg:py-24 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #0F1D30 0%, #0A1330 50%, #060B1E 100%)'
-          : 'linear-gradient(180deg, #F0F4FF 0%, #FAFAF8 50%, #F5F4F0 100%)',
+          ? 'linear-gradient(180deg, #0F1D30 0%, #06140E 50%, #060B1E 100%)'
+          : 'linear-gradient(180deg, #EFF6F1 0%, #FAFAF8 50%, #F5F4F0 100%)',
       }}
     >
       {/* Background decorations */}
@@ -143,7 +143,7 @@ export default function InsuranceStorySection() {
             <Instagram className="w-3.5 h-3.5 mr-1.5" />
             {t('stories.badge')}
           </Badge>
-          <h2 className={`text-2xl sm:text-3xl lg:text-5xl font-extrabold tracking-tight ${isDark ? 'text-white' : 'text-[#0A1330]'} leading-tight`}>
+          <h2 className={`text-2xl sm:text-3xl lg:text-5xl font-extrabold tracking-tight ${isDark ? 'text-white' : 'text-[#06140E]'} leading-tight`}>
             <span className="gradient-text-universal">
               &quot;{t('stories.heading1')}&quot;
             </span>{' '}
@@ -160,7 +160,7 @@ export default function InsuranceStorySection() {
           <button
             onClick={scrollLeft}
             className="hidden sm:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 items-center justify-center rounded-full border border-[#C98A1C]/30 text-[#C98A1C] hover:bg-[#C98A1C]/10 transition-all -translate-x-2"
-            style={{ background: isDark ? 'rgba(10,22,40,0.9)' : 'rgba(255,255,255,0.9)' }}
+            style={{ background: isDark ? 'rgba(8,26,19,0.9)' : 'rgba(255,255,255,0.9)' }}
             aria-label="Scroll left"
           >
             <ChevronLeft className="w-5 h-5" />
@@ -168,7 +168,7 @@ export default function InsuranceStorySection() {
           <button
             onClick={scrollRight}
             className="hidden sm:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 items-center justify-center rounded-full border border-[#C98A1C]/30 text-[#C98A1C] hover:bg-[#C98A1C]/10 transition-all translate-x-2"
-            style={{ background: isDark ? 'rgba(10,22,40,0.9)' : 'rgba(255,255,255,0.9)' }}
+            style={{ background: isDark ? 'rgba(8,26,19,0.9)' : 'rgba(255,255,255,0.9)' }}
             aria-label="Scroll right"
           >
             <ChevronRight className="w-5 h-5" />
@@ -328,7 +328,7 @@ export default function InsuranceStorySection() {
               transition={{ type: 'spring', stiffness: 300, damping: 25 }}
               className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl border border-[#C98A1C]/25 shadow-2xl"
               style={{
-                background: 'linear-gradient(180deg, #0F1D30 0%, #0A1330 100%)',
+                background: 'linear-gradient(180deg, #0F1D30 0%, #06140E 100%)',
                 scrollbarWidth: 'thin',
               }}
               onClick={(e) => e.stopPropagation()}
@@ -349,7 +349,7 @@ export default function InsuranceStorySection() {
                   alt={st(currentStory.id, 'tagline')}
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0A1330] via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#06140E] via-transparent to-transparent" />
 
                 {/* Story number */}
                 <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#060B1E]/80 border border-[#C98A1C]/30 text-xs font-bold text-[#C98A1C]">

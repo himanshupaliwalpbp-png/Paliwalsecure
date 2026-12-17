@@ -28,11 +28,11 @@ import {
 import { ShinyButton } from '@/components/ui/shiny-button';
 
 const WA = 'https://wa.me/919257877312';
-const SIENNA = '#B8482C';
-const MAROON = '#8B3520';
+const SIENNA = '#0C6B4F';
+const MAROON = '#094A36';
 const GOLD = '#C98A1C';
 const GOLD_L = '#E8C97E';
-const INK = '#0E1116';
+const INK = '#0C1712';
 
 /* ── Insurance categories ─────────────────────────────────────────────── */
 const CATEGORIES = [
@@ -126,7 +126,7 @@ export default function ClientContent() {
       {/* ═══════════ HERO ═══════════ */}
       <section
         className="nl-dark-hero relative overflow-hidden py-14 md:py-20"
-        style={{ background: `linear-gradient(135deg, #1A130C 0%, ${MAROON} 55%, ${INK} 100%)` }}
+        style={{ background: `linear-gradient(135deg, #06140E 0%, ${MAROON} 55%, ${INK} 100%)` }}
       >
         <div className="orb orb-1" />
         <div className="orb orb-2" />
@@ -184,7 +184,7 @@ export default function ClientContent() {
 
       {/* ═══════════ INSURANCE CATEGORIES ═══════════ */}
       <section id="categories" className="max-w-6xl mx-auto px-4 sm:px-6 py-14 md:py-16 scroll-mt-24">
-        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(184,72,44,0.1)', color: SIENNA, border: '1px solid rgba(184,72,44,0.25)' }}>
+        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(12,107,79,0.1)', color: SIENNA, border: '1px solid rgba(12,107,79,0.25)' }}>
           <Shield className="w-3.5 h-3.5 shrink-0" />
           <span>INSURANCE CATEGORIES</span>
         </div>
@@ -257,7 +257,7 @@ export default function ClientContent() {
 
       {/* ═══════════ BANKING PARTNERSHIP ═══════════ */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-14 md:py-16">
-        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(139,53,32,0.1)', color: MAROON, border: '1px solid rgba(139,53,32,0.25)' }}>
+        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(9,74,54,0.1)', color: MAROON, border: '1px solid rgba(9,74,54,0.25)' }}>
           <Landmark className="w-3.5 h-3.5 shrink-0" />
           <span>BANKING PARTNERSHIP</span>
         </div>

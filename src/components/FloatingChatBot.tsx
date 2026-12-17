@@ -364,17 +364,17 @@ function TypingIndicator({ thinkingText }: { thinkingText: string }) {
         animate={{ scale: [1, 1.06, 1] }}
         transition={{ duration: 1.5, repeat: Infinity, ease: 'easeInOut' }}
       >
-        <Bot className="w-4 h-4 text-[#FDF6EC] drop-shadow-sm" />
+        <Bot className="w-4 h-4 text-[#F2F7F0] drop-shadow-sm" />
       </motion.div>
       {/* LUMEN v17: soft-gold cream bubble on light panel */}
-      <div className="bg-[#F8EFD3]/85 dark:bg-[#1E293B] rounded-2xl rounded-tl-sm px-4 py-3 border border-[#D4A853]/35 dark:border-white/8 shadow-sm">
+      <div className="bg-[#F4EED3]/85 dark:bg-[#1E293B] rounded-2xl rounded-tl-sm px-4 py-3 border border-[#D4A853]/35 dark:border-white/8 shadow-sm">
         <div className="flex items-center gap-2">
           <div className="flex items-center gap-1.5">
             <span className="igpt-dot" />
             <span className="igpt-dot" />
             <span className="igpt-dot" />
           </div>
-          <span className="text-[10px] text-[#8F5A1E] dark:text-[#E8C872]/80 font-semibold tracking-wide">{thinkingText}</span>
+          <span className="text-[10px] text-[#7A611C] dark:text-[#E8C872]/80 font-semibold tracking-wide">{thinkingText}</span>
         </div>
       </div>
     </div>
@@ -1212,7 +1212,7 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
           >
             {/* Pulse ring */}
             <motion.div
-              className="absolute inset-0 rounded-full bg-[#B8482C]/40"
+              className="absolute inset-0 rounded-full bg-[#0C6B4F]/40"
               animate={{ scale: [1, 1.55], opacity: [0.55, 0] }}
               transition={{ duration: 2, repeat: Infinity, ease: 'easeOut' }}
             />
@@ -1225,18 +1225,18 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
               onClick={openChat}
               whileHover={{ scale: 1.06 }}
               whileTap={{ scale: 0.94 }}
-              className="relative w-14 h-14 md:w-16 md:h-16 rounded-full text-[#FDF6EC] shadow-2xl cursor-pointer flex items-center justify-center gap-1.5 border border-[#E8C872]/40"
+              className="relative w-14 h-14 md:w-16 md:h-16 rounded-full text-[#F2F7F0] shadow-2xl cursor-pointer flex items-center justify-center gap-1.5 border border-[#E8C872]/40"
               style={{
-                background: 'linear-gradient(135deg, #C2552F 0%, #8F2F1E 48%, #5E1223 100%)',
-                boxShadow: '0 8px 32px -4px rgba(94, 18, 35, 0.5), 0 0 42px -8px rgba(232, 200, 114, 0.45), inset 0 1px 0 rgba(255, 240, 210, 0.3)',
+                background: 'linear-gradient(135deg, #0D7A58 0%, #094A36 48%, #07301F 100%)',
+                boxShadow: '0 8px 32px -4px rgba(7, 48, 31, 0.5), 0 0 42px -8px rgba(232, 200, 114, 0.45), inset 0 1px 0 rgba(255, 240, 210, 0.3)',
               }}
               aria-label="Open InsureGPT AI Chat"
             >
               <Brain className="w-6 h-6 md:w-7 md:h-7 drop-shadow-sm" />
-              <span className="absolute top-0.5 right-0.5 w-2 h-2 rounded-full bg-emerald-400 ring-2 ring-[#5E1223]" />
+              <span className="absolute top-0.5 right-0.5 w-2 h-2 rounded-full bg-emerald-400 ring-2 ring-[#07301F]" />
             </motion.button>
             {/* Label */}
-            <div className="absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-md glass-premium text-[10px] font-bold text-[#8F5A1E] dark:text-[#E8C872] tracking-wider shadow-lg shadow-black/10">
+            <div className="absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-md glass-premium text-[10px] font-bold text-[#7A611C] dark:text-[#E8C872] tracking-wider shadow-lg shadow-black/10">
               InsureGPT
             </div>
           </motion.div>
@@ -1250,11 +1250,11 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
             initial={{ opacity: 0, y: 20, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.9 }}
-            className="fixed left-1/2 -translate-x-1/2 z-[45] md:z-[70] flex items-center gap-2 text-[#FDF6EC] px-4 py-2.5 rounded-full shadow-xl cursor-pointer transition-bottom duration-300 border border-[#E8C872]/40"
+            className="fixed left-1/2 -translate-x-1/2 z-[45] md:z-[70] flex items-center gap-2 text-[#F2F7F0] px-4 py-2.5 rounded-full shadow-xl cursor-pointer transition-bottom duration-300 border border-[#E8C872]/40"
             style={{
               bottom: stickyCTAVisible ? '88px' : '24px',
-              background: 'linear-gradient(135deg, #C2552F 0%, #8F2F1E 48%, #5E1223 100%)',
-              boxShadow: '0 10px 34px -6px rgba(94, 18, 35, 0.55), inset 0 1px 0 rgba(255, 240, 210, 0.25)',
+              background: 'linear-gradient(135deg, #0D7A58 0%, #094A36 48%, #07301F 100%)',
+              boxShadow: '0 10px 34px -6px rgba(7, 48, 31, 0.55), inset 0 1px 0 rgba(255, 240, 210, 0.25)',
             }}
             onClick={() => setIsMinimized(false)}
           >
@@ -1276,7 +1276,7 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[69] bg-[#0E1116]/50 md:hidden"
+            className="fixed inset-0 z-[69] bg-[#0C1712]/50 md:hidden"
             onClick={() => { setIsOpen(false); closeInsureGPT(); }}
           />
           <motion.div
@@ -1291,10 +1291,10 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                        md:rounded-3xl
                        flex flex-col overflow-hidden rounded-2xl
                        igpt-frame glass-premium
-                       shadow-[0_24px_80px_-12px_rgba(94,18,35,0.28),0_0_1px_0_rgba(255,255,255,0.05)_inset]"
+                       shadow-[0_24px_80px_-12px_rgba(7,48,31,0.28),0_0_1px_0_rgba(255,255,255,0.05)_inset]"
           >
             {/* ── Chat Header — LUMEN v17: ivory band (light) / deep maroon (dark) ── */}
-            <div className="igpt-header relative shrink-0 border-b border-[#B8482C]/12 dark:border-[#E8C872]/15">
+            <div className="igpt-header relative shrink-0 border-b border-[#0C6B4F]/12 dark:border-[#E8C872]/15">
 
               <div className="relative z-10 px-4 py-3 flex items-center justify-between">
                 {/* Left: Avatar + Info */}
@@ -1304,23 +1304,23 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                     variant="ghost"
                     size="icon"
                     onClick={() => setShowHistory(true)}
-                    className="h-8 w-8 rounded-full text-[#5E1223]/60 dark:text-white/60 hover:text-[#B8482C] dark:hover:text-[#E8C872] hover:bg-[#B8482C]/10 dark:hover:bg-white/10 shrink-0"
+                    className="h-8 w-8 rounded-full text-[#07301F]/60 dark:text-white/60 hover:text-[#0C6B4F] dark:hover:text-[#E8C872] hover:bg-[#0C6B4F]/10 dark:hover:bg-white/10 shrink-0"
                     aria-label="Chat history"
                   >
                     <History className="w-3.5 h-3.5" />
                   </Button>
                   <div className="relative">
                     <div className="igpt-avatar w-10 h-10">
-                      <Brain className="w-5 h-5 text-[#FDF6EC] drop-shadow-sm" />
+                      <Brain className="w-5 h-5 text-[#F2F7F0] drop-shadow-sm" />
                     </div>
                     <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-emerald-500 rounded-full border-2 border-[#FAF6ED] dark:border-[#2A0C15] ring-1 ring-emerald-400/30" />
                   </div>
                   <div className="min-w-0">
-                    <h3 className="font-bold text-base leading-tight text-[#0E1116] dark:text-[#FDF6EC] whitespace-nowrap">InsureGPT</h3>
+                    <h3 className="font-bold text-base leading-tight text-[#0C1712] dark:text-[#F2F7F0] whitespace-nowrap">InsureGPT</h3>
                     <div className="flex items-center gap-1.5 mt-0.5">
                       <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse shrink-0" />
-                      <span className="text-[10px] text-[#2D7A77] dark:text-emerald-400/80 font-medium whitespace-nowrap">{t('chatBot.onlineLabel') || 'Online'}</span>
-                      <Sparkles className="w-2.5 h-2.5 text-[#8F5A1E] dark:text-[#E8C872] shrink-0" />
+                      <span className="text-[10px] text-[#12967E] dark:text-emerald-400/80 font-medium whitespace-nowrap">{t('chatBot.onlineLabel') || 'Online'}</span>
+                      <Sparkles className="w-2.5 h-2.5 text-[#7A611C] dark:text-[#E8C872] shrink-0" />
                     </div>
                   </div>
                 </div>
@@ -1330,12 +1330,12 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                   {/* Language Toggle — Compact Globe button with badge */}
                   <button
                     onClick={handleLanguageToggle}
-                    className="flex items-center gap-1 bg-[#B8482C]/8 dark:bg-white/10 rounded-full px-2 py-1 mr-1 border border-[#B8482C]/25 dark:border-[#E8C872]/30 hover:bg-[#B8482C]/15 dark:hover:bg-[#E8C872]/20 hover:border-[#B8482C]/50 dark:hover:border-[#E8C872]/50 transition-all duration-200"
+                    className="flex items-center gap-1 bg-[#0C6B4F]/8 dark:bg-white/10 rounded-full px-2 py-1 mr-1 border border-[#0C6B4F]/25 dark:border-[#E8C872]/30 hover:bg-[#0C6B4F]/15 dark:hover:bg-[#E8C872]/20 hover:border-[#0C6B4F]/50 dark:hover:border-[#E8C872]/50 transition-all duration-200"
                     aria-label={`Switch language (current: ${language === 'hing' ? 'Hinglish' : language === 'en' ? 'English' : 'Hindi'})`}
                     title={language === 'hing' ? 'Hinglish — Click for Hindi' : language === 'en' ? 'English — Click for Hinglish' : 'हिन्दी — Click for English'}
                   >
-                    <Globe className="w-3 h-3 text-[#B8482C]/80 dark:text-[#E8C872]/80" />
-                    <span className="text-[10px] font-bold text-[#5E1223] dark:text-[#E8C872]">
+                    <Globe className="w-3 h-3 text-[#0C6B4F]/80 dark:text-[#E8C872]/80" />
+                    <span className="text-[10px] font-bold text-[#07301F] dark:text-[#E8C872]">
                       {language === 'hing' ? 'हिं' : language === 'hi' ? 'हि' : 'EN'}
                     </span>
                   </button>
@@ -1344,7 +1344,7 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                     variant="ghost"
                     size="icon"
                     onClick={() => setIsMinimized(true)}
-                    className="h-7 w-7 rounded-full text-[#5E1223]/50 dark:text-white/50 hover:text-[#B8482C] dark:hover:text-[#E8C872] hover:bg-[#B8482C]/10 dark:hover:bg-white/10 shrink-0"
+                    className="h-7 w-7 rounded-full text-[#07301F]/50 dark:text-white/50 hover:text-[#0C6B4F] dark:hover:text-[#E8C872] hover:bg-[#0C6B4F]/10 dark:hover:bg-white/10 shrink-0"
                     aria-label="Minimize chat"
                   >
                     <Minimize2 className="w-3 h-3" />
@@ -1354,7 +1354,7 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                     variant="ghost"
                     size="icon"
                     onClick={handleNewChat}
-                    className="h-7 w-7 rounded-full text-[#5E1223]/50 dark:text-white/50 hover:text-[#B8482C] dark:hover:text-[#E8C872] hover:bg-[#D4A853]/25 dark:hover:bg-[#E8C872]/10 shrink-0"
+                    className="h-7 w-7 rounded-full text-[#07301F]/50 dark:text-white/50 hover:text-[#0C6B4F] dark:hover:text-[#E8C872] hover:bg-[#D4A853]/25 dark:hover:bg-[#E8C872]/10 shrink-0"
                     aria-label="New chat"
                   >
                     <Sparkles className="w-3 h-3" />
@@ -1367,7 +1367,7 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                       setIsOpen(false);
                       closeInsureGPT();
                     }}
-                    className="h-9 w-9 rounded-full text-[#5E1223]/80 dark:text-[#F8FAFC] hover:text-red-600 dark:hover:text-white hover:bg-red-500/15 dark:hover:bg-red-500/80 shrink-0 transition-all duration-200 ring-1 ring-[#5E1223]/15 dark:ring-white/20 hover:ring-red-300/50"
+                    className="h-9 w-9 rounded-full text-[#07301F]/80 dark:text-[#F8FAFC] hover:text-red-600 dark:hover:text-white hover:bg-red-500/15 dark:hover:bg-red-500/80 shrink-0 transition-all duration-200 ring-1 ring-[#07301F]/15 dark:ring-white/20 hover:ring-red-300/50"
                     aria-label="Close chat"
                     title="Close"
                   >
@@ -1416,11 +1416,11 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                           animate={isCurrentlyStreaming ? { scale: [1, 1.06, 1] } : {}}
                           transition={isCurrentlyStreaming ? { duration: 1.5, repeat: Infinity, ease: 'easeInOut' } : {}}
                         >
-                          <Bot className="w-4 h-4 text-[#FDF6EC] drop-shadow-sm" />
+                          <Bot className="w-4 h-4 text-[#F2F7F0] drop-shadow-sm" />
                         </motion.div>
                       ) : (
-                        <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#C2552F] to-[#5E1223] flex items-center justify-center shrink-0 mt-0.5 shadow-sm ring-1 ring-[#B8482C]/25">
-                          <User className="w-4 h-4 text-[#FDF6EC]" />
+                        <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#0D7A58] to-[#07301F] flex items-center justify-center shrink-0 mt-0.5 shadow-sm ring-1 ring-[#0C6B4F]/25">
+                          <User className="w-4 h-4 text-[#F2F7F0]" />
                         </div>
                       )}
 
@@ -1428,8 +1428,8 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                       <div
                         className={`max-w-[80%] relative break-words ${
                           msg.role === 'user'
-                            ? 'bg-gradient-to-br from-[#C2552F] to-[#5E1223] text-[#FDF6EC] rounded-2xl rounded-tr-sm px-4 py-3 shadow-lg ring-1 ring-[#5E1223]/20'
-                            : 'bg-[#F8EFD3]/85 dark:bg-[#1E293B] text-[#2A1608] dark:text-[#F8FAFC] rounded-2xl rounded-tl-sm px-4 py-3 border border-[#D4A853]/35 dark:border-white/8 shadow-sm'
+                            ? 'bg-gradient-to-br from-[#0D7A58] to-[#07301F] text-[#F2F7F0] rounded-2xl rounded-tr-sm px-4 py-3 shadow-lg ring-1 ring-[#07301F]/20'
+                            : 'bg-[#F4EED3]/85 dark:bg-[#1E293B] text-[#2A1608] dark:text-[#F8FAFC] rounded-2xl rounded-tl-sm px-4 py-3 border border-[#D4A853]/35 dark:border-white/8 shadow-sm'
                         }`}
                       >
                         {msg.role === 'bot' ? (
@@ -1443,13 +1443,13 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                             {/* TTS Play Button + Timestamp — only show when not streaming */}
                             {!isCurrentlyStreaming && (
                               <div className="flex items-center justify-between mt-1.5">
-                                <p className="text-[9px] text-[#8F5A1E]/60 dark:text-[#94A3B8]">
+                                <p className="text-[9px] text-[#7A611C]/60 dark:text-[#94A3B8]">
                                   {formatTimestamp(msg.timestamp)}
                                 </p>
                                 {/* TTS / Audio button */}
                                 <button
                                   onClick={() => playTTS(msg.id, msg.content)}
-                                  className="flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[9px] font-medium text-[#8F5A1E]/70 dark:text-[#E8C872]/70 hover:text-[#8F5A1E] dark:hover:text-[#E8C872] hover:bg-[#D4A853]/10 dark:hover:bg-[#D4A853]/10 transition-all duration-200"
+                                  className="flex items-center gap-1 px-1.5 py-0.5 rounded-full text-[9px] font-medium text-[#7A611C]/70 dark:text-[#E8C872]/70 hover:text-[#7A611C] dark:hover:text-[#E8C872] hover:bg-[#D4A853]/10 dark:hover:bg-[#D4A853]/10 transition-all duration-200"
                                   aria-label={isPlayingTTS ? 'Stop audio' : 'Play audio'}
                                   disabled={isLoadingTTS}
                                 >
@@ -1473,7 +1473,7 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                         ) : (
                           <>
                             <p className="text-[13.5px] leading-relaxed font-medium">{msg.content}</p>
-                            <p className="text-[9px] mt-1 text-[#FDF6EC]/55 text-right">
+                            <p className="text-[9px] mt-1 text-[#F2F7F0]/55 text-right">
                               {formatTimestamp(msg.timestamp)}
                             </p>
                           </>
@@ -1493,7 +1493,7 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                   <div className="flex justify-center mt-2">
                     <Button
                       onClick={handleStopGenerating}
-                      className="h-7 px-3 rounded-full bg-[#FDF9F0] dark:bg-[#1E293B] border border-[#D4A853]/40 dark:border-[#D4A853]/30 text-[#8F5A1E] dark:text-[#E8C872] text-[11px] font-semibold hover:bg-[#D4A853]/15 dark:hover:bg-[#D4A853]/15 hover:border-[#D4A853]/60 dark:hover:border-[#D4A853]/60 transition-all"
+                      className="h-7 px-3 rounded-full bg-[#FDF9F0] dark:bg-[#1E293B] border border-[#D4A853]/40 dark:border-[#D4A853]/30 text-[#7A611C] dark:text-[#E8C872] text-[11px] font-semibold hover:bg-[#D4A853]/15 dark:hover:bg-[#D4A853]/15 hover:border-[#D4A853]/60 dark:hover:border-[#D4A853]/60 transition-all"
                     >
                       <Square className="w-2.5 h-2.5 mr-1.5 fill-current" />
                       {langConfig.stopGenerating}
@@ -1548,7 +1548,7 @@ export function FloatingChatBot({ profile }: { profile?: any }) {
                   className={`h-10 w-10 rounded-full shrink-0 transition-all duration-200 ${
                     isRecording
                       ? 'bg-red-500/20 border border-red-500/40 text-red-400 hover:bg-red-500/30'
-                      : 'bg-[#FDF9F0] dark:bg-[#1E293B] border border-[#E8E0CC] dark:border-white/10 text-[#6E6A5E] dark:text-[#94A3B8] hover:text-[#8F5A1E] dark:hover:text-[#E8C872] hover:bg-[#D4A853]/10 dark:hover:bg-[#D4A853]/10 hover:border-[#D4A853]/40 dark:hover:border-[#D4A853]/40'
+                      : 'bg-[#FDF9F0] dark:bg-[#1E293B] border border-[#E8E0CC] dark:border-white/10 text-[#6E6A5E] dark:text-[#94A3B8] hover:text-[#7A611C] dark:hover:text-[#E8C872] hover:bg-[#D4A853]/10 dark:hover:bg-[#D4A853]/10 hover:border-[#D4A853]/40 dark:hover:border-[#D4A853]/40'
                   }`}
                   disabled={isLoading || !!streamingMsgId}
                   aria-label={isRecording ? 'Stop recording' : 'Start voice input'}

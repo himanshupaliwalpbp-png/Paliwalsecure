@@ -15,7 +15,7 @@ interface InsurerData {
 const insurers: InsurerData[] = [
   { name: 'LIC', initials: 'LI', color: 'from-[#162D5A] to-[#2A4070]', price: '₹499' },
   { name: 'HDFC ERGO', initials: 'HE', color: 'from-[#0F1C40] to-[#162D5A]', price: '₹549' },
-  { name: 'Bajaj Allianz', initials: 'BA', color: 'from-[#0A1330] to-[#162D5A]', price: '₹399' },
+  { name: 'Bajaj Allianz', initials: 'BA', color: 'from-[#06140E] to-[#162D5A]', price: '₹399' },
   { name: 'Star Health', initials: 'SH', color: 'from-[#C98A1C] to-[#E0A830]', price: '₹499' },
   { name: 'TATA AIG', initials: 'TA', color: 'from-[#162D5A] to-[#1E3870]', price: '₹449' },
   { name: 'ICICI Lombard', initials: 'IL', color: 'from-[#F59E0B] to-[#D97706]', price: '₹529' },
@@ -66,7 +66,7 @@ export default function InsurerTicker() {
 
               {/* Name and price */}
               <div className="flex flex-col gap-0.5">
-                <span className={`text-xs sm:text-sm lg:text-base font-semibold whitespace-nowrap ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>
+                <span className={`text-xs sm:text-sm lg:text-base font-semibold whitespace-nowrap ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
                   {insurer.name}
                 </span>
                 <span className={`text-[10px] sm:text-xs lg:text-sm whitespace-nowrap font-mono ${isDark ? 'text-[#8A96A8]' : 'text-[#6B7280]'}`}>

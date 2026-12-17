@@ -1,5 +1,5 @@
 /**
- * Insurance Calculator Library for PaliwalSecure.in
+ * Insurance Calculator Library for Paliwal Secure.in
  *
  * Provides premium calculation functions for:
  * - Motor Insurance (Car & Bike) across 6 insurers

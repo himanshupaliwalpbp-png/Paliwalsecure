@@ -100,7 +100,7 @@ export const ANSWER_FIRST_TEMPLATES: Record<string, AnswerFirstInput> = {
       'Loading factors: Diabetes +30%, Hypertension +15%, Heart condition +50%, Smoking +25%.',
       'Metro cities (Mumbai, Delhi, Bengaluru) have 15% higher premiums due to healthcare costs.',
     ],
-    cta: 'Compare health insurance plans at PaliwalSecure.in or WhatsApp +91 9257877312 for personalized advice.',
+    cta: 'Compare health insurance plans at Paliwal Secure.in or WhatsApp +91 9257877312 for personalized advice.',
   },
   'car-insurance-cost': {
     topic: 'Car Insurance Cost in India',
@@ -117,7 +117,7 @@ export const ANSWER_FIRST_TEMPLATES: Record<string, AnswerFirstInput> = {
       'Key add-ons: Zero Depreciation, Engine Protect, Roadside Assistance, Return to Invoice.',
       'IRDAI mandates 3-year TP for new cars and 5-year TP for new two-wheelers.',
     ],
-    cta: 'Get instant car insurance quotes at PaliwalSecure.in or WhatsApp +91 9257877312.',
+    cta: 'Get instant car insurance quotes at Paliwal Secure.in or WhatsApp +91 9257877312.',
   },
   'term-insurance-cost': {
     topic: 'Term Insurance Cost in India',
@@ -134,7 +134,7 @@ export const ANSWER_FIRST_TEMPLATES: Record<string, AnswerFirstInput> = {
       'Claim settlement ratio: LIC 98.6%, HDFC Life 99.3%, SBI Life 97.8%.',
       'Free-look period: 15-30 days to return policy if unsatisfied.',
     ],
-    cta: 'Compare term plans at PaliwalSecure.in or WhatsApp +91 9257877312.',
+    cta: 'Compare term plans at Paliwal Secure.in or WhatsApp +91 9257877312.',
   },
   'claim-settlement': {
     topic: 'Insurance Claim Settlement in India',
@@ -151,7 +151,7 @@ export const ANSWER_FIRST_TEMPLATES: Record<string, AnswerFirstInput> = {
       'Top 5 claim rejection reasons: Non-disclosure of pre-existing conditions, waiting period violation, policy lapse, exclusion, incorrect documentation.',
       'Grievance redressal: First contact insurer, then IRDAI Bima Bharosa portal, then Insurance Ombudsman.',
     ],
-    cta: 'Get claim assistance at PaliwalSecure.in or WhatsApp +91 9257877312.',
+    cta: 'Get claim assistance at Paliwal Secure.in or WhatsApp +91 9257877312.',
   },
   'ev-insurance': {
     topic: 'EV Insurance in India',
@@ -168,7 +168,7 @@ export const ANSWER_FIRST_TEMPLATES: Record<string, AnswerFirstInput> = {
       'EV insurance covers battery degradation only with specific add-ons, not in base policy.',
       'Ola S1 Pro TP rate: ₹1,015/year vs ₹1,194 for petrol scooter equivalent.',
     ],
-    cta: 'Compare EV insurance at PaliwalSecure.in or WhatsApp +91 9257877312.',
+    cta: 'Compare EV insurance at Paliwal Secure.in or WhatsApp +91 9257877312.',
   },
 };
 

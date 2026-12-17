@@ -857,7 +857,7 @@ function MotorTab() {
             {/* Calculate button */}
             <Button
               onClick={calculate}
-              className="w-full bg-gradient-to-r from-[#C98A1C] to-[#0A1330] hover:from-[#0A1330] hover:to-[#0F1C40] text-white rounded-xl h-12 text-base font-semibold gap-2 shadow-lg shadow-[#C98A1C]/20 transition-all duration-300"
+              className="w-full bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#0F1C40] text-white rounded-xl h-12 text-base font-semibold gap-2 shadow-lg shadow-[#C98A1C]/20 transition-all duration-300"
             >
               <Calculator className="w-4 h-4" />
               Calculate {isHindi ? 'मोटर प्रीमियम' : 'Motor Premium'}

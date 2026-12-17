@@ -392,8 +392,8 @@ export default function InstagramFeedSection() {
       className="relative py-12 sm:py-16 lg:py-24 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #0A1330 0%, #0F1D30 50%, #0A1330 100%)'
-          : 'linear-gradient(180deg, #FAFAF8 0%, #F0F4FF 50%, #FAFAF8 100%)',
+          ? 'linear-gradient(180deg, #06140E 0%, #0F1D30 50%, #06140E 100%)'
+          : 'linear-gradient(180deg, #FAFAF8 0%, #EFF6F1 50%, #FAFAF8 100%)',
       }}
     >
       {/* Background decorations */}
@@ -412,7 +412,7 @@ export default function InstagramFeedSection() {
             <Instagram className="w-3.5 h-3.5 mr-1.5" />
             {t('igFeed.badge')}
           </Badge>
-          <h2 className={`text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-extrabold tracking-tight ${isDark ? 'text-white' : 'text-[#0A1330]'} leading-tight`}>
+          <h2 className={`text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-extrabold tracking-tight ${isDark ? 'text-white' : 'text-[#06140E]'} leading-tight`}>
             {t('igFeed.title')}{' '}
             <span
               className="bg-clip-text text-transparent"
@@ -451,7 +451,7 @@ export default function InstagramFeedSection() {
                     className="w-10 h-10 sm:w-12 sm:h-12 rounded-full p-[2px]"
                     style={{ background: INSTAGRAM_GRADIENT }}
                   >
-                    <div className="w-full h-full rounded-full bg-[#0A1330] flex items-center justify-center">
+                    <div className="w-full h-full rounded-full bg-[#06140E] flex items-center justify-center">
                       <span className="text-sm sm:text-base font-bold text-[#C98A1C]">P</span>
                     </div>
                   </div>
@@ -663,7 +663,7 @@ export default function InstagramFeedSection() {
 
                     {/* Caption */}
                     <p className={`text-xs sm:text-sm ${isDark ? 'text-white/85' : 'text-[#1A1A2E]/75'} leading-relaxed line-clamp-3`}>
-                      <span className={`font-semibold ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>paliwalinsure</span>{' '}
+                      <span className={`font-semibold ${isDark ? 'text-white' : 'text-[#06140E]'}`}>paliwalinsure</span>{' '}
                       {post.caption}
                     </p>
 
@@ -786,7 +786,7 @@ export default function InstagramFeedSection() {
 
                   {/* Caption */}
                   <p className={`text-xs sm:text-sm ${isDark ? 'text-white/85' : 'text-[#1A1A2E]/75'} leading-relaxed line-clamp-3`}>
-                    <span className={`font-semibold ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>paliwalinsure</span>{' '}
+                    <span className={`font-semibold ${isDark ? 'text-white' : 'text-[#06140E]'}`}>paliwalinsure</span>{' '}
                     {post.caption}
                   </p>
 
@@ -902,7 +902,7 @@ export default function InstagramFeedSection() {
                     className="w-8 h-8 rounded-full p-[2px]"
                     style={{ background: INSTAGRAM_GRADIENT }}
                   >
-                    <div className="w-full h-full rounded-full bg-[#0A1330] flex items-center justify-center">
+                    <div className="w-full h-full rounded-full bg-[#06140E] flex items-center justify-center">
                       <span className="text-[9px] font-bold text-[#C98A1C]">P</span>
                     </div>
                   </div>

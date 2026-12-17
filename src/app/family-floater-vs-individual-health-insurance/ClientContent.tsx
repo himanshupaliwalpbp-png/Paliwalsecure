@@ -53,11 +53,11 @@ export default function FamilyFloaterVsIndividualClientContent() {
             <BookOpen className="w-3.5 h-3.5 shrink-0" />
             <span>Health Insurance Guide 2026</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
-            <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">Family Floater vs Individual</span>{' '}
+          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">Family Floater vs Individual</span>{' '}
             <span>Health Insurance</span>
           </h1>
-          <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             {lang === 'hi' ? 'क्या आपको फैमिली फ्लोटर खरीदना चाहिए या इंडिविजुअल? फायदे, नुकसान, प्रीमियम और क्लेम परिदृश्यों की तुलना करें।' : 'Should you buy family floater or individual? Compare pros, cons, premiums, and claim scenarios.'}
           </p>
         </div>
@@ -139,7 +139,7 @@ export default function FamilyFloaterVsIndividualClientContent() {
       </section>
       <AuthorBio />
 
-      <section className="py-16 bg-gradient-to-b from-[#0A1330] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">{lang === 'hi' ? 'सही प्लान चुनें' : 'Choose the Right Plan'}</h2>
           <p className="text-white/70 mb-8 max-w-2xl mx-auto">{lang === 'hi' ? 'WhatsApp पर मुफ़्त सलाह प्राप्त करें।' : 'Get free advice on WhatsApp — we\'ll help you decide.'}</p>

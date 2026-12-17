@@ -7,7 +7,7 @@ import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 export const metadata: Metadata = generatePageMetadata({
   title: "Home Insurance India – Protect Your Home & Belongings from ₹100/Month",
   description:
-    "Compare home insurance plans from ICICI Lombard, Bajaj Allianz, HDFC ERGO, SBI General & New India Assurance. Premiums from ₹100/month. Coverage up to ₹1 Cr. Get AI-powered recommendations from PaliwalSecure.in.",
+    "Compare home insurance plans from ICICI Lombard, Bajaj Allianz, HDFC ERGO, SBI General & New India Assurance. Premiums from ₹100/month. Coverage up to ₹1 Cr. Get AI-powered recommendations from Paliwal Secure.in.",
   slug: "/home-insurance",
 });
 

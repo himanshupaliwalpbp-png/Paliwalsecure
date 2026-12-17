@@ -92,10 +92,10 @@ export default function ServicesSection() {
   return (
     <section
       dir="ltr"
-      className="relative py-16 sm:py-24 bg-[#F8FAFC] dark:bg-[#071B3B] scroll-mt-16 overflow-hidden"
+      className="relative py-16 sm:py-24 bg-[#F8FAFC] dark:bg-[#07231A] scroll-mt-16 overflow-hidden"
     >
       {/* Decorative radial glows */}
-      <div className="absolute top-20 right-10 w-[500px] h-[500px] bg-[#2563EB]/[0.04] dark:bg-[#2563EB]/[0.06] rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-20 right-10 w-[500px] h-[500px] bg-[#0C6B4F]/[0.04] dark:bg-[#0C6B4F]/[0.06] rounded-full blur-[150px] pointer-events-none" />
       <div className="absolute bottom-20 left-10 w-[400px] h-[400px] bg-[#F4B400]/[0.04] dark:bg-[#F4B400]/[0.06] rounded-full blur-[150px] pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -109,16 +109,16 @@ export default function ServicesSection() {
         >
           <Badge
             variant="outline"
-            className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/80 dark:bg-[#F4B400]/10 border border-[#F4B400]/30 dark:border-[#F4B400]/25 text-sm font-semibold text-[#071B3B] dark:text-[#F4B400] mb-5 backdrop-blur-sm"
+            className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/80 dark:bg-[#F4B400]/10 border border-[#F4B400]/30 dark:border-[#F4B400]/25 text-sm font-semibold text-[#07231A] dark:text-[#F4B400] mb-5 backdrop-blur-sm"
           >
             🛡️ {t('services.badge')}
           </Badge>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight font-heading text-[#071B3B] dark:text-white">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight font-heading text-[#07231A] dark:text-white">
             {t('services.heading')}
           </h2>
 
-          <p className="mt-4 text-[#071B3B]/70 dark:text-white/70 leading-relaxed text-base sm:text-lg">
+          <p className="mt-4 text-[#07231A]/70 dark:text-white/70 leading-relaxed text-base sm:text-lg">
             {t('services.description')}
           </p>
         </motion.div>
@@ -142,17 +142,17 @@ export default function ServicesSection() {
                 className="group"
               >
                 <Link href={cat.href} className="block h-full">
-                  <div className="relative h-full rounded-2xl bg-white/80 dark:bg-[#071B3B]/70 backdrop-blur-xl border border-white/20 dark:border-[#F4B400]/15 shadow-lg shadow-black/[0.03] dark:shadow-black/20 p-5 sm:p-6 flex flex-col transition-all duration-300 group-hover:border-[#F4B400]/40 dark:group-hover:border-[#F4B400]/40 group-hover:shadow-xl group-hover:shadow-[#F4B400]/[0.08] dark:group-hover:shadow-[#F4B400]/[0.12]">
+                  <div className="relative h-full rounded-2xl bg-white/80 dark:bg-[#07231A]/70 backdrop-blur-xl border border-white/20 dark:border-[#F4B400]/15 shadow-lg shadow-black/[0.03] dark:shadow-black/20 p-5 sm:p-6 flex flex-col transition-all duration-300 group-hover:border-[#F4B400]/40 dark:group-hover:border-[#F4B400]/40 group-hover:shadow-xl group-hover:shadow-[#F4B400]/[0.08] dark:group-hover:shadow-[#F4B400]/[0.12]">
                     {/* Emoji + Icon row */}
                     <div className="flex items-center gap-3 mb-4">
                       <span className="text-3xl leading-none">{cat.emoji}</span>
-                      <div className="w-10 h-10 rounded-xl bg-[#071B3B]/[0.06] dark:bg-[#F4B400]/10 flex items-center justify-center group-hover:bg-[#F4B400]/15 dark:group-hover:bg-[#F4B400]/20 transition-colors">
-                        <IconComp className="w-5 h-5 text-[#071B3B]/70 dark:text-[#F4B400]" />
+                      <div className="w-10 h-10 rounded-xl bg-[#07231A]/[0.06] dark:bg-[#F4B400]/10 flex items-center justify-center group-hover:bg-[#F4B400]/15 dark:group-hover:bg-[#F4B400]/20 transition-colors">
+                        <IconComp className="w-5 h-5 text-[#07231A]/70 dark:text-[#F4B400]" />
                       </div>
                     </div>
 
                     {/* Title */}
-                    <h3 className="text-lg sm:text-xl font-bold text-[#071B3B] dark:text-white font-heading leading-tight mb-1">
+                    <h3 className="text-lg sm:text-xl font-bold text-[#07231A] dark:text-white font-heading leading-tight mb-1">
                       {t(cat.titleKey)}
                     </h3>
 
@@ -162,16 +162,16 @@ export default function ServicesSection() {
                     </p>
 
                     {/* Key feature */}
-                    <p className="text-sm text-[#071B3B]/60 dark:text-white/60 leading-relaxed flex-1 mb-4">
+                    <p className="text-sm text-[#07231A]/60 dark:text-white/60 leading-relaxed flex-1 mb-4">
                       {t(cat.descKey)}
                     </p>
 
                     {/* CTA Button */}
-                    <div className="mt-auto pt-3 border-t border-[#071B3B]/[0.06] dark:border-white/10">
+                    <div className="mt-auto pt-3 border-t border-[#07231A]/[0.06] dark:border-white/10">
                       <Button
                         variant="outline"
                         size="sm"
-                        className="group/btn inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-xs sm:text-sm font-semibold border-[#071B3B]/20 dark:border-[#F4B400]/30 text-[#071B3B] dark:text-[#F4B400] hover:bg-[#F4B400] hover:text-white hover:border-[#F4B400] dark:hover:bg-[#F4B400] dark:hover:text-[#071B3B] dark:hover:border-[#F4B400] transition-all duration-200 bg-transparent"
+                        className="group/btn inline-flex items-center gap-1.5 rounded-full px-4 py-1.5 text-xs sm:text-sm font-semibold border-[#07231A]/20 dark:border-[#F4B400]/30 text-[#07231A] dark:text-[#F4B400] hover:bg-[#F4B400] hover:text-white hover:border-[#F4B400] dark:hover:bg-[#F4B400] dark:hover:text-[#07231A] dark:hover:border-[#F4B400] transition-all duration-200 bg-transparent"
                       >
                         {t('services.cta')}
                         <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform" />

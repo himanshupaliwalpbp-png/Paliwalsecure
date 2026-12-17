@@ -183,7 +183,7 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
   };
 
   return (
-    <main className="min-h-screen bg-[#FAF7F2] dark:bg-[#0E1116]">
+    <main className="min-h-screen bg-[#F5F4ED] dark:bg-[#0C1712]">
       {/* JSON-LD Structured Data */}
       <script
         type="application/ld+json"
@@ -201,12 +201,12 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
         <div className="absolute inset-0 section-glow" />
         <div className="relative max-w-5xl mx-auto">
           {/* Breadcrumb */}
-          <nav className="flex items-center gap-2 text-xs text-[#4A4F57] dark:text-[#A8B0C2] mb-6">
-            <Link href="/" className="hover:text-[#B8482C] dark:hover:text-[#E8C872]">Home</Link>
+          <nav className="flex items-center gap-2 text-xs text-[#3A463F] dark:text-[#9DB4A8] mb-6">
+            <Link href="/" className="hover:text-[#0C6B4F] dark:hover:text-[#E8C872]">Home</Link>
             <span>›</span>
-            <Link href="/insurance-agent" className="hover:text-[#B8482C] dark:hover:text-[#E8C872]">Insurance Agents</Link>
+            <Link href="/insurance-agent" className="hover:text-[#0C6B4F] dark:hover:text-[#E8C872]">Insurance Agents</Link>
             <span>›</span>
-            <span className="text-[#0E1116] dark:text-[#FAF7F2] font-medium">{cityData.name}</span>
+            <span className="text-[#0C1712] dark:text-[#F5F4ED] font-medium">{cityData.name}</span>
           </nav>
 
           <div className="text-center">
@@ -217,11 +217,11 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
               {cityData.name}, {cityData.state} · {tierLabel} City
             </div>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#0E1116] dark:text-[#FAF7F2] mb-4">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#0C1712] dark:text-[#F5F4ED] mb-4">
               Insurance Agent in{' '}
-              <span className="text-[#B8482C] dark:text-[#E8C872]">{cityData.name}</span>
+              <span className="text-[#0C6B4F] dark:text-[#E8C872]">{cityData.name}</span>
             </h1>
-            <p className="text-base sm:text-lg text-[#4A4F57] dark:text-[#A8B0C2] max-w-3xl mx-auto mb-8">
+            <p className="text-base sm:text-lg text-[#3A463F] dark:text-[#9DB4A8] max-w-3xl mx-auto mb-8">
               IRDAI Registered POSP (IP429834) · 51+ insurers compared · 500+ families served in {cityData.state}
               <br />
               <span className="text-sm">Free consultation · {tierLabel} city rates · Cashless claims support</span>
@@ -236,7 +236,7 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
                 </Button>
               </a>
               <a href="https://wa.me/919257877312">
-                <Button variant="outline" className="border-[#B8482C] text-[#B8482C] hover:bg-[#FBE8E1]">
+                <Button variant="outline" className="border-[#0C6B4F] text-[#0C6B4F] hover:bg-[#E0F1E8]">
                   <Phone className="w-4 h-4 mr-2" />
                   Call 92578-77312
                 </Button>
@@ -250,7 +250,7 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
             </div>
 
             {/* Trust badges */}
-            <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-[#4A4F57] dark:text-[#A8B0C2]">
+            <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-[#3A463F] dark:text-[#9DB4A8]">
               <span className="flex items-center gap-1.5">
                 <ShieldCheck className="w-4 h-4 text-[#2D6A4F]" />
                 IRDAI POSP IP429834
@@ -260,7 +260,7 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
                 4.9/5 (200+ reviews)
               </span>
               <span className="flex items-center gap-1.5">
-                <Users className="w-4 h-4 text-[#B8482C]" />
+                <Users className="w-4 h-4 text-[#0C6B4F]" />
                 500+ families
               </span>
               <span className="flex items-center gap-1.5">
@@ -277,10 +277,10 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
          ═══════════════════════════════════════════════════════════════ */}
       <section className="px-4 sm:px-6 lg:px-8 py-12">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#0E1116] dark:text-[#FAF7F2] mb-3">
+          <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#0C1712] dark:text-[#F5F4ED] mb-3">
             Insurance Plans Available in {cityData.name}
           </h2>
-          <p className="text-center text-sm text-[#4A4F57] dark:text-[#A8B0C2] mb-10 max-w-2xl mx-auto">
+          <p className="text-center text-sm text-[#3A463F] dark:text-[#9DB4A8] mb-10 max-w-2xl mx-auto">
             {tierLabel} city rates · Real-time premium estimates · All 51+ IRDAI-registered insurers
           </p>
 
@@ -297,10 +297,10 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
                       {hospitalCount}+ hospitals
                     </Badge>
                   </div>
-                  <h3 className="font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-1">Health Insurance</h3>
-                  <p className="text-xs text-[#4A4F57] dark:text-[#A8B0C2] mb-3">Cashless treatment in {cityData.name}</p>
-                  <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2]">Starting</p>
-                  <p className="text-2xl font-bold text-[#2D6A4F]">{formatINR(healthPremium)}<span className="text-sm font-normal text-[#4A4F57] dark:text-[#A8B0C2]">/yr</span></p>
+                  <h3 className="font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-1">Health Insurance</h3>
+                  <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mb-3">Cashless treatment in {cityData.name}</p>
+                  <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">Starting</p>
+                  <p className="text-2xl font-bold text-[#2D6A4F]">{formatINR(healthPremium)}<span className="text-sm font-normal text-[#3A463F] dark:text-[#9DB4A8]">/yr</span></p>
                 </CardContent>
               </Card>
             </Link>
@@ -310,17 +310,17 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
               <Card className="card-ivory-vault h-full hover:scale-[1.02] transition-transform">
                 <CardContent className="p-6">
                   <div className="flex items-start justify-between mb-3">
-                    <div className="w-12 h-12 rounded-xl bg-[#FBE8E1] dark:bg-[rgba(184,72,44,0.18)] flex items-center justify-center">
-                      <Car className="w-6 h-6 text-[#B8482C]" />
+                    <div className="w-12 h-12 rounded-xl bg-[#E0F1E8] dark:bg-[rgba(12,107,79,0.18)] flex items-center justify-center">
+                      <Car className="w-6 h-6 text-[#0C6B4F]" />
                     </div>
-                    <Badge variant="outline" className="bg-[#FBE8E1] text-[#B8482C] border-[rgba(184,72,44,0.25)]">
+                    <Badge variant="outline" className="bg-[#E0F1E8] text-[#0C6B4F] border-[rgba(12,107,79,0.25)]">
                       Comprehensive
                     </Badge>
                   </div>
-                  <h3 className="font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-1">Car Insurance</h3>
-                  <p className="text-xs text-[#4A4F57] dark:text-[#A8B0C2] mb-3">Zero dep + IDV + NCB</p>
-                  <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2]">Starting</p>
-                  <p className="text-2xl font-bold text-[#B8482C]">{formatINR(carPremium)}<span className="text-sm font-normal text-[#4A4F57] dark:text-[#A8B0C2]">/yr</span></p>
+                  <h3 className="font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-1">Car Insurance</h3>
+                  <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mb-3">Zero dep + IDV + NCB</p>
+                  <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">Starting</p>
+                  <p className="text-2xl font-bold text-[#0C6B4F]">{formatINR(carPremium)}<span className="text-sm font-normal text-[#3A463F] dark:text-[#9DB4A8]">/yr</span></p>
                 </CardContent>
               </Card>
             </Link>
@@ -330,17 +330,17 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
               <Card className="card-ivory-vault h-full hover:scale-[1.02] transition-transform">
                 <CardContent className="p-6">
                   <div className="flex items-start justify-between mb-3">
-                    <div className="w-12 h-12 rounded-xl bg-[#FBE8E1] dark:bg-[rgba(184,72,44,0.18)] flex items-center justify-center">
-                      <Bike className="w-6 h-6 text-[#B8482C]" />
+                    <div className="w-12 h-12 rounded-xl bg-[#E0F1E8] dark:bg-[rgba(12,107,79,0.18)] flex items-center justify-center">
+                      <Bike className="w-6 h-6 text-[#0C6B4F]" />
                     </div>
-                    <Badge variant="outline" className="bg-[#FBE8E1] text-[#B8482C] border-[rgba(184,72,44,0.25)]">
+                    <Badge variant="outline" className="bg-[#E0F1E8] text-[#0C6B4F] border-[rgba(12,107,79,0.25)]">
                       Comprehensive
                     </Badge>
                   </div>
-                  <h3 className="font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-1">Bike Insurance</h3>
-                  <p className="text-xs text-[#4A4F57] dark:text-[#A8B0C2] mb-3">Third party + Own damage</p>
-                  <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2]">Starting</p>
-                  <p className="text-2xl font-bold text-[#B8482C]">{formatINR(bikePremium)}<span className="text-sm font-normal text-[#4A4F57] dark:text-[#A8B0C2]">/yr</span></p>
+                  <h3 className="font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-1">Bike Insurance</h3>
+                  <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mb-3">Third party + Own damage</p>
+                  <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">Starting</p>
+                  <p className="text-2xl font-bold text-[#0C6B4F]">{formatINR(bikePremium)}<span className="text-sm font-normal text-[#3A463F] dark:text-[#9DB4A8]">/yr</span></p>
                 </CardContent>
               </Card>
             </Link>
@@ -357,10 +357,10 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
                       ₹1 Cr cover
                     </Badge>
                   </div>
-                  <h3 className="font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-1">Life / Term Insurance</h3>
-                  <p className="text-xs text-[#4A4F57] dark:text-[#A8B0C2] mb-3">Secure family's future</p>
-                  <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2]">Starting</p>
-                  <p className="text-2xl font-bold text-[#2D6A4F]">{formatINR(termPremium)}<span className="text-sm font-normal text-[#4A4F57] dark:text-[#A8B0C2]">/yr</span></p>
+                  <h3 className="font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-1">Life / Term Insurance</h3>
+                  <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mb-3">Secure family's future</p>
+                  <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">Starting</p>
+                  <p className="text-2xl font-bold text-[#2D6A4F]">{formatINR(termPremium)}<span className="text-sm font-normal text-[#3A463F] dark:text-[#9DB4A8]">/yr</span></p>
                 </CardContent>
               </Card>
             </Link>
@@ -377,10 +377,10 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
                       International
                     </Badge>
                   </div>
-                  <h3 className="font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-1">Travel Insurance</h3>
-                  <p className="text-xs text-[#4A4F57] dark:text-[#A8B0C2] mb-3">From {cityData.name} airport</p>
-                  <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2]">Starting</p>
-                  <p className="text-2xl font-bold text-[#B8860B]">₹256<span className="text-sm font-normal text-[#4A4F57] dark:text-[#A8B0C2]">/trip</span></p>
+                  <h3 className="font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-1">Travel Insurance</h3>
+                  <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mb-3">From {cityData.name} airport</p>
+                  <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">Starting</p>
+                  <p className="text-2xl font-bold text-[#B8860B]">₹256<span className="text-sm font-normal text-[#3A463F] dark:text-[#9DB4A8]">/trip</span></p>
                 </CardContent>
               </Card>
             </Link>
@@ -397,10 +397,10 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
                       Structure + Contents
                     </Badge>
                   </div>
-                  <h3 className="font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-1">Home Insurance</h3>
-                  <p className="text-xs text-[#4A4F57] dark:text-[#A8B0C2] mb-3">Protect your {cityData.name} property</p>
-                  <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2]">Starting</p>
-                  <p className="text-2xl font-bold text-[#B8860B]">₹1,500<span className="text-sm font-normal text-[#4A4F57] dark:text-[#A8B0C2]">/yr</span></p>
+                  <h3 className="font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-1">Home Insurance</h3>
+                  <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mb-3">Protect your {cityData.name} property</p>
+                  <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">Starting</p>
+                  <p className="text-2xl font-bold text-[#B8860B]">₹1,500<span className="text-sm font-normal text-[#3A463F] dark:text-[#9DB4A8]">/yr</span></p>
                 </CardContent>
               </Card>
             </Link>
@@ -411,9 +411,9 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
       {/* ═══════════════════════════════════════════════════════════════
           WHY CHOOSE US
          ═══════════════════════════════════════════════════════════════ */}
-      <section className="px-4 sm:px-6 lg:px-8 py-12 bg-white dark:bg-[#161A24] border-y border-[rgba(15,19,32,0.06)] dark:border-[rgba(232,200,114,0.10)]">
+      <section className="px-4 sm:px-6 lg:px-8 py-12 bg-white dark:bg-[#161A24] border-y border-[rgba(6,20,15,0.06)] dark:border-[rgba(232,200,114,0.10)]">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#0E1116] dark:text-[#FAF7F2] mb-10">
+          <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#0C1712] dark:text-[#F5F4ED] mb-10">
             Why {cityData.name} Residents Choose Paliwal Secure
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -446,7 +446,7 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
               const Icon = item.icon;
               const colors = {
                 emerald: 'bg-[#E6F4EF] dark:bg-[rgba(45,106,79,0.18)] text-[#2D6A4F] dark:text-[#6EE7B7] border-[rgba(45,106,79,0.20)]',
-                sienna: 'bg-[#FBE8E1] dark:bg-[rgba(184,72,44,0.18)] text-[#B8482C] dark:text-[#F0A88B] border-[rgba(184,72,44,0.20)]',
+                sienna: 'bg-[#E0F1E8] dark:bg-[rgba(12,107,79,0.18)] text-[#0C6B4F] dark:text-[#6FEFC9] border-[rgba(12,107,79,0.20)]',
                 gold: 'bg-[#FBF3DD] dark:bg-[rgba(184,134,11,0.18)] text-[#B8860B] dark:text-[#E8C872] border-[rgba(184,134,11,0.22)]',
               };
               return (
@@ -454,8 +454,8 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
                   <div className={`inline-flex items-center justify-center w-14 h-14 rounded-2xl mb-4 border ${colors[item.color as keyof typeof colors]}`}>
                     <Icon className="w-6 h-6" strokeWidth={2} />
                   </div>
-                  <h3 className="text-base font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-2">{item.title}</h3>
-                  <p className="text-sm text-[#4A4F57] dark:text-[#A8B0C2] leading-relaxed">{item.desc}</p>
+                  <h3 className="text-base font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-2">{item.title}</h3>
+                  <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8] leading-relaxed">{item.desc}</p>
                 </div>
               );
             })}
@@ -468,15 +468,15 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
          ═══════════════════════════════════════════════════════════════ */}
       <section className="px-4 sm:px-6 lg:px-8 py-12">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#0E1116] dark:text-[#FAF7F2] mb-8">
+          <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#0C1712] dark:text-[#F5F4ED] mb-8">
             Insurance in {cityData.name} — Complete Guide
           </h2>
 
-          <div className="prose prose-sm sm:prose-base max-w-none text-[#4A4F57] dark:text-[#A8B0C2] space-y-4">
+          <div className="prose prose-sm sm:prose-base max-w-none text-[#3A463F] dark:text-[#9DB4A8] space-y-4">
             <p>
-              <strong className="text-[#0E1116] dark:text-[#FAF7F2]">{cityData.name}</strong>, located in{' '}
-              <strong className="text-[#0E1116] dark:text-[#FAF7F2]">{cityData.state}</strong>, is classified as a{' '}
-              <strong className="text-[#B8482C] dark:text-[#E8C872]">{tierLabel} city</strong> by IRDAI for insurance premium calculation.
+              <strong className="text-[#0C1712] dark:text-[#F5F4ED]">{cityData.name}</strong>, located in{' '}
+              <strong className="text-[#0C1712] dark:text-[#F5F4ED]">{cityData.state}</strong>, is classified as a{' '}
+              <strong className="text-[#0C6B4F] dark:text-[#E8C872]">{tierLabel} city</strong> by IRDAI for insurance premium calculation.
               {cityData.tier === 'metro' && ' Being a metro, medical costs are ~15% higher, reflecting in health insurance premiums.'}
               {cityData.tier === 'tier2' && ' Tier-2 cities have standard insurance rates — moderate healthcare costs.'}
               {cityData.tier === 'tier3' && ' Tier-3 cities enjoy ~8% lower premiums due to lower healthcare costs.'}
@@ -490,14 +490,14 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
             </p>
 
             <p>
-              <strong className="text-[#0E1116] dark:text-[#FAF7F2]">Himanshu Paliwal</strong> — IRDAI Registered POSP
+              <strong className="text-[#0C1712] dark:text-[#F5F4ED]">Himanshu Paliwal</strong> — IRDAI Registered POSP
               (Code: <strong>IP429834</strong>) — serves {cityData.name} and nearby areas with comprehensive insurance
               advisory. With <strong>500+ families served</strong> and a <strong>4.9★ rating</strong>, he offers free
               consultation across health, motor (car + bike), life/term, travel, and home insurance from{' '}
               <strong>51+ IRDAI-registered insurers</strong>.
             </p>
 
-            <h3 className="text-xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mt-6 mb-3">
+            <h3 className="text-xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mt-6 mb-3">
               Insurance Premium Estimates for {cityData.name}
             </h3>
             <ul className="space-y-2">
@@ -527,24 +527,24 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
               </li>
             </ul>
 
-            <h3 className="text-xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mt-6 mb-3">
+            <h3 className="text-xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mt-6 mb-3">
               Top Insurers Available in {cityData.name}
             </h3>
             <p>
               All 51+ IRDAI-registered insurers serve {cityData.name}, including: HDFC ERGO, ICICI Lombard, Star Health,
               Bajaj Allianz, TATA AIG, Care Health, Niva Bupa, ACKO, Digit, SBI General, New India Assurance, Royal
               Sundaram, Reliance General, Universal Sompo, Magma HDI, and more. Compare plans side-by-side on our{' '}
-              <Link href="/compare" className="text-[#B8482C] dark:text-[#E8C872] underline">compare page</Link>.
+              <Link href="/compare" className="text-[#0C6B4F] dark:text-[#E8C872] underline">compare page</Link>.
             </p>
 
-            <h3 className="text-xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mt-6 mb-3">
+            <h3 className="text-xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mt-6 mb-3">
               How to Get Insurance in {cityData.name}
             </h3>
             <ol className="space-y-2 list-decimal list-inside">
               <li><strong>Free Consultation:</strong> WhatsApp +91-92578-77312 or call to schedule a meeting in {cityData.name}.</li>
-              <li><strong>Compare Plans:</strong> Use our <Link href="/compare" className="text-[#B8482C] dark:text-[#E8C872] underline">comparison tool</Link> to see 51+ insurers side-by-side.</li>
-              <li><strong>Use Calculators:</strong> Get accurate premium estimates on our <Link href="/calculators" className="text-[#B8482C] dark:text-[#E8C872] underline">calculators page</Link>.</li>
-              <li><strong>Ask InsureGPT:</strong> 24/7 AI chatbot for Hinglish/Hindi/English insurance queries on <Link href="/insuregpt" className="text-[#B8482C] dark:text-[#E8C872] underline">InsureGPT page</Link>.</li>
+              <li><strong>Compare Plans:</strong> Use our <Link href="/compare" className="text-[#0C6B4F] dark:text-[#E8C872] underline">comparison tool</Link> to see 51+ insurers side-by-side.</li>
+              <li><strong>Use Calculators:</strong> Get accurate premium estimates on our <Link href="/calculators" className="text-[#0C6B4F] dark:text-[#E8C872] underline">calculators page</Link>.</li>
+              <li><strong>Ask InsureGPT:</strong> 24/7 AI chatbot for Hinglish/Hindi/English insurance queries on <Link href="/insuregpt" className="text-[#0C6B4F] dark:text-[#E8C872] underline">InsureGPT page</Link>.</li>
               <li><strong>Buy & Get Policy:</strong> Digital issuance — policy documents delivered via email within 24 hours.</li>
               <li><strong>Claim Support:</strong> End-to-end claim assistance — we file, track, and follow up until payout.</li>
             </ol>
@@ -555,20 +555,20 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
       {/* ═══════════════════════════════════════════════════════════════
           FAQ SECTION
          ═══════════════════════════════════════════════════════════════ */}
-      <section className="px-4 sm:px-6 lg:px-8 py-12 bg-white dark:bg-[#161A24] border-y border-[rgba(15,19,32,0.06)] dark:border-[rgba(232,200,114,0.10)]">
+      <section className="px-4 sm:px-6 lg:px-8 py-12 bg-white dark:bg-[#161A24] border-y border-[rgba(6,20,15,0.06)] dark:border-[rgba(232,200,114,0.10)]">
         <div className="max-w-3xl mx-auto">
-          <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#0E1116] dark:text-[#FAF7F2] mb-8">
+          <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#0C1712] dark:text-[#F5F4ED] mb-8">
             {cityData.name} Insurance — Frequently Asked Questions
           </h2>
 
           <div className="space-y-4">
             {faqJsonLd.mainEntity.map((faq, i) => (
-              <details key={i} className="group rounded-xl border border-[rgba(15,19,32,0.08)] dark:border-[rgba(232,200,114,0.15)] bg-[#FAF7F2] dark:bg-[#1A1F27] p-4 cursor-pointer">
-                <summary className="font-semibold text-[#0E1116] dark:text-[#FAF7F2] text-sm sm:text-base flex items-center justify-between">
+              <details key={i} className="group rounded-xl border border-[rgba(6,20,15,0.08)] dark:border-[rgba(232,200,114,0.15)] bg-[#F5F4ED] dark:bg-[#12201A] p-4 cursor-pointer">
+                <summary className="font-semibold text-[#0C1712] dark:text-[#F5F4ED] text-sm sm:text-base flex items-center justify-between">
                   {faq.name}
-                  <ArrowRight className="w-4 h-4 transition-transform group-open:rotate-90 text-[#B8482C] dark:text-[#E8C872]" />
+                  <ArrowRight className="w-4 h-4 transition-transform group-open:rotate-90 text-[#0C6B4F] dark:text-[#E8C872]" />
                 </summary>
-                <p className="mt-3 text-sm text-[#4A4F57] dark:text-[#A8B0C2] leading-relaxed">
+                <p className="mt-3 text-sm text-[#3A463F] dark:text-[#9DB4A8] leading-relaxed">
                   {faq.acceptedAnswer.text}
                 </p>
               </details>
@@ -583,10 +583,10 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
       <section className="px-4 sm:px-6 lg:px-8 py-16">
         <div className="max-w-4xl mx-auto">
           <Card className="card-ivory-vault p-8 sm:p-12 text-center">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#0E1116] dark:text-[#FAF7F2] mb-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-4">
               Get Free Insurance Consultation in {cityData.name}
             </h2>
-            <p className="text-sm sm:text-base text-[#4A4F57] dark:text-[#A8B0C2] mb-6 max-w-2xl mx-auto">
+            <p className="text-sm sm:text-base text-[#3A463F] dark:text-[#9DB4A8] mb-6 max-w-2xl mx-auto">
               Contact Himanshu Paliwal — IRDAI Registered POSP (IP429834) — for personalized insurance advice.
               Compare 51+ insurers, get best {tierLabel.toLowerCase()} city rates, and enjoy lifetime claim support.
             </p>
@@ -608,7 +608,7 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
                 </Button>
               </Link>
               <Link href="/insuregpt">
-                <Button variant="outline" className="border-[#B8482C] text-[#B8482C] hover:bg-[#FBE8E1]">
+                <Button variant="outline" className="border-[#0C6B4F] text-[#0C6B4F] hover:bg-[#E0F1E8]">
                   <Sparkles className="w-4 h-4 mr-2" />
                   Ask InsureGPT
                 </Button>
@@ -623,12 +623,12 @@ export default async function CityInsuranceAgentPage({ params }: { params: Promi
          ═══════════════════════════════════════════════════════════════ */}
       <section className="px-4 sm:px-6 lg:px-8 pb-12">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-xs text-[#8B9099] leading-relaxed">
+          <p className="text-xs text-[#68756D] leading-relaxed">
             ⚠️ Insurance is the subject matter of solicitation. This page is for informational purposes only.
             Premium estimates are based on IRDAI Annual Report 2025-26 rates and may vary based on individual
             underwriting. Please consult IRDAI-certified advisor before making any financial decision.
             <br /><br />
-            <span className="font-semibold text-[#B8482C] dark:text-[#E8C872]">
+            <span className="font-semibold text-[#0C6B4F] dark:text-[#E8C872]">
               Paliwal Secure • IRDAI Registered POSP • Code: IP429834 • {cityData.name}, {cityData.state}
             </span>
             <br />

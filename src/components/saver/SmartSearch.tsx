@@ -52,7 +52,7 @@ function ToolCard({ tool, onOpen }: { tool: ToolMeta; onOpen: (tab: "payments" |
     <button
       type="button"
       onClick={() => onOpen(target.tab)}
-      className="saver-glass saver-glass-hover group flex h-full flex-col items-start rounded-2xl border-white/[0.1] p-5 text-left transition-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0E1116] hover:-translate-y-1"
+      className="saver-glass saver-glass-hover group flex h-full flex-col items-start rounded-2xl border-white/[0.1] p-5 text-left transition-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0C1712] hover:-translate-y-1"
     >
       <div className="flex w-full items-center justify-between gap-3">
         <Chip tone={CATEGORY_TONE[tool.category]} className="px-3 py-1.5 text-[11px]">{CATEGORY_LABEL[tool.category]}</Chip>
@@ -64,7 +64,7 @@ function ToolCard({ tool, onOpen }: { tool: ToolMeta; onOpen: (tab: "payments" |
           <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#6B7280]">Free</span>
         )}
       </div>
-      <h3 className="mt-3.5 text-[15px] font-semibold leading-snug text-[#FAF7F2]">{tool.title}</h3>
+      <h3 className="mt-3.5 text-[15px] font-semibold leading-snug text-[#F5F4ED]">{tool.title}</h3>
       <p className="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-[#8B93A1]">{tool.description}</p>
       <span className="mt-auto pt-3.5 text-[11px] font-medium text-[#7A8290]">{target.blurb}</span>
     </button>

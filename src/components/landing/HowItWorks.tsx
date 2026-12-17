@@ -74,7 +74,7 @@ function StepCard({
         transition={{ duration: 0.25 }}
       >
         <span
-          className="text-xl font-extrabold text-[#0A1330] font-[family-name:var(--font-mono)]"
+          className="text-xl font-extrabold text-[#06140E] font-[family-name:var(--font-mono)]"
           data-mono
         >
           {step.number}
@@ -85,7 +85,7 @@ function StepCard({
       <div
         className={`w-full p-6 sm:p-8 backdrop-blur-sm lg:backdrop-blur-xl border rounded-3xl ${isDark ? 'bg-white/[0.06] border-[rgba(201,138,28,0.22)]' : 'bg-white border-[#E5E2DB] shadow-sm'}`}
       >
-        <h3 className={`text-lg sm:text-xl lg:text-xl font-bold mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>
+        <h3 className={`text-lg sm:text-xl lg:text-xl font-bold mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
           {t(step.titleKey)}
         </h3>
         <p className={`text-sm sm:text-base lg:text-lg ${isDark ? 'text-white/90' : 'text-[#1A1A2E]/80'} leading-relaxed`}>
@@ -109,8 +109,8 @@ export default function HowItWorks() {
       className="relative py-16 sm:py-20 lg:py-28 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #0A1330 0%, #0F1D30 50%, #0A1330 100%)'
-          : 'linear-gradient(180deg, #FAFAF8 0%, #F0F4FF 50%, #FAFAF8 100%)',
+          ? 'linear-gradient(180deg, #06140E 0%, #0F1D30 50%, #06140E 100%)'
+          : 'linear-gradient(180deg, #FAFAF8 0%, #EFF6F1 50%, #FAFAF8 100%)',
       }}
     >
       {/* ─── Background Glow ─── */}
@@ -131,7 +131,7 @@ export default function HowItWorks() {
           transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
           <motion.h2
-            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#0A1330]'}`}
+            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -209,7 +209,7 @@ export default function HowItWorks() {
                   }}
                 >
                   <span
-                    className="text-xl font-extrabold text-[#0A1330] font-[family-name:var(--font-mono)]"
+                    className="text-xl font-extrabold text-[#06140E] font-[family-name:var(--font-mono)]"
                     data-mono
                   >
                     {step.number}
@@ -220,7 +220,7 @@ export default function HowItWorks() {
                 <div
                   className={`flex-1 p-5 sm:p-6 backdrop-blur-sm lg:backdrop-blur-xl border rounded-3xl ${isDark ? 'bg-white/[0.06] border-[rgba(201,138,28,0.22)]' : 'bg-white border-[#E5E2DB] shadow-sm'}`}
                 >
-                  <h3 className={`text-lg sm:text-xl lg:text-xl font-bold mb-2 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>
+                  <h3 className={`text-lg sm:text-xl lg:text-xl font-bold mb-2 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
                     {t(step.titleKey)}
                   </h3>
                   <p className={`text-sm sm:text-base lg:text-lg ${isDark ? 'text-white/90' : 'text-[#1A1A2E]/80'} leading-relaxed`}>

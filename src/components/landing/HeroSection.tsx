@@ -196,7 +196,7 @@ function InsuranceCard({ data, index, isDark }: { data: InsuranceCardData; index
 
           {/* Row 2: Title + Provider */}
           <div className="mb-2">
-            <h4 className={`text-sm sm:text-base font-bold leading-tight ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>
+            <h4 className={`text-sm sm:text-base font-bold leading-tight ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
               {data.title}
             </h4>
             <p className={`text-[11px] sm:text-xs mt-0.5 ${isDark ? 'text-white/40' : 'text-gray-500'}`}>{data.subtitle}</p>
@@ -226,7 +226,7 @@ function InsuranceCard({ data, index, isDark }: { data: InsuranceCardData; index
                 ? 'bg-white/[0.06] border border-white/[0.1] group-hover:bg-white/[0.12] group-hover:border-white/[0.2]'
                 : 'bg-gray-100 border border-gray-200 group-hover:bg-gray-50 group-hover:border-[#C98A1C]/30'
             }`}>
-              <ArrowRight className={`w-3.5 h-3.5 ${isDark ? 'text-white/50 group-hover:text-white/80' : 'text-gray-400 group-hover:text-[#0A1330]'}`} aria-hidden="true" />
+              <ArrowRight className={`w-3.5 h-3.5 ${isDark ? 'text-white/50 group-hover:text-white/80' : 'text-gray-400 group-hover:text-[#06140E]'}`} aria-hidden="true" />
             </div>
           </div>
         </div>
@@ -356,7 +356,7 @@ function MobileInsuranceCards({ isDark }: { isDark: boolean }) {
 
                 {/* Title + Provider */}
                 <div className="mb-2">
-                  <h4 className={`text-lg font-bold ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>{data.title}</h4>
+                  <h4 className={`text-lg font-bold ${isDark ? 'text-white' : 'text-[#06140E]'}`}>{data.title}</h4>
                   <p className={`text-xs ${isDark ? 'text-white/40' : 'text-gray-500'}`}>{data.subtitle}</p>
                 </div>
 
@@ -486,7 +486,7 @@ export default function HeroSection() {
       className="relative flex items-center justify-center overflow-hidden min-h-[90vh] sm:min-h-[85vh] lg:min-h-[92vh]"
       dir="ltr"
       style={isDark ? {
-        background: 'linear-gradient(170deg, #050B18 0%, #0A1330 40%, #0D1B33 70%, #0A1330 100%)',
+        background: 'linear-gradient(170deg, #050B18 0%, #06140E 40%, #0D1B33 70%, #06140E 100%)',
       } : {
         background: 'linear-gradient(170deg, #EEF2FF 0%, #FAFAF8 30%, #FFF8E7 70%, #FAFAF8 100%)',
       }}
@@ -510,14 +510,14 @@ export default function HeroSection() {
           />
           <div
             className="absolute rounded-full animate-float"
-            style={{ width: 250, height: 250, background: isDark ? 'rgba(59,130,246,0.04)' : 'rgba(139,105,20,0.04)', filter: 'blur(60px)', right: '20%', bottom: '10%', animationDelay: '4s' }}
+            style={{ width: 250, height: 250, background: isDark ? 'rgba(15,138,98,0.04)' : 'rgba(139,105,20,0.04)', filter: 'blur(60px)', right: '20%', bottom: '10%', animationDelay: '4s' }}
           />
         </div>
         {/* Subtle grid pattern */}
         <div
           className={`absolute inset-0 ${isDark ? 'opacity-[0.02]' : 'opacity-[0.03]'}`}
           style={{
-            backgroundImage: `linear-gradient(${isDark ? 'rgba(255,255,255,0.1)' : 'rgba(10,22,40,0.06)'} 1px, transparent 1px), linear-gradient(90deg, ${isDark ? 'rgba(255,255,255,0.1)' : 'rgba(10,22,40,0.06)'} 1px, transparent 1px)`,
+            backgroundImage: `linear-gradient(${isDark ? 'rgba(255,255,255,0.1)' : 'rgba(8,26,19,0.06)'} 1px, transparent 1px), linear-gradient(90deg, ${isDark ? 'rgba(255,255,255,0.1)' : 'rgba(8,26,19,0.06)'} 1px, transparent 1px)`,
             backgroundSize: '60px 60px',
           }}
         />
@@ -558,7 +558,7 @@ export default function HeroSection() {
               <motion.h1
                 variants={itemVariants}
                 className={`text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black leading-[1.02] tracking-tighter mb-3 lg:mb-5 font-[family-name:var(--font-heading)] relative ${
-                  isDark ? 'text-white' : 'text-[#0A1330]'
+                  isDark ? 'text-white' : 'text-[#06140E]'
                 }`}
                 style={isDark ? {
                   textShadow: '0 0 80px rgba(201,138,28,0.5), 0 0 150px rgba(201,138,28,0.2), 0 4px 40px rgba(0,0,0,0.7)',
@@ -583,7 +583,7 @@ export default function HeroSection() {
             <motion.p
               variants={itemVariants}
               className={`text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl max-w-xl mx-auto lg:mx-0 mb-5 lg:mb-8 leading-snug font-extrabold ${
-                isDark ? 'text-white' : 'text-[#0A1330]'
+                isDark ? 'text-white' : 'text-[#06140E]'
               }`}
             >
               {t('landing.hero.subheadline')}
@@ -672,7 +672,7 @@ export default function HeroSection() {
       <div
         className="absolute bottom-0 left-0 right-0 h-20 pointer-events-none z-[2]"
         style={isDark
-          ? { background: 'linear-gradient(to top, #0A1330, transparent)' }
+          ? { background: 'linear-gradient(to top, #06140E, transparent)' }
           : { background: 'linear-gradient(to top, #FAFAF8, transparent)' }
         }
         aria-hidden="true"

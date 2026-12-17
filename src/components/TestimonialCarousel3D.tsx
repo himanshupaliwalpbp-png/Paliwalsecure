@@ -492,10 +492,10 @@ export default function TestimonialCarousel3D() {
   // ── Shadow classes by position ────────────────────────────────────────
   function getShadowClass(shadowIntensity: number, isFront: boolean): string {
     if (isFront) {
-      return 'shadow-[0_8px_40px_rgba(0,169,166,0.18),0_2px_12px_rgba(0,0,0,0.4),0_0_80px_rgba(0,169,166,0.08)]';
+      return 'shadow-[0_8px_40px_rgba(16,185,129,0.18),0_2px_12px_rgba(0,0,0,0.4),0_0_80px_rgba(16,185,129,0.08)]';
     }
     if (shadowIntensity < 0.5) {
-      return 'shadow-[0_4px_20px_rgba(0,0,0,0.3),0_0_30px_rgba(0,169,166,0.06)]';
+      return 'shadow-[0_4px_20px_rgba(0,0,0,0.3),0_0_30px_rgba(16,185,129,0.06)]';
     }
     return 'shadow-[0_2px_10px_rgba(0,0,0,0.2)]';
   }
@@ -626,11 +626,11 @@ export default function TestimonialCarousel3D() {
                             isFront
                               ? {
                                   boxShadow: [
-                                    '0 0 0px rgba(0,169,166,0)',
-                                    '0 0 20px rgba(0,169,166,0.25)',
+                                    '0 0 0px rgba(16,185,129,0)',
+                                    '0 0 20px rgba(16,185,129,0.25)',
                                   ],
                                 }
-                              : { boxShadow: '0 0 0px rgba(0,169,166,0)' }
+                              : { boxShadow: '0 0 0px rgba(16,185,129,0)' }
                           }
                           transition={
                             isFront

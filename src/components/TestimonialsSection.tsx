@@ -6,7 +6,7 @@ import { Quote, Star, MapPin, Shield, CheckCircle } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 
 /* ── Design tokens ─────────────────────────────────────────────────────── */
-const NAVY_800 = '#0A1330';
+const NAVY_800 = '#06140E';
 const NAVY_900 = '#060B1E';
 const NAVY_600 = '#162D5A';
 const GOLD = '#C98A1C';
@@ -167,7 +167,7 @@ export default function TestimonialsSection() {
     <section
       id="testimonials"
       dir="ltr"
-      className="relative py-16 sm:py-20 lg:py-20 overflow-hidden dark:bg-gradient-to-b dark:from-[#060B1E] dark:via-[#0A1330] dark:to-[#060B1E] bg-gradient-to-b from-sky-50 via-white to-sky-50"
+      className="relative py-16 sm:py-20 lg:py-20 overflow-hidden dark:bg-gradient-to-b dark:from-[#060B1E] dark:via-[#06140E] dark:to-[#060B1E] bg-gradient-to-b from-sky-50 via-white to-sky-50"
       aria-label="Customer testimonials"
     >
       {/* Decorative orbs */}

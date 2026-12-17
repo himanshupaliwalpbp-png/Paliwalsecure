@@ -67,7 +67,7 @@ export const SendStopButton = ({
       )}
       aria-label="Send message"
     >
-      <span className="absolute inset-0 rounded-sm flex items-center justify-center size-full duration-700 ease-[cubic-bezier(0.50,0.20,0,1)] -translate-x-full group-hover:translate-x-0 bg-[#C98A1C] dark:bg-[#C98A1C] text-[#0A1330] dark:text-[#0A1330]">
+      <span className="absolute inset-0 rounded-sm flex items-center justify-center size-full duration-700 ease-[cubic-bezier(0.50,0.20,0,1)] -translate-x-full group-hover:translate-x-0 bg-[#C98A1C] dark:bg-[#C98A1C] text-[#06140E] dark:text-[#06140E]">
         <IoSend size="18" />
       </span>
       <span className="absolute flex items-center justify-center w-full h-full transition-all duration-500 ease-out transform group-hover:translate-x-full">

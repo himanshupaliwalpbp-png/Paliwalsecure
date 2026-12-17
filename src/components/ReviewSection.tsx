@@ -150,7 +150,7 @@ function ReviewCard({
         {/* Header */}
         <div className="flex items-start justify-between gap-3 mb-3">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#0A1330] flex items-center justify-center text-white text-sm font-bold flex-shrink-0">
+            <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#06140E] flex items-center justify-center text-white text-sm font-bold flex-shrink-0">
               {review.reviewerName.charAt(0).toUpperCase()}
             </div>
             <div className="min-w-0">
@@ -559,7 +559,7 @@ export default function ReviewSection() {
                     </div>
                     <Button
                       onClick={() => { setInlineFormOpen(true); setForm({ ...form, rating: 5 }); }}
-                      className="bg-gradient-to-r from-[#C98A1C] to-[#0A1330] hover:from-[#0A1330] hover:to-[#C98A1C] text-white rounded-xl font-bold shadow-lg shadow-[#C98A1C]/25 gap-2 h-11 px-6 text-sm"
+                      className="bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#C98A1C] text-white rounded-xl font-bold shadow-lg shadow-[#C98A1C]/25 gap-2 h-11 px-6 text-sm"
                     >
                       <PenLine className="w-4 h-4" />
                       {t('reviewSection.submitReview')}
@@ -596,7 +596,7 @@ export default function ReviewSection() {
                         </p>
                         <Button
                           onClick={() => { setInlineFormOpen(false); setSubmitSuccess(false); }}
-                          className="rounded-xl bg-gradient-to-r from-[#C98A1C] to-[#0A1330] text-white"
+                          className="rounded-xl bg-gradient-to-r from-[#C98A1C] to-[#06140E] text-white"
                         >
                           {t('reviewSection.done')}
                         </Button>
@@ -749,7 +749,7 @@ export default function ReviewSection() {
                           <Button
                             type="submit"
                             disabled={submitting}
-                            className="bg-gradient-to-r from-[#C98A1C] to-[#0A1330] hover:from-[#0A1330] hover:to-[#C98A1C] text-white rounded-xl font-bold gap-2 shadow-lg shadow-[#C98A1C]/25 h-11 px-8"
+                            className="bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#C98A1C] text-white rounded-xl font-bold gap-2 shadow-lg shadow-[#C98A1C]/25 h-11 px-8"
                           >
                             {submitting ? (
                               <>
@@ -892,7 +892,7 @@ export default function ReviewSection() {
               if (!open) setSubmitSuccess(false);
             }}>
               <DialogTrigger asChild>
-                <Button className="bg-gradient-to-r from-[#C98A1C] to-[#0A1330] hover:from-[#0A1330] hover:to-[#C98A1C] text-white rounded-xl h-9 text-xs font-semibold shadow-lg shadow-[#C98A1C]/20 gap-1.5">
+                <Button className="bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#C98A1C] text-white rounded-xl h-9 text-xs font-semibold shadow-lg shadow-[#C98A1C]/20 gap-1.5">
                   <PenLine className="w-3.5 h-3.5" />
                   {t('reviewSection.writeAReview')}
                 </Button>
@@ -916,7 +916,7 @@ export default function ReviewSection() {
                     </p>
                     <Button
                       onClick={() => setDialogOpen(false)}
-                      className="rounded-xl bg-gradient-to-r from-[#C98A1C] to-[#0A1330] text-white"
+                      className="rounded-xl bg-gradient-to-r from-[#C98A1C] to-[#06140E] text-white"
                     >
                       Done
                     </Button>
@@ -1107,7 +1107,7 @@ export default function ReviewSection() {
                       <Button
                         type="submit"
                         disabled={submitting}
-                        className="w-full bg-gradient-to-r from-[#C98A1C] to-[#0A1330] hover:from-[#0A1330] hover:to-[#C98A1C] text-white rounded-xl font-semibold gap-2 shadow-lg shadow-[#C98A1C]/25"
+                        className="w-full bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#C98A1C] text-white rounded-xl font-semibold gap-2 shadow-lg shadow-[#C98A1C]/25"
                       >
                         {submitting ? (
                           <>

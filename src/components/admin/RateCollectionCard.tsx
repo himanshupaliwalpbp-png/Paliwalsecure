@@ -54,7 +54,7 @@ export function RateCollectionCard({ pendingCount = 0 }: { pendingCount?: number
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-2.5">
               <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#E8C97E] to-[#C98A1C] flex items-center justify-center shadow-[0_6px_18px_-6px_rgba(201,138,28,0.6)]">
-                <Star className="w-5 h-5 text-[#1A130C] fill-[#1A130C]" />
+                <Star className="w-5 h-5 text-[#06140E] fill-[#06140E]" />
               </div>
               <div>
                 <h3 className="font-bold text-slate-800 leading-tight">
@@ -108,7 +108,7 @@ export function RateCollectionCard({ pendingCount = 0 }: { pendingCount?: number
                 href={RATE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 min-w-0 truncate font-mono text-xs font-semibold text-[#8B3520] hover:underline"
+                className="flex-1 min-w-0 truncate font-mono text-xs font-semibold text-[#094A36] hover:underline"
                 title={RATE_URL}
               >
                 {RATE_URL}
@@ -116,7 +116,7 @@ export function RateCollectionCard({ pendingCount = 0 }: { pendingCount?: number
               </a>
               <Button
                 size="sm"
-                className="h-9 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#B8482C] text-[#1A130C] font-bold"
+                className="h-9 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#0C6B4F] text-[#06140E] font-bold"
                 onClick={() => copy(RATE_URL, 'link')}
               >
                 {copied === 'link' ? (

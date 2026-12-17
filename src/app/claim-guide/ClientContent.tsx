@@ -196,10 +196,10 @@ export default function ClientContent() {
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
             <span>{pt(pageText.hero.badge, language)}</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
-            {pt(pageText.hero.title1, language)} <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">{pt(pageText.hero.titleHighlight, language)}</span> {pt(pageText.hero.titleSuffix, language)}
+          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+            {pt(pageText.hero.title1, language)} <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(pageText.hero.titleHighlight, language)}</span> {pt(pageText.hero.titleSuffix, language)}
           </h1>
-          <p className="nl-sub dark:text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">{pt(pageText.hero.desc, language)}</p>
+          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">{pt(pageText.hero.desc, language)}</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 nl-rise nl-rise-4">
             <a href="https://wa.me/919257877312?text=Hi%2C%20I%20need%20help%20with%20my%20insurance%20claim" target="_blank" rel="noopener noreferrer">
               <ShinyButton variant="blue"><span>{pt(pageText.hero.ctaHelp, language)}</span></ShinyButton>
@@ -242,7 +242,7 @@ export default function ClientContent() {
           {/* Car Insurance Claim Process Infographic */}
           <div className="mt-8 flex flex-col items-center">
             <h3 className="text-lg font-semibold mb-4 text-center">Car Insurance Claim Process — Complete Guide</h3>
-            <div className="rounded-2xl overflow-hidden shadow-lg border border-[rgba(14,17,22,0.08)] dark:border-[rgba(250,247,242,0.10)] max-w-2xl w-full">
+            <div className="rounded-2xl overflow-hidden shadow-lg border border-[rgba(12,23,18,0.08)] dark:border-[rgba(245,244,237,0.10)] max-w-2xl w-full">
               <picture>
                 <source srcSet="/images/car-insurance-claim-process.webp" type="image/webp" />
                 <img

@@ -12,8 +12,8 @@ import {
 } from 'lucide-react';
 
 /* ─── Brand colours ─── */
-const NAVY = '#071B3B';
-const DARK_NAVY = '#2563EB';
+const NAVY = '#07231A';
+const DARK_NAVY = '#0C6B4F';
 const GOLD = '#F4B400';
 
 // ── Translation Maps ──────────────────────────────────────────────────────
@@ -237,14 +237,14 @@ export default function ClientContent() {
           </div>
 
           {/* Heading */}
-          <h1 className="nl-h2 text-[#FAF7F2]! mb-6 nl-rise nl-rise-2">
+          <h1 className="nl-h2 text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
             {tr(pageText.hero.title1)}{' '}
-            <span className="bg-gradient-to-r from-[#F0A88B] via-[#E8A06B] to-[#E8C872] bg-clip-text text-transparent">{tr(pageText.hero.titleHighlight)}</span>
+            <span className="bg-gradient-to-r from-[#6FEFC9] via-[#4FD8A8] to-[#E8C872] bg-clip-text text-transparent">{tr(pageText.hero.titleHighlight)}</span>
             {' '}{tr(pageText.hero.titleSuffix)}
           </h1>
 
           {/* Description */}
-          <p className="nl-sub text-[#A8B0C2]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
             {tr(pageText.hero.description)}
           </p>
 

@@ -29,18 +29,18 @@ export const TIER_LABELS: Record<number, string> = {
 
 const TIER_STYLES: Record<number, string> = {
   5: 'gradient-text',
-  4: 'text-[#B8482C]',
+  4: 'text-[#0C6B4F]',
   3: 'text-[#8A6A28]',
   2: 'text-[#6B6250]',
-  1: 'text-[#8A8272]',
+  1: 'text-[#7C867D]',
 };
 
 const TIER_CHIP_STYLES: Record<number, string> = {
-  5: 'border-[#C98A1C]/45 bg-[#C98A1C]/12 text-[#8B3520]',
-  4: 'border-[#B8482C]/35 bg-[#B8482C]/8 text-[#8B3520]',
+  5: 'border-[#C98A1C]/45 bg-[#C98A1C]/12 text-[#094A36]',
+  4: 'border-[#0C6B4F]/35 bg-[#0C6B4F]/8 text-[#094A36]',
   3: 'border-[#8A6A28]/30 bg-[#8A6A28]/8 text-[#6B5B22]',
-  2: 'border-black/10 bg-black/5 text-[#57503F]',
-  1: 'border-black/10 bg-black/5 text-[#57503F]',
+  2: 'border-black/10 bg-black/5 text-[#4A5A50]',
+  1: 'border-black/10 bg-black/5 text-[#4A5A50]',
 };
 
 function StarRow({ rating }: { rating: number }) {
@@ -184,19 +184,19 @@ export default function ReviewsCarousel({ reviews }: { reviews: PublicReview[] }
                   >
                     {TIER_LABELS[r.rating] ?? TIER_LABELS[3]}
                   </motion.p>
-                  <h3 className="font-bold text-[#17130E] leading-snug text-balance">
+                  <h3 className="font-bold text-[#0D1A13] leading-snug text-balance">
                     {r.title}
                   </h3>
-                  <p className="text-sm text-[#57503F] leading-relaxed line-clamp-4">{r.body}</p>
+                  <p className="text-sm text-[#4A5A50] leading-relaxed line-clamp-4">{r.body}</p>
                   <div className="mt-auto pt-3 border-t border-black/5 flex items-center gap-2">
-                    <span className="font-semibold text-sm text-[#8B3520]">{r.reviewerName}</span>
+                    <span className="font-semibold text-sm text-[#094A36]">{r.reviewerName}</span>
                     {r.isVerifiedPurchase && (
                       <span className="inline-flex items-center gap-1 text-[0.68rem] font-bold uppercase tracking-wider text-[#2D6A4F]">
                         <BadgeCheck className="w-3.5 h-3.5" />
                         Verified
                       </span>
                     )}
-                    <span className="ml-auto flex items-center gap-2 text-xs text-[#8A8272]">
+                    <span className="ml-auto flex items-center gap-2 text-xs text-[#7C867D]">
                       <span className="font-semibold uppercase tracking-wider">{r.insuranceType}</span>
                       ·
                       <span>
@@ -223,7 +223,7 @@ export default function ReviewsCarousel({ reviews }: { reviews: PublicReview[] }
               onClick={() => go(-1)}
               disabled={index === 0}
               aria-label="Pichla review dekhein"
-              className="w-12 h-12 rounded-full flex items-center justify-center border border-[#C98A1C]/40 bg-white/80 text-[#8B3520] shadow-[0_6px_18px_-8px_rgba(139,53,32,0.45)] hover:border-[#B8482C]/60 hover:bg-[#B8482C]/10 transition-all duration-200 cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed active:scale-95"
+              className="w-12 h-12 rounded-full flex items-center justify-center border border-[#C98A1C]/40 bg-white/80 text-[#094A36] shadow-[0_6px_18px_-8px_rgba(9,74,54,0.45)] hover:border-[#0C6B4F]/60 hover:bg-[#0C6B4F]/10 transition-all duration-200 cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed active:scale-95"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
@@ -239,7 +239,7 @@ export default function ReviewsCarousel({ reviews }: { reviews: PublicReview[] }
                   aria-label={`Review ${i + 1}: ${r.reviewerName}`}
                   onClick={() => setIndex(i)}
                   className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
-                    i === index ? 'w-7 bg-[#B8482C]' : 'w-2 bg-[#C98A1C]/35 hover:bg-[#C98A1C]/60'
+                    i === index ? 'w-7 bg-[#0C6B4F]' : 'w-2 bg-[#C98A1C]/35 hover:bg-[#C98A1C]/60'
                   }`}
                 />
               ))}
@@ -250,7 +250,7 @@ export default function ReviewsCarousel({ reviews }: { reviews: PublicReview[] }
               onClick={() => go(1)}
               disabled={index === count - 1}
               aria-label="Agla review dekhein"
-              className="w-12 h-12 rounded-full flex items-center justify-center border border-[#C98A1C]/40 bg-white/80 text-[#8B3520] shadow-[0_6px_18px_-8px_rgba(139,53,32,0.45)] hover:border-[#B8482C]/60 hover:bg-[#B8482C]/10 transition-all duration-200 cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed active:scale-95"
+              className="w-12 h-12 rounded-full flex items-center justify-center border border-[#C98A1C]/40 bg-white/80 text-[#094A36] shadow-[0_6px_18px_-8px_rgba(9,74,54,0.45)] hover:border-[#0C6B4F]/60 hover:bg-[#0C6B4F]/10 transition-all duration-200 cursor-pointer disabled:opacity-35 disabled:cursor-not-allowed active:scale-95"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
@@ -263,7 +263,7 @@ export default function ReviewsCarousel({ reviews }: { reviews: PublicReview[] }
                 initial={{ opacity: 0, y: 6 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0 }}
-                className="mt-3 flex items-center justify-center gap-1.5 text-xs font-semibold text-[#8A8272]"
+                className="mt-3 flex items-center justify-center gap-1.5 text-xs font-semibold text-[#7C867D]"
               >
                 <MoveHorizontal className="w-4 h-4 text-[#C98A1C]" />
                 Card ko swipe karke agli rating dekhein

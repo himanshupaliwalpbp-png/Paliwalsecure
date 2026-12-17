@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
-import { Fraunces, Inter_Tight, JetBrains_Mono, Noto_Serif_Devanagari, Plus_Jakarta_Sans, Inter, DM_Sans } from "next/font/google";
+import { Fraunces, Inter_Tight, JetBrains_Mono, Noto_Serif_Devanagari, Plus_Jakarta_Sans, Inter, DM_Sans, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import "./prestige-v15.css";
 import "./prestige-v16.css";
-/* SAFFRON DAWN v19 — "THE NEW LOOK" — imported last so its rules win */
+/* SAFFRON DAWN v19 — "THE NEW LOOK" */
 import "./newlook-v19.css";
-/* HERITAGE LEDGER v20 — current design layer (imported last, wins cascade) */
+/* HERITAGE LEDGER v20 */
 import "./newlook-v20.css";
+/* MALACHITE VAULT v21 — current design layer (imported last, wins cascade) */
+import "./newlook-v21.css";
 import { Toaster } from "@/components/ui/toaster";
 import { SafeThemeProvider } from "@/lib/safe-theme-provider";
 import { ScrollProgress } from "@/components/ScrollProgress";
@@ -77,6 +79,15 @@ const dmSans = DM_Sans({
   subsets: ["latin"],
   variable: "--font-dm-sans",
   display: "swap",
+});
+
+// Space Grotesk (v21 MALACHITE VAULT): AI-native geometric display face —
+// precise, engineered, modern. Replaces serif display for the vault identity.
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  variable: "--font-grotesk",
 });
 
 // ── Dynamic metadata (async) — pulls Google verification code from DB if set
@@ -314,13 +325,13 @@ export async function generateMetadata(): Promise<Metadata> {
     "apple-mobile-web-app-capable": "yes",
     "apple-mobile-web-app-status-bar-style": "black-translucent",
     "mobile-web-app-capable": "yes",
-    "theme-color": "#0A1330",
+    "theme-color": "#06140E",
     "format-detection": "telephone=yes",
     "application-name": "Paliwal Secure AI — Insurance Advisor",
     "apple-mobile-web-app-title": "Paliwal Secure AI",
     "referrer": "origin-when-cross-origin",
-    "msapplication-TileColor": "#0A1330",
-    "msapplication-navbutton-color": "#0A1330",
+    "msapplication-TileColor": "#06140E",
+    "msapplication-navbutton-color": "#06140E",
     "geo.region": "IN-RJ",
     "geo.placename": "Kota, Rajasthan, India",
     "geo.position": "25.18;75.8648",
@@ -392,7 +403,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <StructuredData type="breadcrumb" />
       </head>
       <body
-        className={`${fraunces.variable} ${interTight.variable} ${plusJakarta.variable} ${inter.variable} ${jetbrainsMono.variable} ${notoSerifDevanagari.variable} ${dmSans.variable} min-h-screen flex flex-col overflow-x-clip antialiased`}
+        className={`${fraunces.variable} ${interTight.variable} ${plusJakarta.variable} ${inter.variable} ${jetbrainsMono.variable} ${notoSerifDevanagari.variable} ${dmSans.variable} ${spaceGrotesk.variable} min-h-screen flex flex-col overflow-x-clip antialiased`}
       >
         {/* Google Tag Manager (noscript) */}
         <noscript>

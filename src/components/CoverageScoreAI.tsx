@@ -517,7 +517,7 @@ export default function CoverageScoreAI({ onGetRecommendations, onAskInsureGPT }
             transition={{ duration: 0.5 }}
             className="flex items-center justify-center gap-2"
           >
-            <Badge className="badge-shimmer bg-gradient-to-r from-[#C98A1C] to-[#0A1330] text-white border-0 text-xs font-semibold px-3 py-1">
+            <Badge className="badge-shimmer bg-gradient-to-r from-[#C98A1C] to-[#06140E] text-white border-0 text-xs font-semibold px-3 py-1">
               <Brain className="w-3.5 h-3.5 mr-1" />
               AI Analysis
             </Badge>
@@ -555,7 +555,7 @@ export default function CoverageScoreAI({ onGetRecommendations, onAskInsureGPT }
             >
               {/* Decorative shield */}
               <div className="relative">
-                <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-br from-[#C98A1C]/10 to-[#0A1330]/10 flex items-center justify-center">
+                <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-br from-[#C98A1C]/10 to-[#06140E]/10 flex items-center justify-center">
                   <Shield className="w-12 h-12 sm:w-14 sm:h-14 text-[#C98A1C]/60" />
                 </div>
                 <div className="absolute -top-1 -right-1 w-7 h-7 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 flex items-center justify-center shadow-lg">
@@ -575,7 +575,7 @@ export default function CoverageScoreAI({ onGetRecommendations, onAskInsureGPT }
 
               <Button
                 onClick={handleAnalyze}
-                className="bg-gradient-to-r from-[#C98A1C] via-[#0A1330] to-[#0F1C40] hover:from-[#0A1330] hover:via-[#0F1C40] hover:to-[#0F1C40] text-white rounded-xl h-12 sm:h-13 px-6 sm:px-8 text-base font-semibold gap-2 shadow-lg shadow-[#C98A1C]/20 hover:shadow-[#C98A1C]/30 transition-all duration-300"
+                className="bg-gradient-to-r from-[#C98A1C] via-[#06140E] to-[#0F1C40] hover:from-[#06140E] hover:via-[#0F1C40] hover:to-[#0F1C40] text-white rounded-xl h-12 sm:h-13 px-6 sm:px-8 text-base font-semibold gap-2 shadow-lg shadow-[#C98A1C]/20 hover:shadow-[#C98A1C]/30 transition-all duration-300"
               >
                 <Brain className="w-5 h-5" />
                 {analyzeButtonText}
@@ -707,7 +707,7 @@ export default function CoverageScoreAI({ onGetRecommendations, onAskInsureGPT }
               >
                 <Button
                   onClick={onGetRecommendations}
-                  className="bg-gradient-to-r from-[#C98A1C] to-[#0A1330] hover:from-[#0A1330] hover:to-[#0F1C40] text-white rounded-xl h-12 px-6 sm:px-8 text-base font-semibold gap-2 shadow-lg shadow-[#C98A1C]/20 w-full sm:w-auto"
+                  className="bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#0F1C40] text-white rounded-xl h-12 px-6 sm:px-8 text-base font-semibold gap-2 shadow-lg shadow-[#C98A1C]/20 w-full sm:w-auto"
                 >
                   <TrendingUp className="w-4 h-4" />
                   {recButtonLabel}

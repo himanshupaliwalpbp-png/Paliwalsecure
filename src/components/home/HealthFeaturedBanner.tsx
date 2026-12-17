@@ -9,7 +9,7 @@ import { ArrowRight, Shield } from 'lucide-react';
 
 export default function HealthFeaturedBanner() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#FAF7F2] dark:bg-[#0E1116] py-12 md:py-16">
+    <section className="relative w-full overflow-hidden bg-[#F5F4ED] dark:bg-[#0C1712] py-12 md:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Image */}
@@ -34,12 +34,12 @@ export default function HealthFeaturedBanner() {
               <span>Health Insurance</span>
             </div>
 
-            <h2 className="nl-h2 dark:text-[#FAF7F2]! nl-rise nl-rise-2">
+            <h2 className="nl-h2 dark:text-[#F5F4ED]! nl-rise nl-rise-2">
               Apne parivaar ki health ki{' '}
-              <span className="bg-gradient-to-r from-[#B8482C] via-[#D0672F] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#F0A88B] dark:via-[#E8A06B] dark:to-[#E8C872]">raksha karein</span>
+              <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">raksha karein</span>
             </h2>
 
-            <p className="nl-sub dark:text-[#A8B0C2]! max-w-lg nl-rise nl-rise-3">
+            <p className="nl-sub dark:text-[#9DB4A8]! max-w-lg nl-rise nl-rise-3">
               Cashless treatment, family floater, critical illness cover — 51+ insurers se best
               health plan chunein. Premium starting ₹499/month. Pre-existing disease cover bhi
               available.
@@ -48,12 +48,12 @@ export default function HealthFeaturedBanner() {
             <div className="flex flex-wrap gap-3 items-center nl-rise nl-rise-4">
               <Link
                 href="/health-insurance"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#2D6A4F] text-white font-semibold text-sm hover:bg-[#1B4D4A] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#2D6A4F] text-white font-semibold text-sm hover:bg-[#0F5A44] transition-colors"
               >
                 Explore Health Plans
                 <ArrowRight className="w-4 h-4" />
               </Link>
-              <span className="text-sm text-[#8B9099]">
+              <span className="text-sm text-[#68756D]">
                 Starting ₹499/mo · Cashless at 10,000+ hospitals
               </span>
             </div>

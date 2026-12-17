@@ -99,7 +99,7 @@ async function generateArticleWithLLM(
     };
     const category = categoryMap[trendCategory] || 'Insurance Basics';
 
-    const systemPrompt = `You are an expert insurance content writer for PaliwalSecure.in — an IRDAI-licensed insurance advisory platform run by Himanshu Paliwal (POSP Code: IP429834). 
+    const systemPrompt = `You are an expert insurance content writer for Paliwal Secure.in — an IRDAI-licensed insurance advisory platform run by Himanshu Paliwal (POSP Code: IP429834). 
 
 You write SEO-optimized, trilingual (Hindi/Hinglish/English) insurance articles for Indian audiences. Your articles are:
 - Factual and IRDAI-compliant (no misleading claims, no "best" language)

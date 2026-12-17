@@ -220,7 +220,7 @@ export function ShinyButton({
         /* Secondary variant — v19.1: warm ink bg + white text + gold border outline (de-blued) */
         .shiny-cta-secondary {
           --shiny-cta-bg: #2A1A10;
-          --shiny-cta-bg-subtle: #1A130C;
+          --shiny-cta-bg-subtle: #06140E;
           --shiny-cta-fg: #ffffff;
           --shiny-cta-highlight: #C98A1C;
           --shiny-cta-highlight-subtle: #C98A1C;
@@ -242,8 +242,8 @@ export function ShinyButton({
 
         /* "Blue" variant — SAFFRON DAWN v19: sienna → maroon bg + gold highlights (de-blued) */
         .shiny-cta-blue {
-          --shiny-cta-bg: #B8482C;
-          --shiny-cta-bg-subtle: #8B3520;
+          --shiny-cta-bg: #0C6B4F;
+          --shiny-cta-bg-subtle: #094A36;
           --shiny-cta-fg: #ffffff;
           --shiny-cta-highlight: #E8C97E;
           --shiny-cta-highlight-subtle: #C98A1C;
@@ -251,8 +251,8 @@ export function ShinyButton({
 
         /* Dark variant — v19: ink bg + gold animated border (de-blued) */
         .shiny-cta-dark {
-          --shiny-cta-bg: #0E1116;
-          --shiny-cta-bg-subtle: #1A1F27;
+          --shiny-cta-bg: #0C1712;
+          --shiny-cta-bg-subtle: #12201A;
           --shiny-cta-fg: #ffffff;
           --shiny-cta-highlight: #E8C97E;
           --shiny-cta-highlight-subtle: #C98A1C;

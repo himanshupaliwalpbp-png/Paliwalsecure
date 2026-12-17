@@ -148,7 +148,7 @@ export default function KnowledgeHubPage() {
       {/* ── Hero Header ─────────────────────────────────────────────── */}
       <section className="relative pt-20 pb-8 sm:pt-24 sm:pb-12 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-800" />
-        <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(99,102,241,0.1)_50%,transparent_70%)] bg-[length:200%_100%]" />
+        <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(12,107,79,0.1)_50%,transparent_70%)] bg-[length:200%_100%]" />
         <div className="orb orb-1" />
         <div className="orb orb-2" />
 

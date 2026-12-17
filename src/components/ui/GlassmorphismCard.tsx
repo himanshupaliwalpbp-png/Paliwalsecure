@@ -70,7 +70,7 @@ const GlassmorphismCard: React.FC<GlassmorphismCardProps> = ({
         {/* Featured badge */}
         {featured && (
           <div className="absolute top-4 right-4">
-            <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#0A1330] text-xs font-bold">
+            <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#06140E] text-xs font-bold">
               ⭐ Featured
             </span>
           </div>

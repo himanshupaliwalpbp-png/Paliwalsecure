@@ -9,7 +9,7 @@ import type { TestimonialData } from '@/components/ui/testimonial-cards';
 
 /* ═══════════════════════════════════════════════════════════════════════════
    TestimonialsCarousel — Real Reviews from API
-   Design: Dark Premium #0A1330 × Gold #C98A1C
+   Design: Dark Premium #06140E × Gold #C98A1C
    ═══════════════════════════════════════════════════════════════════════════ */
 
 interface Review {
@@ -89,7 +89,7 @@ function ReviewCard({
           <User className="w-6 h-6 text-[#C98A1C]" />
         </div>
         <div className="min-w-0">
-          <h4 className={`font-semibold text-base truncate ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>
+          <h4 className={`font-semibold text-base truncate ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
             {review.name}
           </h4>
           {review.location && (
@@ -296,7 +296,7 @@ export default function TestimonialsCarousel() {
             <div className="w-20 h-20 mx-auto mb-6 rounded-full flex items-center justify-center" style={{ background: 'rgba(201,138,28,0.1)' }}>
               <MessageSquare className="w-8 h-8 text-[#C98A1C]" />
             </div>
-            <h3 className={`text-xl font-semibold mb-2 ${isDark ? 'text-white' : 'text-[#0A1330]'}`}>
+            <h3 className={`text-xl font-semibold mb-2 ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
               {t('landing.testimonials.emptyTitle')}
             </h3>
             <p className={`text-sm max-w-md mx-auto mb-6 ${isDark ? 'text-[#B0BEC5]' : 'text-[#6B7280]'}`}>

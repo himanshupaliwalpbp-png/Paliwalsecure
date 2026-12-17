@@ -707,7 +707,7 @@ export default function GamifiedQuizSection() {
         </div>
         <div className="h-2.5 bg-slate-200 dark:bg-white/10 rounded-full overflow-hidden">
           <motion.div
-            className="h-full bg-gradient-to-r from-[#0A1330] via-[#C98A1C] to-[#162D5A] rounded-full"
+            className="h-full bg-gradient-to-r from-[#06140E] via-[#C98A1C] to-[#162D5A] rounded-full"
             initial={{ width: 0 }}
             animate={{ width: `${progress}%` }}
             transition={{ duration: 0.5 }}
@@ -781,7 +781,7 @@ export default function GamifiedQuizSection() {
 
                 {/* Question */}
                 <div className="flex items-start gap-3">
-                  <span className="w-8 h-8 rounded-full bg-gradient-to-br from-[#0A1330] to-[#162D5A] text-white flex items-center justify-center text-sm font-bold shrink-0 shadow-lg">
+                  <span className="w-8 h-8 rounded-full bg-gradient-to-br from-[#06140E] to-[#162D5A] text-white flex items-center justify-center text-sm font-bold shrink-0 shadow-lg">
                     {currentQ + 1}
                   </span>
                   <div>
@@ -876,7 +876,7 @@ export default function GamifiedQuizSection() {
                   >
                     <Button
                       onClick={nextQuestion}
-                      className="bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#0A1330] rounded-full gap-2 shadow-lg shadow-[#C98A1C]/25 hover:from-[#E0A830] hover:to-[#C98A1C]"
+                      className="bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#06140E] rounded-full gap-2 shadow-lg shadow-[#C98A1C]/25 hover:from-[#E0A830] hover:to-[#C98A1C]"
                     >
                       {currentQ < quizQuestions.length - 1 ? t('quiz.nextQuestion') : t('quiz.viewResult')}
                     </Button>
@@ -981,7 +981,7 @@ export default function GamifiedQuizSection() {
                     </div>
                     <div className="h-2 bg-slate-200 dark:bg-white/10 rounded-full overflow-hidden">
                       <div
-                        className="h-full bg-gradient-to-r from-[#0A1330] to-[#C98A1C] rounded-full transition-all duration-500"
+                        className="h-full bg-gradient-to-r from-[#06140E] to-[#C98A1C] rounded-full transition-all duration-500"
                         style={{ width: `${Math.min((score / nextBadge.minScore) * 100, 100)}%` }}
                       />
                     </div>
@@ -1062,7 +1062,7 @@ export default function GamifiedQuizSection() {
                       className="group block p-3 rounded-2xl bg-gradient-to-br from-[#C98A1C]/5 to-[#C98A1C]/10 dark:from-[#C98A1C]/10 dark:to-[#C98A1C]/5 border border-[#C98A1C]/20 dark:border-[#C98A1C]/30 hover:shadow-md hover:shadow-[#C98A1C]/10 dark:hover:shadow-[#C98A1C]/20 transition-all"
                     >
                       <div className="flex items-center gap-2 mb-1.5">
-                        <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#0A1330] to-[#162D5A] flex items-center justify-center shrink-0">
+                        <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#06140E] to-[#162D5A] flex items-center justify-center shrink-0">
                           <Shield className="w-3.5 h-3.5 text-white" />
                         </div>
                         <div className="min-w-0">
@@ -1110,7 +1110,7 @@ export default function GamifiedQuizSection() {
                     rel="noopener noreferrer"
                     className="block"
                   >
-                    <Button className="w-full bg-gradient-to-r from-[#C98A1C] via-[#E0A830] to-[#C98A1C] hover:from-[#E0A830] hover:via-[#E0A830] hover:to-[#E0A830] text-[#0A1330] rounded-2xl gap-2 shadow-lg shadow-[#C98A1C]/25 h-11 text-sm font-bold">
+                    <Button className="w-full bg-gradient-to-r from-[#C98A1C] via-[#E0A830] to-[#C98A1C] hover:from-[#E0A830] hover:via-[#E0A830] hover:to-[#E0A830] text-[#06140E] rounded-2xl gap-2 shadow-lg shadow-[#C98A1C]/25 h-11 text-sm font-bold">
                       <MessageCircle className="w-4 h-4" />
                       {t('quiz.freeConsultation')}
                       <ArrowRight className="w-4 h-4" />
@@ -1127,7 +1127,7 @@ export default function GamifiedQuizSection() {
                 >
                   <Button
                     onClick={shuffleAndReplay}
-                    className="bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#0A1330] rounded-full gap-2 w-full sm:w-auto shadow-lg shadow-[#C98A1C]/25 hover:from-[#E0A830] hover:to-[#C98A1C]"
+                    className="bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#06140E] rounded-full gap-2 w-full sm:w-auto shadow-lg shadow-[#C98A1C]/25 hover:from-[#E0A830] hover:to-[#C98A1C]"
                   >
                     <Dices className="w-4 h-4" />
                     {t('quiz.shufflePlay')}

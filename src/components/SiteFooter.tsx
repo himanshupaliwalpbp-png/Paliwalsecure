@@ -270,7 +270,7 @@ export default function SiteFooter() {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: '-20px' }}
-              className="px-4 py-2 rounded-xl text-xs sm:text-sm font-body font-medium text-muted-foreground/70 hover:text-primary transition-all duration-300 bg-muted/30 border border-[rgba(14,17,22,0.08)] hover:border-[#B8482C]/30 hover:bg-[#F4E5DD]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_-10px_rgba(94,18,35,0.25)]"
+              className="px-4 py-2 rounded-xl text-xs sm:text-sm font-body font-medium text-muted-foreground/70 hover:text-primary transition-all duration-300 bg-muted/30 border border-[rgba(12,23,18,0.08)] hover:border-[#0C6B4F]/30 hover:bg-[#E0F1E8]/40 hover:-translate-y-0.5 hover:shadow-[0_8px_20px_-10px_rgba(7,48,31,0.25)]"
             >
               {partner}
             </motion.div>
@@ -304,9 +304,9 @@ export default function SiteFooter() {
                 whileInView="visible"
                 viewport={{ once: true, margin: '-20px' }}
                 ref={stat.animated ? stat.refProp : undefined}
-                className="lift-hover rounded-2xl border border-[rgba(14,17,22,0.08)] bg-muted/20 p-3 sm:p-4 text-center transition-colors duration-300 hover:bg-[#F4E5DD]/40 hover:border-[#B8482C]/30"
+                className="lift-hover rounded-2xl border border-[rgba(12,23,18,0.08)] bg-muted/20 p-3 sm:p-4 text-center transition-colors duration-300 hover:bg-[#E0F1E8]/40 hover:border-[#0C6B4F]/30"
               >
-                <Icon className="w-4 h-4 text-[#B8482C] mx-auto mb-1.5" />
+                <Icon className="w-4 h-4 text-[#0C6B4F] mx-auto mb-1.5" />
                 <div className="text-lg sm:text-xl font-display font-semibold text-primary tracking-tight tabular-nums">
                   {stat.value}
                 </div>
@@ -341,10 +341,10 @@ export default function SiteFooter() {
             {/* Logo */}
             <Link
               href="/"
-              className="group flex items-center gap-2.5 mb-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8482C]/40 rounded-xl"
+              className="group flex items-center gap-2.5 mb-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0C6B4F]/40 rounded-xl"
               aria-label="Paliwal Secure AI – Home"
             >
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary/90 shadow-[0_0_0_1px_rgba(184,72,44,0.18),0_2px_8px_-2px_rgba(184,72,44,0.22)] transition-all duration-300 group-hover:shadow-[0_0_0_1px_rgba(184,72,44,0.32),0_4px_14px_-2px_rgba(184,72,44,0.28)] group-hover:scale-105">
+              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-primary/90 shadow-[0_0_0_1px_rgba(12,107,79,0.18),0_2px_8px_-2px_rgba(12,107,79,0.22)] transition-all duration-300 group-hover:shadow-[0_0_0_1px_rgba(12,107,79,0.32),0_4px_14px_-2px_rgba(12,107,79,0.28)] group-hover:scale-105">
                 <Shield className="h-5 w-5 text-primary-foreground" strokeWidth={2.2} />
               </div>
               <span className="text-lg font-display font-semibold tracking-[-0.02em] text-foreground">Paliwal</span>
@@ -374,7 +374,7 @@ export default function SiteFooter() {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-9 h-9 rounded-xl border border-[rgba(14,17,22,0.08)] bg-muted/20 flex items-center justify-center text-muted-foreground/70 hover:text-[#B8482C] hover:border-[#B8482C]/35 hover:bg-[#F4E5DD] hover:-translate-y-0.5 hover:shadow-[0_8px_18px_-8px_rgba(184,72,44,0.35)] transition-all duration-300"
+                    className="w-9 h-9 rounded-xl border border-[rgba(12,23,18,0.08)] bg-muted/20 flex items-center justify-center text-muted-foreground/70 hover:text-[#0C6B4F] hover:border-[#0C6B4F]/35 hover:bg-[#E0F1E8] hover:-translate-y-0.5 hover:shadow-[0_8px_18px_-8px_rgba(12,107,79,0.35)] transition-all duration-300"
                     aria-label={social.label}
                   >
                     <Icon className="w-4 h-4" />
@@ -390,7 +390,7 @@ export default function SiteFooter() {
                   href={PHONE_TEL}
                   className="flex items-center gap-2.5 text-sm font-body text-muted-foreground/70 hover:text-primary hover:translate-x-0.5 transition-all duration-250 group"
                 >
-                  <Phone className="h-4 w-4 text-muted-foreground/50 group-hover:text-[#B8482C] transition-colors" />
+                  <Phone className="h-4 w-4 text-muted-foreground/50 group-hover:text-[#0C6B4F] transition-colors" />
                   <span className="nl-link">{PHONE}</span>
                 </a>
               </li>
@@ -399,7 +399,7 @@ export default function SiteFooter() {
                   href={`mailto:${EMAIL}`}
                   className="flex items-center gap-2.5 text-sm font-body text-muted-foreground/70 hover:text-primary hover:translate-x-0.5 transition-all duration-250 group"
                 >
-                  <Mail className="h-4 w-4 text-muted-foreground/50 group-hover:text-[#B8482C] transition-colors" />
+                  <Mail className="h-4 w-4 text-muted-foreground/50 group-hover:text-[#0C6B4F] transition-colors" />
                   <span className="break-all text-overflow-safe nl-link">{EMAIL}</span>
                 </a>
               </li>
@@ -410,7 +410,7 @@ export default function SiteFooter() {
                   rel="noopener noreferrer"
                   className="flex items-center gap-2.5 text-sm font-body text-muted-foreground/70 hover:text-primary hover:translate-x-0.5 transition-all duration-250 group"
                 >
-                  <Instagram className="h-4 w-4 text-muted-foreground/50 group-hover:text-[#B8482C] transition-colors" />
+                  <Instagram className="h-4 w-4 text-muted-foreground/50 group-hover:text-[#0C6B4F] transition-colors" />
                   <span className="nl-link">@paliwalinsure</span>
                 </a>
               </li>
@@ -443,7 +443,7 @@ export default function SiteFooter() {
           <motion.div variants={itemVariants} className="relative">
             <Divider vertical />
             <h3 className="nl-eyebrow dark:text-[#E8C97E]! mb-1 flex items-center gap-2">
-              <BarChart3 className="w-4 h-4 text-[#B8482C]" />
+              <BarChart3 className="w-4 h-4 text-[#0C6B4F]" />
               {t('footer.quickLinks')}
             </h3>
             <HeadingAccent />
@@ -452,7 +452,7 @@ export default function SiteFooter() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="group text-sm font-body text-muted-foreground/70 hover:text-primary hover:translate-x-0.5 transition-all duration-250 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8482C]/40 rounded text-overflow-safe block min-h-[28px] flex items-center"
+                    className="group text-sm font-body text-muted-foreground/70 hover:text-primary hover:translate-x-0.5 transition-all duration-250 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0C6B4F]/40 rounded text-overflow-safe block min-h-[28px] flex items-center"
                   >
                     <span className="nl-link">
                       {t(link.labelKey)}
@@ -467,7 +467,7 @@ export default function SiteFooter() {
           <motion.div variants={itemVariants} className="relative">
             <Divider vertical />
             <h3 className="nl-eyebrow dark:text-[#E8C97E]! mb-1 flex items-center gap-2">
-              <Shield className="w-4 h-4 text-[#B8482C]" />
+              <Shield className="w-4 h-4 text-[#0C6B4F]" />
               {t('footer.products')}
             </h3>
             <HeadingAccent />
@@ -478,9 +478,9 @@ export default function SiteFooter() {
                   <li key={product.href}>
                     <Link
                       href={product.href}
-                      className="group flex items-center gap-2 text-sm font-body text-muted-foreground/70 hover:text-primary hover:translate-x-0.5 transition-all duration-250 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8482C]/40 rounded text-overflow-safe min-h-[28px]"
+                      className="group flex items-center gap-2 text-sm font-body text-muted-foreground/70 hover:text-primary hover:translate-x-0.5 transition-all duration-250 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0C6B4F]/40 rounded text-overflow-safe min-h-[28px]"
                     >
-                      <ProductIcon className="w-3.5 h-3.5 text-muted-foreground/50 group-hover:text-[#B8482C] transition-colors shrink-0" />
+                      <ProductIcon className="w-3.5 h-3.5 text-muted-foreground/50 group-hover:text-[#0C6B4F] transition-colors shrink-0" />
                       <span className="nl-link">
                         {t(product.labelKey)}
                       </span>
@@ -495,7 +495,7 @@ export default function SiteFooter() {
           <motion.div variants={itemVariants} className="relative">
             <Divider vertical />
             <h3 className="nl-eyebrow dark:text-[#E8C97E]! mb-1 flex items-center gap-2">
-              <Lock className="w-4 h-4 text-[#B8482C]" />
+              <Lock className="w-4 h-4 text-[#0C6B4F]" />
               {t('footer.compliance')}
             </h3>
             <HeadingAccent />
@@ -519,12 +519,12 @@ export default function SiteFooter() {
                       <span className="nl-link">
                         {t(link.labelKey)}
                       </span>
-                      <ExternalLink className="w-3 h-3 shrink-0 text-muted-foreground/50 group-hover:text-[#B8482C]" />
+                      <ExternalLink className="w-3 h-3 shrink-0 text-muted-foreground/50 group-hover:text-[#0C6B4F]" />
                     </a>
                   ) : (
                     <Link
                       href={link.href}
-                      className="group text-sm font-body text-muted-foreground/70 hover:text-primary hover:translate-x-0.5 transition-all duration-250 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8482C]/40 rounded text-overflow-safe min-h-[28px] block"
+                      className="group text-sm font-body text-muted-foreground/70 hover:text-primary hover:translate-x-0.5 transition-all duration-250 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0C6B4F]/40 rounded text-overflow-safe min-h-[28px] block"
                     >
                       <span className="nl-link">
                         {t(link.labelKey)}
@@ -536,9 +536,9 @@ export default function SiteFooter() {
             </ul>
 
             {/* IRDAI Certification Badge */}
-            <div className="mt-5 pt-4 border-t border-[rgba(14,17,22,0.08)]">
-              <div className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-[#F4E5DD]/40 border border-[#B8482C]/15">
-                <Shield className="w-5 h-5 text-[#B8482C]" />
+            <div className="mt-5 pt-4 border-t border-[rgba(12,23,18,0.08)]">
+              <div className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-[#E0F1E8]/40 border border-[#0C6B4F]/15">
+                <Shield className="w-5 h-5 text-[#0C6B4F]" />
                 <div>
                   <span className="text-caption-premium text-primary block leading-tight">
                     {t('footer.irdaiCertified')}
@@ -551,7 +551,7 @@ export default function SiteFooter() {
             </div>
 
             {/* IRDAI Helpline */}
-            <div className="mt-3 p-3 rounded-xl bg-muted/20 border border-[rgba(14,17,22,0.08)]">
+            <div className="mt-3 p-3 rounded-xl bg-muted/20 border border-[rgba(12,23,18,0.08)]">
               <p className="text-[11px] font-body text-muted-foreground/60 leading-relaxed">
                 {t('footer.ombudsman')}
               </p>
@@ -561,7 +561,7 @@ export default function SiteFooter() {
           {/* ─── Column 5: Newsletter ──────────────────────────────────────── */}
           <motion.div variants={itemVariants} className="relative">
             <h3 className="nl-eyebrow dark:text-[#E8C97E]! mb-1 flex items-center gap-2">
-              <Mail className="w-4 h-4 text-[#B8482C]" />
+              <Mail className="w-4 h-4 text-[#0C6B4F]" />
               {t('footer.newsletter')}
             </h3>
             <HeadingAccent />
@@ -576,11 +576,11 @@ export default function SiteFooter() {
                 value={emailInput}
                 onChange={(e) => setEmailInput(e.target.value)}
                 placeholder="your@email.com"
-                className="w-full h-11 pl-4 pr-12 rounded-xl text-sm font-body text-foreground placeholder:text-muted-foreground/40 outline-none input-ring-premium bg-muted/20 border border-[rgba(14,17,22,0.08)]"
+                className="w-full h-11 pl-4 pr-12 rounded-xl text-sm font-body text-foreground placeholder:text-muted-foreground/40 outline-none input-ring-premium bg-muted/20 border border-[rgba(12,23,18,0.08)]"
                 aria-label="Email for newsletter"
               />
               <button
-                className="absolute right-1.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-105 bg-primary/90 text-primary-foreground shadow-[0_0_0_1px_rgba(184,72,44,0.18),0_2px_6px_-2px_rgba(184,72,44,0.22)] hover:bg-[#B8482C]"
+                className="absolute right-1.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-105 bg-primary/90 text-primary-foreground shadow-[0_0_0_1px_rgba(12,107,79,0.18),0_2px_6px_-2px_rgba(12,107,79,0.22)] hover:bg-[#0C6B4F]"
                 aria-label="Subscribe to newsletter"
                 type="button"
               >
@@ -603,7 +603,7 @@ export default function SiteFooter() {
                     href={link.href}
                     className="group flex items-center gap-2 text-sm font-body text-muted-foreground/70 hover:text-primary hover:translate-x-0.5 transition-all duration-250 min-h-[28px]"
                   >
-                    <Icon className="w-3.5 h-3.5 text-muted-foreground/50 group-hover:text-[#B8482C] transition-colors shrink-0" />
+                    <Icon className="w-3.5 h-3.5 text-muted-foreground/50 group-hover:text-[#0C6B4F] transition-colors shrink-0" />
                     <span className="nl-link">
                       {t(link.labelKey)}
                     </span>
@@ -618,15 +618,15 @@ export default function SiteFooter() {
       {/* ═══════════════════════════════════════════════════════════════════════
           BOTTOM BAR
           ═══════════════════════════════════════════════════════════════════════ */}
-      <div className="relative border-t border-[rgba(14,17,22,0.08)] bg-muted/10">
+      <div className="relative border-t border-[rgba(12,23,18,0.08)] bg-muted/10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             {/* Left: IRDAI Badge + Copyright */}
             <div className="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
               {/* IRDAI Compliance Badge */}
-              <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#F4E5DD]/40 border border-[#B8482C]/15">
-                <Shield className="w-3.5 h-3.5 text-[#B8482C]" />
-                <span className="text-caption-premium text-[#B8482C]">
+              <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#E0F1E8]/40 border border-[#0C6B4F]/15">
+                <Shield className="w-3.5 h-3.5 text-[#0C6B4F]" />
+                <span className="text-caption-premium text-[#0C6B4F]">
                   IRDAI POSP {POSP_CODE}
                 </span>
               </div>
@@ -669,7 +669,7 @@ export default function SiteFooter() {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group/social flex items-center justify-center w-8 h-8 rounded-full text-muted-foreground/50 hover:text-[#B8482C] transition-all duration-300"
+                    className="group/social flex items-center justify-center w-8 h-8 rounded-full text-muted-foreground/50 hover:text-[#0C6B4F] transition-all duration-300"
                     aria-label={social.label}
                   >
                     <Icon className="w-3.5 h-3.5" />
@@ -678,7 +678,7 @@ export default function SiteFooter() {
               })}
 
               {/* Separator */}
-              <div className="h-4 w-px bg-[rgba(14,17,22,0.08)] hidden sm:block" />
+              <div className="h-4 w-px bg-[rgba(12,23,18,0.08)] hidden sm:block" />
 
               {/* Phone */}
               <a
@@ -743,7 +743,7 @@ export default function SiteFooter() {
             exit={{ opacity: 0, scale: 0.8, y: 20 }}
             transition={{ duration: 0.25, ease: 'easeOut' }}
             onClick={scrollToTop}
-            className="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full flex items-center justify-center shadow-[0_0_0_1px_rgba(184,72,44,0.18),0_4px_16px_-2px_rgba(0,0,0,0.3)] transition-all duration-200 hover:scale-110 hover:bg-[#B8482C] hover:shadow-[0_0_0_1px_rgba(184,72,44,0.30),0_6px_24px_-2px_rgba(0,0,0,0.4)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8482C]/50 bg-primary/90 text-primary-foreground backdrop-blur-sm"
+            className="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full flex items-center justify-center shadow-[0_0_0_1px_rgba(12,107,79,0.18),0_4px_16px_-2px_rgba(0,0,0,0.3)] transition-all duration-200 hover:scale-110 hover:bg-[#0C6B4F] hover:shadow-[0_0_0_1px_rgba(12,107,79,0.30),0_6px_24px_-2px_rgba(0,0,0,0.4)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0C6B4F]/50 bg-primary/90 text-primary-foreground backdrop-blur-sm"
             aria-label="Back to top"
           >
             <ArrowUp className="w-4 h-4" />

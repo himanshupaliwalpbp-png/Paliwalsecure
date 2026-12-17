@@ -94,7 +94,7 @@ export default function ClientContent() {
       {/* ================================================================ */}
       <section className="nl-dark-hero relative overflow-hidden pt-12 sm:pt-16 pb-16 sm:pb-24">
         {/* Dark gradient background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#1A130C] via-[#8B3520]/70 to-[#0E1116]" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#06140E] via-[#094A36]/70 to-[#0C1712]" />
 
         {/* CSS-only animated gradient overlay */}
         <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(201,138,28,0.1)_50%,transparent_70%)] bg-[length:200%_100%]" />
@@ -120,7 +120,7 @@ export default function ClientContent() {
             </div>
 
             {/* Headline — white + bright gold (nl-dark-hero tokens) */}
-            <h1 className="text-[1.8rem] sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.15] animate-fade-in-up animation-delay-100 drop-shadow-[0_2px_18px_rgba(14,17,22,0.45)]">
+            <h1 className="text-[1.8rem] sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.15] animate-fade-in-up animation-delay-100 drop-shadow-[0_2px_18px_rgba(12,23,18,0.45)]">
               <span className="gradient-text">{tr(pageText.hero.title1a)} {tr(pageText.hero.title1b)}</span>
               <br />
               <span className="gradient-text-amber">{tr(pageText.hero.title2a)} {tr(pageText.hero.title2b)}</span>
@@ -211,7 +211,7 @@ export default function ClientContent() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto animate-fade-in-up">
             <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#B8482C] to-[#8B3520] flex items-center justify-center shadow-lg shadow-[#8B3520]/25">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0C6B4F] to-[#094A36] flex items-center justify-center shadow-lg shadow-[#094A36]/25">
                 <Shield className="w-5 h-5 text-white" />
               </div>
             </div>

@@ -7,11 +7,11 @@ export default function GlobalError({
   error: Error & { digest?: string };
   reset: () => void;
 }) {
-  console.error('[PaliwalSecure] Global error:', error?.message, error?.stack);
+  console.error('[Paliwal Secure] Global error:', error?.message, error?.stack);
 
   return (
     <html lang="en">
-      <body style={{ margin: 0, background: '#0A1330' }}>
+      <body style={{ margin: 0, background: '#06140E' }}>
         <div style={{
           minHeight: '100vh',
           display: 'flex',
@@ -44,7 +44,7 @@ export default function GlobalError({
               style={{
                 padding: '0.75rem 2rem', borderRadius: '0.75rem',
                 background: 'linear-gradient(135deg, #C98A1C, #E0A830)',
-                color: '#0A1330', fontWeight: '600', border: 'none',
+                color: '#06140E', fontWeight: '600', border: 'none',
                 cursor: 'pointer', fontSize: '0.875rem',
               }}
             >

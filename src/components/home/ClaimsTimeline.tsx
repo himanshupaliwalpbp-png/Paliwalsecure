@@ -14,11 +14,11 @@ interface ClaimStep {
 }
 
 const claimSteps: ClaimStep[] = [
-  { key: 'tellUs', number: 1, icon: MessageSquare, color: '#B8482C' },
-  { key: 'docChecklist', number: 2, icon: ClipboardList, color: '#1B4D4A' },
-  { key: 'submitOnYourBehalf', number: 3, icon: Send, color: '#B8482C' },
-  { key: 'trackRealTime', number: 4, icon: Activity, color: '#1B4D4A' },
-  { key: 'moneyInAccount', number: 5, icon: Banknote, color: '#B8482C' },
+  { key: 'tellUs', number: 1, icon: MessageSquare, color: '#0C6B4F' },
+  { key: 'docChecklist', number: 2, icon: ClipboardList, color: '#0F5A44' },
+  { key: 'submitOnYourBehalf', number: 3, icon: Send, color: '#0C6B4F' },
+  { key: 'trackRealTime', number: 4, icon: Activity, color: '#0F5A44' },
+  { key: 'moneyInAccount', number: 5, icon: Banknote, color: '#0C6B4F' },
 ];
 
 /* ── Inline translations ───────────────────────────────────────────── */
@@ -90,7 +90,7 @@ export default function ClaimsTimeline() {
       : stepDescs[key]?.hg ?? stepDescs[key]?.en;
 
   return (
-    <section ref={sectionRef} className="section-premium bg-[#FAF7F2] dark:bg-[#0E1116]">
+    <section ref={sectionRef} className="section-premium bg-[#F5F4ED] dark:bg-[#0C1712]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -102,14 +102,14 @@ export default function ClaimsTimeline() {
           {/* SAFFRON DAWN v19 eyebrow + display heading */}
           <div className="flex justify-center mb-5">
             <span className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C872]!">
-              <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#B8482C] dark:bg-[#D4633F]" aria-hidden="true" />
+              <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#0C6B4F] dark:bg-[#12A878]" aria-hidden="true" />
               <span className="font-body">{isHindi ? 'क्लेम प्रक्रिया' : isEnglish ? 'Claims Process' : 'Claims Process'}</span>
             </span>
           </div>
-          <h2 className="nl-h2 dark:text-[#FAF7F2]!">
+          <h2 className="nl-h2 dark:text-[#F5F4ED]!">
             {heading}
           </h2>
-          <p className="mt-4 text-lead-premium text-[#4A4F57] dark:text-[#B8BCC2] max-w-md mx-auto">
+          <p className="mt-4 text-lead-premium text-[#3A463F] dark:text-[#A9B5AD] max-w-md mx-auto">
             {subtitle}
           </p>
         </motion.div>
@@ -121,14 +121,14 @@ export default function ClaimsTimeline() {
             variants={lineVariants}
             initial="hidden"
             animate={isInView ? 'visible' : 'hidden'}
-            className="absolute left-6 md:left-8 top-4 bottom-4 w-px bg-[linear-gradient(180deg,rgba(201,138,28,0.65),rgba(184,72,44,0.30)_50%,rgba(201,138,28,0.45))] dark:bg-[linear-gradient(180deg,rgba(232,200,114,0.55),rgba(212,99,63,0.28)_50%,rgba(232,200,114,0.35))]"
+            className="absolute left-6 md:left-8 top-4 bottom-4 w-px bg-[linear-gradient(180deg,rgba(201,138,28,0.65),rgba(12,107,79,0.30)_50%,rgba(201,138,28,0.45))] dark:bg-[linear-gradient(180deg,rgba(232,200,114,0.55),rgba(18,168,120,0.28)_50%,rgba(232,200,114,0.35))]"
           />
 
           {/* Steps */}
           <div className="space-y-6 md:space-y-8">
             {claimSteps.map((step, i) => {
               const Icon = step.icon;
-              const isTeal = step.color === '#1B4D4A';
+              const isTeal = step.color === '#0F5A44';
               return (
                 <motion.div
                   key={step.key}
@@ -141,7 +141,7 @@ export default function ClaimsTimeline() {
                   {/* Step number circle — positioned on the timeline, gold-halo ring accent */}
                   <div className="relative z-10 shrink-0">
                     <div
-                      className="w-12 h-12 md:w-16 md:h-16 rounded-full flex items-center justify-center text-white font-display text-sm md:text-base tabular-nums ring-4 ring-[#FAF7F2] dark:ring-[#0E1116] shadow-[0_0_0_2px_rgba(201,138,28,0.45),0_10px_24px_-8px_rgba(94,18,35,0.45)] transition-transform duration-300"
+                      className="w-12 h-12 md:w-16 md:h-16 rounded-full flex items-center justify-center text-white font-display text-sm md:text-base tabular-nums ring-4 ring-[#F5F4ED] dark:ring-[#0C1712] shadow-[0_0_0_2px_rgba(201,138,28,0.45),0_10px_24px_-8px_rgba(7,48,31,0.45)] transition-transform duration-300"
                       style={{ backgroundColor: step.color, fontWeight: 500 }}
                     >
                       {step.number}
@@ -154,8 +154,8 @@ export default function ClaimsTimeline() {
                     <div
                       className={`shrink-0 w-10 h-10 md:w-12 md:h-12 rounded-xl flex items-center justify-center transition-transform duration-300 group-hover:scale-110 ${
                         isTeal
-                          ? 'bg-[#E6EFEE] dark:bg-[#0F2A28]'
-                          : 'bg-[#F4E5DD] dark:bg-[#3A1E14]'
+                          ? 'bg-[#E3F2EC] dark:bg-[#0F2A28]'
+                          : 'bg-[#E0F1E8] dark:bg-[#0E2A20]'
                       }`}
                     >
                       <Icon className="w-5 h-5 md:w-6 md:h-6" style={{ color: step.color }} strokeWidth={1.6} />
@@ -163,10 +163,10 @@ export default function ClaimsTimeline() {
 
                     {/* Text */}
                     <div className="flex-1 min-w-0 pt-0.5">
-                      <h3 className="font-display text-[#0E1116] dark:text-[#FAF7F2] text-base md:text-lg mb-1 tracking-tight" style={{ fontWeight: 500 }}>
+                      <h3 className="font-display text-[#0C1712] dark:text-[#F5F4ED] text-base md:text-lg mb-1 tracking-tight" style={{ fontWeight: 500 }}>
                         {getStepTitle(step.key)}
                       </h3>
-                      <p className="text-body-premium text-[#4A4F57] dark:text-[#B8BCC2]">
+                      <p className="text-body-premium text-[#3A463F] dark:text-[#A9B5AD]">
                         {getStepDesc(step.key)}
                       </p>
                     </div>

@@ -30,7 +30,7 @@ export default function SaverCTA({ onRestart }: { onRestart: () => void }) {
               </span>
               <h2
                 id="saver-cta"
-                className="mx-auto mt-6 max-w-2xl font-display text-3xl leading-[1.1] tracking-tight text-[#FAF7F2] sm:text-5xl"
+                className="mx-auto mt-6 max-w-2xl font-display text-3xl leading-[1.1] tracking-tight text-[#F5F4ED] sm:text-5xl"
               >
                 Aapka paisa.{" "}
                 <em className="saver-gold-text font-semibold italic">Aapke haath.</em>
