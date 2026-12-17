@@ -597,7 +597,7 @@ export default function HeroAdvisor() {
           >
             {/* Protection Score Card — desktop only, shown when not filling form */}
             <div className="hidden lg:block mb-6">
-              <div className="nl-glass p-6 sm:p-8">
+              <div className="nl-glass nl-ledger p-6 sm:p-8">
                 <div className="flex items-center gap-6 mb-6">
                   <AnimatedScoreCircle score={87} size={110} />
                   <div className="flex-1">

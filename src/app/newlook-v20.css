@@ -1,0 +1,309 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   HERITAGE LEDGER v20 — "THE NEW LOOK" — Paliwal Secure AI
+   ═══════════════════════════════════════════════════════════════════════════
+   Owner directive: "World-top professional, eye-catching, UI/UX top-level,
+   text/colour/background combinations perfect. India's top insurance advisor."
+
+   Design language — quiet authority meets warm craft:
+   • Canvas: warm ivory #FAF7F2 · ink #17130E (heritage serif)
+   • Authority: deep navy ledger panels #0E2140→#081226 with champagne gold
+   • Accent: oxblood→gold gradient (brand), gold hairline rules everywhere
+   • Type discipline: display serif, tighter scale (no wall-of-text heroes)
+   • CTAs: ink-navy primary w/ gold sweep + gold hairline ghost
+   • Stats: quiet ledger rows (serif tabular numerals), not floating pills
+   Imported LAST — wins the cascade over v19. Additive-only; no data removed.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── 1. TYPOGRAPHY DISCIPLINE — the measured display system ──────────────── */
+.nl-headline {
+  font-size: clamp(2.35rem, 1.05rem + 4.3vw, 4.1rem);
+  line-height: 1.1;
+  letter-spacing: -0.022em;
+  color: #191410;
+  font-weight: 580;
+}
+.nl-headline .nl-accent {
+  background: linear-gradient(100deg, #9A3521 0%, #C05A2E 42%, #C98A1C 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.nl-headline .nl-accent::after {
+  height: 0.1em;
+  bottom: 0.04em;
+  background: linear-gradient(90deg, rgba(154, 53, 33, 0.26), rgba(201, 138, 28, 0.38));
+}
+.nl-sub {
+  color: #5A5344;
+  line-height: 1.7;
+  max-width: 34rem;
+}
+/* Sitewide section headings — one voice */
+.nl-h2 {
+  font-size: clamp(1.9rem, 1.15rem + 2.5vw, 2.9rem);
+  letter-spacing: -0.015em;
+  line-height: 1.16;
+  color: #191410;
+}
+.dark .nl-headline, .dark .nl-h2 { color: #F5EFE2; }
+
+/* ── 2. THE NAVY LEDGER PANEL — hero authority anchor ─────────────────────── */
+/* Applied to the Protection Score card (className "nl-ledger"). Deep navy
+   with champagne-gold numerals — the "private bank" trust cue.
+   Note: .nl-glass.nl-ledger doubles specificity so the white glass rule
+   later in this file cannot override the navy canvas. */
+.nl-glass.nl-ledger,
+.nl-ledger {
+  position: relative;
+  background:
+    radial-gradient(120% 140% at 85% -10%, rgba(201, 138, 28, 0.16), transparent 55%),
+    linear-gradient(165deg, #10233F 0%, #0A1830 55%, #071020 100%);
+  border: 1px solid rgba(201, 138, 28, 0.32);
+  border-radius: 1.5rem;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.08) inset,
+    0 0 0 1px rgba(201, 138, 28, 0.08) inset,
+    0 30px 70px -30px rgba(7, 16, 32, 0.65),
+    0 10px 26px -12px rgba(7, 16, 32, 0.4);
+  overflow: hidden;
+}
+/* Gold top-edge light */
+.nl-glass.nl-ledger::before,
+.nl-ledger::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 10%; right: 10%;
+  height: 1.5px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, transparent, rgba(232, 201, 126, 0.75), transparent);
+}
+/* Ledger inner text harmonisation (overrides hardcoded ink classes) */
+.nl-ledger .text-\[\#0E1116\] { color: #F5EFE2 !important; }
+.nl-ledger .text-\[\#8B9099\] { color: #93A3BE !important; }
+.nl-ledger .text-\[\#4A4F57\] { color: #A9B5CB !important; }
+.nl-ledger .text-\[\#1B4D4A\] { color: #7BD8B8 !important; }
+.nl-ledger .text-\[\#8A8272\] { color: #93A3BE !important; }
+.nl-ledger [class*="bg-[rgba(14,17,22,0.06)]"] { background-color: rgba(255, 255, 255, 0.12) !important; }
+.nl-ledger .text-caption-premium { color: #C9B37A !important; letter-spacing: 0.14em; }
+.nl-ledger [class*="text-[rgba(14,17,22,0.06)]"] { color: rgba(255, 255, 255, 0.14) !important; }
+/* Bar tracks + values inside ledger */
+.nl-ledger .h-1\.5 { border-radius: 99px; }
+
+/* ── 3. INK-NAVY PRIMARY CTA — the trust action ──────────────────────────── */
+.nl-cta {
+  background: linear-gradient(150deg, #16294A 0%, #0E1E3A 55%, #0A1730 100%);
+  color: #F5EFE2;
+  border: 1px solid rgba(201, 138, 28, 0.38);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.14) inset,
+    0 0 0 1px rgba(7, 16, 32, 0.4) inset,
+    0 12px 30px -10px rgba(10, 23, 48, 0.55),
+    0 3px 8px rgba(10, 23, 48, 0.25);
+}
+.nl-cta:hover {
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.18) inset,
+    0 0 0 1px rgba(201, 138, 28, 0.35) inset,
+    0 18px 44px -12px rgba(10, 23, 48, 0.6),
+    0 0 30px rgba(201, 138, 28, 0.22);
+}
+.nl-cta::before {
+  background: linear-gradient(105deg, transparent, rgba(245, 224, 170, 0.32), transparent);
+}
+.nl-cta-ghost {
+  color: #6E4A12;
+  background: rgba(255, 253, 248, 0.65);
+  border: 1.5px solid rgba(201, 138, 28, 0.45);
+  box-shadow: 0 2px 12px -6px rgba(201, 138, 28, 0.25);
+}
+.nl-cta-ghost:hover {
+  background: rgba(255, 252, 244, 0.95);
+  border-color: rgba(201, 138, 28, 0.7);
+  box-shadow: 0 12px 28px -12px rgba(201, 138, 28, 0.4);
+}
+
+/* ── 4. QUIET LEDGER STATS — proof without pill-boxes ─────────────────────── */
+.nl-stat {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 0.35rem 0 0 0;
+  min-width: 0;
+  flex: 1 1 0;
+}
+.nl-stat + .nl-stat {
+  border-left: 1px solid rgba(25, 20, 16, 0.12);
+  padding-left: 1.4rem;
+}
+.nl-stat:hover { transform: none; border-color: rgba(25, 20, 16, 0.12); }
+.nl-stat-value {
+  font-size: clamp(1.5rem, 1.2rem + 0.9vw, 1.9rem);
+  color: #191410;
+  font-weight: 620;
+}
+.nl-stat-value em {
+  background: linear-gradient(120deg, #9A3521, #C98A1C);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.nl-stat-label {
+  color: #8A8272;
+  letter-spacing: 0.12em;
+  font-size: 0.68rem;
+}
+/* Stat row gets a hairline rule above — the "ledger line" motif */
+.nl-hero .nl-stat:first-child { position: relative; }
+
+/* ── 5. HERO TRUST BADGE — quiet text (ticker stays the hero proof) ───────── */
+.nl-hero .btn-pill-dot {
+  background: transparent;
+  padding: 0;
+  color: #8A8272;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: none;
+}
+.nl-hero .btn-pill-dot::before {
+  background: #C98A1C;
+  box-shadow: 0 0 0 3px rgba(201, 138, 28, 0.15);
+}
+
+/* ── 6. HERO IMAGE FRAME — cinematic strip, capped height ─────────────────── */
+.nl-hero picture img {
+  height: clamp(240px, 30vw, 430px);
+  object-fit: cover;
+}
+/* Savings float card — lift above the ledger's label line */
+.nl-hero .nl-float-card[class*="-top-2"] {
+  top: -1rem;
+  right: -0.5rem;
+}
+
+/* ── 7. GLASS SYSTEM HARMONISATION — one card voice sitewide ───────────────── */
+.nl-glass {
+  background: linear-gradient(160deg, rgba(255, 255, 253, 0.94), rgba(252, 247, 239, 0.86));
+  border: 1px solid rgba(201, 138, 28, 0.24);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 0 0 1px rgba(255, 255, 255, 0.45) inset,
+    0 20px 50px -26px rgba(25, 20, 16, 0.3),
+    0 6px 16px -10px rgba(25, 20, 16, 0.12);
+}
+.nl-glass:hover {
+  border-color: rgba(201, 138, 28, 0.5);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 0 0 1px rgba(255, 255, 255, 0.5) inset,
+    0 28px 64px -28px rgba(25, 20, 16, 0.34),
+    0 10px 24px -12px rgba(201, 138, 28, 0.18);
+}
+.glass-card {
+  background: rgba(255, 255, 253, 0.92);
+  border: 1px solid rgba(201, 138, 28, 0.16);
+  border-radius: 1.25rem;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.85) inset,
+    0 16px 40px -24px rgba(25, 20, 16, 0.25),
+    0 4px 12px -8px rgba(25, 20, 16, 0.1);
+}
+.glass-card:hover {
+  border-color: rgba(201, 138, 28, 0.38);
+}
+
+/* Adviser form header — navy chip instead of sienna (ledger harmony) */
+#quick-adviser-card [class*="from-[#C24E2E]"] {
+  background: linear-gradient(140deg, #16294A 0%, #0E1E3A 60%, #0A1730 100%) !important;
+  box-shadow: 0 4px 14px -4px rgba(10, 23, 48, 0.55) !important;
+}
+/* Adviser form Next/Submit — ink navy to match the CTA system */
+#quick-adviser-card .btn-stripe {
+  background: linear-gradient(150deg, #16294A 0%, #0E1E3A 55%, #0A1730 100%) !important;
+  color: #F5EFE2 !important;
+  border: 1px solid rgba(201, 138, 28, 0.35);
+  box-shadow: 0 10px 24px -10px rgba(10, 23, 48, 0.55);
+}
+#quick-adviser-card .btn-stripe:hover {
+  box-shadow: 0 14px 32px -10px rgba(10, 23, 48, 0.6), 0 0 24px rgba(201, 138, 28, 0.2);
+}
+
+/* ── 8. NAVBAR — ivory glass + gold hairline ──────────────────────────────── */
+.nl-nav {
+  background: rgba(250, 247, 242, 0.86);
+  backdrop-filter: blur(18px) saturate(1.5);
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  border-bottom: 1px solid rgba(201, 138, 28, 0.28);
+  box-shadow: 0 8px 30px -18px rgba(25, 20, 16, 0.25);
+}
+
+/* ── 9. EYEBROW REFINEMENT — gold tick, oxblood caps ──────────────────────── */
+.nl-eyebrow {
+  color: #8B3520;
+  letter-spacing: 0.24em;
+  font-size: 0.72rem;
+}
+.nl-eyebrow::before {
+  width: 2rem;
+  background: linear-gradient(90deg, #C98A1C, rgba(201, 138, 28, 0));
+}
+
+/* ── 10. SECTION DIVIDER MOTIF — hairline gold rules between worlds ───────── */
+.section-premium {
+  position: relative;
+}
+.section-premium + .section-premium::before,
+.nl-hero + section::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: min(72rem, 92%);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 138, 28, 0.22), transparent);
+  pointer-events: none;
+}
+
+/* ── 11. DARK-MODE HARMONY ────────────────────────────────────────────────── */
+/* nl-dark sections (Final CTA etc.) — ghost becomes champagne glass */
+.nl-dark .nl-cta-ghost {
+  background: rgba(255, 253, 248, 0.07);
+  color: #F0DCA8;
+  border-color: rgba(232, 201, 126, 0.5);
+  backdrop-filter: blur(10px);
+}
+.nl-dark .nl-cta-ghost:hover {
+  background: rgba(255, 253, 248, 0.13);
+  border-color: rgba(232, 201, 126, 0.75);
+  box-shadow: 0 0 26px rgba(201, 138, 28, 0.25);
+}
+.dark .nl-cta {
+  background: linear-gradient(150deg, #1D3459 0%, #14294A 60%, #0E1E3A 100%);
+  color: #F5EFE2;
+}
+.dark .nl-cta-ghost {
+  background: rgba(20, 28, 46, 0.6);
+  color: #E8C97E;
+  border-color: rgba(201, 138, 28, 0.45);
+}
+.dark .nl-stat + .nl-stat { border-left-color: rgba(245, 239, 226, 0.14); }
+.dark .nl-stat-value { color: #F5EFE2; }
+.dark .nl-stat-label { color: #9AA3B5; }
+.dark .glass-card {
+  background: linear-gradient(160deg, rgba(22, 28, 44, 0.9), rgba(14, 19, 32, 0.85));
+  border-color: rgba(201, 138, 28, 0.24);
+}
+.dark .nl-nav {
+  background: rgba(8, 14, 28, 0.82);
+  border-bottom-color: rgba(201, 138, 28, 0.3);
+}
+
+/* ── 12. MOTION + PRINT GUARDS ────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .nl-cta, .nl-glass, .glass-card { transition: none !important; }
+}
+@media print {
+  .nl-ledger { background: #fff !important; border-color: #ccc !important; }
+  .nl-ledger .text-\[\#0E1116\] { color: #111 !important; }
+}
