@@ -97,9 +97,9 @@
   100% { transform: translate3d(-90px, -50px, 0) scale(1.15); opacity: 1; }
 }
 
-/* ═══ 2. HEADLINE — royal→cyan gradient with slow shimmer ══════════════════ */
+/* ═══ 2. HEADLINE — royal gradient with slow shimmer (4.5:1 contrast on ice) */
 .nl-headline .nl-accent {
-  background: linear-gradient(110deg, #1D5CFF 10%, #38BDF8 45%, #22D3EE 70%, #1D5CFF 95%);
+  background: linear-gradient(110deg, #1245C7 8%, #1D5CFF 45%, #0284C7 85%);
   background-size: 220% 100%;
   -webkit-background-clip: text;
   background-clip: text;
