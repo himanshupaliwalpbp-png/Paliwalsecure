@@ -180,14 +180,14 @@ export default function BlogTranslationWrapper({ content }: BlogTranslationWrapp
             <div className="flex items-center gap-2 ml-auto">
               <Button
                 onClick={() => { setShowHindiBanner(false); handleTranslate('hi'); }}
-                className="h-10 px-5 text-sm font-bold bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white hover:shadow-lg rounded-full gap-1.5"
+                className="h-10 px-5 text-sm font-bold bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white hover:shadow-lg rounded-full gap-1.5"
               >
                 {t('blog.readInHindiButton')} <ChevronRight className="w-4 h-4" />
               </Button>
               <Button
                 onClick={() => { setShowHindiBanner(false); handleTranslate('hing'); }}
                 variant="outline"
-                className="h-10 px-5 text-sm font-semibold border-[#C98A1C]/50 dark:border-[#C98A1C]/50 text-[#C98A1C] dark:text-[#C98A1C] hover:bg-[#C98A1C]/5 dark:hover:bg-[#C98A1C]/10 rounded-full"
+                className="h-10 px-5 text-sm font-semibold border-[#38BDF8]/50 dark:border-[#38BDF8]/50 text-[#38BDF8] dark:text-[#38BDF8] hover:bg-[#38BDF8]/5 dark:hover:bg-[#38BDF8]/10 rounded-full"
               >
                 Hinglish
               </Button>
@@ -219,7 +219,7 @@ export default function BlogTranslationWrapper({ content }: BlogTranslationWrapp
             <Button
               size="sm"
               onClick={() => handleAutoSuggestSwitch('hi')}
-              className="h-7 px-3 text-xs font-semibold bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white hover:shadow-md rounded-full"
+              className="h-7 px-3 text-xs font-semibold bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white hover:shadow-md rounded-full"
             >
               {t('blog.readInHindiButton')}
             </Button>
@@ -262,7 +262,7 @@ export default function BlogTranslationWrapper({ content }: BlogTranslationWrapp
                   disabled={isTranslating}
                   className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-all min-h-[40px] ${
                     isActive
-                      ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white shadow-sm hover:shadow-sm'
+                      ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white shadow-sm hover:shadow-sm'
                       : 'text-muted-foreground hover:text-foreground hover:bg-transparent'
                   }`}
                   aria-label={`Switch to ${LANGUAGE_LABELS[lang].label}`}
@@ -288,7 +288,7 @@ export default function BlogTranslationWrapper({ content }: BlogTranslationWrapp
           )}
           {/* Hindi available badge */}
           {language === 'en' && (
-            <span className="text-xs font-medium text-[#C98A1C] dark:text-[#C98A1C] bg-[#C98A1C]/5 dark:bg-[#C98A1C]/10 px-2.5 py-1 rounded-full border border-[#C98A1C]/20 dark:border-[#C98A1C]/30 flex items-center gap-1">
+            <span className="text-xs font-medium text-[#38BDF8] dark:text-[#38BDF8] bg-[#38BDF8]/5 dark:bg-[#38BDF8]/10 px-2.5 py-1 rounded-full border border-[#38BDF8]/20 dark:border-[#38BDF8]/30 flex items-center gap-1">
               <Globe className="w-3 h-3" />
               {t('blog.hindiAvailable')}
             </span>
@@ -315,7 +315,7 @@ export default function BlogTranslationWrapper({ content }: BlogTranslationWrapp
         <div className="relative">
           <div className="absolute inset-0 z-10 bg-background/70 backdrop-blur-[3px] flex items-center justify-center rounded-lg min-h-[200px]">
             <div className="flex flex-col items-center gap-4 p-6 bg-card rounded-xl shadow-lg border border-border max-w-sm w-full">
-              <div className="w-12 h-12 rounded-full bg-gradient-to-r from-[#C98A1C] to-[#E0A830] flex items-center justify-center">
+              <div className="w-12 h-12 rounded-full bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] flex items-center justify-center">
                 <Loader2 className="w-6 h-6 animate-spin text-white" />
               </div>
               <div className="text-center">
@@ -336,7 +336,7 @@ export default function BlogTranslationWrapper({ content }: BlogTranslationWrapp
                   </div>
                   <div className="w-full h-2 bg-muted rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-gradient-to-r from-[#C98A1C] to-[#E0A830] rounded-full transition-all duration-500"
+                      className="h-full bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] rounded-full transition-all duration-500"
                       style={{ width: `${(translationProgress.current / translationProgress.total) * 100}%` }}
                     />
                   </div>

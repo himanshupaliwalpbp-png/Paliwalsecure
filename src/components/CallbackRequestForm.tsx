@@ -147,7 +147,7 @@ export default function CallbackRequestForm({
               style={{
                 left: `${20 + Math.random() * 60}%`,
                 top: `${10 + Math.random() * 30}%`,
-                backgroundColor: ['#C98A1C', '#C98A1C', '#f59e0b', '#10b981', '#ef4444', '#C98A1C'][i % 6],
+                backgroundColor: ['#38BDF8', '#38BDF8', '#f59e0b', '#103DB9', '#ef4444', '#38BDF8'][i % 6],
               }}
               initial={{ opacity: 0, scale: 0, y: 0 }}
               animate={{

@@ -670,4 +670,4 @@ export default function AdminDashboardPage() {
   );
 }
 
-const PIE_COLORS = ['#f59e0b', '#0F8A62', '#10b981', '#8b5cf6', '#ec4899', '#14b8a6'];
+const PIE_COLORS = ['#f59e0b', '#1F7AE8', '#103DB9', '#8b5cf6', '#ec4899', '#1440B8'];

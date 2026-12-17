@@ -67,7 +67,7 @@ export function WhatsAppQR({
 
   return (
     <div className={`flex flex-col items-center gap-3 ${className}`}>
-      <div className="relative p-3 bg-white rounded-2xl shadow-lg border-2 border-[#2D6A4F]/20">
+      <div className="relative p-3 bg-white rounded-2xl shadow-lg border-2 border-[#2451B8]/20">
         <img
           src={qrUrl}
           alt="WhatsApp QR Code"
@@ -77,17 +77,17 @@ export function WhatsAppQR({
           loading="lazy"
         />
         {/* WhatsApp icon overlay */}
-        <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#2D6A4F] rounded-full flex items-center justify-center shadow-md">
+        <div className="absolute -top-2 -right-2 w-8 h-8 bg-[#2451B8] rounded-full flex items-center justify-center shadow-md">
           <MessageCircle className="w-4 h-4 text-white" fill="white" />
         </div>
       </div>
       {showLabel && (
         <div className="text-center">
-          <p className="text-sm font-semibold text-[#0C1712] dark:text-[#F5F4ED] flex items-center gap-1.5 justify-center">
-            <ScanLine className="w-4 h-4 text-[#2D6A4F]" />
+          <p className="text-sm font-semibold text-[#0A1128] dark:text-[#F5F8FF] flex items-center gap-1.5 justify-center">
+            <ScanLine className="w-4 h-4 text-[#2451B8]" />
             Scan to Chat
           </p>
-          <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mt-0.5">
+          <p className="text-xs text-[#2A3A5C] dark:text-[#9FB3D1] mt-0.5">
             Open WhatsApp & scan this code
           </p>
         </div>
@@ -170,10 +170,10 @@ export function WhatsAppFAB({ className = '' }: WhatsAppFABProps) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.9, y: 20 }}
             transition={{ duration: 0.2 }}
-            className="absolute bottom-20 left-0 w-80 max-w-[calc(100vw-2rem)] bg-white dark:bg-[#161A24] rounded-2xl shadow-[0_2px_6px_rgba(12,23,18,0.06),0_24px_64px_-16px_rgba(7,48,31,0.28)] border border-[rgba(6,20,15,0.08)] dark:border-[rgba(232,200,114,0.18)] overflow-hidden"
+            className="absolute bottom-20 left-0 w-80 max-w-[calc(100vw-2rem)] bg-white dark:bg-[#161A24] rounded-2xl shadow-[0_2px_6px_rgba(10, 17, 40,0.06),0_24px_64px_-16px_rgba(7, 18, 48,0.28)] border border-[rgba(6, 10, 20,0.08)] dark:border-[rgba(159, 213, 255,0.18)] overflow-hidden"
           >
             {/* Header — deep green gradient with live IST status */}
-            <div className="bg-gradient-to-br from-[#2D6A4F] to-[#1F4A39] p-4 text-white relative overflow-hidden">
+            <div className="bg-gradient-to-br from-[#2451B8] to-[#1F2A4A] p-4 text-white relative overflow-hidden">
               {/* Subtle top sheen for depth */}
               <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/25 to-transparent" aria-hidden="true" />
               <div className="flex items-center justify-between">
@@ -215,9 +215,9 @@ export function WhatsAppFAB({ className = '' }: WhatsAppFABProps) {
             <div className="p-4 space-y-4">
               {/* Desktop: Show QR */}
               {isDesktop && (
-                <div className="flex flex-col items-center py-3 border-b border-[rgba(6,20,15,0.06)] dark:border-[rgba(232,200,114,0.10)]">
+                <div className="flex flex-col items-center py-3 border-b border-[rgba(6, 10, 20,0.06)] dark:border-[rgba(159, 213, 255,0.10)]">
                   <WhatsAppQR size={140} showLabel={true} />
-                  <p className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mt-2 text-center">
+                  <p className="text-xs text-[#2A3A5C] dark:text-[#9FB3D1] mt-2 text-center">
                     Scan with your phone camera
                   </p>
                 </div>
@@ -225,7 +225,7 @@ export function WhatsAppFAB({ className = '' }: WhatsAppFABProps) {
 
               {/* Quick message templates — premium rows with hover nudge */}
               <div>
-                <p className="text-[10px] font-semibold text-[#68756D] dark:text-[#9DB4A8] mb-2.5 uppercase tracking-[0.14em]">
+                <p className="text-[10px] font-semibold text-[#5A6B85] dark:text-[#9FB3D1] mb-2.5 uppercase tracking-[0.14em]">
                   Quick Messages
                 </p>
                 <div className="grid grid-cols-1 gap-2">
@@ -235,10 +235,10 @@ export function WhatsAppFAB({ className = '' }: WhatsAppFABProps) {
                       href={buildWhatsAppLink(link.message)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-[#F5F4ED] dark:bg-[#12201A] border border-[rgba(12,23,18,0.05)] dark:border-transparent hover:border-[rgba(45,106,79,0.25)] hover:bg-[#E6F4EF] dark:hover:bg-[rgba(45,106,79,0.18)] text-sm font-medium text-[#0C1712] dark:text-[#F5F4ED] transition-all duration-250 hover:translate-x-0.5"
+                      className="group flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-[#F5F8FF] dark:bg-[#101B33] border border-[rgba(10, 17, 40,0.05)] dark:border-transparent hover:border-[rgba(36, 81, 184,0.25)] hover:bg-[#E6F2FF] dark:hover:bg-[rgba(36, 81, 184,0.18)] text-sm font-medium text-[#0A1128] dark:text-[#F5F8FF] transition-all duration-250 hover:translate-x-0.5"
                     >
                       <span>{link.label}</span>
-                      <ChevronDown className="w-3.5 h-3.5 -rotate-90 opacity-40 group-hover:opacity-80 group-hover:text-[#2D6A4F] transition-all" />
+                      <ChevronDown className="w-3.5 h-3.5 -rotate-90 opacity-40 group-hover:opacity-80 group-hover:text-[#2451B8] transition-all" />
                     </a>
                   ))}
                 </div>
@@ -247,7 +247,7 @@ export function WhatsAppFAB({ className = '' }: WhatsAppFABProps) {
               {/* Direct call option */}
               <a
                 href="https://wa.me/919257877312"
-                className="flex items-center justify-center gap-2 w-full px-3.5 py-2.5 rounded-xl border border-[#0C6B4F]/30 text-[#0C6B4F] dark:text-[#6FEFC9] text-sm font-semibold hover:bg-[#E0F1E8] dark:hover:bg-[rgba(12,107,79,0.10)] hover:border-[#0C6B4F]/50 transition-all duration-250"
+                className="flex items-center justify-center gap-2 w-full px-3.5 py-2.5 rounded-xl border border-[#1D5CFF]/30 text-[#1D5CFF] dark:text-[#7DD3FC] text-sm font-semibold hover:bg-[#E3F0FF] dark:hover:bg-[rgba(29, 92, 255,0.10)] hover:border-[#1D5CFF]/50 transition-all duration-250"
               >
                 <Phone className="w-4 h-4" />
                 Call: +91-92578-77312
@@ -261,7 +261,7 @@ export function WhatsAppFAB({ className = '' }: WhatsAppFABProps) {
                   const event = new CustomEvent('open-insuregpt');
                   window.dispatchEvent(event);
                 }}
-                className="sheen-hover flex items-center justify-center gap-2 w-full px-3.5 py-2.5 rounded-xl bg-[#FBF3DD] dark:bg-[rgba(184,134,11,0.15)] border border-[rgba(184,134,11,0.25)] text-[#8B6508] dark:text-[#E8C872] text-sm font-semibold hover:bg-[#F8EAC4] hover:border-[rgba(184,134,11,0.45)] transition-all duration-250"
+                className="sheen-hover flex items-center justify-center gap-2 w-full px-3.5 py-2.5 rounded-xl bg-[#FBF3DD] dark:bg-[rgba(46, 155, 214,0.15)] border border-[rgba(46, 155, 214,0.25)] text-[#0B5888] dark:text-[#9FD5FF] text-sm font-semibold hover:bg-[#D8E8FF] hover:border-[rgba(46, 155, 214,0.45)] transition-all duration-250"
               >
                 <Sparkles className="w-4 h-4 relative z-[2]" />
                 <span className="relative z-[2]">Try InsureGPT AI (Instant)</span>
@@ -269,8 +269,8 @@ export function WhatsAppFAB({ className = '' }: WhatsAppFABProps) {
             </div>
 
             {/* Footer */}
-            <div className="bg-[#F5F4ED] dark:bg-[#12201A] px-4 py-2.5 border-t border-[rgba(6,20,15,0.06)] dark:border-[rgba(232,200,114,0.10)]">
-              <p className="text-[10px] text-center text-[#68756D] tracking-wide">
+            <div className="bg-[#F5F8FF] dark:bg-[#101B33] px-4 py-2.5 border-t border-[rgba(6, 10, 20,0.06)] dark:border-[rgba(159, 213, 255,0.10)]">
+              <p className="text-[10px] text-center text-[#5A6B85] tracking-wide">
                 IRDAI POSP IP429834 · 500+ families served · 4.9★
               </p>
             </div>
@@ -290,11 +290,11 @@ export function WhatsAppFAB({ className = '' }: WhatsAppFABProps) {
         }}
         whileTap={{ scale: 0.92 }}
         whileHover={{ scale: 1.05 }}
-        className="relative w-14 h-14 md:w-[68px] md:h-[68px] rounded-full bg-gradient-to-br from-[#1FA855] via-[#148A43] to-[#0C6B33] hover:from-[#1FA855] hover:via-[#148A43] hover:to-[#0A5A2B] shadow-[0_2px_6px_rgba(20,138,67,0.35),0_18px_44px_-10px_rgba(20,138,67,0.55),0_0_0_1px_rgba(201,138,28,0.22),inset_0_1px_0_rgba(255,255,255,0.25)] hover:shadow-[0_2px_8px_rgba(20,138,67,0.4),0_22px_52px_-10px_rgba(20,138,67,0.65),0_0_0_1px_rgba(201,138,28,0.35),inset_0_1px_0_rgba(255,255,255,0.3)] flex items-center justify-center transition-all duration-300"
+        className="relative w-14 h-14 md:w-[68px] md:h-[68px] rounded-full bg-gradient-to-br from-[#1FA855] via-[#148A43] to-[#0C256B] hover:from-[#1FA855] hover:via-[#148A43] hover:to-[#0A1F5A] shadow-[0_2px_6px_rgba(20,138,67,0.35),0_18px_44px_-10px_rgba(20,138,67,0.55),0_0_0_1px_rgba(56, 189, 248,0.22),inset_0_1px_0_rgba(255,255,255,0.25)] hover:shadow-[0_2px_8px_rgba(20,138,67,0.4),0_22px_52px_-10px_rgba(20,138,67,0.65),0_0_0_1px_rgba(56, 189, 248,0.35),inset_0_1px_0_rgba(255,255,255,0.3)] flex items-center justify-center transition-all duration-300"
         aria-label="Chat on WhatsApp with Himanshu Paliwal"
       >
         {/* Pulse animation */}
-        <span className="absolute inset-0 rounded-full bg-[#2D6A4F] animate-ping opacity-25" />
+        <span className="absolute inset-0 rounded-full bg-[#2451B8] animate-ping opacity-25" />
 
         {/* WhatsApp icon */}
         <svg
@@ -333,9 +333,9 @@ export function WhatsAppButton({
 }: WhatsAppButtonProps) {
   const baseClasses = 'inline-flex items-center gap-2 font-semibold transition-all';
   const variantClasses = {
-    default: 'px-5 py-2.5 rounded-full bg-[#2D6A4F] hover:bg-[#235541] text-white shadow-lg shadow-[#2D6A4F]/30',
-    outline: 'px-5 py-2.5 rounded-full border-2 border-[#2D6A4F] text-[#2D6A4F] hover:bg-[#E6F4EF]',
-    compact: 'px-3 py-1.5 rounded-lg bg-[#2D6A4F] hover:bg-[#235541] text-white text-sm',
+    default: 'px-5 py-2.5 rounded-full bg-[#2451B8] hover:bg-[#233055] text-white shadow-lg shadow-[#2451B8]/30',
+    outline: 'px-5 py-2.5 rounded-full border-2 border-[#2451B8] text-[#2451B8] hover:bg-[#E6F2FF]',
+    compact: 'px-3 py-1.5 rounded-lg bg-[#2451B8] hover:bg-[#233055] text-white text-sm',
   };
 
   return (
@@ -362,17 +362,17 @@ export function WhatsAppButton({
 export function WhatsAppHero() {
   return (
     <div className="text-center max-w-3xl mx-auto">
-      <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#E6F4EF] dark:bg-[rgba(45,106,79,0.18)] border border-[rgba(45,106,79,0.25)] text-[#2D6A4F] dark:text-[#6EE7B7] text-xs font-semibold mb-6">
-        <span className="w-2 h-2 bg-[#2D6A4F] rounded-full animate-pulse" />
+      <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#E6F2FF] dark:bg-[rgba(36, 81, 184,0.18)] border border-[rgba(36, 81, 184,0.25)] text-[#2451B8] dark:text-[#67E8F9] text-xs font-semibold mb-6">
+        <span className="w-2 h-2 bg-[#2451B8] rounded-full animate-pulse" />
         WhatsApp Bot · 24/7 Available
       </div>
 
-      <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#0C1712] dark:text-[#F5F4ED] mb-4">
+      <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#0A1128] dark:text-[#F5F8FF] mb-4">
         InsureGPT on{' '}
-        <span className="text-[#2D6A4F]">WhatsApp</span>
+        <span className="text-[#2451B8]">WhatsApp</span>
       </h1>
 
-      <p className="text-base sm:text-lg text-[#3A463F] dark:text-[#9DB4A8] mb-8">
+      <p className="text-base sm:text-lg text-[#2A3A5C] dark:text-[#9FB3D1] mb-8">
         Chat directly with Himanshu Paliwal — IRDAI Registered POSP (IP429834) — on WhatsApp.
         Get instant insurance advice, compare plans, file claims, and more.
         Hinglish/Hindi/English support.
@@ -385,24 +385,24 @@ export function WhatsAppHero() {
           variant="default"
         />
         <a href="https://wa.me/919257877312">
-          <Button variant="outline" className="border-[#0C6B4F] text-[#0C6B4F] hover:bg-[#E0F1E8]">
+          <Button variant="outline" className="border-[#1D5CFF] text-[#1D5CFF] hover:bg-[#E3F0FF]">
             <Phone className="w-4 h-4 mr-2" />
             WhatsApp Us
           </Button>
         </a>
       </div>
 
-      <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-[#3A463F] dark:text-[#9DB4A8]">
+      <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-[#2A3A5C] dark:text-[#9FB3D1]">
         <span className="flex items-center gap-1.5">
-          <MessageCircle className="w-4 h-4 text-[#2D6A4F]" />
+          <MessageCircle className="w-4 h-4 text-[#2451B8]" />
           500+ families served
         </span>
         <span className="flex items-center gap-1.5">
-          <Sparkles className="w-4 h-4 text-[#B8860B]" />
+          <Sparkles className="w-4 h-4 text-[#2E9BD6]" />
           4.9★ rating
         </span>
         <span className="flex items-center gap-1.5">
-          <ScanLine className="w-4 h-4 text-[#0C6B4F]" />
+          <ScanLine className="w-4 h-4 text-[#1D5CFF]" />
           QR code available
         </span>
       </div>

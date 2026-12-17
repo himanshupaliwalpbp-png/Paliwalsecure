@@ -23,7 +23,7 @@ type TermId = typeof GLOSSARY_TERMS[number];
 const CATEGORY_COLORS: Record<string, { bg: string; text: string; border: string }> = {
   health:   { bg: 'bg-emerald-500/15',  text: 'text-emerald-400',  border: 'border-emerald-500/30' },
   motor:    { bg: 'bg-[#162D5A]/15',     text: 'text-[#162D5A] dark:text-[#3A5090]',  border: 'border-[#162D5A]/30' },
-  life:     { bg: 'bg-[#C98A1C]/15',   text: 'text-[#C98A1C] dark:text-[#C98A1C]',   border: 'border-[#C98A1C]/30' },
+  life:     { bg: 'bg-[#38BDF8]/15',   text: 'text-[#38BDF8] dark:text-[#38BDF8]',   border: 'border-[#38BDF8]/30' },
   claims:   { bg: 'bg-amber-500/15',    text: 'text-amber-400',    border: 'border-amber-500/30' },
   general:  { bg: 'bg-rose-500/15',     text: 'text-rose-300',     border: 'border-rose-500/30' },
 };
@@ -102,15 +102,15 @@ export default function InsuranceGlossarySection() {
   return (
     <section className="relative py-16 md:py-24 lg:py-28 overflow-hidden">
       {/* Background */}
-      <div className={`absolute inset-0 ${isDark ? 'bg-[#0a1628]' : 'bg-[#FAFAF8]'}`} />
-      <div className={`absolute inset-0 ${isDark ? 'bg-gradient-to-b from-[#0F1D30]/50 via-transparent to-[#0a1628]' : 'bg-gradient-to-b from-[#EFF6F1]/50 via-transparent to-[#FAFAF8]'}`} />
+      <div className={`absolute inset-0 ${isDark ? 'bg-[#0a1628]' : 'bg-[#FAFBFE]'}`} />
+      <div className={`absolute inset-0 ${isDark ? 'bg-gradient-to-b from-[#0F1D30]/50 via-transparent to-[#0a1628]' : 'bg-gradient-to-b from-[#EFF1F6]/50 via-transparent to-[#FAFBFE]'}`} />
 
       {/* Subtle grid pattern */}
       <div
         className="absolute inset-0 opacity-[0.03]"
         style={{
           backgroundImage:
-            'linear-gradient(#c8922a 1px, transparent 1px), linear-gradient(90deg, #c8922a 1px, transparent 1px)',
+            'linear-gradient(#40A9E8 1px, transparent 1px), linear-gradient(90deg, #40A9E8 1px, transparent 1px)',
           backgroundSize: '60px 60px',
         }}
       />
@@ -124,16 +124,16 @@ export default function InsuranceGlossarySection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-10 md:mb-14"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#c8922a]/10 border border-[#c8922a]/25 mb-4">
-            <BookOpen className="w-4 h-4 text-[#c8922a]" />
-            <span className="text-sm font-medium text-[#c8922a]">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#40A9E8]/10 border border-[#40A9E8]/25 mb-4">
+            <BookOpen className="w-4 h-4 text-[#40A9E8]" />
+            <span className="text-sm font-medium text-[#40A9E8]">
               {t('glossary.title', language)} / {t('glossary.titleDictionary', language)}
             </span>
           </div>
 
-          <h2 className={`text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold ${isDark ? 'text-white' : 'text-[#06140E]'} mb-4`}>
+          <h2 className={`text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold ${isDark ? 'text-white' : 'text-[#060D1F]'} mb-4`}>
             {t('glossary.titleInsurance', language)}{' '}
-            <span className="text-[#c8922a]">{t('glossary.titleDictionary', language)}</span>
+            <span className="text-[#40A9E8]">{t('glossary.titleDictionary', language)}</span>
           </h2>
 
           <p className={`${isDark ? 'text-gray-400' : 'text-[#6B7280]'} max-w-2xl mx-auto text-base md:text-lg lg:text-xl leading-relaxed`}>
@@ -156,11 +156,11 @@ export default function InsuranceGlossarySection() {
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
               placeholder={t('glossary.searchPlaceholder', language)}
-              className="pl-12 pr-4 py-3.5 border text-base rounded-xl focus:border-[#c8922a]/50 focus:ring-[#c8922a]/20"
+              className="pl-12 pr-4 py-3.5 border text-base rounded-xl focus:border-[#40A9E8]/50 focus:ring-[#40A9E8]/20"
               style={{
                 backgroundColor: isDark ? 'rgba(255,255,255,0.05)' : 'rgba(0,0,0,0.03)',
                 borderColor: isDark ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.1)',
-                color: isDark ? 'white' : '#06140E',
+                color: isDark ? 'white' : '#060D1F',
               }}
             />
             {searchQuery && (
@@ -193,7 +193,7 @@ export default function InsuranceGlossarySection() {
                 : t(`glossary.categories.${cat}`, language);
             const icon = cat === 'all' ? '📚' : (CATEGORY_ICONS[cat] ?? '');
             const colors = cat === 'all'
-              ? { bg: 'bg-[#c8922a]/20', text: 'text-[#c8922a]', border: 'border-[#c8922a]/40' }
+              ? { bg: 'bg-[#40A9E8]/20', text: 'text-[#40A9E8]', border: 'border-[#40A9E8]/40' }
               : CATEGORY_COLORS[cat] ?? CATEGORY_COLORS.general;
 
             return (
@@ -261,22 +261,22 @@ export default function InsuranceGlossarySection() {
                     className={`
                       relative group rounded-xl border overflow-hidden
                       backdrop-blur-md transition-all duration-300
-                      ${isDark ? 'bg-white/[0.03] border-white/[0.08]' : 'bg-white border-[#E5E2DB] shadow-sm'}
-                      hover:bg-white/[0.06] hover:border-[#c8922a]/30
-                      hover:shadow-lg hover:shadow-[#c8922a]/5
+                      ${isDark ? 'bg-white/[0.03] border-white/[0.08]' : 'bg-white border-[#D4DDEC] shadow-sm'}
+                      hover:bg-white/[0.06] hover:border-[#40A9E8]/30
+                      hover:shadow-lg hover:shadow-[#40A9E8]/5
                     `}
                   >
                     {/* Golden accent line on top */}
-                    <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#c8922a]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
+                    <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#40A9E8]/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
 
                     <div className="p-5">
                       {/* Header: Name + Badge */}
                       <div className="flex items-start justify-between gap-3 mb-2">
                         <div className="flex-1 min-w-0">
-                          <h3 className={`text-lg lg:text-xl font-bold ${isDark ? 'text-white' : 'text-[#06140E]'} leading-tight truncate`}>
+                          <h3 className={`text-lg lg:text-xl font-bold ${isDark ? 'text-white' : 'text-[#060D1F]'} leading-tight truncate`}>
                             {name}
                           </h3>
-                          <p className="text-[#c8922a] text-sm font-medium mt-0.5">
+                          <p className="text-[#40A9E8] text-sm font-medium mt-0.5">
                             {hindi}
                           </p>
                         </div>
@@ -293,14 +293,14 @@ export default function InsuranceGlossarySection() {
                       </div>
 
                       {/* Explanation */}
-                      <p className={`${isDark ? 'text-gray-300' : 'text-[#1A1A2E]/75'} text-sm lg:text-base leading-relaxed mb-3`}>
+                      <p className={`${isDark ? 'text-gray-300' : 'text-[#101B38]/75'} text-sm lg:text-base leading-relaxed mb-3`}>
                         {explanation}
                       </p>
 
                       {/* Expand/Collapse toggle */}
                       <button
                         onClick={() => toggleExpand(id)}
-                        className="flex items-center gap-1.5 text-[#c8922a] text-sm font-medium hover:text-[#d9a63e] transition-colors"
+                        className="flex items-center gap-1.5 text-[#40A9E8] text-sm font-medium hover:text-[#3E9ED9] transition-colors"
                       >
                         {isExpanded ? (
                           <>
@@ -325,14 +325,14 @@ export default function InsuranceGlossarySection() {
                             transition={{ duration: 0.3, ease: 'easeInOut' }}
                             className="overflow-hidden"
                           >
-                            <div className="mt-3 p-3.5 rounded-lg bg-[#c8922a]/5 border border-[#c8922a]/15">
+                            <div className="mt-3 p-3.5 rounded-lg bg-[#40A9E8]/5 border border-[#40A9E8]/15">
                               <div className="flex items-center gap-1.5 mb-1.5">
-                                <Lightbulb className="w-3.5 h-3.5 text-[#c8922a]" />
-                                <span className="text-[#c8922a] text-xs font-semibold uppercase tracking-wide">
+                                <Lightbulb className="w-3.5 h-3.5 text-[#40A9E8]" />
+                                <span className="text-[#40A9E8] text-xs font-semibold uppercase tracking-wide">
                                   {t('glossary.example', language)}
                                 </span>
                               </div>
-                              <p className={`${isDark ? 'text-gray-300' : 'text-[#1A1A2E]/75'} text-sm leading-relaxed`}>
+                              <p className={`${isDark ? 'text-gray-300' : 'text-[#101B38]/75'} text-sm leading-relaxed`}>
                                 {example}
                               </p>
                             </div>

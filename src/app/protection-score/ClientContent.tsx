@@ -38,11 +38,11 @@ const WA = 'https://wa.me/919257877312';
 const TEL = 'tel:+919257877312';
 
 /* ── Palette (SAFFRON DAWN) ───────────────────────────────────────────── */
-const SIENNA = '#0C6B4F';
-const MAROON = '#094A36';
-const GOLD = '#C98A1C';
-const GOLD_L = '#E8C97E';
-const INK = '#0C1712';
+const SIENNA = '#1D5CFF';
+const MAROON = '#0A2E8C';
+const GOLD = '#38BDF8';
+const GOLD_L = '#A5D8FF';
+const INK = '#0A1128';
 
 /* ── Question model ───────────────────────────────────────────────────── */
 type Option = { label: string; sub?: string; score: number };
@@ -146,9 +146,9 @@ const MAX_RAW = QUESTIONS.reduce((s, q) => s + Math.max(...q.options.map((o) => 
 /* ── Grade model ──────────────────────────────────────────────────────── */
 function gradeFor(score: number) {
   if (score >= 85)
-    return { grade: 'A+', label: 'Fortress Level', tone: '#2E7D5B', msg: 'Your family stands on solid rock. Fine-tuning is all that remains.' };
+    return { grade: 'A+', label: 'Fortress Level', tone: '#2E437D', msg: 'Your family stands on solid rock. Fine-tuning is all that remains.' };
   if (score >= 70)
-    return { grade: 'A', label: 'Well Protected', tone: '#4E8A3C', msg: 'Strong base — a couple of smart top-ups will make you bulletproof.' };
+    return { grade: 'A', label: 'Well Protected', tone: '#3C518A', msg: 'Strong base — a couple of smart top-ups will make you bulletproof.' };
   if (score >= 55)
     return { grade: 'B', label: 'Partially Protected', tone: GOLD, msg: 'You have started, but gaps remain that could cost lakhs.' };
   if (score >= 40)
@@ -190,7 +190,7 @@ export default function ClientContent() {
       {/* ═══════════ HERO ═══════════ */}
       <section
         className="nl-dark-hero relative overflow-hidden py-14 md:py-20"
-        style={{ background: `linear-gradient(135deg, #06140E 0%, ${MAROON} 55%, ${INK} 100%)` }}
+        style={{ background: `linear-gradient(135deg, #060D1F 0%, ${MAROON} 55%, ${INK} 100%)` }}
       >
         <div className="orb orb-1" />
         <div className="orb orb-2" />
@@ -207,7 +207,7 @@ export default function ClientContent() {
 
           <div
             className="nl-eyebrow nl-eyebrow-center mb-6 nl-rise nl-rise-1"
-            style={{ background: 'rgba(232,201,126,0.12)', color: GOLD_L, border: '1px solid rgba(232,201,126,0.3)' }}
+            style={{ background: 'rgba(165, 216, 255,0.12)', color: GOLD_L, border: '1px solid rgba(165, 216, 255,0.3)' }}
           >
             <Shield className="w-3.5 h-3.5 shrink-0" />
             <span>FREE 2-MINUTE AUDIT</span>
@@ -321,7 +321,7 @@ export default function ClientContent() {
                         <span className="flex items-center justify-between gap-2 mb-0.5">
                           <span className={`font-semibold ${active ? 'text-white' : 'text-foreground'}`}>{opt.label}</span>
                           <CheckCircle2
-                            className={`w-5 h-5 shrink-0 transition-opacity ${active ? 'opacity-100 text-[#E8C97E]' : 'opacity-0 group-hover:opacity-30'}`}
+                            className={`w-5 h-5 shrink-0 transition-opacity ${active ? 'opacity-100 text-[#A5D8FF]' : 'opacity-0 group-hover:opacity-30'}`}
                           />
                         </span>
                         {opt.sub && (
@@ -451,9 +451,9 @@ export default function ClientContent() {
       </section>
 
       {/* ═══════════ WHY IT MATTERS ═══════════ */}
-      <section className="py-14 md:py-16" style={{ background: 'rgba(12,107,79,0.05)' }}>
+      <section className="py-14 md:py-16" style={{ background: 'rgba(29, 92, 255,0.05)' }}>
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(12,107,79,0.1)', color: SIENNA, border: '1px solid rgba(12,107,79,0.25)' }}>
+          <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(29, 92, 255,0.1)', color: SIENNA, border: '1px solid rgba(29, 92, 255,0.25)' }}>
             <Lightbulb className="w-3.5 h-3.5 shrink-0" />
             <span>WHY THIS NUMBER MATTERS</span>
           </div>
@@ -466,7 +466,7 @@ export default function ClientContent() {
             {[
               { icon: AlertTriangle, stat: '₹8,400 Cr', text: 'Estimated annual protection gap in life cover among Indian households', tone: SIENNA },
               { icon: TrendingUp, stat: '76%', text: 'Of Indian families rely on savings, not insurance, for medical emergencies', tone: GOLD },
-              { icon: Shield, stat: '4×', text: 'Claim rejection odds drop when policies are reviewed by an expert yearly', tone: '#2E7D5B' },
+              { icon: Shield, stat: '4×', text: 'Claim rejection odds drop when policies are reviewed by an expert yearly', tone: '#2E437D' },
             ].map((c, i) => (
               <div key={i} className="glass-card p-6 text-center hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
                 <span

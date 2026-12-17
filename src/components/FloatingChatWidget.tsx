@@ -13,7 +13,7 @@ const EmbeddedChatBot = dynamic(() => import('@/components/EmbeddedChatBot'), {
   ssr: false,
   loading: () => (
     <div className="flex items-center justify-center py-20">
-      <div className="animate-spin w-8 h-8 border-4 border-[#C98A1C]/30 dark:border-[#C98A1C]/30 border-t-[#C98A1C] dark:border-t-[#C98A1C] rounded-full" />
+      <div className="animate-spin w-8 h-8 border-4 border-[#38BDF8]/30 dark:border-[#38BDF8]/30 border-t-[#38BDF8] dark:border-t-[#38BDF8] rounded-full" />
     </div>
   ),
 });
@@ -72,9 +72,9 @@ export default function FloatingChatWidget({ profile }: FloatingChatWidgetProps)
             }}
           >
             {/* Glass Header — Premium Gradient with Paliwal Secure Badge */}
-            <div className="relative shrink-0 overflow-hidden bg-gradient-to-r from-[#C98A1C] via-[#C98A1C] to-emerald-600 text-white px-4 py-3 flex items-center justify-between">
+            <div className="relative shrink-0 overflow-hidden bg-gradient-to-r from-[#38BDF8] via-[#38BDF8] to-emerald-600 text-white px-4 py-3 flex items-center justify-between">
               {/* Animated gradient bg */}
-              <div className="absolute inset-0 bg-gradient-to-r from-[#C98A1C] via-[#C98A1C] to-emerald-600 opacity-80" style={{ backgroundSize: '200% 100%', animation: 'shimmer-gradient 6s ease infinite' }} />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#38BDF8] via-[#38BDF8] to-emerald-600 opacity-80" style={{ backgroundSize: '200% 100%', animation: 'shimmer-gradient 6s ease infinite' }} />
 
               {/* Decorative circles */}
               <div className="absolute -top-6 -right-6 w-20 h-20 bg-white/10 rounded-full" />
@@ -155,7 +155,7 @@ export default function FloatingChatWidget({ profile }: FloatingChatWidgetProps)
                          whitespace-nowrap pointer-events-none shadow-lg
                          flex items-center gap-1.5"
             >
-              <Sparkles className="w-3 h-3 text-[#C98A1C]" />
+              <Sparkles className="w-3 h-3 text-[#38BDF8]" />
               Chat with InsureGPT
               <div className="absolute top-full right-5 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-slate-800 dark:border-t-slate-700" />
             </motion.div>
@@ -165,7 +165,7 @@ export default function FloatingChatWidget({ profile }: FloatingChatWidgetProps)
         {/* Pulsing ring (visible when panel is closed) */}
         {!isOpen && (
           <span className="absolute inset-0 rounded-full animate-pulse-ring">
-            <span className="absolute inset-0 rounded-full bg-[#C98A1C]/30 scale-150 animate-ping opacity-40" />
+            <span className="absolute inset-0 rounded-full bg-[#38BDF8]/30 scale-150 animate-ping opacity-40" />
           </span>
         )}
 
@@ -176,9 +176,9 @@ export default function FloatingChatWidget({ profile }: FloatingChatWidgetProps)
           whileHover={{ scale: 1.05 }}
           className="relative w-14 h-14 rounded-full flex items-center justify-center
                      shadow-lg transition-shadow duration-300 hover:shadow-xl
-                     focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C] focus-visible:ring-offset-2"
+                     focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] focus-visible:ring-offset-2"
           style={{
-            background: 'linear-gradient(135deg, #C98A1C, #C98A1C, #10b981)',
+            background: 'linear-gradient(135deg, #38BDF8, #38BDF8, #103DB9)',
           }}
           aria-label={isOpen ? 'Close InsureGPT chat' : 'Open InsureGPT chat'}
         >

@@ -15,11 +15,11 @@ export default function Error({
   }, [error]);
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-[#06140E] p-4">
+    <div className="min-h-screen flex items-center justify-center bg-[#060D1F] p-4">
       <div className="max-w-md w-full text-center space-y-6">
         {/* Logo */}
         <div className="flex items-center justify-center gap-3">
-          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shadow-lg">
+          <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center shadow-lg">
             <span className="font-bold text-[#060B1E] text-2xl leading-none">P</span>
           </div>
           <span className="font-heading text-2xl font-bold text-white">
@@ -44,7 +44,7 @@ export default function Error({
         <div className="space-y-3">
           <button
             onClick={reset}
-            className="w-full py-3 rounded-xl bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#06140E] font-semibold text-sm hover:shadow-[0_0_20px_rgba(201,138,28,0.3)] transition-shadow"
+            className="w-full py-3 rounded-xl bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060D1F] font-semibold text-sm hover:shadow-[0_0_20px_rgba(56, 189, 248,0.3)] transition-shadow"
           >
             Try Again
           </button>

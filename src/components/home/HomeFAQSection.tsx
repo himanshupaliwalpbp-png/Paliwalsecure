@@ -133,7 +133,7 @@ export default function HomeFAQSection() {
   const chatWithUs = isHindi ? 'WhatsApp पर चैट करें' : isEnglish ? 'Chat with Us on WhatsApp' : 'WhatsApp par chat karein';
 
   return (
-    <section className="section-premium bg-[#F5F4ED]">
+    <section className="section-premium bg-[#F5F8FF]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -150,7 +150,7 @@ export default function HomeFAQSection() {
           <h2 className="nl-h2 mb-4">
             {heading} <span className="text-accent-gradient">{headingAccent}</span>
           </h2>
-          <p className="text-lead-premium text-[#3A463F] max-w-2xl mx-auto">
+          <p className="text-lead-premium text-[#2A3A5C] max-w-2xl mx-auto">
             {subtitle}
           </p>
         </motion.div>
@@ -167,12 +167,12 @@ export default function HomeFAQSection() {
               <AccordionItem
                 key={index}
                 value={`item-${index}`}
-                className="border-b border-[rgba(12,23,18,0.08)] last:border-b-0 px-6 lg:px-8 !p-0 transition-colors duration-300 data-[state=open]:bg-[#F4F1EC]/40"
+                className="border-b border-[rgba(10, 17, 40,0.08)] last:border-b-0 px-6 lg:px-8 !p-0 transition-colors duration-300 data-[state=open]:bg-[#EAEEF6]/40"
               >
-                <AccordionTrigger className="text-left font-display text-lg lg:text-xl font-medium text-[#0C1712] hover:no-underline py-6 [&>svg]:text-[#0C6B4F] [&>svg]:h-4 [&>svg]:w-4 [&>svg]:shrink-0 [&>svg]:transition-transform [&>svg]:duration-200">
+                <AccordionTrigger className="text-left font-display text-lg lg:text-xl font-medium text-[#0A1128] hover:no-underline py-6 [&>svg]:text-[#1D5CFF] [&>svg]:h-4 [&>svg]:w-4 [&>svg]:shrink-0 [&>svg]:transition-transform [&>svg]:duration-200">
                   {isHindi ? faq.question.hi : isEnglish ? faq.question.en : faq.question.hg}
                 </AccordionTrigger>
-                <AccordionContent className="text-body-premium text-[#3A463F] pb-6">
+                <AccordionContent className="text-body-premium text-[#2A3A5C] pb-6">
                   {isHindi ? faq.answer.hi : isEnglish ? faq.answer.en : faq.answer.hg}
                 </AccordionContent>
               </AccordionItem>
@@ -188,7 +188,7 @@ export default function HomeFAQSection() {
           transition={{ delay: 0.3, duration: 0.6 }}
           className="text-center mt-14"
         >
-          <p className="text-body-premium text-[#3A463F] mb-5">{stillQuestions}</p>
+          <p className="text-body-premium text-[#2A3A5C] mb-5">{stillQuestions}</p>
           <a
             href="https://wa.me/919257877312"
             target="_blank"

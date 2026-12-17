@@ -69,8 +69,8 @@ const INSURERS: InsurerData[] = [
     shortName: 'hdfc',
     csr: [92.5, 94.2, 96.1, 97.8, 99.16],
     icr: [78.5, 81.2, 84.5, 87.3, 89.47],
-    color: '#C98A1C', // warm amber
-    icrColor: '#F0CA72',
+    color: '#38BDF8', // warm amber
+    icrColor: '#72C0F0',
   },
   {
     name: 'Star Health',
@@ -85,7 +85,7 @@ const INSURERS: InsurerData[] = [
     shortName: 'care',
     csr: [88.3, 91.2, 94.5, 97.1, 100],
     icr: [48.5, 52.3, 55.1, 57.8, 58.68],
-    color: '#10b981', // emerald
+    color: '#103DB9', // emerald
     icrColor: '#34d399',
   },
   {
@@ -101,8 +101,8 @@ const INSURERS: InsurerData[] = [
     shortName: 'acko',
     csr: [90.1, 93.5, 96.8, 98.5, 99.91],
     icr: [55.3, 60.2, 65.7, 72.1, 81.23],
-    color: '#C98A1C', // light gold
-    icrColor: '#F0CA72',
+    color: '#38BDF8', // light gold
+    icrColor: '#72C0F0',
   },
 ];
 
@@ -355,7 +355,7 @@ export default function InsurerPerformanceChart() {
     >
       <Card className="overflow-hidden border-0 shadow-xl rounded-2xl bg-card">
         {/* Gradient Header */}
-        <div className="bg-gradient-to-r from-emerald-600 via-[#C98A1C] to-[#C98A1C] px-6 py-5">
+        <div className="bg-gradient-to-r from-emerald-600 via-[#38BDF8] to-[#38BDF8] px-6 py-5">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="flex items-center gap-3 text-white">
               <div className="w-10 h-10 rounded-xl bg-white/20 backdrop-blur-sm flex items-center justify-center">

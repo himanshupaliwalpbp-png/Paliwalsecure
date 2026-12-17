@@ -20,7 +20,7 @@ function fmtCurrency(amt: number) {
 
 function getTier(c: number) {
   if (c <= 3000000) return { tier: 'Basic', color: '#64748B', emoji: '🥉' };
-  if (c <= 7000000) return { tier: 'Standard', color: '#00A9A6', emoji: '🥈' };
+  if (c <= 7000000) return { tier: 'Standard', color: '#0EA5E9', emoji: '🥈' };
   return { tier: 'Premium', color: '#F59E0B', emoji: '🥇' };
 }
 
@@ -42,12 +42,12 @@ export default function InteractivePremiumSlider() {
           <Badge className="mb-4 bg-teal-50 text-teal-700 border-teal-200 dark:bg-teal-950/50 dark:text-teal-300 dark:border-teal-800 rounded-full px-4 py-1">
             <SlidersHorizontal className="w-3.5 h-3.5 mr-1" />{isHindi ? 'प्रीमियम कैलकुलेटर' : 'Premium Calculator'}
           </Badge>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground tracking-tight">{isHindi ? 'हेल्थ इंश्योरेंस' : 'Health Insurance'} — <span className="text-teal-700 dark:text-[#00A9A6]">{isHindi ? 'कवरेज चुनें' : 'Choose Coverage'}</span></h2>
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground tracking-tight">{isHindi ? 'हेल्थ इंश्योरेंस' : 'Health Insurance'} — <span className="text-teal-700 dark:text-[#0EA5E9]">{isHindi ? 'कवरेज चुनें' : 'Choose Coverage'}</span></h2>
           <p className="mt-3 text-sm sm:text-base text-muted-foreground">{isHindi ? 'स्लाइड करें अपनी कवरेज राशि चुनने के लिए और रियल-टाइम में मासिक प्रीमियम देखें' : isEnglish ? 'Slide to pick your coverage amount and see your monthly premium in real-time' : 'Slide to pick your coverage amount and see your monthly premium in real-time'}</p>
         </motion.div>
 
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-          <Card className="rounded-3xl overflow-hidden border-2 border-slate-200/60 dark:border-white/10 hover:border-[#00A9A6]/30 dark:hover:border-[#00A9A6]/40 transition-colors">
+          <Card className="rounded-3xl overflow-hidden border-2 border-slate-200/60 dark:border-white/10 hover:border-[#0EA5E9]/30 dark:hover:border-[#0EA5E9]/40 transition-colors">
             <CardHeader className="pb-2" style={{ background: `linear-gradient(135deg, ${tier.color}08, ${tier.color}03)` }}>
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-3">
@@ -84,11 +84,11 @@ export default function InteractivePremiumSlider() {
               {/* Premium Display */}
               <div className="grid grid-cols-2 gap-4">
                 <div className="text-center p-4 rounded-2xl bg-muted/50">
-                  <div className="flex items-center justify-center gap-1.5 mb-1"><Zap className="w-4 h-4 text-teal-700 dark:text-[#00A9A6]" /><p className="text-xs text-muted-foreground uppercase tracking-wider">{isHindi ? 'मासिक' : 'Monthly'}</p></div>
+                  <div className="flex items-center justify-center gap-1.5 mb-1"><Zap className="w-4 h-4 text-teal-700 dark:text-[#0EA5E9]" /><p className="text-xs text-muted-foreground uppercase tracking-wider">{isHindi ? 'मासिक' : 'Monthly'}</p></div>
                   <motion.p key={premium} initial={{ opacity: 0.7 }} animate={{ opacity: 1 }} className="text-2xl sm:text-3xl font-extrabold text-foreground dark:text-white">₹{premium.toLocaleString('en-IN')}</motion.p>
                 </div>
                 <div className="text-center p-4 rounded-2xl bg-muted/50">
-                  <div className="flex items-center justify-center gap-1.5 mb-1"><ShieldCheck className="w-4 h-4 text-[#0A2540] dark:text-[#00A9A6]" /><p className="text-xs text-muted-foreground uppercase tracking-wider">{isHindi ? 'वार्षिक' : 'Yearly'}</p></div>
+                  <div className="flex items-center justify-center gap-1.5 mb-1"><ShieldCheck className="w-4 h-4 text-[#0A2540] dark:text-[#0EA5E9]" /><p className="text-xs text-muted-foreground uppercase tracking-wider">{isHindi ? 'वार्षिक' : 'Yearly'}</p></div>
                   <motion.p key={yearlyPremium} initial={{ opacity: 0.7 }} animate={{ opacity: 1 }} className="text-2xl sm:text-3xl font-extrabold text-foreground dark:text-white">₹{yearlyPremium.toLocaleString('en-IN')}</motion.p>
                 </div>
               </div>
@@ -96,7 +96,7 @@ export default function InteractivePremiumSlider() {
               {/* Presets */}
               <div className="flex flex-wrap gap-2 justify-center">
                 {[500000, 3000000, 5000000, 7500000, 10000000].map((v) => (
-                  <button key={v} onClick={() => setCoverage(v)} className={`px-3 py-1.5 rounded-full text-xs font-medium border transition-all ${coverage === v ? 'border-teal-300 bg-teal-50 text-teal-700 dark:border-teal-700 dark:bg-teal-950/50 dark:text-teal-300' : 'border-border dark:border-white/10 hover:border-[#00A9A6]/40 text-muted-foreground dark:text-muted-foreground'}`}>
+                  <button key={v} onClick={() => setCoverage(v)} className={`px-3 py-1.5 rounded-full text-xs font-medium border transition-all ${coverage === v ? 'border-teal-300 bg-teal-50 text-teal-700 dark:border-teal-700 dark:bg-teal-950/50 dark:text-teal-300' : 'border-border dark:border-white/10 hover:border-[#0EA5E9]/40 text-muted-foreground dark:text-muted-foreground'}`}>
                     {fmtCurrency(v)}
                   </button>
                 ))}

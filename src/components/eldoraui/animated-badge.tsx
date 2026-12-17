@@ -29,7 +29,7 @@ function hexToRgba(hexColor: string, alpha: number): string {
 
 const AnimatedBadge = ({
   text = "Introducing Eldora UI",
-  color = "#C98A1C",
+  color = "#38BDF8",
   href,
 }: AnimatedBadgeProps) => {
   const content = (
@@ -46,7 +46,7 @@ const AnimatedBadge = ({
         ease: "easeInOut",
       }}
       viewport={{ once: true }}
-      className="group relative flex max-w-fit items-center justify-center gap-3 rounded-full border border-neutral-300 bg-white px-4 py-1.5 text-neutral-700 transition-colors dark:border-[#C98A1C]/30 dark:bg-[#06140E] dark:text-zinc-300"
+      className="group relative flex max-w-fit items-center justify-center gap-3 rounded-full border border-neutral-300 bg-white px-4 py-1.5 text-neutral-700 transition-colors dark:border-[#38BDF8]/30 dark:bg-[#060D1F] dark:text-zinc-300"
     >
       <div className="pointer-events-none absolute inset-x-0 bottom-full h-20 w-[165px]">
         <svg
@@ -99,10 +99,10 @@ const AnimatedBadge = ({
           style={{ backgroundColor: hexToRgba(color, 0.8) }}
         ></div>
       </div>
-      <div className="mx-2 h-4 w-px bg-neutral-300 dark:bg-[#C98A1C]/25" />
+      <div className="mx-2 h-4 w-px bg-neutral-300 dark:bg-[#38BDF8]/25" />
       <span className="bg-clip-text text-xs font-medium">{text}</span>
       {href && (
-        <ChevronRight className="ml-1 h-3.5 w-3.5 text-neutral-400 transition-transform duration-200 group-hover:translate-x-0.5 dark:text-[#C98A1C]/50" />
+        <ChevronRight className="ml-1 h-3.5 w-3.5 text-neutral-400 transition-transform duration-200 group-hover:translate-x-0.5 dark:text-[#38BDF8]/50" />
       )}
     </motion.div>
   );

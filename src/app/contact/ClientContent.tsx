@@ -36,11 +36,11 @@ const WA = 'https://wa.me/919257877312';
 const EMAIL = 'himanshupaliwalpbp@gmail.com';
 const EMAIL_HREF = `mailto:${EMAIL}`;
 
-const SIENNA = '#0C6B4F';
-const MAROON = '#094A36';
-const GOLD = '#C98A1C';
-const GOLD_L = '#E8C97E';
-const INK = '#0C1712';
+const SIENNA = '#1D5CFF';
+const MAROON = '#0A2E8C';
+const GOLD = '#38BDF8';
+const GOLD_L = '#A5D8FF';
+const INK = '#0A1128';
 
 /* ── Purpose options for the quick message builder ────────────────────── */
 const PURPOSES = [
@@ -61,7 +61,7 @@ export default function ClientContent() {
       {/* ═══════════ HERO ═══════════ */}
       <section
         className="nl-dark-hero relative overflow-hidden py-14 md:py-20"
-        style={{ background: `linear-gradient(135deg, #06140E 0%, ${MAROON} 55%, ${INK} 100%)` }}
+        style={{ background: `linear-gradient(135deg, #060D1F 0%, ${MAROON} 55%, ${INK} 100%)` }}
       >
         <div className="orb orb-1" />
         <div className="orb orb-2" />
@@ -78,7 +78,7 @@ export default function ClientContent() {
 
           <div
             className="nl-eyebrow nl-eyebrow-center mb-6 nl-rise nl-rise-1"
-            style={{ background: 'rgba(232,201,126,0.12)', color: GOLD_L, border: '1px solid rgba(232,201,126,0.3)' }}
+            style={{ background: 'rgba(165, 216, 255,0.12)', color: GOLD_L, border: '1px solid rgba(165, 216, 255,0.3)' }}
           >
             <MessageCircle className="w-3.5 h-3.5 shrink-0" />
             <span>REAL HUMAN. REAL ADVICE.</span>
@@ -105,7 +105,7 @@ export default function ClientContent() {
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white shadow-lg hover:-translate-y-0.5 transition-transform"
-              style={{ background: 'linear-gradient(135deg, #2E7D5B, #1F5E41)' }}
+              style={{ background: 'linear-gradient(135deg, #2E437D, #1F305E)' }}
             >
               <MessageCircle className="w-4 h-4" /> WhatsApp {PHONE_DISPLAY}
             </a>
@@ -119,7 +119,7 @@ export default function ClientContent() {
             <a
               href={EMAIL_HREF}
               className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white shadow-lg hover:-translate-y-0.5 transition-transform"
-              style={{ background: `linear-gradient(135deg, ${GOLD}, #8B6914)` }}
+              style={{ background: `linear-gradient(135deg, ${GOLD}, #145D8B)` }}
             >
               <Mail className="w-4 h-4" /> Email
             </a>
@@ -137,11 +137,11 @@ export default function ClientContent() {
             rel="noopener noreferrer"
             className="glass-card p-6 group hover:-translate-y-1.5 hover:shadow-2xl transition-all duration-300 relative overflow-hidden"
           >
-            <span className="absolute top-0 left-0 right-0 h-1" style={{ background: 'linear-gradient(90deg, #2E7D5B, #4E8A3C)' }} />
-            <span className="inline-flex items-center gap-1 text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full mb-4 text-white" style={{ background: '#2E7D5B' }}>
+            <span className="absolute top-0 left-0 right-0 h-1" style={{ background: 'linear-gradient(90deg, #2E437D, #3C518A)' }} />
+            <span className="inline-flex items-center gap-1 text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full mb-4 text-white" style={{ background: '#2E437D' }}>
               Fastest — Recommended
             </span>
-            <span className="w-12 h-12 rounded-2xl flex items-center justify-center mb-4 text-white shadow-lg group-hover:scale-110 transition-transform" style={{ background: 'linear-gradient(135deg, #2E7D5B, #1F5E41)' }}>
+            <span className="w-12 h-12 rounded-2xl flex items-center justify-center mb-4 text-white shadow-lg group-hover:scale-110 transition-transform" style={{ background: 'linear-gradient(135deg, #2E437D, #1F305E)' }}>
               <MessageCircle className="w-6 h-6" />
             </span>
             <h3 className="font-bold text-foreground text-lg mb-1">WhatsApp</h3>
@@ -169,7 +169,7 @@ export default function ClientContent() {
             <span className="inline-flex items-center gap-1 text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full mb-4 text-white" style={{ background: GOLD }}>
               For Documents
             </span>
-            <span className="w-12 h-12 rounded-2xl flex items-center justify-center mb-4 text-white shadow-lg group-hover:scale-110 transition-transform" style={{ background: `linear-gradient(135deg, ${GOLD}, #8B6914)` }}>
+            <span className="w-12 h-12 rounded-2xl flex items-center justify-center mb-4 text-white shadow-lg group-hover:scale-110 transition-transform" style={{ background: `linear-gradient(135deg, ${GOLD}, #145D8B)` }}>
               <Mail className="w-6 h-6" />
             </span>
             <h3 className="font-bold text-foreground text-lg mb-1">Email</h3>
@@ -190,7 +190,7 @@ export default function ClientContent() {
             </div>
           </div>
           <div className="glass-card p-4 flex items-center gap-3">
-            <span className="w-9 h-9 rounded-xl flex items-center justify-center text-white shrink-0" style={{ background: `linear-gradient(135deg, ${GOLD}, #8B6914)` }}>
+            <span className="w-9 h-9 rounded-xl flex items-center justify-center text-white shrink-0" style={{ background: `linear-gradient(135deg, ${GOLD}, #145D8B)` }}>
               <BadgeCheck className="w-[18px] h-[18px]" />
             </span>
             <div>
@@ -199,7 +199,7 @@ export default function ClientContent() {
             </div>
           </div>
           <div className="glass-card p-4 flex items-center gap-3">
-            <span className="w-9 h-9 rounded-xl flex items-center justify-center text-white shrink-0" style={{ background: 'linear-gradient(135deg, #2E7D5B, #1F5E41)' }}>
+            <span className="w-9 h-9 rounded-xl flex items-center justify-center text-white shrink-0" style={{ background: 'linear-gradient(135deg, #2E437D, #1F305E)' }}>
               <Shield className="w-[18px] h-[18px]" />
             </span>
             <div>
@@ -211,9 +211,9 @@ export default function ClientContent() {
       </section>
 
       {/* ═══════════ QUICK MESSAGE BUILDER ═══════════ */}
-      <section className="py-14 md:py-16" style={{ background: 'rgba(12,107,79,0.05)' }}>
+      <section className="py-14 md:py-16" style={{ background: 'rgba(29, 92, 255,0.05)' }}>
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
-          <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(12,107,79,0.1)', color: SIENNA, border: '1px solid rgba(12,107,79,0.25)' }}>
+          <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(29, 92, 255,0.1)', color: SIENNA, border: '1px solid rgba(29, 92, 255,0.25)' }}>
             <Send className="w-3.5 h-3.5 shrink-0" />
             <span>START IN 5 SECONDS</span>
           </div>
@@ -240,7 +240,7 @@ export default function ClientContent() {
                     style={active ? { background: `linear-gradient(135deg, ${SIENNA}, ${MAROON})` } : undefined}
                   >
                     <span className={`flex items-center gap-2 font-semibold text-sm ${active ? 'text-white' : 'text-foreground'}`}>
-                      <HelpCircle className={`w-4 h-4 shrink-0 ${active ? 'text-[#E8C97E]' : 'text-muted-foreground'}`} />
+                      <HelpCircle className={`w-4 h-4 shrink-0 ${active ? 'text-[#A5D8FF]' : 'text-muted-foreground'}`} />
                       {p.label}
                     </span>
                   </button>
@@ -254,9 +254,9 @@ export default function ClientContent() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25 }}
               className="rounded-2xl p-4 mb-6"
-              style={{ background: 'rgba(46,125,91,0.08)', border: '1px solid rgba(46,125,91,0.2)' }}
+              style={{ background: 'rgba(46, 67, 125,0.08)', border: '1px solid rgba(46, 67, 125,0.2)' }}
             >
-              <p className="text-[11px] font-bold tracking-widest uppercase mb-1" style={{ color: '#2E7D5B' }}>Your pre-filled message</p>
+              <p className="text-[11px] font-bold tracking-widest uppercase mb-1" style={{ color: '#2E437D' }}>Your pre-filled message</p>
               <p className="text-sm text-foreground leading-relaxed">{selected.msg}</p>
             </motion.div>
 
@@ -275,7 +275,7 @@ export default function ClientContent() {
 
       {/* ═══════════ SELF-SERVICE SHORTCUTS ═══════════ */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 py-14 md:py-16">
-        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(201,138,28,0.12)', color: GOLD, border: '1px solid rgba(201,138,28,0.3)' }}>
+        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(56, 189, 248,0.12)', color: GOLD, border: '1px solid rgba(56, 189, 248,0.3)' }}>
           <FileText className="w-3.5 h-3.5 shrink-0" />
           <span>ANSWERS BEFORE YOU EVEN ASK</span>
         </div>

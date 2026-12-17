@@ -40,7 +40,7 @@ function ScenarioRow({ s }: { s: FeeScenario }) {
   return (
     <div className="grid grid-cols-[1fr_auto] items-center gap-3 border-b border-white/[0.06] px-4 py-3.5 last:border-0 sm:grid-cols-[1.4fr_1fr_1fr_auto]">
       <div>
-        <p className="text-[13px] font-semibold text-[#F5F4ED]">{s.label}</p>
+        <p className="text-[13px] font-semibold text-[#F5F8FF]">{s.label}</p>
         <p className="mt-0.5 text-[11px] text-[#7A8290]">
           {s.ruleName ?? "No configured rule"} · {s.dateISO}
         </p>
@@ -50,7 +50,7 @@ function ScenarioRow({ s }: { s: FeeScenario }) {
         <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">rate</p>
       </div>
       <div className="text-right">
-        <p className={`font-mono text-sm font-semibold tabular-nums ${s.fee > 0 ? "text-[#6FDDB9]" : "text-[#6FDDB9]"}`}>
+        <p className={`font-mono text-sm font-semibold tabular-nums ${s.fee > 0 ? "text-[#6FD3F2]" : "text-[#6FD3F2]"}`}>
           {formatINR(s.fee, { decimals: 2 })}
         </p>
         <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">fee</p>
@@ -105,7 +105,7 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
       {/* ── Form ── */}
       <GlassCard className="p-6 sm:p-7" hover={false}>
         <div className="flex items-center justify-between">
-          <h3 className="font-display text-xl text-[#F5F4ED]">PayDesk — UPI fee finder</h3>
+          <h3 className="font-display text-xl text-[#F5F8FF]">PayDesk — UPI fee finder</h3>
           <Chip tone="gold">P2M · 0.4% &gt; ₹2,000</Chip>
         </div>
 
@@ -119,10 +119,10 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
                   key={c}
                   type="button"
                   onClick={() => setAmount(String(c))}
-                  className={`rounded-lg border px-3 py-1.5 font-mono text-xs tabular-nums transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] ${
+                  className={`rounded-lg border px-3 py-1.5 font-mono text-xs tabular-nums transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2] ${
                     Number(amount) === c
-                      ? "border-[#D4A853]/60 bg-[#D4A853]/15 text-[#E8C97E]"
-                      : "border-white/10 bg-white/[0.03] text-[#9BA3AE] hover:border-[#D4A853]/40 hover:text-[#E8C97E]"
+                      ? "border-[#56CCF2]/60 bg-[#56CCF2]/15 text-[#A5D8FF]"
+                      : "border-white/10 bg-white/[0.03] text-[#9BA3AE] hover:border-[#56CCF2]/40 hover:text-[#A5D8FF]"
                   }`}
                   aria-pressed={Number(amount) === c}
                 >
@@ -143,9 +143,9 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
                   aria-checked={txType === t.value}
                   title={t.hint}
                   onClick={() => setTxType(t.value)}
-                  className={`min-h-[48px] rounded-xl border px-2 py-2.5 text-center transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] ${
+                  className={`min-h-[48px] rounded-xl border px-2 py-2.5 text-center transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2] ${
                     txType === t.value
-                      ? "border-[#D4A853]/60 bg-[#D4A853]/12 text-[#E8C97E]"
+                      ? "border-[#56CCF2]/60 bg-[#56CCF2]/12 text-[#A5D8FF]"
                       : "border-white/10 bg-white/[0.03] text-[#9BA3AE] hover:border-white/25"
                   }`}
                 >
@@ -167,7 +167,7 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
               className="saver-input h-12 w-full appearance-none rounded-xl pl-4 pr-10 text-sm"
             >
               {CLASSIFICATIONS.map((c) => (
-                <option key={c.value} value={c.value} className="bg-[#161A21] text-[#F5F4ED]">
+                <option key={c.value} value={c.value} className="bg-[#161A21] text-[#F5F8FF]">
                   {c.label}
                 </option>
               ))}
@@ -188,16 +188,16 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
       {/* ── Results ── */}
       <div aria-live="polite">
         {error ? (
-          <GlassCard className="flex items-start gap-3 border-[#12A878]/30 p-5" hover={false}>
-            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#12A878]" aria-hidden />
-            <p className="text-sm text-[#6FDDB9]">{error}</p>
+          <GlassCard className="flex items-start gap-3 border-[#3D7BFF]/30 p-5" hover={false}>
+            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#3D7BFF]" aria-hidden />
+            <p className="text-sm text-[#6FD3F2]">{error}</p>
           </GlassCard>
         ) : null}
 
         {!result && !error && !loading ? (
           <GlassCard className="flex h-full min-h-[280px] flex-col items-center justify-center gap-3 p-8 text-center" hover={false}>
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#D4A853]/25 bg-[#D4A853]/8">
-              <TrendingDown className="h-5 w-5 text-[#D4A853]" aria-hidden />
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#56CCF2]/25 bg-[#56CCF2]/8">
+              <TrendingDown className="h-5 w-5 text-[#56CCF2]" aria-hidden />
             </div>
             <p className="max-w-sm text-sm leading-relaxed text-[#8B93A1]">
               Enter an amount and check fees under the announced 0.4% UPI P2M framework — plus which
@@ -208,7 +208,7 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
 
         {loading ? (
           <GlassCard className="flex h-full min-h-[280px] items-center justify-center p-8" hover={false}>
-            <Loader2 className="h-6 w-6 animate-spin text-[#D4A853]" aria-label="Calculating" />
+            <Loader2 className="h-6 w-6 animate-spin text-[#56CCF2]" aria-label="Calculating" />
           </GlassCard>
         ) : null}
 
@@ -223,7 +223,7 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
             >
               {/* highlight card */}
               <div className="saver-glass console-crown relative overflow-hidden rounded-2xl p-6 sm:p-7">
-                <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#2DD4A8]/70 to-transparent" aria-hidden />
+                <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#2AC8E8]/70 to-transparent" aria-hidden />
                 <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#8B93A1]">
                   {result.potentialSaving != null ? "Potential legal saving" : "Fee exposure today"}
                 </p>
@@ -234,19 +234,19 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
                 <p className="mt-1 text-sm text-[#7A8290]">per year · estimated</p>
                 {result.savingWhy ? (
                   <p className="mt-3 flex items-start gap-2 text-[13px] leading-relaxed text-[#C7CCD4]">
-                    <TrendingUp className="mt-0.5 h-4 w-4 shrink-0 text-[#2DD4A8]" aria-hidden />
+                    <TrendingUp className="mt-0.5 h-4 w-4 shrink-0 text-[#2AC8E8]" aria-hidden />
                     {result.savingWhy}
                   </p>
                 ) : null}
                 <div className="mt-4 grid grid-cols-2 gap-4">
                     <div>
-                      <p className="font-mono text-lg font-semibold tabular-nums text-[#6FDDB9]">
+                      <p className="font-mono text-lg font-semibold tabular-nums text-[#6FD3F2]">
                         {formatINR(result.monthlyImpact)}
                       </p>
                       <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">monthly fees</p>
                     </div>
                     <div>
-                      <p className="font-mono text-lg font-semibold tabular-nums text-[#6FDDB9]">
+                      <p className="font-mono text-lg font-semibold tabular-nums text-[#6FD3F2]">
                         {formatINR(result.annualImpact)}
                       </p>
                       <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">annual fees</p>
@@ -272,10 +272,10 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
                   type="button"
                   onClick={() => setShowWhy((v) => !v)}
                   aria-expanded={showWhy}
-                  className="flex w-full items-center justify-between px-5 py-4 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853]"
+                  className="flex w-full items-center justify-between px-5 py-4 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2]"
                 >
-                  <span className="flex items-center gap-2 text-sm font-semibold text-[#F5F4ED]">
-                    <Info className="h-4 w-4 text-[#D4A853]" aria-hidden />
+                  <span className="flex items-center gap-2 text-sm font-semibold text-[#F5F8FF]">
+                    <Info className="h-4 w-4 text-[#56CCF2]" aria-hidden />
                     Why this is legal — rules, sources &amp; version
                   </span>
                   <ChevronDown className={`h-4 w-4 text-[#7A8290] transition-transform ${showWhy ? "rotate-180" : ""}`} aria-hidden />
@@ -309,7 +309,7 @@ export default function PayDeskTab({ onImpact }: { onImpact: (annual: number | n
                               href={s.sourceUrl ?? "#"}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="flex items-center gap-2 text-[13px] font-medium text-[#E8C97E] underline-offset-4 hover:underline"
+                              className="flex items-center gap-2 text-[13px] font-medium text-[#A5D8FF] underline-offset-4 hover:underline"
                             >
                               <ExternalLink className="h-3.5 w-3.5" aria-hidden />
                               {s.sourceName}

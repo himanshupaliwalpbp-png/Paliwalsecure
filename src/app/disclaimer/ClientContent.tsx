@@ -10,10 +10,10 @@ import { useLanguage } from '@/lib/i18n';
 import { ShinyButton } from '@/components/ui/shiny-button';
 
 /* ── Design tokens ─────────────────────────────────────────────────────── */
-const NAVY_800 = '#06140E';
+const NAVY_800 = '#060D1F';
 const NAVY_600 = '#162D5A';
-const GOLD = '#C98A1C';
-const GOLD_400 = '#C98A1C';
+const GOLD = '#38BDF8';
+const GOLD_400 = '#38BDF8';
 
 /* ── Translation type ──────────────────────────────────────────────────── */
 type Tr = { en: string; hi: string; hinglish: string };
@@ -150,7 +150,7 @@ export default function DisclaimerClientContent() {
           style={{
             background: `linear-gradient(135deg, ${NAVY_800}, ${NAVY_600})`,
             border: `2px solid ${GOLD}`,
-            boxShadow: `0 0 40px rgba(201,138,28,0.15), 0 8px 32px rgba(0,0,0,0.2)`,
+            boxShadow: `0 0 40px rgba(56, 189, 248,0.15), 0 8px 32px rgba(0,0,0,0.2)`,
           }}
         >
           <div className="w-20 h-1 mx-auto mb-5 rounded-full" style={{ background: `linear-gradient(90deg, transparent, ${GOLD}, transparent)` }} />
@@ -163,7 +163,7 @@ export default function DisclaimerClientContent() {
           </div>
           <div className="flex items-center justify-center gap-3 mt-5 flex-wrap">
             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold"
-              style={{ background: 'rgba(201,138,28,0.2)', color: GOLD, border: '1px solid rgba(201,138,28,0.4)' }}>
+              style={{ background: 'rgba(56, 189, 248,0.2)', color: GOLD, border: '1px solid rgba(56, 189, 248,0.4)' }}>
               <BadgeCheck className="w-3.5 h-3.5" /> POSP Code: IP429834
             </span>
             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold"
@@ -179,7 +179,7 @@ export default function DisclaimerClientContent() {
         {pageText.sections.map((section, sIdx) => {
           const SIcon = sectionIcons[sIdx];
           return (
-            <div key={sIdx} className="glass-card p-6 sm:p-8 hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(201,138,28,0.12)' }}>
+            <div key={sIdx} className="glass-card p-6 sm:p-8 hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(56, 189, 248,0.12)' }}>
               <div className="flex items-center gap-3 mb-5">
                 <div className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
                   style={{ background: `linear-gradient(135deg, ${NAVY_800}, ${NAVY_600})` }}>
@@ -195,7 +195,7 @@ export default function DisclaimerClientContent() {
               {'fields' in section && (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {(section.fields as Array<{ label: Tr; value: string }>).map((field: { label: Tr; value: string }, i: number) => (
-                    <div key={i} className="rounded-xl p-3" style={{ background: 'rgba(201,138,28,0.04)' }}>
+                    <div key={i} className="rounded-xl p-3" style={{ background: 'rgba(56, 189, 248,0.04)' }}>
                       <p className="text-xs text-white/50">{pt(field.label)}</p>
                       <p className="text-sm font-semibold text-white">{field.value}</p>
                     </div>
@@ -220,7 +220,7 @@ export default function DisclaimerClientContent() {
                 <div className="space-y-4">
                   <p className="text-sm text-white/60 mb-2">{pt(section.intro as Tr)}</p>
                   {(section.steps as Array<{ title: Tr; desc: Tr }>).map((step: { title: Tr; desc: Tr }, i: number) => (
-                    <div key={i} className="rounded-xl p-5" style={{ background: i === 2 ? 'rgba(201,138,28,0.08)' : 'rgba(201,138,28,0.04)', border: i === 2 ? '1px solid rgba(201,138,28,0.25)' : '1px solid rgba(201,138,28,0.1)' }}>
+                    <div key={i} className="rounded-xl p-5" style={{ background: i === 2 ? 'rgba(56, 189, 248,0.08)' : 'rgba(56, 189, 248,0.04)', border: i === 2 ? '1px solid rgba(56, 189, 248,0.25)' : '1px solid rgba(56, 189, 248,0.1)' }}>
                       <div className="flex items-center gap-2 mb-2">
                         <span className={`w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold ${i === 2 ? '' : 'text-white'}`}
                           style={i === 2 ? { background: `linear-gradient(135deg, ${GOLD}, ${GOLD_400})`, color: NAVY_800 } : { background: `linear-gradient(135deg, ${NAVY_800}, ${NAVY_600})` }}>
@@ -239,7 +239,7 @@ export default function DisclaimerClientContent() {
                           </a>
                           <a href="mailto:himanshupaliwalpbp@gmail.com"
                             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium"
-                            style={{ background: 'rgba(201,138,28,0.08)', color: GOLD, border: '1px solid rgba(201,138,28,0.15)' }}>
+                            style={{ background: 'rgba(56, 189, 248,0.08)', color: GOLD, border: '1px solid rgba(56, 189, 248,0.15)' }}>
                             <Mail className="w-3.5 h-3.5" /> himanshupaliwalpbp@gmail.com
                           </a>
                         </div>
@@ -253,7 +253,7 @@ export default function DisclaimerClientContent() {
                             <ExternalLink className="w-3.5 h-3.5" /> bimabharosa.irdai.gov.in
                           </a>
                           <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold"
-                            style={{ background: 'rgba(201,138,28,0.12)', color: GOLD, border: '1px solid rgba(201,138,28,0.3)' }}>
+                            style={{ background: 'rgba(56, 189, 248,0.12)', color: GOLD, border: '1px solid rgba(56, 189, 248,0.3)' }}>
                             <Phone className="w-3.5 h-3.5" /> bimabharosa.irda.gov.in (Toll Free)
                           </span>
                         </div>
@@ -277,7 +277,7 @@ export default function DisclaimerClientContent() {
                         <p className="flex items-center gap-1.5"><MapPin className="w-3 h-3" style={{ color: GOLD }} /> Hyderabad, Telangana, India</p>
                       </div>
                     </div>
-                    <div className="rounded-xl p-5" style={{ background: 'rgba(201,138,28,0.08)', border: '1px solid rgba(201,138,28,0.25)' }}>
+                    <div className="rounded-xl p-5" style={{ background: 'rgba(56, 189, 248,0.08)', border: '1px solid rgba(56, 189, 248,0.25)' }}>
                       <BadgeCheck className="w-8 h-8 mb-3" style={{ color: GOLD }} />
                       <h3 className="font-bold text-white mb-2">Paliwal Secure AI</h3>
                       <p className="text-xs text-white/50 mb-2">IRDAI Registered POSP</p>
@@ -289,7 +289,7 @@ export default function DisclaimerClientContent() {
                       </div>
                     </div>
                   </div>
-                  <div className="rounded-xl p-5 text-center" style={{ background: 'rgba(201,138,28,0.04)' }}>
+                  <div className="rounded-xl p-5 text-center" style={{ background: 'rgba(56, 189, 248,0.04)' }}>
                     <Shield className="w-10 h-10 mx-auto mb-3" style={{ color: GOLD }} />
                     <p className="text-sm font-semibold text-white mb-1">{pt(section.compliance as Tr)}</p>
                   </div>

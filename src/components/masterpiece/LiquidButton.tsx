@@ -27,11 +27,11 @@ export default function LiquidButton({
 
   const variantStyles = {
     primary:
-      'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white hover:shadow-lg hover:shadow-[#C98A1C]/50 dark:from-[#FACC15] dark:to-[#F0D060] dark:text-[#0A192F]',
+      'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white hover:shadow-lg hover:shadow-[#38BDF8]/50 dark:from-[#FACC15] dark:to-[#60B9F0] dark:text-[#0A192F]',
     secondary:
-      'dark:bg-[#1A4A8A] bg-white text-slate-900 dark:text-white border dark:border-[#FACC15]/30 border-[#C98A1C]/30 dark:hover:border-[#FACC15] hover:border-[#C98A1C]',
+      'dark:bg-[#1A4A8A] bg-white text-slate-900 dark:text-white border dark:border-[#FACC15]/30 border-[#38BDF8]/30 dark:hover:border-[#FACC15] hover:border-[#38BDF8]',
     ghost:
-      'bg-transparent dark:text-[#FACC15] text-[#C98A1C] border dark:border-[#FACC15]/50 border-[#C98A1C]/50 dark:hover:bg-[#FACC15]/10 hover:bg-[#C98A1C]/10',
+      'bg-transparent dark:text-[#FACC15] text-[#38BDF8] border dark:border-[#FACC15]/50 border-[#38BDF8]/50 dark:hover:bg-[#FACC15]/10 hover:bg-[#38BDF8]/10',
   };
 
   const sizeStyles = {

@@ -131,7 +131,7 @@ function PlanCard({ plan, index }: { plan: SeniorPlan; index: number }) {
     >
       <Card className="h-full overflow-hidden border-0 shadow-lg hover:shadow-xl transition-shadow duration-300 bg-white dark:bg-[#0f2744]">
         {/* Card top accent bar */}
-        <div className="h-1.5 bg-gradient-to-r from-amber-500 to-orange-500" />
+        <div className="h-1.5 bg-gradient-to-r from-[#1D5CFF] to-[#38BDF8]" />
 
         <CardHeader className="pb-3 pt-4 px-5">
           <div className="flex items-start justify-between gap-2">
@@ -152,7 +152,7 @@ function PlanCard({ plan, index }: { plan: SeniorPlan; index: number }) {
           {bestFor && (
             <Badge
               className="mt-2 w-fit text-white text-[11px] px-3 py-1 font-semibold"
-              style={{ background: 'linear-gradient(135deg, #00A9A6, #008F8C)' }}
+              style={{ background: 'linear-gradient(135deg, #0EA5E9, #00268F)' }}
             >
               <Heart className="h-3 w-3 mr-1" />
               {bestFor}
@@ -235,7 +235,7 @@ function PlanCard({ plan, index }: { plan: SeniorPlan; index: number }) {
           <ul className="mt-3 space-y-1.5">
             {plan.highlights.map((h, i) => (
               <li key={i} className="flex items-start gap-2 text-xs text-muted-foreground">
-                <CheckCircle2 className="h-3.5 w-3.5 mt-0.5 flex-shrink-0 text-[#00A9A6]" />
+                <CheckCircle2 className="h-3.5 w-3.5 mt-0.5 flex-shrink-0 text-[#0EA5E9]" />
                 <span>{h}</span>
               </li>
             ))}
@@ -326,7 +326,7 @@ function ComparisonTable() {
           {rows.map((row) => (
             <TableRow key={row.label} className="even:bg-muted/40">
               <TableCell className="font-medium text-sm flex items-center gap-2 sticky left-0 bg-background z-10">
-                <span className="text-[#00A9A6]">{row.icon}</span>
+                <span className="text-[#0EA5E9]">{row.icon}</span>
                 {row.label}
               </TableCell>
               {plans.map((p) => (
@@ -454,11 +454,11 @@ export default function SeniorCitizenPlans() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.4 }}
-          className="rounded-2xl border border-[#00A9A6]/30 bg-gradient-to-br from-teal-50 to-cyan-50 dark:from-teal-950/20 dark:to-cyan-950/10 p-5 sm:p-7"
+          className="rounded-2xl border border-[#0EA5E9]/30 bg-gradient-to-br from-teal-50 to-cyan-50 dark:from-teal-950/20 dark:to-cyan-950/10 p-5 sm:p-7"
         >
           <div className="flex items-start gap-3">
-            <div className="flex-shrink-0 rounded-full p-2 bg-[#00A9A6]/10">
-              <Info className="h-5 w-5 text-[#00A9A6]" />
+            <div className="flex-shrink-0 rounded-full p-2 bg-[#0EA5E9]/10">
+              <Info className="h-5 w-5 text-[#0EA5E9]" />
             </div>
             <div>
               <h3 className="text-base sm:text-lg font-bold text-[#0A2540] dark:text-white mb-1">
@@ -469,13 +469,13 @@ export default function SeniorCitizenPlans() {
                 <strong>Lifelong renewability guaranteed</strong> hai. Yeh rule se aapko poora protection milta hai — chahe kitni bhi umar ho, health insurance aapka haq hai.
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
-                <Badge className="bg-[#00A9A6]/10 text-[#00A9A6] hover:bg-[#00A9A6]/20 border-0 text-xs">
+                <Badge className="bg-[#0EA5E9]/10 text-[#0EA5E9] hover:bg-[#0EA5E9]/20 border-0 text-xs">
                   <Shield className="h-3 w-3 mr-1" /> No Refusal at 60+
                 </Badge>
-                <Badge className="bg-[#00A9A6]/10 text-[#00A9A6] hover:bg-[#00A9A6]/20 border-0 text-xs">
+                <Badge className="bg-[#0EA5E9]/10 text-[#0EA5E9] hover:bg-[#0EA5E9]/20 border-0 text-xs">
                   <CheckCircle2 className="h-3 w-3 mr-1" /> Lifelong Renewal
                 </Badge>
-                <Badge className="bg-[#00A9A6]/10 text-[#00A9A6] hover:bg-[#00A9A6]/20 border-0 text-xs">
+                <Badge className="bg-[#0EA5E9]/10 text-[#0EA5E9] hover:bg-[#0EA5E9]/20 border-0 text-xs">
                   <AlertTriangle className="h-3 w-3 mr-1" /> Max 3 yr PED Wait
                 </Badge>
               </div>

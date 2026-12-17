@@ -10,14 +10,14 @@
    Owner verdict: "light colour shi tha pahle wala" — the beloved LIGHT
    cream/terracotta identity is the DEFAULT. Every formerly-dark surface
    (mesh-aurum hero, igpt-header, badge/btn-ghost/posP strip, grail text)
-   now renders premium LIGHT: cream #FDF9F0/#EFE9D8 bases, terracotta
-   #0C6B4F/#0D7A58, gold-brown #7A611C/#6E4A12 ink accents, teal #12967E.
+   now renders premium LIGHT: cream #FDF9F0/#EDF1FB bases, terracotta
+   #1D5CFF/#0D2A7A, gold-brown #1C567A/#124B6E ink accents, teal #2293E0.
    Old dark values preserved under `.dark` selectors (site keeps its
    dark-mode toggle). All animations unchanged.
 
    Palette (Design Bible):
-     Sienna #0C6B4F · Maroon #07301F · Gold #E8C872 / #D4A853
-     Emerald #2DD4A8 · Cream #EFE9D8 · Ink #0C1712
+     Sienna #1D5CFF · Maroon #081428 · Gold #9FD5FF / #56CCF2
+     Emerald #2AC8E8 · Cream #EDF1FB · Ink #0A1128
    ═══════════════════════════════════════════════════════════════════════════ */
 
 /* ──────────────────────────────────────────────
@@ -28,11 +28,11 @@
 .aurum-text {
   background: linear-gradient(
     100deg,
-    #6E4A12 0%,
-    #0C6B4F 25%,
-    #C98A1C 50%,
-    #0C6B4F 75%,
-    #6E4A12 100%
+    #124B6E 0%,
+    #1D5CFF 25%,
+    #38BDF8 50%,
+    #1D5CFF 75%,
+    #124B6E 100%
   );
   background-size: 220% auto;
   -webkit-background-clip: text;
@@ -44,11 +44,11 @@
 .dark .aurum-text {
   background: linear-gradient(
     100deg,
-    #D4A853 0%,
+    #56CCF2 0%,
     #F5E7B8 30%,
     #FFF7E0 50%,
     #F5E7B8 70%,
-    #D4A853 100%
+    #56CCF2 100%
   );
   background-size: 220% auto;
   -webkit-background-clip: text;
@@ -63,7 +63,7 @@
    LUMEN v17 light: terracotta→gold-brown sweep, readable on cream;
    original bright-gold preserved for dark mode. */
 .grail-text {
-  background: linear-gradient(115deg, #7A611C 0%, #0D7A58 30%, #C98A1C 50%, #0D7A58 70%, #7A611C 100%);
+  background: linear-gradient(115deg, #1C567A 0%, #0D2A7A 30%, #38BDF8 50%, #0D2A7A 70%, #1C567A 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -72,7 +72,7 @@
   animation: aurum-sheen 6s linear infinite;
 }
 .dark .grail-text {
-  background: linear-gradient(115deg, #E8C872 0%, #D4A853 30%, #F5E7B8 50%, #C98A1C 70%, #E8C872 100%);
+  background: linear-gradient(115deg, #9FD5FF 0%, #56CCF2 30%, #F5E7B8 50%, #38BDF8 70%, #9FD5FF 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -100,12 +100,12 @@
   padding: 1.5px;
   background: conic-gradient(
     from var(--igpt-ring-angle, 0deg),
-    rgba(12, 107, 79, 0.9) 0deg,
-    rgba(232, 200, 114, 0.95) 70deg,
-    rgba(45, 212, 168, 0.7) 130deg,
-    rgba(7, 48, 31, 0.85) 200deg,
-    rgba(232, 200, 114, 0.55) 290deg,
-    rgba(12, 107, 79, 0.9) 360deg
+    rgba(29, 92, 255, 0.9) 0deg,
+    rgba(159, 213, 255, 0.95) 70deg,
+    rgba(45, 90, 212, 0.7) 130deg,
+    rgba(7, 18, 48, 0.85) 200deg,
+    rgba(159, 213, 255, 0.55) 290deg,
+    rgba(29, 92, 255, 0.9) 360deg
   );
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
@@ -128,7 +128,7 @@
 /* Fallback for browsers without @property: static gold rim */
 @supports not (background: conic-gradient(from var(--igpt-ring-angle, 0deg), red, blue)) {
   .igpt-frame::before {
-    background: linear-gradient(135deg, rgba(12,107,79,.7), rgba(232,200,114,.8), rgba(7,48,31,.7));
+    background: linear-gradient(135deg, rgba(29, 92, 255,.7), rgba(159, 213, 255,.8), rgba(7, 18, 48,.7));
     animation: none;
   }
 }
@@ -141,14 +141,14 @@
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(120% 180% at 0% 0%, rgba(12, 107, 79, 0.12) 0%, transparent 55%),
-    radial-gradient(120% 180% at 100% 0%, rgba(212, 168, 83, 0.22) 0%, transparent 50%),
-    linear-gradient(135deg, #FAF6ED 0%, #F5ECDC 55%, #F3E9D8 100%);
+    radial-gradient(120% 180% at 0% 0%, rgba(29, 92, 255, 0.12) 0%, transparent 55%),
+    radial-gradient(120% 180% at 100% 0%, rgba(86, 204, 242, 0.22) 0%, transparent 50%),
+    linear-gradient(135deg, #EFF2F8 0%, #E0E6F1 55%, #DCE3EF 100%);
 }
 .dark .igpt-header {
   background:
-    radial-gradient(120% 180% at 0% 0%, rgba(12, 107, 79, 0.5) 0%, transparent 55%),
-    radial-gradient(120% 180% at 100% 0%, rgba(232, 200, 114, 0.28) 0%, transparent 50%),
+    radial-gradient(120% 180% at 0% 0%, rgba(29, 92, 255, 0.5) 0%, transparent 55%),
+    radial-gradient(120% 180% at 100% 0%, rgba(159, 213, 255, 0.28) 0%, transparent 50%),
     linear-gradient(135deg, #3A101E 0%, #26090F 48%, #170509 100%);
 }
 /* slow drifting aurum sheen across the header (tuned for both themes) */
@@ -159,7 +159,7 @@
   background: linear-gradient(
     100deg,
     transparent 30%,
-    rgba(232, 200, 114, 0.22) 46%,
+    rgba(159, 213, 255, 0.22) 46%,
     rgba(245, 231, 184, 0.16) 52%,
     transparent 68%
   );
@@ -178,14 +178,14 @@
 .igpt-avatar {
   position: relative;
   border-radius: 9999px;
-  background: linear-gradient(135deg, #0C6B4F 0%, #083826 55%, #07301F 100%);
+  background: linear-gradient(135deg, #1D5CFF 0%, #081538 55%, #081428 100%);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #F2F7F0;
+  color: #F2F7FD;
   box-shadow:
-    0 4px 14px -2px rgba(7, 48, 31, 0.55),
-    0 0 22px -6px rgba(232, 200, 114, 0.4);
+    0 4px 14px -2px rgba(7, 18, 48, 0.55),
+    0 0 22px -6px rgba(159, 213, 255, 0.4);
 }
 .igpt-avatar::before {
   content: "";
@@ -194,11 +194,11 @@
   border-radius: inherit;
   background: conic-gradient(
     from 0deg,
-    #D4A853 0deg,
-    #0C6B4F 90deg,
-    #E8C872 180deg,
-    #2DD4A8 260deg,
-    #D4A853 360deg
+    #56CCF2 0deg,
+    #1D5CFF 90deg,
+    #9FD5FF 180deg,
+    #2AC8E8 260deg,
+    #56CCF2 360deg
   );
   z-index: -1;
   animation: igpt-avatar-spin 5s linear infinite;
@@ -212,8 +212,8 @@
   animation: igpt-avatar-breathe 1.6s ease-in-out infinite;
 }
 @keyframes igpt-avatar-breathe {
-  0%, 100% { box-shadow: 0 4px 14px -2px rgba(7,48,31,.55), 0 0 12px -4px rgba(232,200,114,.45); }
-  50% { box-shadow: 0 4px 18px -2px rgba(7,48,31,.6), 0 0 34px -2px rgba(232,200,114,.75); }
+  0%, 100% { box-shadow: 0 4px 14px -2px rgba(7, 18, 48,.55), 0 0 12px -4px rgba(159, 213, 255,.45); }
+  50% { box-shadow: 0 4px 18px -2px rgba(7, 18, 48,.6), 0 0 34px -2px rgba(159, 213, 255,.75); }
 }
 
 /* ──────────────────────────────────────────────
@@ -230,12 +230,12 @@
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.01em;
-  color: #6E4A12;
-  background: linear-gradient(135deg, #F4EED3 0%, #F3E4B5 100%);
-  border: 1px solid rgba(212, 168, 83, 0.45);
+  color: #124B6E;
+  background: linear-gradient(135deg, #F4EED3 0%, #D6E9FF 100%);
+  border: 1px solid rgba(86, 204, 242, 0.45);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.7),
-    0 2px 8px -2px rgba(140, 96, 22, 0.25);
+    0 2px 8px -2px rgba(22, 95, 140, 0.25);
   cursor: pointer;
   transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s ease, border-color 0.22s ease;
   white-space: nowrap;
@@ -251,26 +251,26 @@
 }
 .chip-aurum:hover {
   transform: translateY(-2px) scale(1.04);
-  border-color: rgba(12, 107, 79, 0.55);
+  border-color: rgba(29, 92, 255, 0.55);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.8),
-    0 6px 16px -4px rgba(140, 96, 22, 0.4);
+    0 6px 16px -4px rgba(22, 95, 140, 0.4);
 }
 .chip-aurum:hover::after { transform: translateX(130%); }
 .chip-aurum:active { transform: translateY(0) scale(0.97); }
 .chip-aurum:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
 .dark .chip-aurum {
   color: #F5E7B8;
-  background: linear-gradient(135deg, rgba(7, 48, 31, 0.55) 0%, rgba(46, 22, 8, 0.6) 100%);
-  border-color: rgba(232, 200, 114, 0.35);
-  box-shadow: inset 0 1px 0 rgba(232, 200, 114, 0.18), 0 2px 10px -2px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(135deg, rgba(7, 18, 48, 0.55) 0%, rgba(8, 31, 46, 0.6) 100%);
+  border-color: rgba(159, 213, 255, 0.35);
+  box-shadow: inset 0 1px 0 rgba(159, 213, 255, 0.18), 0 2px 10px -2px rgba(0, 0, 0, 0.5);
 }
 .dark .chip-aurum::after {
-  background: linear-gradient(105deg, transparent 40%, rgba(232, 200, 114, 0.35) 50%, transparent 60%);
+  background: linear-gradient(105deg, transparent 40%, rgba(159, 213, 255, 0.35) 50%, transparent 60%);
 }
 .dark .chip-aurum:hover {
-  border-color: rgba(232, 200, 114, 0.6);
-  box-shadow: inset 0 1px 0 rgba(232, 200, 114, 0.25), 0 6px 18px -4px rgba(212, 168, 83, 0.35);
+  border-color: rgba(159, 213, 255, 0.6);
+  box-shadow: inset 0 1px 0 rgba(159, 213, 255, 0.25), 0 6px 18px -4px rgba(86, 204, 242, 0.35);
 }
 
 /* ──────────────────────────────────────────────
@@ -281,7 +281,7 @@
   width: 5px;
   height: 5px;
   border-radius: 9999px;
-  background: radial-gradient(circle at 30% 30%, #F0DCA0, #C98A1C);
+  background: radial-gradient(circle at 30% 30%, #D2E7FF, #38BDF8);
   animation: igpt-dot-bounce 1.2s ease-in-out infinite;
 }
 .igpt-dot:nth-child(2) { animation-delay: 0.15s; }
@@ -307,11 +307,11 @@
   font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.01em;
-  color: #FFF9EA;
-  background: linear-gradient(135deg, #0D7A58 0%, #094A36 45%, #07301F 100%);
+  color: #F8FAFF;
+  background: linear-gradient(135deg, #0D2A7A 0%, #0A2E8C 45%, #081428 100%);
   box-shadow:
-    0 2px 6px rgba(7, 48, 31, 0.28),
-    0 10px 28px -6px rgba(12, 107, 79, 0.5),
+    0 2px 6px rgba(7, 18, 48, 0.28),
+    0 10px 28px -6px rgba(29, 92, 255, 0.5),
     inset 0 1px 0 rgba(255, 240, 210, 0.25);
   cursor: pointer;
   transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease, filter 0.25s ease;
@@ -321,7 +321,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(105deg, transparent 32%, rgba(232, 200, 114, 0.4) 50%, transparent 68%);
+  background: linear-gradient(105deg, transparent 32%, rgba(159, 213, 255, 0.4) 50%, transparent 68%);
   transform: translateX(-130%);
   transition: transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
   pointer-events: none;
@@ -332,7 +332,7 @@
   position: absolute;
   inset: -3px;
   border-radius: inherit;
-  background: radial-gradient(60% 100% at 50% 0%, rgba(232, 200, 114, 0.35), transparent 70%);
+  background: radial-gradient(60% 100% at 50% 0%, rgba(159, 213, 255, 0.35), transparent 70%);
   opacity: 0;
   transition: opacity 0.3s ease;
   pointer-events: none;
@@ -341,15 +341,15 @@
   transform: translateY(-2px) scale(1.02);
   filter: saturate(1.12) brightness(1.06);
   box-shadow:
-    0 4px 10px rgba(7, 48, 31, 0.32),
-    0 16px 40px -8px rgba(12, 107, 79, 0.62),
+    0 4px 10px rgba(7, 18, 48, 0.32),
+    0 16px 40px -8px rgba(29, 92, 255, 0.62),
     inset 0 1px 0 rgba(255, 240, 210, 0.3);
 }
 .btn-aurum:hover::before { transform: translateX(130%); }
 .btn-aurum:hover::after { opacity: 1; }
 .btn-aurum:active { transform: translateY(0) scale(0.98); }
 .btn-aurum:focus-visible {
-  outline: 2px solid #D4A853;
+  outline: 2px solid #56CCF2;
   outline-offset: 3px;
 }
 
@@ -367,31 +367,31 @@
   font-size: 1rem;
   font-weight: 600;
   color: inherit;
-  border: 1px solid rgba(12, 107, 79, 0.45);
+  border: 1px solid rgba(29, 92, 255, 0.45);
   background: rgba(255, 255, 255, 0.66);
   backdrop-filter: blur(8px);
   cursor: pointer;
   transition: background 0.25s ease, transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.25s ease, box-shadow 0.25s ease;
 }
 .btn-aurum-ghost:hover {
-  background: rgba(12, 107, 79, 0.08);
-  border-color: rgba(12, 107, 79, 0.65);
+  background: rgba(29, 92, 255, 0.08);
+  border-color: rgba(29, 92, 255, 0.65);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px -8px rgba(12, 107, 79, 0.35);
+  box-shadow: 0 8px 24px -8px rgba(29, 92, 255, 0.35);
 }
 .btn-aurum-ghost:active { transform: translateY(0) scale(0.98); }
 .btn-aurum-ghost:focus-visible {
-  outline: 2px solid #D4A853;
+  outline: 2px solid #56CCF2;
   outline-offset: 3px;
 }
 .dark .btn-aurum-ghost {
-  border-color: rgba(232, 200, 114, 0.5);
+  border-color: rgba(159, 213, 255, 0.5);
   background: rgba(255, 255, 255, 0.06);
 }
 .dark .btn-aurum-ghost:hover {
-  background: rgba(232, 200, 114, 0.14);
-  border-color: rgba(232, 200, 114, 0.8);
-  box-shadow: 0 8px 24px -8px rgba(232, 200, 114, 0.4);
+  background: rgba(159, 213, 255, 0.14);
+  border-color: rgba(159, 213, 255, 0.8);
+  box-shadow: 0 8px 24px -8px rgba(159, 213, 255, 0.4);
 }
 
 /* ──────────────────────────────────────────────
@@ -402,10 +402,10 @@
   border-radius: 1.25rem;
   background:
     linear-gradient(180deg, rgba(255, 252, 245, 0.9) 0%, rgba(250, 244, 230, 0.75) 100%);
-  border: 1px solid rgba(212, 168, 83, 0.35);
+  border: 1px solid rgba(86, 204, 242, 0.35);
   box-shadow:
-    0 1px 2px rgba(7, 48, 31, 0.05),
-    0 10px 30px -12px rgba(7, 48, 31, 0.18),
+    0 1px 2px rgba(7, 18, 48, 0.05),
+    0 10px 30px -12px rgba(7, 18, 48, 0.18),
     inset 0 1px 0 rgba(255, 255, 255, 0.8);
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
   overflow: hidden;
@@ -416,7 +416,7 @@
   inset: 0;
   background: radial-gradient(
     420px circle at var(--card-aurum-x, 50%) var(--card-aurum-y, 0%),
-    rgba(232, 200, 114, 0.22),
+    rgba(159, 213, 255, 0.22),
     transparent 45%
   );
   opacity: 0;
@@ -425,24 +425,24 @@
 }
 .card-aurum:hover {
   transform: translateY(-5px);
-  border-color: rgba(12, 107, 79, 0.45);
+  border-color: rgba(29, 92, 255, 0.45);
   box-shadow:
-    0 2px 4px rgba(7, 48, 31, 0.07),
-    0 22px 48px -14px rgba(12, 107, 79, 0.35),
+    0 2px 4px rgba(7, 18, 48, 0.07),
+    0 22px 48px -14px rgba(29, 92, 255, 0.35),
     inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 .card-aurum:hover::before { opacity: 1; }
 .dark .card-aurum {
   background: linear-gradient(180deg, rgba(28, 12, 16, 0.9) 0%, rgba(20, 9, 11, 0.85) 100%);
-  border-color: rgba(232, 200, 114, 0.22);
-  box-shadow: 0 1px 2px rgba(0,0,0,.4), 0 12px 34px -12px rgba(0,0,0,.6), inset 0 1px 0 rgba(232,200,114,.08);
+  border-color: rgba(159, 213, 255, 0.22);
+  box-shadow: 0 1px 2px rgba(0,0,0,.4), 0 12px 34px -12px rgba(0,0,0,.6), inset 0 1px 0 rgba(159, 213, 255,.08);
 }
 .dark .card-aurum::before {
-  background: radial-gradient(420px circle at var(--card-aurum-x, 50%) var(--card-aurum-y, 0%), rgba(232, 200, 114, 0.14), transparent 45%);
+  background: radial-gradient(420px circle at var(--card-aurum-x, 50%) var(--card-aurum-y, 0%), rgba(159, 213, 255, 0.14), transparent 45%);
 }
 .dark .card-aurum:hover {
-  border-color: rgba(232, 200, 114, 0.45);
-  box-shadow: 0 2px 6px rgba(0,0,0,.5), 0 24px 52px -14px rgba(212,168,83,.3), inset 0 1px 0 rgba(232,200,114,.12);
+  border-color: rgba(159, 213, 255, 0.45);
+  box-shadow: 0 2px 6px rgba(0,0,0,.5), 0 24px 52px -14px rgba(86, 204, 242,.3), inset 0 1px 0 rgba(159, 213, 255,.12);
 }
 
 /* Tilt wrapper (JS-assisted or pure hover) */
@@ -452,25 +452,25 @@
 
 /* ──────────────────────────────────────────────
    9. MESH-AURUM HERO — LUMEN v17 light: soft cream aurora
-   (terracotta/gold/teal tints over #FDF9F0→#EFE9D8);
+   (terracotta/gold/teal tints over #FDF9F0→#EDF1FB);
    the original deep-maroon aurora lives on in dark mode.
    Drift animation unchanged.
    ────────────────────────────────────────────── */
 .mesh-aurum {
   position: relative;
   background:
-    radial-gradient(90% 120% at 8% 8%, rgba(12, 107, 79, 0.14) 0%, transparent 52%),
-    radial-gradient(80% 110% at 92% 12%, rgba(212, 168, 83, 0.18) 0%, transparent 50%),
-    radial-gradient(110% 130% at 50% 110%, rgba(18, 150, 126, 0.10) 0%, transparent 62%),
-    linear-gradient(160deg, #FDF9F0 0%, #F8EFE3 45%, #EFE9D8 100%);
+    radial-gradient(90% 120% at 8% 8%, rgba(29, 92, 255, 0.14) 0%, transparent 52%),
+    radial-gradient(80% 110% at 92% 12%, rgba(86, 204, 242, 0.18) 0%, transparent 50%),
+    radial-gradient(110% 130% at 50% 110%, rgba(34, 147, 224, 0.10) 0%, transparent 62%),
+    linear-gradient(160deg, #FDF9F0 0%, #F8EFE3 45%, #EDF1FB 100%);
   background-size: 200% 200%;
   animation: mesh-aurum-drift 18s ease-in-out infinite alternate;
 }
 .dark .mesh-aurum {
   background:
-    radial-gradient(90% 120% at 8% 8%, rgba(12, 107, 79, 0.5) 0%, transparent 52%),
-    radial-gradient(80% 110% at 92% 12%, rgba(212, 168, 83, 0.38) 0%, transparent 50%),
-    radial-gradient(110% 130% at 50% 110%, rgba(7, 48, 31, 0.75) 0%, transparent 62%),
+    radial-gradient(90% 120% at 8% 8%, rgba(29, 92, 255, 0.5) 0%, transparent 52%),
+    radial-gradient(80% 110% at 92% 12%, rgba(86, 204, 242, 0.38) 0%, transparent 50%),
+    radial-gradient(110% 130% at 50% 110%, rgba(7, 18, 48, 0.75) 0%, transparent 62%),
     linear-gradient(160deg, #2A0C15 0%, #1E070D 45%, #140508 100%);
 }
 @keyframes mesh-aurum-drift {
@@ -483,8 +483,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(12, 107, 79, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(12, 107, 79, 0.06) 1px, transparent 1px);
+    linear-gradient(rgba(29, 92, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(29, 92, 255, 0.06) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(70% 60% at 50% 40%, black 30%, transparent 75%);
   -webkit-mask-image: radial-gradient(70% 60% at 50% 40%, black 30%, transparent 75%);
@@ -492,8 +492,8 @@
 }
 .dark .mesh-aurum-grid {
   background-image:
-    linear-gradient(rgba(232, 200, 114, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(232, 200, 114, 0.05) 1px, transparent 1px);
+    linear-gradient(rgba(159, 213, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(159, 213, 255, 0.05) 1px, transparent 1px);
 }
 
 /* Floating orbs — LUMEN v17: softened for light backgrounds */
@@ -505,13 +505,13 @@
   opacity: 0.38;
   animation: orb-float 11s ease-in-out infinite alternate;
 }
-.orb-gold { background: rgba(212, 168, 83, 0.32); }
-.orb-sienna { background: rgba(12, 107, 79, 0.26); }
-.orb-emerald { background: rgba(18, 150, 126, 0.14); }
+.orb-gold { background: rgba(86, 204, 242, 0.32); }
+.orb-sienna { background: rgba(29, 92, 255, 0.26); }
+.orb-emerald { background: rgba(34, 147, 224, 0.14); }
 .dark .orb { opacity: 0.55; }
-.dark .orb-gold { background: rgba(212, 168, 83, 0.5); }
-.dark .orb-sienna { background: rgba(12, 107, 79, 0.45); }
-.dark .orb-emerald { background: rgba(45, 212, 168, 0.28); }
+.dark .orb-gold { background: rgba(86, 204, 242, 0.5); }
+.dark .orb-sienna { background: rgba(29, 92, 255, 0.45); }
+.dark .orb-emerald { background: rgba(45, 90, 212, 0.28); }
 @keyframes orb-float {
   0% { transform: translate3d(0, 0, 0) scale(1); }
   50% { transform: translate3d(24px, -30px, 0) scale(1.12); }
@@ -545,7 +545,7 @@
 .step-rail {
   position: relative;
   height: 2px;
-  background: linear-gradient(90deg, rgba(12, 107, 79, 0.15), rgba(12, 107, 79, 0.38), rgba(12, 107, 79, 0.15));
+  background: linear-gradient(90deg, rgba(29, 92, 255, 0.15), rgba(29, 92, 255, 0.38), rgba(29, 92, 255, 0.15));
   overflow: hidden;
 }
 .step-rail::after {
@@ -555,7 +555,7 @@
   left: 0;
   width: 34%;
   height: 100%;
-  background: linear-gradient(90deg, transparent, #0C6B4F, #D4A853, transparent);
+  background: linear-gradient(90deg, transparent, #1D5CFF, #56CCF2, transparent);
   animation: step-rail-run 2.6s ease-in-out infinite;
 }
 @keyframes step-rail-run {
@@ -574,11 +574,11 @@
   color: #F5E7B8;
   font-weight: 800;
   font-size: 0.95rem;
-  background: linear-gradient(135deg, #0C6B4F 0%, #083826 60%, #07301F 100%);
+  background: linear-gradient(135deg, #1D5CFF 0%, #081538 60%, #081428 100%);
   box-shadow:
     inset 0 1px 0 rgba(255, 240, 210, 0.35),
-    0 6px 18px -4px rgba(7, 48, 31, 0.55);
-  border: 1px solid rgba(232, 200, 114, 0.4);
+    0 6px 18px -4px rgba(7, 18, 48, 0.55);
+  border: 1px solid rgba(159, 213, 255, 0.4);
 }
 
 /* ──────────────────────────────────────────────
@@ -591,8 +591,8 @@
   display: inline-flex;
   padding: 3px;
   border-radius: 9999px;
-  background: rgba(12, 107, 79, 0.08);
-  border: 1px solid rgba(12, 107, 79, 0.22);
+  background: rgba(29, 92, 255, 0.08);
+  border: 1px solid rgba(29, 92, 255, 0.22);
   backdrop-filter: blur(6px);
 }
 .lang-seg-item {
@@ -602,28 +602,28 @@
   border-radius: 9999px;
   font-size: 11px;
   font-weight: 700;
-  color: rgba(7, 48, 31, 0.62);
+  color: rgba(7, 18, 48, 0.62);
   background: transparent;
   border: none;
   cursor: pointer;
   transition: color 0.25s ease;
   white-space: nowrap;
 }
-.lang-seg-item:hover { color: #0C6B4F; }
-.lang-seg-item[data-active="true"] { color: #FFF9EA; }
+.lang-seg-item:hover { color: #1D5CFF; }
+.lang-seg-item[data-active="true"] { color: #F8FAFF; }
 .lang-seg-thumb {
   position: absolute;
   top: 3px;
   bottom: 3px;
   border-radius: 9999px;
-  background: linear-gradient(135deg, #0C6B4F, #07301F);
-  box-shadow: 0 2px 10px -2px rgba(12, 107, 79, 0.6), inset 0 1px 0 rgba(255, 240, 210, 0.3);
-  border: 1px solid rgba(232, 200, 114, 0.45);
+  background: linear-gradient(135deg, #1D5CFF, #081428);
+  box-shadow: 0 2px 10px -2px rgba(29, 92, 255, 0.6), inset 0 1px 0 rgba(255, 240, 210, 0.3);
+  border: 1px solid rgba(159, 213, 255, 0.45);
   transition: left 0.3s cubic-bezier(0.34, 1.3, 0.64, 1), width 0.3s cubic-bezier(0.34, 1.3, 0.64, 1);
 }
 .dark .lang-seg {
   background: rgba(255, 255, 255, 0.09);
-  border-color: rgba(232, 200, 114, 0.3);
+  border-color: rgba(159, 213, 255, 0.3);
 }
 .dark .lang-seg-item { color: rgba(255, 255, 255, 0.65); }
 .dark .lang-seg-item:hover { color: #F5E7B8; }
@@ -643,17 +643,17 @@
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.04em;
-  color: #7A611C;
+  color: #1C567A;
   background: rgba(255, 252, 244, 0.72);
-  border: 1px solid rgba(212, 168, 83, 0.45);
+  border: 1px solid rgba(86, 204, 242, 0.45);
   backdrop-filter: blur(10px);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 4px 18px -6px rgba(140, 96, 22, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 4px 18px -6px rgba(22, 95, 140, 0.22);
 }
 .badge-aurum::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(105deg, transparent 40%, rgba(232, 200, 114, 0.45) 50%, transparent 60%);
+  background: linear-gradient(105deg, transparent 40%, rgba(159, 213, 255, 0.45) 50%, transparent 60%);
   transform: translateX(-130%);
   animation: badge-aurum-sheen 4.5s ease-in-out infinite;
   pointer-events: none;
@@ -665,11 +665,11 @@
 .dark .badge-aurum {
   color: #F5E7B8;
   background: rgba(255, 255, 255, 0.07);
-  border-color: rgba(232, 200, 114, 0.4);
+  border-color: rgba(159, 213, 255, 0.4);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 4px 18px -6px rgba(0, 0, 0, 0.4);
 }
 .dark .badge-aurum::after {
-  background: linear-gradient(105deg, transparent 40%, rgba(232, 200, 114, 0.35) 50%, transparent 60%);
+  background: linear-gradient(105deg, transparent 40%, rgba(159, 213, 255, 0.35) 50%, transparent 60%);
 }
 
 /* ──────────────────────────────────────────────
@@ -677,7 +677,7 @@
    ────────────────────────────────────────────── */
 .type-caret::after {
   content: "▍";
-  color: #D4A853;
+  color: #56CCF2;
   animation: caret-blink 0.9s step-end infinite;
 }
 @keyframes caret-blink {
@@ -697,14 +697,14 @@
   border-radius: 9999px;
   font-size: 0.68rem;
   font-weight: 600;
-  color: #6E4A12;
+  color: #124B6E;
   background: rgba(255, 255, 255, 0.6);
-  border: 1px solid rgba(212, 168, 83, 0.4);
+  border: 1px solid rgba(86, 204, 242, 0.4);
 }
 .dark .posP-strip {
   color: rgba(245, 231, 184, 0.75);
   background: rgba(255, 255, 255, 0.05);
-  border-color: rgba(232, 200, 114, 0.25);
+  border-color: rgba(159, 213, 255, 0.25);
 }
 
 /* ──────────────────────────────────────────────
@@ -726,5 +726,5 @@
 @media print {
   .igpt-frame::before, .igpt-header::after, .mesh-aurum-grid, .orb { display: none !important; }
   .mesh-aurum { background: none !important; }
-  .aurum-text, .grail-text { color: #7A611C !important; -webkit-text-fill-color: #7A611C !important; background: none !important; }
+  .aurum-text, .grail-text { color: #1C567A !important; -webkit-text-fill-color: #1C567A !important; background: none !important; }
 }

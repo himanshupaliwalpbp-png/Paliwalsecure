@@ -11,9 +11,9 @@ import { useLanguage } from '@/lib/i18n';
 import { ShinyButton } from '@/components/ui/shiny-button';
 
 /* ── Design tokens ─────────────────────────────────────────────────────── */
-const NAVY_800 = '#06140E';
+const NAVY_800 = '#060D1F';
 const NAVY_600 = '#162D5A';
-const GOLD = '#C98A1C';
+const GOLD = '#38BDF8';
 
 /* ── Translation type ──────────────────────────────────────────────────── */
 type Tr = { en: string; hi: string; hinglish: string };
@@ -150,7 +150,7 @@ export default function TermsOfServiceClientContent() {
         {pageText.sections.map((section, sIdx) => {
           const SIcon = sectionIcons[sIdx];
           return (
-            <div key={sIdx} className="glass-card p-6 sm:p-8 hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(201,138,28,0.12)' }}>
+            <div key={sIdx} className="glass-card p-6 sm:p-8 hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(56, 189, 248,0.12)' }}>
               <div className="flex items-center gap-3 mb-5">
                 <div className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
                   style={{ background: `linear-gradient(135deg, ${NAVY_800}, ${NAVY_600})` }}>
@@ -169,7 +169,7 @@ export default function TermsOfServiceClientContent() {
 
               {/* Alert box */}
               {'alert' in section && (
-                <div className="mt-4 rounded-xl p-4" style={{ background: 'rgba(201,138,28,0.08)', border: '1px solid rgba(201,138,28,0.2)' }}>
+                <div className="mt-4 rounded-xl p-4" style={{ background: 'rgba(56, 189, 248,0.08)', border: '1px solid rgba(56, 189, 248,0.2)' }}>
                   <p className="text-sm font-medium text-white">
                     <AlertTriangle className="w-4 h-4 inline mr-1" style={{ color: GOLD }} />
                     {pt(section.alert as Tr)}
@@ -181,7 +181,7 @@ export default function TermsOfServiceClientContent() {
               {'services' in section && (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {(section.services as Array<{ title: Tr; desc: Tr }>).map((svc: { title: Tr; desc: Tr }, i: number) => (
-                    <div key={i} className="rounded-xl p-4" style={{ background: 'rgba(201,138,28,0.04)' }}>
+                    <div key={i} className="rounded-xl p-4" style={{ background: 'rgba(56, 189, 248,0.04)' }}>
                       <h3 className="text-sm font-semibold text-white mb-1">{pt(svc.title)}</h3>
                       <p className="text-xs text-white/60">{pt(svc.desc)}</p>
                     </div>
@@ -191,7 +191,7 @@ export default function TermsOfServiceClientContent() {
 
               {/* Important notice box */}
               {'importantTitle' in section && (
-                <div className="rounded-xl p-5 mb-4" style={{ background: 'rgba(201,138,28,0.08)', border: '1px solid rgba(201,138,28,0.25)' }}>
+                <div className="rounded-xl p-5 mb-4" style={{ background: 'rgba(56, 189, 248,0.08)', border: '1px solid rgba(56, 189, 248,0.25)' }}>
                   <p className="text-sm font-semibold flex items-center gap-2 text-white">
                     <AlertTriangle className="w-4 h-4" style={{ color: GOLD }} /> {pt(section.importantTitle as Tr)}
                   </p>
@@ -215,7 +215,7 @@ export default function TermsOfServiceClientContent() {
               {'items' in section && (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {(section.items as Array<{ title: Tr; desc: Tr }>).map((item: { title: Tr; desc: Tr }, i: number) => (
-                    <div key={i} className="rounded-xl p-4" style={{ background: 'rgba(201,138,28,0.04)' }}>
+                    <div key={i} className="rounded-xl p-4" style={{ background: 'rgba(56, 189, 248,0.04)' }}>
                       <h3 className="text-sm font-semibold text-white mb-1">{pt(item.title)}</h3>
                       <p className="text-xs text-white/60">{pt(item.desc)}</p>
                     </div>
@@ -237,19 +237,19 @@ export default function TermsOfServiceClientContent() {
                     </a>
                     <a href="mailto:himanshupaliwalpbp@gmail.com"
                       className="rounded-xl p-4 text-center cursor-pointer transition-all hover:shadow-md"
-                      style={{ background: 'rgba(201,138,28,0.06)', border: '1px solid rgba(201,138,28,0.15)' }}>
+                      style={{ background: 'rgba(56, 189, 248,0.06)', border: '1px solid rgba(56, 189, 248,0.15)' }}>
                       <Mail className="w-6 h-6 mx-auto mb-2" style={{ color: GOLD }} />
                       <h3 className="text-sm font-bold text-white">Email</h3>
                       <p className="text-xs" style={{ color: GOLD }}>himanshupaliwalpbp@gmail.com</p>
                     </a>
                     <div className="rounded-xl p-4 text-center"
-                      style={{ background: 'rgba(201,138,28,0.06)', border: '1px solid rgba(201,138,28,0.15)' }}>
+                      style={{ background: 'rgba(56, 189, 248,0.06)', border: '1px solid rgba(56, 189, 248,0.15)' }}>
                       <MapPin className="w-6 h-6 mx-auto mb-2" style={{ color: GOLD }} />
                       <h3 className="text-sm font-bold text-white">Location</h3>
                       <p className="text-xs" style={{ color: GOLD }}>Kota, Rajasthan, India</p>
                     </div>
                   </div>
-                  <div className="rounded-xl p-4" style={{ background: 'rgba(201,138,28,0.06)' }}>
+                  <div className="rounded-xl p-4" style={{ background: 'rgba(56, 189, 248,0.06)' }}>
                     <p className="text-sm font-semibold text-white flex items-center gap-2">
                       <Shield className="w-4 h-4" style={{ color: GOLD }} /> {pt(pageText.sections[7].irdaiTitle as Tr)}
                     </p>

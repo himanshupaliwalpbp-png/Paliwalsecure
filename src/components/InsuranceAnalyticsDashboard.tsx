@@ -176,7 +176,7 @@ function getCoverageColor(sumInsured: number): {
       bg: 'bg-amber-50 dark:bg-amber-950/30',
       text: 'text-amber-700 dark:text-amber-300',
       badge: 'bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-200',
-      gradient: 'from-amber-500 to-orange-500',
+      gradient: 'from-[#1D5CFF] to-[#38BDF8]',
       barBg: 'from-amber-400 to-orange-400',
     };
   if (sumInsured <= 1000000)
@@ -873,7 +873,7 @@ export default function InsuranceAnalyticsDashboard() {
           className="mb-10 sm:mb-14"
         >
           <div className="flex items-center gap-2 mb-4 sm:mb-6">
-            <div className="p-1.5 sm:p-2 rounded-lg bg-gradient-to-br from-amber-500 to-orange-500">
+            <div className="p-1.5 sm:p-2 rounded-lg bg-gradient-to-br from-[#1D5CFF] to-[#38BDF8]">
               <Activity className="h-4 w-4 sm:h-5 sm:w-5 text-white" />
             </div>
             <div>

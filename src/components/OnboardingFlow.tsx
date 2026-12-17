@@ -110,7 +110,7 @@ function ConfettiParticle({ delay, x, color }: { delay: number; x: number; color
 }
 
 function ConfettiAnimation() {
-  const colors = ['#10b981', '#f59e0b', '#ef4444', '#C98A1C', '#C98A1C', '#C98A1C', '#f97316'];
+  const colors = ['#103DB9', '#f59e0b', '#ef4444', '#38BDF8', '#38BDF8', '#38BDF8', '#f97316'];
   const particles = useMemo(
     () =>
       Array.from({ length: 50 }, (_, i) => ({

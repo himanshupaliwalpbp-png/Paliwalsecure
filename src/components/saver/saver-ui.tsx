@@ -2,7 +2,7 @@
 
 /**
  * Paliwal Saver — shared UI primitives & hooks (dark glass design system).
- * Ink canvas · gold (#D4A853) · emerald (#2DD4A8) · Fraunces display · mono numerals.
+ * Ink canvas · gold (#56CCF2) · emerald (#2AC8E8) · Fraunces display · mono numerals.
  */
 
 import { motion, useReducedMotion } from "framer-motion";
@@ -120,7 +120,7 @@ export function Eyebrow({
   children: ReactNode;
 }) {
   return (
-    <span className="inline-flex items-center gap-2 rounded-full border border-[#D4A853]/35 bg-[#D4A853]/10 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E8C97E]">
+    <span className="inline-flex items-center gap-2 rounded-full border border-[#56CCF2]/35 bg-[#56CCF2]/10 px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A5D8FF]">
       {icon}
       {children}
     </span>
@@ -144,7 +144,7 @@ export function SectionHeading({
   return (
     <div className={`max-w-3xl ${alignCls}`}>
       {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
-      <h2 className="mt-5 font-display text-3xl leading-[1.12] tracking-tight text-[#F5F4ED] sm:text-4xl lg:text-[2.75rem]">
+      <h2 className="mt-5 font-display text-3xl leading-[1.12] tracking-tight text-[#F5F8FF] sm:text-4xl lg:text-[2.75rem]">
         {title}{" "}
         {accent ? <em className="saver-gold-text not-italic font-semibold italic">{accent}</em> : null}
       </h2>
@@ -180,12 +180,12 @@ export function GoldButton({
       onClick={onClick}
       disabled={disabled || loading}
       aria-label={ariaLabel}
-      className={`saver-gold-btn inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-bold tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0C1712] disabled:cursor-not-allowed disabled:opacity-50 ${
+      className={`saver-gold-btn inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-bold tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A1128] disabled:cursor-not-allowed disabled:opacity-50 ${
         loading ? "saver-shimmer" : ""
       } ${className}`}
     >
       {loading ? (
-        <span className="inline-block h-4 w-4 animate-spin rounded-full border-2 border-[#17130A]/30 border-t-[#17130A]" aria-hidden />
+        <span className="inline-block h-4 w-4 animate-spin rounded-full border-2 border-[#0A1217]/30 border-t-[#0A1217]" aria-hidden />
       ) : null}
       {children}
     </button>
@@ -205,7 +205,7 @@ export function GhostButton({
   className?: string;
   ariaLabel?: string;
 }) {
-  const cls = `inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-[#F5F4ED] transition-all hover:border-[#2DD4A8]/50 hover:bg-[#2DD4A8]/10 hover:text-[#7CE8C9] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2DD4A8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0C1712] ${className}`;
+  const cls = `inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-[#F5F8FF] transition-all hover:border-[#2AC8E8]/50 hover:bg-[#2AC8E8]/10 hover:text-[#7C99E8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2AC8E8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A1128] ${className}`;
   if (href) {
     return (
       <a href={href} className={cls} aria-label={ariaLabel}>
@@ -248,10 +248,10 @@ export function Chip({
   className?: string;
 }) {
   const tones: Record<string, string> = {
-    gold: "border-[#D4A853]/40 bg-[#D4A853]/12 text-[#E8C97E]",
-    emerald: "border-[#2DD4A8]/40 bg-[#2DD4A8]/12 text-[#6FDDB9]",
-    red: "border-[#12A878]/40 bg-[#12A878]/12 text-[#6FDDB9]",
-    sienna: "border-[#12A878]/40 bg-[#12A878]/12 text-[#E89B82]",
+    gold: "border-[#56CCF2]/40 bg-[#56CCF2]/12 text-[#A5D8FF]",
+    emerald: "border-[#2AC8E8]/40 bg-[#2AC8E8]/12 text-[#6FD3F2]",
+    red: "border-[#3D7BFF]/40 bg-[#3D7BFF]/12 text-[#6FD3F2]",
+    sienna: "border-[#3D7BFF]/40 bg-[#3D7BFF]/12 text-[#E89B82]",
     muted: "border-white/12 bg-white/[0.05] text-[#9BA3AE]",
   };
   return (
@@ -311,7 +311,7 @@ export function TextInput({
   return (
     <div className={`relative ${className}`}>
       {prefix ? (
-        <span className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 font-mono text-sm text-[#D4A853]" aria-hidden>
+        <span className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 font-mono text-sm text-[#56CCF2]" aria-hidden>
           {prefix}
         </span>
       ) : null}

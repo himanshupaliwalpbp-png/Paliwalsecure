@@ -8,8 +8,8 @@ import { useLanguage } from '@/lib/i18n';
 // ── Stats data with icons and colors ─────────────────────────────────────────
 // Colors aligned with Design Bible v8.0: forest teal (trust) + burnt sienna (accent)
 const stats = [
-  { key: 'families', icon: Users, target: 200, color: '#0F5A44' },
-  { key: 'claims', icon: TrendingUp, target: 100, color: '#0C6B4F' },
+  { key: 'families', icon: Users, target: 200, color: '#1245C7' },
+  { key: 'claims', icon: TrendingUp, target: 100, color: '#1D5CFF' },
 ];
 
 // ── Animated number hook ──────────────────────────────────────────────────────
@@ -115,7 +115,7 @@ export default function TrustStrip() {
     <section
       ref={sectionRef}
       aria-label="Trust indicators"
-      className="section-luxury bg-white dark:bg-[#0C1712] border-y border-[rgba(12,23,18,0.08)] dark:border-white/10"
+      className="section-luxury bg-white dark:bg-[#0A1128] border-y border-[rgba(10, 17, 40,0.08)] dark:border-white/10"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section heading */}
@@ -125,10 +125,10 @@ export default function TrustStrip() {
           transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           className="text-center mb-12 md:mb-16"
         >
-          <h2 className="nl-h2 dark:text-[#F5F4ED]! mb-4">
+          <h2 className="nl-h2 dark:text-[#F5F8FF]! mb-4">
             {sectionTitle}
           </h2>
-          <p className="text-lead-premium max-w-2xl mx-auto text-[#3A463F] dark:text-[#A9B5AD]">
+          <p className="text-lead-premium max-w-2xl mx-auto text-[#2A3A5C] dark:text-[#A9AEB5]">
             {sectionSubtitle}
           </p>
         </motion.div>

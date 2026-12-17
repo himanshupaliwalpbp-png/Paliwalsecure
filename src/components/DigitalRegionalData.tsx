@@ -288,8 +288,8 @@ export default function DigitalRegionalData() {
                     <AreaChart data={onlineMarketData} margin={{ top: 10, right: 20, left: 0, bottom: 5 }}>
                       <defs>
                         <linearGradient id="onlineGradient" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="5%" stopColor="#14b8a6" stopOpacity={0.4} />
-                          <stop offset="95%" stopColor="#14b8a6" stopOpacity={0.05} />
+                          <stop offset="5%" stopColor="#1440B8" stopOpacity={0.4} />
+                          <stop offset="95%" stopColor="#1440B8" stopOpacity={0.05} />
                         </linearGradient>
                       </defs>
                       <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" opacity={0.3} />
@@ -310,11 +310,11 @@ export default function DigitalRegionalData() {
                       <Area
                         type="monotone"
                         dataKey="value"
-                        stroke="#14b8a6"
+                        stroke="#1440B8"
                         strokeWidth={3}
                         fill="url(#onlineGradient)"
-                        dot={{ r: 5, strokeWidth: 2, fill: '#fff', stroke: '#14b8a6' }}
-                        activeDot={{ r: 7, strokeWidth: 2, stroke: '#14b8a6' }}
+                        dot={{ r: 5, strokeWidth: 2, fill: '#fff', stroke: '#1440B8' }}
+                        activeDot={{ r: 7, strokeWidth: 2, stroke: '#1440B8' }}
                       />
                     </AreaChart>
                   </ResponsiveContainer>

@@ -73,7 +73,7 @@ function SaveBadge() {
         delay: 0.3,
       }}
       className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm font-semibold text-white"
-      style={{ backgroundColor: '#00A9A6', transformOrigin: 'center bottom' }}
+      style={{ backgroundColor: '#0EA5E9', transformOrigin: 'center bottom' }}
     >
       <TrendingDown className="w-4 h-4" />
       Save 15%
@@ -89,9 +89,9 @@ function GlowBorder() {
       style={{ zIndex: 1 }}
       animate={{
         boxShadow: [
-          'inset 0 0 0 1px rgba(16,185,129,0.4), 0 0 20px rgba(16,185,129,0.1)',
-          'inset 0 0 0 2px rgba(16,185,129,0.7), 0 0 40px rgba(16,185,129,0.3)',
-          'inset 0 0 0 1px rgba(16,185,129,0.4), 0 0 20px rgba(16,185,129,0.1)',
+          'inset 0 0 0 1px rgba(16, 61, 185,0.4), 0 0 20px rgba(16, 61, 185,0.1)',
+          'inset 0 0 0 2px rgba(16, 61, 185,0.7), 0 0 40px rgba(16, 61, 185,0.3)',
+          'inset 0 0 0 1px rgba(16, 61, 185,0.4), 0 0 20px rgba(16, 61, 185,0.1)',
         ],
       }}
       transition={{
@@ -129,7 +129,7 @@ function BackgroundParticles() {
             top: `${p.y}%`,
             width: p.size,
             height: p.size,
-            backgroundColor: '#00A9A6',
+            backgroundColor: '#0EA5E9',
             opacity: p.opacity,
           }}
           animate={{
@@ -172,7 +172,7 @@ function ToggleLabel({
         damping: 20,
       }}
       className={`font-medium text-sm cursor-pointer select-none ${
-        isActive && accentColor ? 'text-[#00A9A6]' : 'text-foreground'
+        isActive && accentColor ? 'text-[#0EA5E9]' : 'text-foreground'
       }`}
     >
       {children}
@@ -243,7 +243,7 @@ function BestOfferCard() {
         animate={{ opacity: 1, x: 0 }}
         transition={{ delay: 0.4, duration: 0.4, ease: 'easeOut' as const }}
         className="relative flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium"
-        style={{ backgroundColor: 'rgba(0, 169, 166, 0.15)', color: '#00A9A6', zIndex: 2 }}
+        style={{ backgroundColor: 'rgba(14, 165, 233, 0.15)', color: '#0EA5E9', zIndex: 2 }}
       >
         <Sparkles className="w-4 h-4" />
         Save ₹1,080/year
@@ -277,7 +277,7 @@ function BestOfferCard() {
                   delay: 0.12 * i + 0.6,
                 }}
               >
-                <CheckCircle2 className="w-4 h-4 shrink-0" style={{ color: '#00A9A6' }} />
+                <CheckCircle2 className="w-4 h-4 shrink-0" style={{ color: '#0EA5E9' }} />
               </motion.div>
               {feature}
             </motion.li>
@@ -332,7 +332,7 @@ export default function TiltToggleDemo() {
           className="absolute inset-0"
           style={{
             backgroundImage:
-              'radial-gradient(circle at 25% 25%, rgba(0, 169, 166, 0.3) 0%, transparent 50%), radial-gradient(circle at 75% 75%, rgba(0, 169, 166, 0.2) 0%, transparent 50%)',
+              'radial-gradient(circle at 25% 25%, rgba(14, 165, 233, 0.3) 0%, transparent 50%), radial-gradient(circle at 75% 75%, rgba(14, 165, 233, 0.2) 0%, transparent 50%)',
           }}
         />
       </div>
@@ -347,7 +347,7 @@ export default function TiltToggleDemo() {
             transition={{ duration: 0.5 }}
           >
             <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200 dark:bg-white/10 dark:text-slate-300 dark:border-white/10 mb-4">
-              <Zap className="w-3.5 h-3.5" style={{ color: '#00A9A6' }} />
+              <Zap className="w-3.5 h-3.5" style={{ color: '#0EA5E9' }} />
               Smart Comparison
             </span>
           </motion.div>
@@ -360,7 +360,7 @@ export default function TiltToggleDemo() {
             className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground dark:text-white mt-4"
           >
             Experience Our{' '}
-            <span style={{ color: '#00A9A6' }}>Premium Tools</span>
+            <span style={{ color: '#0EA5E9' }}>Premium Tools</span>
           </motion.h2>
 
           <motion.p
@@ -398,7 +398,7 @@ export default function TiltToggleDemo() {
                   <Switch
                     checked={isToggled}
                     onCheckedChange={handleToggle}
-                    className="h-8 w-[3.5rem] data-[state=checked]:bg-[#00A9A6] data-[state=unchecked]:bg-slate-300 dark:data-[state=unchecked]:bg-slate-600 cursor-pointer shadow-lg data-[state=checked]:shadow-[0_0_20px_rgba(16,185,129,0.5)]"
+                    className="h-8 w-[3.5rem] data-[state=checked]:bg-[#0EA5E9] data-[state=unchecked]:bg-slate-300 dark:data-[state=unchecked]:bg-slate-600 cursor-pointer shadow-lg data-[state=checked]:shadow-[0_0_20px_rgba(16, 61, 185,0.5)]"
                   />
                 </motion.div>
               </div>
@@ -410,7 +410,7 @@ export default function TiltToggleDemo() {
                   animate={{ scaleX: isToggled ? 1.5 : 1 }}
                   transition={{ type: 'spring' as const, stiffness: 300, damping: 20 }}
                   className="w-px h-4"
-                  style={{ backgroundColor: isToggled ? '#00A9A6' : '#475569' }}
+                  style={{ backgroundColor: isToggled ? '#0EA5E9' : '#475569' }}
                 />
                 <ToggleLabel isActive={isToggled} accentColor>
                   Best Offer
@@ -423,9 +423,9 @@ export default function TiltToggleDemo() {
               <div className="flex items-start gap-3">
                 <div
                   className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0"
-                  style={{ backgroundColor: 'rgba(0, 169, 166, 0.15)' }}
+                  style={{ backgroundColor: 'rgba(14, 165, 233, 0.15)' }}
                 >
-                  <Zap className="w-5 h-5" style={{ color: '#00A9A6' }} />
+                  <Zap className="w-5 h-5" style={{ color: '#0EA5E9' }} />
                 </div>
                 <div>
                   <h4 className="text-sm font-semibold text-foreground dark:text-white">

@@ -11,9 +11,9 @@ import { useLanguage } from '@/lib/i18n';
 import { ShinyButton } from '@/components/ui/shiny-button';
 
 /* ── Design tokens ─────────────────────────────────────────────────────── */
-const NAVY_800 = '#5A2814'; // SAFFRON DAWN v19: deep warm brown (was navy #06140E)
-const NAVY_600 = '#094A36'; // SAFFRON DAWN v19: maroon (was navy #162D5A)
-const GOLD = '#C98A1C';
+const NAVY_800 = '#5A2814'; // SAFFRON DAWN v19: deep warm brown (was navy #060D1F)
+const NAVY_600 = '#0A2E8C'; // SAFFRON DAWN v19: maroon (was navy #162D5A)
+const GOLD = '#38BDF8';
 
 /* ── Translation type ──────────────────────────────────────────────────── */
 type Tr = { en: string; hi: string; hinglish: string };
@@ -105,7 +105,7 @@ export default function AboutClientContent() {
       {/* ═══════════════════ PAGE HEADER ═══════════════════ */}
       <section
         className="relative overflow-hidden py-16 md:py-24"
-        style={{ background: `linear-gradient(135deg, ${NAVY_800} 0%, ${NAVY_600} 50%, #0C1712 100%)` }}
+        style={{ background: `linear-gradient(135deg, ${NAVY_800} 0%, ${NAVY_600} 50%, #0A1128 100%)` }}
       >
         <div className="orb orb-1" />
         <div className="orb orb-2" />
@@ -113,15 +113,15 @@ export default function AboutClientContent() {
 
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center">
           {/* Breadcrumb */}
-          <nav className="flex items-center justify-center gap-2 text-sm text-[#3A463F] dark:text-white/50 mb-6">
+          <nav className="flex items-center justify-center gap-2 text-sm text-[#2A3A5C] dark:text-white/50 mb-6">
             <Link href="/" className="hover:text-white transition-colors">Home</Link>
             <ChevronRight className="w-3.5 h-3.5" />
-            <span className="text-[#0C1712] dark:text-white/80">{pt(pageText.hero.title1)}</span>
+            <span className="text-[#0A1128] dark:text-white/80">{pt(pageText.hero.title1)}</span>
           </nav>
 
           <div
-            className="nl-eyebrow nl-eyebrow-center text-[#E8C97E]! mb-6 nl-rise nl-rise-1"
-            style={{ background: 'rgba(232,201,126,0.12)', color: '#E8C97E', border: '1px solid rgba(232,201,126,0.3)' }}
+            className="nl-eyebrow nl-eyebrow-center text-[#A5D8FF]! mb-6 nl-rise nl-rise-1"
+            style={{ background: 'rgba(165, 216, 255,0.12)', color: '#A5D8FF', border: '1px solid rgba(165, 216, 255,0.3)' }}
           >
             <Shield className="w-3.5 h-3.5 shrink-0" />
             <span>{pt(pageText.hero.badge)}</span>
@@ -133,7 +133,7 @@ export default function AboutClientContent() {
           >
             {pt(pageText.hero.title1)} <span className="gradient-text">{pt(pageText.hero.titleHighlight)}</span>
           </h1>
-          <p className="text-lg sm:text-xl text-[#3A463F] dark:text-white/70 max-w-2xl mx-auto mb-2 nl-rise nl-rise-3">
+          <p className="text-lg sm:text-xl text-[#2A3A5C] dark:text-white/70 max-w-2xl mx-auto mb-2 nl-rise nl-rise-3">
             {pt(pageText.hero.subtitle)}
           </p>
         </div>
@@ -148,7 +148,7 @@ export default function AboutClientContent() {
             {/* Avatar — Professional photo with gold ring */}
             <div className="shrink-0">
               <div
-                className="w-28 h-28 sm:w-36 sm:h-36 rounded-full overflow-hidden ring-4 ring-[#C98A1C] ring-offset-4 ring-offset-white dark:ring-offset-[#06140E] shadow-lg shadow-[#C98A1C]/20"
+                className="w-28 h-28 sm:w-36 sm:h-36 rounded-full overflow-hidden ring-4 ring-[#38BDF8] ring-offset-4 ring-offset-white dark:ring-offset-[#060D1F] shadow-lg shadow-[#38BDF8]/20"
               >
                 <img
                   src="/images/himanshu-photo.jpg"
@@ -160,34 +160,34 @@ export default function AboutClientContent() {
             {/* Info */}
             <div className="text-center md:text-left flex-1">
               <div className="flex items-center justify-center md:justify-start gap-2 mb-1">
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#0C1712] dark:text-white">{pt(pageText.founder.name)}</h2>
+                <h2 className="text-2xl sm:text-3xl font-bold text-[#0A1128] dark:text-white">{pt(pageText.founder.name)}</h2>
                 <span
                   className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold"
-                  style={{ background: 'rgba(201,138,28,0.12)', color: GOLD }}
+                  style={{ background: 'rgba(56, 189, 248,0.12)', color: GOLD }}
                 >
                   <CheckCircle2 className="w-3 h-3" /> {pt(pageText.founder.verified)}
                 </span>
               </div>
-              <p className="text-sm font-semibold mb-1 text-[#0C6B4F] dark:text-[#E8C872]">
+              <p className="text-sm font-semibold mb-1 text-[#1D5CFF] dark:text-[#9FD5FF]">
                 {pt(pageText.founder.pospTitle)}
               </p>
               <p
                 className="text-xs font-mono px-3 py-1 rounded-lg inline-block mb-4"
-                style={{ background: 'rgba(201,138,28,0.08)', color: GOLD }}
+                style={{ background: 'rgba(56, 189, 248,0.08)', color: GOLD }}
               >
                 {pt(pageText.founder.pospCode)}
               </p>
-              <p className="text-[#3A463F] dark:text-white/70 mb-3">
+              <p className="text-[#2A3A5C] dark:text-white/70 mb-3">
                 {pt(pageText.founder.desc)}
               </p>
               <div className="flex items-center justify-center md:justify-start gap-3 mt-4 flex-wrap">
-                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#3A463F] dark:text-white/60">
+                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#2A3A5C] dark:text-white/60">
                   <MapPin className="w-3.5 h-3.5" style={{ color: GOLD }} /> {pt(pageText.founder.location)}
                 </span>
-                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#3A463F] dark:text-white/60">
+                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#2A3A5C] dark:text-white/60">
                   <Award className="w-3.5 h-3.5" style={{ color: GOLD }} /> {pt(pageText.founder.families)}
                 </span>
-                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#3A463F] dark:text-white/60">
+                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#2A3A5C] dark:text-white/60">
                   <Bot className="w-3.5 h-3.5" style={{ color: GOLD }} /> {pt(pageText.founder.creator)}
                 </span>
               </div>
@@ -199,9 +199,9 @@ export default function AboutClientContent() {
                   rel="noopener noreferrer"
                   className="group/ig inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl font-semibold text-sm transition-all duration-300 hover:scale-[1.03] hover:shadow-lg"
                   style={{
-                    background: 'linear-gradient(135deg, #C98A1C 0%, #C98A1C 50%, #C98A1C 100%)',
+                    background: 'linear-gradient(135deg, #38BDF8 0%, #38BDF8 50%, #38BDF8 100%)',
                     color: NAVY_800,
-                    boxShadow: '0 4px 15px rgba(201,138,28,0.3)',
+                    boxShadow: '0 4px 15px rgba(56, 189, 248,0.3)',
                   }}
                 >
                   <Instagram className="w-5 h-5" />
@@ -224,12 +224,12 @@ export default function AboutClientContent() {
                       href={social.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group/icon relative w-9 h-9 rounded-lg border border-[#C98A1C]/12 bg-[#06140E] flex items-center justify-center text-[#3A463F] dark:text-white/50 hover:text-[#C98A1C] hover:border-[#C98A1C]/40 hover:bg-[#C98A1C]/8 transition-all duration-300 overflow-hidden"
+                      className="group/icon relative w-9 h-9 rounded-lg border border-[#38BDF8]/12 bg-[#060D1F] flex items-center justify-center text-[#2A3A5C] dark:text-white/50 hover:text-[#38BDF8] hover:border-[#38BDF8]/40 hover:bg-[#38BDF8]/8 transition-all duration-300 overflow-hidden"
                       aria-label={social.label}
                     >
                       <span
                         className="absolute inset-0 -translate-x-full group-hover/icon:translate-x-full transition-transform duration-500"
-                        style={{ background: 'linear-gradient(90deg, transparent, rgba(232,201,122,0.12), transparent)' }}
+                        style={{ background: 'linear-gradient(90deg, transparent, rgba(122, 190, 232,0.12), transparent)' }}
                         aria-hidden="true"
                       />
                       <Icon className="w-4 h-4 relative z-10" />
@@ -249,17 +249,17 @@ export default function AboutClientContent() {
         <div className="text-center mb-12">
           <div
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-4"
-            style={{ background: 'rgba(201,138,28,0.1)', color: GOLD, border: '1px solid rgba(201,138,28,0.2)' }}
+            style={{ background: 'rgba(56, 189, 248,0.1)', color: GOLD, border: '1px solid rgba(56, 189, 248,0.2)' }}
           >
             <Target className="w-3.5 h-3.5" /> {pt(pageText.mission.badge)}
           </div>
           <h2
-            className="text-3xl sm:text-4xl font-bold text-[#0C1712] dark:text-white mb-3"
+            className="text-3xl sm:text-4xl font-bold text-[#0A1128] dark:text-white mb-3"
             style={{ fontFamily: 'var(--font-heading)' }}
           >
             {pt(pageText.mission.heading1)} <span className="gradient-text">{pt(pageText.mission.headingHighlight)}</span>
           </h2>
-          <p className="text-[#3A463F] dark:text-white/60 max-w-2xl mx-auto mb-2">
+          <p className="text-[#2A3A5C] dark:text-white/60 max-w-2xl mx-auto mb-2">
             {pt(pageText.mission.text)}
           </p>
         </div>
@@ -271,16 +271,16 @@ export default function AboutClientContent() {
               <div
                 key={i}
                 className="glass-card p-6 text-center group transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
-                style={{ border: '1px solid rgba(201,138,28,0.12)' }}
+                style={{ border: '1px solid rgba(56, 189, 248,0.12)' }}
               >
                 <div
                   className="w-14 h-14 rounded-2xl mx-auto mb-4 flex items-center justify-center transition-transform group-hover:scale-110"
                   style={{ background: `linear-gradient(135deg, ${v.color}, ${v.color}dd)` }}
                 >
-                  <IconComp className="w-7 h-7 text-[#0C6B4F] dark:text-white" />
+                  <IconComp className="w-7 h-7 text-[#1D5CFF] dark:text-white" />
                 </div>
-                <h3 className="text-lg font-bold text-[#0C1712] dark:text-white mb-1">{pt(v.title)}</h3>
-                <p className="text-sm text-[#3A463F] dark:text-white/60">{pt(v.desc)}</p>
+                <h3 className="text-lg font-bold text-[#0A1128] dark:text-white mb-1">{pt(v.title)}</h3>
+                <p className="text-sm text-[#2A3A5C] dark:text-white/60">{pt(v.desc)}</p>
               </div>
             );
           })}
@@ -292,7 +292,7 @@ export default function AboutClientContent() {
       {/* ═══════════════════ OUR STORY / TIMELINE ═══════════════════ */}
       <section
         className="relative py-16 md:py-20"
-        style={{ background: 'rgba(201,138,28,0.03)' }}
+        style={{ background: 'rgba(56, 189, 248,0.03)' }}
       >
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
@@ -300,26 +300,26 @@ export default function AboutClientContent() {
             <div>
               <div
                 className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-4"
-                style={{ background: 'rgba(201,138,28,0.12)', color: GOLD }}
+                style={{ background: 'rgba(56, 189, 248,0.12)', color: GOLD }}
               >
                 <Sparkles className="w-3.5 h-3.5" /> {pt(pageText.story.badge)}
               </div>
               <h2
-                className="text-3xl sm:text-4xl font-bold text-[#0C1712] dark:text-white mb-6"
+                className="text-3xl sm:text-4xl font-bold text-[#0A1128] dark:text-white mb-6"
                 style={{ fontFamily: 'var(--font-heading)' }}
               >
                 {pt(pageText.story.heading1)} <span className="gradient-text">{pt(pageText.story.headingHighlight)}</span> {pt(pageText.story.headingSuffix)}
               </h2>
 
-              <div className="space-y-4 text-[#3A463F] dark:text-white/60">
+              <div className="space-y-4 text-[#2A3A5C] dark:text-white/60">
                 <p>
-                  <strong className="text-[#0C1712] dark:text-white">{pt(pageText.story.problemTitle)}</strong> {pt(pageText.story.problem)}
+                  <strong className="text-[#0A1128] dark:text-white">{pt(pageText.story.problemTitle)}</strong> {pt(pageText.story.problem)}
                 </p>
                 <p>
-                  <strong className="text-[#0C1712] dark:text-white">{pt(pageText.story.solutionTitle)}</strong> {pt(pageText.story.solution)}
+                  <strong className="text-[#0A1128] dark:text-white">{pt(pageText.story.solutionTitle)}</strong> {pt(pageText.story.solution)}
                 </p>
                 <p>
-                  <strong className="text-[#0C1712] dark:text-white">{pt(pageText.story.resultTitle)}</strong> {pt(pageText.story.result)}
+                  <strong className="text-[#0A1128] dark:text-white">{pt(pageText.story.resultTitle)}</strong> {pt(pageText.story.result)}
                 </p>
               </div>
             </div>
@@ -333,25 +333,25 @@ export default function AboutClientContent() {
                   <div
                     key={i}
                     className="glass-card p-5 flex gap-4 items-start hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300"
-                    style={{ border: '1px solid rgba(201,138,28,0.12)' }}
+                    style={{ border: '1px solid rgba(56, 189, 248,0.12)' }}
                   >
                     <div
                       className="shrink-0 w-12 h-12 rounded-xl flex items-center justify-center"
                       style={{ background: `linear-gradient(135deg, ${NAVY_800}, ${NAVY_600})` }}
                     >
-                      <MIcon className="w-6 h-6 text-[#0C6B4F] dark:text-white" />
+                      <MIcon className="w-6 h-6 text-[#1D5CFF] dark:text-white" />
                     </div>
                     <div>
                       <div className="flex items-center gap-2 mb-0.5">
                         <span
                           className="text-xs font-mono font-bold px-2 py-0.5 rounded-md"
-                          style={{ background: 'rgba(201,138,28,0.12)', color: GOLD }}
+                          style={{ background: 'rgba(56, 189, 248,0.12)', color: GOLD }}
                         >
                           {m.year}
                         </span>
-                        <h3 className="font-bold text-[#0C1712] dark:text-white">{pt(m.title)}</h3>
+                        <h3 className="font-bold text-[#0A1128] dark:text-white">{pt(m.title)}</h3>
                       </div>
-                      <p className="text-sm text-[#3A463F] dark:text-white/60">{pt(m.desc)}</p>
+                      <p className="text-sm text-[#2A3A5C] dark:text-white/60">{pt(m.desc)}</p>
                     </div>
                   </div>
                 );
@@ -368,12 +368,12 @@ export default function AboutClientContent() {
         <div className="text-center mb-10">
           <div
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-4"
-            style={{ background: 'rgba(201,138,28,0.12)', color: GOLD }}
+            style={{ background: 'rgba(56, 189, 248,0.12)', color: GOLD }}
           >
             <Phone className="w-3.5 h-3.5" /> {pt(pageText.contact.badge)}
           </div>
           <h2
-            className="text-3xl sm:text-4xl font-bold text-[#0C1712] dark:text-white"
+            className="text-3xl sm:text-4xl font-bold text-[#0A1128] dark:text-white"
             style={{ fontFamily: 'var(--font-heading)' }}
           >
             {pt(pageText.contact.heading1)} <span className="gradient-text">{pt(pageText.contact.headingHighlight)}</span>
@@ -382,33 +382,33 @@ export default function AboutClientContent() {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-3xl mx-auto">
           <a href="https://wa.me/919257877312" target="_blank" rel="noopener noreferrer"
-            className="glass-card p-6 text-center group cursor-pointer hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(201,138,28,0.12)' }}>
+            className="glass-card p-6 text-center group cursor-pointer hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(56, 189, 248,0.12)' }}>
             <div className="w-14 h-14 rounded-2xl mx-auto mb-4 flex items-center justify-center"
               style={{ background: 'linear-gradient(135deg, #25D366, #128C7E)' }}>
-              <MessageCircle className="w-7 h-7 text-[#2D6A4F] dark:text-white" />
+              <MessageCircle className="w-7 h-7 text-[#2451B8] dark:text-white" />
             </div>
-            <h3 className="font-bold text-[#0C1712] dark:text-white mb-1">{pt(pageText.contact.whatsapp)}</h3>
+            <h3 className="font-bold text-[#0A1128] dark:text-white mb-1">{pt(pageText.contact.whatsapp)}</h3>
             <p className="text-sm" style={{ color: GOLD }}>WhatsApp</p>
-            <p className="text-xs text-[#3A463F] dark:text-white/50 mt-1">{pt(pageText.contact.whatsappAvail)}</p>
+            <p className="text-xs text-[#2A3A5C] dark:text-white/50 mt-1">{pt(pageText.contact.whatsappAvail)}</p>
           </a>
 
           <a href="mailto:himanshupaliwalpbp@gmail.com"
-            className="glass-card p-6 text-center group cursor-pointer hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(201,138,28,0.12)' }}>
+            className="glass-card p-6 text-center group cursor-pointer hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(56, 189, 248,0.12)' }}>
             <div className="w-14 h-14 rounded-2xl mx-auto mb-4 flex items-center justify-center"
               style={{ background: `linear-gradient(135deg, ${NAVY_800}, ${NAVY_600})` }}>
-              <Mail className="w-7 h-7 text-[#B8860B] dark:text-white" />
+              <Mail className="w-7 h-7 text-[#2E9BD6] dark:text-white" />
             </div>
-            <h3 className="font-bold text-[#0C1712] dark:text-white mb-1">{pt(pageText.contact.email)}</h3>
+            <h3 className="font-bold text-[#0A1128] dark:text-white mb-1">{pt(pageText.contact.email)}</h3>
             <p className="text-sm" style={{ color: GOLD }}>himanshupaliwalpbp@gmail.com</p>
-            <p className="text-xs text-[#3A463F] dark:text-white/50 mt-1">{pt(pageText.contact.emailResp)}</p>
+            <p className="text-xs text-[#2A3A5C] dark:text-white/50 mt-1">{pt(pageText.contact.emailResp)}</p>
           </a>
 
-          <div className="glass-card p-6 text-center group hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(201,138,28,0.12)' }}>
+          <div className="glass-card p-6 text-center group hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(56, 189, 248,0.12)' }}>
             <div className="w-14 h-14 rounded-2xl mx-auto mb-4 flex items-center justify-center"
               style={{ background: `linear-gradient(135deg, ${NAVY_600}, #1E3A5F)` }}>
-              <MapPin className="w-7 h-7 text-[#0C6B4F] dark:text-white" />
+              <MapPin className="w-7 h-7 text-[#1D5CFF] dark:text-white" />
             </div>
-            <h3 className="font-bold text-[#0C1712] dark:text-white mb-1">{pt(pageText.contact.location)}</h3>
+            <h3 className="font-bold text-[#0A1128] dark:text-white mb-1">{pt(pageText.contact.location)}</h3>
             <p className="text-sm" style={{ color: GOLD }}>{pt(pageText.contact.locationVal)}</p>
           </div>
         </div>
@@ -416,13 +416,13 @@ export default function AboutClientContent() {
         {/* IRDAI Registration Notice */}
         <div
           className="mt-8 max-w-3xl mx-auto rounded-2xl p-5 text-center"
-          style={{ background: 'rgba(201,138,28,0.08)', border: '1px solid rgba(201,138,28,0.25)' }}
+          style={{ background: 'rgba(56, 189, 248,0.08)', border: '1px solid rgba(56, 189, 248,0.25)' }}
         >
           <div className="flex items-center justify-center gap-2 mb-2">
             <Shield className="w-5 h-5" style={{ color: GOLD }} />
-            <span className="font-bold text-[#0C1712] dark:text-white">{pt(pageText.contact.irdaiTitle)}</span>
+            <span className="font-bold text-[#0A1128] dark:text-white">{pt(pageText.contact.irdaiTitle)}</span>
           </div>
-          <p className="text-sm text-[#3A463F] dark:text-white/60">
+          <p className="text-sm text-[#2A3A5C] dark:text-white/60">
             {pt(pageText.contact.irdaiText)}
           </p>
           <p className="text-xs font-mono font-semibold mt-2" style={{ color: GOLD }}>

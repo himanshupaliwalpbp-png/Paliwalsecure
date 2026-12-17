@@ -99,14 +99,14 @@ export default function IntelAIPlatform() {
                       className="absolute inset-0 rounded-full blur-xl"
                       style={{
                         background:
-                          'radial-gradient(circle, rgba(212,168,83,0.25) 0%, transparent 70%)',
+                          'radial-gradient(circle, rgba(86, 204, 242,0.25) 0%, transparent 70%)',
                       }}
                     />
                     <div
                       className="relative w-10 h-10 rounded-lg flex items-center justify-center"
                       style={{
-                        background: 'rgba(212, 168, 83, 0.1)',
-                        border: '1px solid rgba(212, 168, 83, 0.2)',
+                        background: 'rgba(86, 204, 242, 0.1)',
+                        border: '1px solid rgba(86, 204, 242, 0.2)',
                         color: 'var(--color-intel-gold)',
                       }}
                     >

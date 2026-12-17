@@ -106,8 +106,8 @@ export default function ComparisonSlider() {
       className="relative py-16 sm:py-20 lg:py-28 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #0F1D30 0%, #06140E 50%, #0F1D30 100%)'
-          : 'linear-gradient(180deg, #EFF6F1 0%, #FAFAF8 50%, #EFF6F1 100%)',
+          ? 'linear-gradient(180deg, #0F1D30 0%, #060D1F 50%, #0F1D30 100%)'
+          : 'linear-gradient(180deg, #EFF1F6 0%, #FAFBFE 50%, #EFF1F6 100%)',
       }}
     >
       {/* ─── Wave Pattern Background Overlay ─── */}
@@ -126,7 +126,7 @@ export default function ComparisonSlider() {
         className="absolute inset-0 pointer-events-none"
         aria-hidden="true"
         style={{
-          background: 'radial-gradient(ellipse at 50% 30%, rgba(201,138,28,0.08) 0%, transparent 60%)',
+          background: 'radial-gradient(ellipse at 50% 30%, rgba(56, 189, 248,0.08) 0%, transparent 60%)',
         }}
       />
 
@@ -139,7 +139,7 @@ export default function ComparisonSlider() {
           transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
           <motion.h2
-            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}
+            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#060D1F]'}`}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -148,7 +148,7 @@ export default function ComparisonSlider() {
             {t('comparison.heading')}
           </motion.h2>
           <motion.p
-            className={`text-base sm:text-lg lg:text-xl ${isDark ? 'text-white/90' : 'text-[#1A1A2E]/80'} max-w-2xl mx-auto leading-relaxed`}
+            className={`text-base sm:text-lg lg:text-xl ${isDark ? 'text-white/90' : 'text-[#101B38]/80'} max-w-2xl mx-auto leading-relaxed`}
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -171,7 +171,7 @@ export default function ComparisonSlider() {
             className="relative w-full h-[520px] lg:h-[720px] rounded-3xl overflow-hidden cursor-col-resize select-none"
             style={{
               background: 'rgba(255,255,255,0.04)',
-              border: '1px solid rgba(201,138,28,0.15)',
+              border: '1px solid rgba(56, 189, 248,0.15)',
             }}
             onMouseDown={handleMouseDown}
             onMouseMove={handleMouseMove}
@@ -191,7 +191,7 @@ export default function ComparisonSlider() {
             <div
               className="absolute inset-0 flex flex-col items-center justify-center p-8"
               style={{
-                background: 'linear-gradient(135deg, rgba(239,68,68,0.08) 0%, rgba(8,26,19,0.6) 100%)',
+                background: 'linear-gradient(135deg, rgba(239,68,68,0.08) 0%, rgba(8, 13, 26,0.6) 100%)',
               }}
             >
               <h3
@@ -211,7 +211,7 @@ export default function ComparisonSlider() {
                     transition={{ duration: 0.4, delay: 0.3 + index * 0.1 }}
                   >
                     <span className="text-lg flex-shrink-0 mt-0.5">{point.icon}</span>
-                    <span className={`text-sm sm:text-base lg:text-base ${isDark ? 'text-white/90' : 'text-[#1A1A2E]/85'} leading-relaxed`}>
+                    <span className={`text-sm sm:text-base lg:text-base ${isDark ? 'text-white/90' : 'text-[#101B38]/85'} leading-relaxed`}>
                       {t(point.key)}
                     </span>
                   </motion.div>
@@ -224,7 +224,7 @@ export default function ComparisonSlider() {
               className="absolute inset-0 flex flex-col items-center justify-center p-8"
               style={{
                 clipPath: `inset(0 0 0 ${sliderPosition}%)`,
-                background: 'linear-gradient(135deg, rgba(201,138,28,0.12) 0%, rgba(8,26,19,0.8) 100%)',
+                background: 'linear-gradient(135deg, rgba(56, 189, 248,0.12) 0%, rgba(8, 13, 26,0.8) 100%)',
               }}
             >
               <h3
@@ -243,7 +243,7 @@ export default function ComparisonSlider() {
                     transition={{ duration: 0.4, delay: 0.3 + index * 0.1 }}
                   >
                     <span className="text-lg flex-shrink-0 mt-0.5">{point.icon}</span>
-                    <span className={`text-sm sm:text-base lg:text-base ${isDark ? 'text-white/95' : 'text-[#1A1A2E]/90'} leading-relaxed`}>
+                    <span className={`text-sm sm:text-base lg:text-base ${isDark ? 'text-white/95' : 'text-[#101B38]/90'} leading-relaxed`}>
                       {t(point.key)}
                     </span>
                   </motion.div>
@@ -261,8 +261,8 @@ export default function ComparisonSlider() {
                 className="absolute top-0 bottom-0 left-1/2 -translate-x-1/2"
                 style={{
                   width: '4px',
-                  background: 'linear-gradient(180deg, transparent 0%, #C98A1C 15%, #C98A1C 50%, #C98A1C 85%, transparent 100%)',
-                  boxShadow: '0 0 12px rgba(201,138,28,0.5)',
+                  background: 'linear-gradient(180deg, transparent 0%, #38BDF8 15%, #38BDF8 50%, #38BDF8 85%, transparent 100%)',
+                  boxShadow: '0 0 12px rgba(56, 189, 248,0.5)',
                 }}
               />
 
@@ -273,17 +273,17 @@ export default function ComparisonSlider() {
                   width: '48px',
                   height: '48px',
                   borderRadius: '50%',
-                  background: 'linear-gradient(135deg, #C98A1C, #C98A1C)',
+                  background: 'linear-gradient(135deg, #38BDF8, #38BDF8)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '2px',
-                  boxShadow: '0 0 20px rgba(201,138,28,0.6), 0 4px 12px rgba(0,0,0,0.3)',
+                  boxShadow: '0 0 20px rgba(56, 189, 248,0.6), 0 4px 12px rgba(0,0,0,0.3)',
                   cursor: 'col-resize',
                 }}
               >
-                <ChevronLeft className="w-4 h-4 text-[#06140E]" aria-hidden="true" />
-                <ChevronRight className="w-4 h-4 text-[#06140E]" aria-hidden="true" />
+                <ChevronLeft className="w-4 h-4 text-[#060D1F]" aria-hidden="true" />
+                <ChevronRight className="w-4 h-4 text-[#060D1F]" aria-hidden="true" />
               </div>
             </div>
           </div>
@@ -295,7 +295,7 @@ export default function ComparisonSlider() {
           <motion.div
             className="rounded-3xl p-6 sm:p-8"
             style={{
-              background: 'linear-gradient(135deg, rgba(239,68,68,0.08) 0%, rgba(8,26,19,0.6) 100%)',
+              background: 'linear-gradient(135deg, rgba(239,68,68,0.08) 0%, rgba(8, 13, 26,0.6) 100%)',
               border: '1px solid rgba(239,68,68,0.2)',
             }}
             initial={{ opacity: 0, y: 24 }}
@@ -313,7 +313,7 @@ export default function ComparisonSlider() {
               {painPoints.map((point) => (
                 <div key={point.key} className="flex items-start gap-3">
                   <span className="text-base flex-shrink-0 mt-0.5">{point.icon}</span>
-                  <span className={`text-sm sm:text-base ${isDark ? 'text-white/90' : 'text-[#1A1A2E]/85'} leading-relaxed`}>
+                  <span className={`text-sm sm:text-base ${isDark ? 'text-white/90' : 'text-[#101B38]/85'} leading-relaxed`}>
                     {t(point.key)}
                   </span>
                 </div>
@@ -325,8 +325,8 @@ export default function ComparisonSlider() {
           <motion.div
             className="rounded-3xl p-6 sm:p-8"
             style={{
-              background: 'linear-gradient(135deg, rgba(201,138,28,0.12) 0%, rgba(8,26,19,0.8) 100%)',
-              border: '1px solid rgba(201,138,28,0.25)',
+              background: 'linear-gradient(135deg, rgba(56, 189, 248,0.12) 0%, rgba(8, 13, 26,0.8) 100%)',
+              border: '1px solid rgba(56, 189, 248,0.25)',
             }}
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -340,7 +340,7 @@ export default function ComparisonSlider() {
               {benefits.map((point) => (
                 <div key={point.key} className="flex items-start gap-3">
                   <span className="text-base flex-shrink-0 mt-0.5">{point.icon}</span>
-                  <span className={`text-sm sm:text-base ${isDark ? 'text-white/95' : 'text-[#1A1A2E]/90'} leading-relaxed`}>
+                  <span className={`text-sm sm:text-base ${isDark ? 'text-white/95' : 'text-[#101B38]/90'} leading-relaxed`}>
                     {t(point.key)}
                   </span>
                 </div>

@@ -11,8 +11,8 @@ import { useSafeTheme } from '@/lib/safe-theme-provider';
    physics-based fly-off animations, auto-play cycling, and full dark/light
    mode support.
 
-   Dark mode:  Glass cards on navy (#06140E) with gold (#C98A1C) accents
-   Light mode: White/cream (#FAFAF8) cards with warm gold borders
+   Dark mode:  Glass cards on navy (#060D1F) with gold (#38BDF8) accents
+   Light mode: White/cream (#FAFBFE) cards with warm gold borders
    ═══════════════════════════════════════════════════════════════════════════ */
 
 /* ─── Types ─────────────────────────────────────────────────────────────── */
@@ -41,7 +41,7 @@ export interface TestimonialCardsProps {
 
 /* ─── Constants ─────────────────────────────────────────────────────────── */
 
-const GOLD = '#C98A1C';
+const GOLD = '#38BDF8';
 const CARD_WIDTH = 340;
 const CARD_HEIGHT = 420;
 const SWIPE_THRESHOLD = 120;
@@ -50,13 +50,13 @@ const SPRING_CONFIG = { type: 'spring' as const, stiffness: 300, damping: 30 };
 /* ─── Avatar Color Palette ─────────────────────────────────────────────── */
 
 const AVATAR_PALETTE = [
-  'linear-gradient(135deg, #C98A1C 0%, #C98A1C 100%)',
+  'linear-gradient(135deg, #38BDF8 0%, #38BDF8 100%)',
   'linear-gradient(135deg, #059669 0%, #34D399 100%)',
-  'linear-gradient(135deg, #C98A1C 0%, #C98A1C 100%)',
+  'linear-gradient(135deg, #38BDF8 0%, #38BDF8 100%)',
   'linear-gradient(135deg, #DC2626 0%, #F87171 100%)',
-  'linear-gradient(135deg, #06140E 0%, #162D5A 100%)',
+  'linear-gradient(135deg, #060D1F 0%, #162D5A 100%)',
   'linear-gradient(135deg, #D97706 0%, #FBBF24 100%)',
-  'linear-gradient(135deg, #C98A1C 0%, #C98A1C 100%)',
+  'linear-gradient(135deg, #38BDF8 0%, #38BDF8 100%)',
   'linear-gradient(135deg, #BE185D 0%, #F472B6 100%)',
 ];
 
@@ -74,7 +74,7 @@ function StarRating({ rating, isDark }: { rating: number; isDark: boolean }) {
           key={i}
           className={`w-4 h-4 ${
             i < rating
-              ? 'fill-[#C98A1C] text-[#C98A1C]'
+              ? 'fill-[#38BDF8] text-[#38BDF8]'
               : isDark
                 ? 'text-white/20'
                 : 'text-gray-300'
@@ -150,19 +150,19 @@ function SwipeCard({
   /* ── Dark mode card style ── */
   const darkCardStyle: React.CSSProperties = {
     background:
-      'linear-gradient(145deg, rgba(255,255,255,0.07) 0%, rgba(255,255,255,0.02) 50%, rgba(201,138,28,0.03) 100%)',
+      'linear-gradient(145deg, rgba(255,255,255,0.07) 0%, rgba(255,255,255,0.02) 50%, rgba(56, 189, 248,0.03) 100%)',
     backdropFilter: 'blur(24px)',
     boxShadow:
-      '0 25px 50px -12px rgba(0,0,0,0.5), 0 0 30px rgba(201,138,28,0.08), inset 0 1px 0 rgba(255,255,255,0.06)',
+      '0 25px 50px -12px rgba(0,0,0,0.5), 0 0 30px rgba(56, 189, 248,0.08), inset 0 1px 0 rgba(255,255,255,0.06)',
   };
 
   /* ── Light mode card style ── */
   const lightCardStyle: React.CSSProperties = {
     background:
-      'linear-gradient(145deg, rgba(255,255,255,0.95) 0%, rgba(250,250,248,0.9) 50%, rgba(201,138,28,0.04) 100%)',
+      'linear-gradient(145deg, rgba(255,255,255,0.95) 0%, rgba(250,250,248,0.9) 50%, rgba(56, 189, 248,0.04) 100%)',
     backdropFilter: 'blur(16px)',
     boxShadow:
-      '0 25px 50px -12px rgba(0,0,0,0.12), 0 0 30px rgba(201,138,28,0.06), inset 0 1px 0 rgba(255,255,255,0.8)',
+      '0 25px 50px -12px rgba(0,0,0,0.12), 0 0 30px rgba(56, 189, 248,0.06), inset 0 1px 0 rgba(255,255,255,0.8)',
   };
 
   return (
@@ -199,7 +199,7 @@ function SwipeCard({
         className={`w-full h-full rounded-2xl overflow-hidden ${
           isDark
             ? 'border border-white/[0.08]'
-            : 'border border-[#E5E2DB]/80'
+            : 'border border-[#D4DDEC]/80'
         }`}
         style={isDark ? darkCardStyle : lightCardStyle}
       >
@@ -221,8 +221,8 @@ function SwipeCard({
                 background: avatarGradient,
                 border: isDark
                   ? '2px solid rgba(255,255,255,0.1)'
-                  : '2px solid rgba(201,138,28,0.3)',
-                boxShadow: '0 0 20px rgba(201,138,28,0.2)',
+                  : '2px solid rgba(56, 189, 248,0.3)',
+                boxShadow: '0 0 20px rgba(56, 189, 248,0.2)',
               }}
             >
               {initial !== '?' ? (
@@ -240,7 +240,7 @@ function SwipeCard({
             <div className="min-w-0 flex-1">
               <h4
                 className={`font-semibold text-base truncate ${
-                  isDark ? 'text-white' : 'text-[#06140E]'
+                  isDark ? 'text-white' : 'text-[#060D1F]'
                 }`}
               >
                 {testimonial.name}
@@ -248,7 +248,7 @@ function SwipeCard({
               <div className="flex items-center gap-1.5">
                 <MapPin
                   className={`w-3.5 h-3.5 flex-shrink-0 ${
-                    isDark ? 'text-[#C98A1C]/60' : 'text-[#C98A1C]/70'
+                    isDark ? 'text-[#38BDF8]/60' : 'text-[#38BDF8]/70'
                   }`}
                   aria-hidden="true"
                 />
@@ -272,7 +272,7 @@ function SwipeCard({
           <div className="flex-1 overflow-hidden">
             <p
               className={`text-sm sm:text-base leading-relaxed font-[family-name:var(--font-sans)] ${
-                isDark ? 'text-white/90' : 'text-[#1A1A2E]/85'
+                isDark ? 'text-white/90' : 'text-[#101B38]/85'
               }`}
             >
               &ldquo;{testimonial.review}&rdquo;
@@ -400,8 +400,8 @@ export default function TestimonialCards({
           aria-hidden="true"
           style={{
             background: isDark
-              ? 'radial-gradient(ellipse at 50% 50%, rgba(201,138,28,0.08) 0%, transparent 70%)'
-              : 'radial-gradient(ellipse at 50% 50%, rgba(201,138,28,0.05) 0%, transparent 70%)',
+              ? 'radial-gradient(ellipse at 50% 50%, rgba(56, 189, 248,0.08) 0%, transparent 70%)'
+              : 'radial-gradient(ellipse at 50% 50%, rgba(56, 189, 248,0.05) 0%, transparent 70%)',
             filter: 'blur(40px)',
           }}
         />
@@ -431,10 +431,10 @@ export default function TestimonialCards({
         {/* Previous button */}
         <motion.button
           onClick={handlePrev}
-          className={`w-10 h-10 rounded-full flex items-center justify-center transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50 ${
+          className={`w-10 h-10 rounded-full flex items-center justify-center transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50 ${
             isDark
-              ? 'bg-white/[0.06] border border-white/10 hover:bg-white/[0.12] hover:border-[#C98A1C]/30'
-              : 'bg-white border border-[#E5E2DB] hover:border-[#C98A1C]/40 hover:shadow-md'
+              ? 'bg-white/[0.06] border border-white/10 hover:bg-white/[0.12] hover:border-[#38BDF8]/30'
+              : 'bg-white border border-[#D4DDEC] hover:border-[#38BDF8]/40 hover:shadow-md'
           }`}
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.9 }}
@@ -449,7 +449,7 @@ export default function TestimonialCards({
         <div className="flex items-center gap-2">
           <span
             className={`text-sm font-semibold tabular-nums ${
-              isDark ? 'text-white/80' : 'text-[#06140E]'
+              isDark ? 'text-white/80' : 'text-[#060D1F]'
             }`}
           >
             {currentIndex + 1}
@@ -465,10 +465,10 @@ export default function TestimonialCards({
         {/* Next button */}
         <motion.button
           onClick={handleNext}
-          className={`w-10 h-10 rounded-full flex items-center justify-center transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50 ${
+          className={`w-10 h-10 rounded-full flex items-center justify-center transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50 ${
             isDark
-              ? 'bg-white/[0.06] border border-white/10 hover:bg-white/[0.12] hover:border-[#C98A1C]/30'
-              : 'bg-white border border-[#E5E2DB] hover:border-[#C98A1C]/40 hover:shadow-md'
+              ? 'bg-white/[0.06] border border-white/10 hover:bg-white/[0.12] hover:border-[#38BDF8]/30'
+              : 'bg-white border border-[#D4DDEC] hover:border-[#38BDF8]/40 hover:shadow-md'
           }`}
           whileHover={{ scale: 1.1 }}
           whileTap={{ scale: 0.9 }}

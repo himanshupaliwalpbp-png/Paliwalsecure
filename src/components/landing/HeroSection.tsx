@@ -132,10 +132,10 @@ const INSURANCE_CARDS: InsuranceCardData[] = [
     subtitle: 'Max Life',
     premium: '₹499/yr',
     tag: '₹1Cr Cover',
-    tagColor: '#C98A1C',
-    gradientFrom: 'from-[#C98A1C]/20',
-    gradientTo: 'to-[#E0A830]/5',
-    iconBg: 'bg-[#C98A1C]/15 border-[#C98A1C]/30',
+    tagColor: '#38BDF8',
+    gradientFrom: 'from-[#38BDF8]/20',
+    gradientTo: 'to-[#45B8F0]/5',
+    iconBg: 'bg-[#38BDF8]/15 border-[#38BDF8]/30',
     href: '/life-insurance',
     aiScore: '9.4',
   },
@@ -156,7 +156,7 @@ function InsuranceCard({ data, index, isDark }: { data: InsuranceCardData; index
         className={`block relative overflow-hidden rounded-2xl backdrop-blur-xl p-4 sm:p-5 transition-all duration-300 hover:scale-[1.02] ${
           isDark
             ? 'border border-white/[0.08] bg-gradient-to-br from-white/[0.07] to-white/[0.02] hover:border-white/[0.15] hover:bg-gradient-to-br hover:from-white/[0.1] hover:to-white/[0.04] hover:shadow-[0_8px_32px_rgba(0,0,0,0.3)]'
-            : 'border border-[#E5E2DB] bg-white hover:border-[#C98A1C]/30 hover:shadow-lg hover:shadow-[0_8px_32px_rgba(0,0,0,0.08)]'
+            : 'border border-[#D4DDEC] bg-white hover:border-[#38BDF8]/30 hover:shadow-lg hover:shadow-[0_8px_32px_rgba(0,0,0,0.08)]'
         }`}
       >
         {/* Top glow accent */}
@@ -196,7 +196,7 @@ function InsuranceCard({ data, index, isDark }: { data: InsuranceCardData; index
 
           {/* Row 2: Title + Provider */}
           <div className="mb-2">
-            <h4 className={`text-sm sm:text-base font-bold leading-tight ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
+            <h4 className={`text-sm sm:text-base font-bold leading-tight ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>
               {data.title}
             </h4>
             <p className={`text-[11px] sm:text-xs mt-0.5 ${isDark ? 'text-white/40' : 'text-gray-500'}`}>{data.subtitle}</p>
@@ -224,9 +224,9 @@ function InsuranceCard({ data, index, isDark }: { data: InsuranceCardData; index
             <div className={`w-7 h-7 rounded-full flex items-center justify-center transition-all duration-300 group-hover:translate-x-0.5 ${
               isDark
                 ? 'bg-white/[0.06] border border-white/[0.1] group-hover:bg-white/[0.12] group-hover:border-white/[0.2]'
-                : 'bg-gray-100 border border-gray-200 group-hover:bg-gray-50 group-hover:border-[#C98A1C]/30'
+                : 'bg-gray-100 border border-gray-200 group-hover:bg-gray-50 group-hover:border-[#38BDF8]/30'
             }`}>
-              <ArrowRight className={`w-3.5 h-3.5 ${isDark ? 'text-white/50 group-hover:text-white/80' : 'text-gray-400 group-hover:text-[#06140E]'}`} aria-hidden="true" />
+              <ArrowRight className={`w-3.5 h-3.5 ${isDark ? 'text-white/50 group-hover:text-white/80' : 'text-gray-400 group-hover:text-[#060D1F]'}`} aria-hidden="true" />
             </div>
           </div>
         </div>
@@ -327,7 +327,7 @@ function MobileInsuranceCards({ isDark }: { isDark: boolean }) {
               className={`block relative overflow-hidden rounded-2xl backdrop-blur-xl p-5 transition-all duration-300 active:scale-[0.98] ${
                 isDark
                   ? 'border border-white/[0.08] bg-gradient-to-br from-white/[0.07] to-white/[0.02]'
-                  : 'border border-[#E5E2DB] bg-white'
+                  : 'border border-[#D4DDEC] bg-white'
               }`}
             >
               {/* Top glow */}
@@ -356,7 +356,7 @@ function MobileInsuranceCards({ isDark }: { isDark: boolean }) {
 
                 {/* Title + Provider */}
                 <div className="mb-2">
-                  <h4 className={`text-lg font-bold ${isDark ? 'text-white' : 'text-[#06140E]'}`}>{data.title}</h4>
+                  <h4 className={`text-lg font-bold ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>{data.title}</h4>
                   <p className={`text-xs ${isDark ? 'text-white/40' : 'text-gray-500'}`}>{data.subtitle}</p>
                 </div>
 
@@ -486,9 +486,9 @@ export default function HeroSection() {
       className="relative flex items-center justify-center overflow-hidden min-h-[90vh] sm:min-h-[85vh] lg:min-h-[92vh]"
       dir="ltr"
       style={isDark ? {
-        background: 'linear-gradient(170deg, #050B18 0%, #06140E 40%, #0D1B33 70%, #06140E 100%)',
+        background: 'linear-gradient(170deg, #050B18 0%, #060D1F 40%, #0D1B33 70%, #060D1F 100%)',
       } : {
-        background: 'linear-gradient(170deg, #EEF2FF 0%, #FAFAF8 30%, #FFF8E7 70%, #FAFAF8 100%)',
+        background: 'linear-gradient(170deg, #EEF2FF 0%, #FAFBFE 30%, #FFF8E7 70%, #FAFBFE 100%)',
       }}
     >
       {/* ─── Background Decorations ─── */}
@@ -496,28 +496,28 @@ export default function HeroSection() {
         {/* Gold radial glow — top center */}
         <div
           className={`absolute top-0 left-1/2 -translate-x-1/2 w-[500px] lg:w-[1200px] h-[400px] lg:h-[800px] ${isDark ? 'opacity-15 lg:opacity-25' : 'opacity-10 lg:opacity-15'}`}
-          style={{ background: 'radial-gradient(ellipse at center, rgba(201,138,28,0.2) 0%, transparent 65%)' }}
+          style={{ background: 'radial-gradient(ellipse at center, rgba(56, 189, 248,0.2) 0%, transparent 65%)' }}
         />
         {/* Floating orbs — CSS animation */}
         <div className="hidden lg:block">
           <div
             className="absolute rounded-full animate-float"
-            style={{ width: 450, height: 450, background: isDark ? 'rgba(201,138,28,0.06)' : 'rgba(201,138,28,0.04)', filter: 'blur(80px)', left: '-5%', top: '5%' }}
+            style={{ width: 450, height: 450, background: isDark ? 'rgba(56, 189, 248,0.06)' : 'rgba(56, 189, 248,0.04)', filter: 'blur(80px)', left: '-5%', top: '5%' }}
           />
           <div
             className="absolute rounded-full animate-float"
-            style={{ width: 350, height: 350, background: isDark ? 'rgba(34,197,94,0.04)' : 'rgba(201,138,28,0.03)', filter: 'blur(60px)', right: '5%', top: '15%', animationDelay: '2s', animationDirection: 'reverse' }}
+            style={{ width: 350, height: 350, background: isDark ? 'rgba(34,197,94,0.04)' : 'rgba(56, 189, 248,0.03)', filter: 'blur(60px)', right: '5%', top: '15%', animationDelay: '2s', animationDirection: 'reverse' }}
           />
           <div
             className="absolute rounded-full animate-float"
-            style={{ width: 250, height: 250, background: isDark ? 'rgba(15,138,98,0.04)' : 'rgba(139,105,20,0.04)', filter: 'blur(60px)', right: '20%', bottom: '10%', animationDelay: '4s' }}
+            style={{ width: 250, height: 250, background: isDark ? 'rgba(31, 122, 232,0.04)' : 'rgba(20, 93, 139,0.04)', filter: 'blur(60px)', right: '20%', bottom: '10%', animationDelay: '4s' }}
           />
         </div>
         {/* Subtle grid pattern */}
         <div
           className={`absolute inset-0 ${isDark ? 'opacity-[0.02]' : 'opacity-[0.03]'}`}
           style={{
-            backgroundImage: `linear-gradient(${isDark ? 'rgba(255,255,255,0.1)' : 'rgba(8,26,19,0.06)'} 1px, transparent 1px), linear-gradient(90deg, ${isDark ? 'rgba(255,255,255,0.1)' : 'rgba(8,26,19,0.06)'} 1px, transparent 1px)`,
+            backgroundImage: `linear-gradient(${isDark ? 'rgba(255,255,255,0.1)' : 'rgba(8, 13, 26,0.06)'} 1px, transparent 1px), linear-gradient(90deg, ${isDark ? 'rgba(255,255,255,0.1)' : 'rgba(8, 13, 26,0.06)'} 1px, transparent 1px)`,
             backgroundSize: '60px 60px',
           }}
         />
@@ -537,7 +537,7 @@ export default function HeroSection() {
             <motion.div variants={itemVariants} className="flex justify-center lg:justify-start mb-4 lg:mb-6">
               <AnimatedBadge
                 text="India's #1 AI-Powered Insurance Platform"
-                color="#C98A1C"
+                color="#38BDF8"
               />
             </motion.div>
 
@@ -548,8 +548,8 @@ export default function HeroSection() {
                 className="absolute inset-0 pointer-events-none animate-pulse"
                 style={{
                   background: isDark
-                    ? 'radial-gradient(ellipse at center, rgba(201,138,28,0.15) 0%, transparent 60%)'
-                    : 'radial-gradient(ellipse at center, rgba(201,138,28,0.06) 0%, transparent 60%)',
+                    ? 'radial-gradient(ellipse at center, rgba(56, 189, 248,0.15) 0%, transparent 60%)'
+                    : 'radial-gradient(ellipse at center, rgba(56, 189, 248,0.06) 0%, transparent 60%)',
                   filter: 'blur(30px)',
                   transform: 'scale(1.2)',
                 }}
@@ -558,10 +558,10 @@ export default function HeroSection() {
               <motion.h1
                 variants={itemVariants}
                 className={`text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black leading-[1.02] tracking-tighter mb-3 lg:mb-5 font-[family-name:var(--font-heading)] relative ${
-                  isDark ? 'text-white' : 'text-[#06140E]'
+                  isDark ? 'text-white' : 'text-[#060D1F]'
                 }`}
                 style={isDark ? {
-                  textShadow: '0 0 80px rgba(201,138,28,0.5), 0 0 150px rgba(201,138,28,0.2), 0 4px 40px rgba(0,0,0,0.7)',
+                  textShadow: '0 0 80px rgba(56, 189, 248,0.5), 0 0 150px rgba(56, 189, 248,0.2), 0 4px 40px rgba(0,0,0,0.7)',
                 } : {
                   textShadow: '0 2px 15px rgba(0,0,0,0.1), 0 1px 3px rgba(0,0,0,0.06)',
                 }}
@@ -583,7 +583,7 @@ export default function HeroSection() {
             <motion.p
               variants={itemVariants}
               className={`text-lg sm:text-xl md:text-2xl lg:text-3xl xl:text-4xl max-w-xl mx-auto lg:mx-0 mb-5 lg:mb-8 leading-snug font-extrabold ${
-                isDark ? 'text-white' : 'text-[#06140E]'
+                isDark ? 'text-white' : 'text-[#060D1F]'
               }`}
             >
               {t('landing.hero.subheadline')}
@@ -629,7 +629,7 @@ export default function HeroSection() {
                 { icon: Star, value: '500+', label: t('landing.hero.stat.families') },
               ].map((stat, i) => (
                 <div key={i} className="flex items-center gap-2">
-                  <stat.icon className={`w-4 h-4 lg:w-5 lg:h-5 ${isDark ? 'text-gold/60' : 'text-[#C98A1C]/70'}`} aria-hidden="true" />
+                  <stat.icon className={`w-4 h-4 lg:w-5 lg:h-5 ${isDark ? 'text-gold/60' : 'text-[#38BDF8]/70'}`} aria-hidden="true" />
                   <div className="flex items-baseline gap-1">
                     <span className="text-lg sm:text-2xl lg:text-3xl font-black gradient-text-universal">
                       {stat.value}
@@ -672,8 +672,8 @@ export default function HeroSection() {
       <div
         className="absolute bottom-0 left-0 right-0 h-20 pointer-events-none z-[2]"
         style={isDark
-          ? { background: 'linear-gradient(to top, #06140E, transparent)' }
-          : { background: 'linear-gradient(to top, #FAFAF8, transparent)' }
+          ? { background: 'linear-gradient(to top, #060D1F, transparent)' }
+          : { background: 'linear-gradient(to top, #FAFBFE, transparent)' }
         }
         aria-hidden="true"
       />

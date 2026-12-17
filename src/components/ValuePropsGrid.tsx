@@ -27,8 +27,8 @@ const cards = [
     icon: Mic,
     titleKey: 'valueProps.aasanBhasha.title',
     descriptionKey: 'valueProps.aasanBhasha.description',
-    gradient: 'from-amber-500 to-orange-500',
-    accentGradient: 'from-amber-500 to-orange-500',
+    gradient: 'from-[#1D5CFF] to-[#38BDF8]',
+    accentGradient: 'from-[#1D5CFF] to-[#38BDF8]',
   },
 ] as const;
 

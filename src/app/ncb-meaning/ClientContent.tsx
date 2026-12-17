@@ -41,14 +41,14 @@ export default function NCBMeaningClientContent() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
-          <div className="nl-eyebrow nl-eyebrow-center text-[#E8C97E]! mb-6 nl-rise nl-rise-1"><Shield className="w-3.5 h-3.5 shrink-0" />Motor Insurance Guide 2026</div>
-          <h1 className="nl-h2 text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
-            <span className="bg-gradient-to-r from-[#6FEFC9] via-[#4FD8A8] to-[#E8C872] bg-clip-text text-transparent">NCB Meaning</span>{' '}
+          <div className="nl-eyebrow nl-eyebrow-center text-[#A5D8FF]! mb-6 nl-rise nl-rise-1"><Shield className="w-3.5 h-3.5 shrink-0" />Motor Insurance Guide 2026</div>
+          <h1 className="nl-h2 text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
+            <span className="bg-gradient-to-r from-[#7DD3FC] via-[#4FC3E8] to-[#9FD5FF] bg-clip-text text-transparent">NCB Meaning</span>{' '}
             <span>{lang === 'hi' ? 'नो क्लेम बोनस समझिए' : 'No Claim Bonus Explained'}</span>
           </h1>
-          <p className="nl-sub text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {lang === 'hi' ? 'NCB आपके प्रीमियम पर 50% तक की छूट है। समझें कि यह कैसे काम करता है, दरें, और इसे कैसे बचाएँ।' : 'NCB is up to 50% discount on your premium. Understand how it works, rates, and how to protect it.'}
           </p>
         </div>
@@ -56,7 +56,7 @@ export default function NCBMeaningClientContent() {
 
       {/* NCB Rates */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
-        <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-8 flex items-center gap-3"><TrendingUp className="w-7 h-7 text-[#C98A1C]" />{lang === 'hi' ? 'NCB दरें — IRDAI' : 'NCB Rates — IRDAI'}</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-8 flex items-center gap-3"><TrendingUp className="w-7 h-7 text-[#38BDF8]" />{lang === 'hi' ? 'NCB दरें — IRDAI' : 'NCB Rates — IRDAI'}</h2>
         <div className="overflow-x-auto rounded-2xl border border-border">
           <table className="w-full text-sm">
             <thead className="bg-muted/50">
@@ -95,7 +95,7 @@ export default function NCBMeaningClientContent() {
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-6"><div className="p-4 bg-muted/50 rounded-2xl border border-border/50"><div className="flex items-start gap-3"><Scale className="w-5 h-5 text-muted-foreground shrink-0 mt-0.5" /><p className="text-xs text-muted-foreground leading-relaxed">{irdaiDisclaimer[lang]}</p></div></div></section>
       <AuthorBio />
 
-      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">{lang === 'hi' ? 'NCB बचाने में मदद चाहिए?' : 'Need help protecting your NCB?'}</h2>
           <a href={getWhatsAppCTA('Hi! I need help with NCB and car insurance renewal.')}>

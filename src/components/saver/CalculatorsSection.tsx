@@ -68,14 +68,14 @@ export default function CalculatorsSection({
                   aria-controls={`saver-panel-${t.id}`}
                   id={`saver-tab-${t.id}`}
                   onClick={() => onTabChange(t.id)}
-                  className={`relative flex min-h-[56px] flex-1 items-center justify-center gap-2.5 rounded-xl px-4 py-3 text-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] ${
-                    active ? "text-[#17130A]" : "text-[#9BA3AE] hover:text-[#F5F4ED]"
+                  className={`relative flex min-h-[56px] flex-1 items-center justify-center gap-2.5 rounded-xl px-4 py-3 text-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2] ${
+                    active ? "text-[#0A1217]" : "text-[#9BA3AE] hover:text-[#F5F8FF]"
                   }`}
                 >
                   {active ? (
                     <motion.span
                       layoutId="calc-tab-pill"
-                      className="absolute inset-0 rounded-xl bg-gradient-to-r from-[#E8C97E] via-[#D4A853] to-[#B8863B] shadow-[0_6px_28px_-8px_rgba(212,168,83,0.55)]"
+                      className="absolute inset-0 rounded-xl bg-gradient-to-r from-[#A5D8FF] via-[#56CCF2] to-[#3B88B8] shadow-[0_6px_28px_-8px_rgba(86, 204, 242,0.55)]"
                       transition={{ duration: 0.4, ease: [0.21, 0.47, 0.32, 0.98] }}
                     />
                   ) : null}
@@ -109,7 +109,7 @@ export default function CalculatorsSection({
         {total > 0 ? (
           <Reveal delay={0.05}>
             <div className="saver-glass relative mt-10 overflow-hidden rounded-2xl p-6 sm:p-7">
-              <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#D4A853]/70 to-transparent" aria-hidden />
+              <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#56CCF2]/70 to-transparent" aria-hidden />
               <div className="flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-center">
                 <div>
                   <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#8B93A1]">
@@ -123,7 +123,7 @@ export default function CalculatorsSection({
                 <div className="flex flex-wrap gap-2.5">
                   {parts.map((p) => (
                     <span key={p.label} className="rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2 text-[12px] text-[#C7CCD4]">
-                      {p.label}: <span className="font-mono font-semibold tabular-nums text-[#F5F4ED]">{new Intl.NumberFormat("en-IN").format(Math.round(p.value))}</span>
+                      {p.label}: <span className="font-mono font-semibold tabular-nums text-[#F5F8FF]">{new Intl.NumberFormat("en-IN").format(Math.round(p.value))}</span>
                     </span>
                   ))}
                 </div>

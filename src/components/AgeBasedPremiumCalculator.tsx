@@ -51,7 +51,7 @@ import {
 
 // ─── Constants ─────────────────────────────────────────────
 const DEEP_BLUE = '#0A2540';
-const ACCENT_TEAL = '#00A9A6';
+const ACCENT_TEAL = '#0EA5E9';
 
 const SUM_INSURED_OPTIONS = [
   { label: '₹3L', value: 3 },
@@ -82,7 +82,7 @@ function getAgeGradient(index: number, total: number): string {
 }
 
 function getAgeCardBg(index: number, total: number, selected: boolean): string {
-  if (selected) return 'ring-2 ring-offset-2 ring-[#00A9A6]';
+  if (selected) return 'ring-2 ring-offset-2 ring-[#0EA5E9]';
   const ratio = index / Math.max(total - 1, 1);
   if (ratio < 0.33) return 'hover:border-emerald-300';
   if (ratio < 0.66) return 'hover:border-amber-300';
@@ -106,7 +106,7 @@ function InfoTooltip({ text }: { text: string }) {
   return (
     <Tooltip>
       <TooltipTrigger asChild>
-        <button type="button" className="inline-flex items-center ml-1 text-muted-foreground hover:text-[#00A9A6] transition-colors" aria-label="More info">
+        <button type="button" className="inline-flex items-center ml-1 text-muted-foreground hover:text-[#0EA5E9] transition-colors" aria-label="More info">
           <Info className="size-3.5" />
         </button>
       </TooltipTrigger>
@@ -256,7 +256,7 @@ export default function AgeBasedPremiumCalculator() {
                       whileHover={{ scale: 1.04 }}
                       whileTap={{ scale: 0.97 }}
                       onClick={() => handleAgeCardClick(entry.age)}
-                      className={`flex-shrink-0 w-[130px] rounded-xl border-2 p-3 transition-all cursor-pointer text-left ${getAgeCardBg(idx, HEALTH_AGE_PREMIUM_10L.length, isSelected)} ${isSelected ? 'border-[#00A9A6] bg-[#00A9A6]/5' : 'border-border bg-background'}`}
+                      className={`flex-shrink-0 w-[130px] rounded-xl border-2 p-3 transition-all cursor-pointer text-left ${getAgeCardBg(idx, HEALTH_AGE_PREMIUM_10L.length, isSelected)} ${isSelected ? 'border-[#0EA5E9] bg-[#0EA5E9]/5' : 'border-border bg-background'}`}
                     >
                       <div className={`inline-block rounded-md px-2 py-0.5 text-[10px] font-semibold text-white bg-gradient-to-r ${getAgeGradient(idx, HEALTH_AGE_PREMIUM_10L.length)}`}>
                         Age {entry.age}
@@ -268,7 +268,7 @@ export default function AgeBasedPremiumCalculator() {
                       {isSelected && (
                         <motion.div
                           layoutId="age-indicator"
-                          className="mt-1.5 h-1 rounded-full bg-[#00A9A6]"
+                          className="mt-1.5 h-1 rounded-full bg-[#0EA5E9]"
                           transition={{ type: 'spring', stiffness: 300, damping: 25 }}
                         />
                       )}
@@ -308,7 +308,7 @@ export default function AgeBasedPremiumCalculator() {
                   Aapki Age
                   <InfoTooltip text={TOOLTIPS.age} />
                 </Label>
-                <Badge variant="secondary" className="text-sm font-bold px-3" style={{ backgroundColor: '#00A9A6', color: '#fff' }}>
+                <Badge variant="secondary" className="text-sm font-bold px-3" style={{ backgroundColor: '#0EA5E9', color: '#fff' }}>
                   {age} yrs
                 </Badge>
               </div>
@@ -319,7 +319,7 @@ export default function AgeBasedPremiumCalculator() {
                   min={18}
                   max={80}
                   step={1}
-                  className="w-full [&_[data-slot=slider-track]]:h-2 [&_[data-slot=slider-range]]:bg-gradient-to-r [&_[data-slot=slider-range]]:from-emerald-400 [&_[data-slot=slider-range]]:via-amber-400 [&_[data-slot=slider-range]]:to-rose-500 [&_[data-slot=slider-thumb]]:size-5 [&_[data-slot=slider-thumb]]:border-[#00A9A6]"
+                  className="w-full [&_[data-slot=slider-track]]:h-2 [&_[data-slot=slider-range]]:bg-gradient-to-r [&_[data-slot=slider-range]]:from-emerald-400 [&_[data-slot=slider-range]]:via-amber-400 [&_[data-slot=slider-range]]:to-rose-500 [&_[data-slot=slider-thumb]]:size-5 [&_[data-slot=slider-thumb]]:border-[#0EA5E9]"
                 />
                 <div className="flex justify-between mt-1.5 text-[10px] text-muted-foreground">
                   <span>18</span>
@@ -352,7 +352,7 @@ export default function AgeBasedPremiumCalculator() {
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
                       onClick={() => { setSumInsured(opt.value); setResult(null); }}
-                      className={`rounded-lg border-2 px-2 py-2 text-xs font-semibold transition-all ${isActive ? 'border-[#00A9A6] bg-[#00A9A6]/10 text-[#00A9A6]' : 'border-border bg-background text-muted-foreground hover:border-[#00A9A6]/40'}`}
+                      className={`rounded-lg border-2 px-2 py-2 text-xs font-semibold transition-all ${isActive ? 'border-[#0EA5E9] bg-[#0EA5E9]/10 text-[#0EA5E9]' : 'border-border bg-background text-muted-foreground hover:border-[#0EA5E9]/40'}`}
                     >
                       {opt.label}
                     </motion.button>
@@ -392,7 +392,7 @@ export default function AgeBasedPremiumCalculator() {
                     transition={{ duration: 0.3 }}
                     className="overflow-hidden"
                   >
-                    <div className="pl-4 border-l-2 border-[#00A9A6]/30 space-y-2">
+                    <div className="pl-4 border-l-2 border-[#0EA5E9]/30 space-y-2">
                       <div className="flex items-center justify-between">
                         <Label className="flex items-center text-sm" style={{ color: DEEP_BLUE }}>
                           Oldest Member Age
@@ -539,7 +539,7 @@ export default function AgeBasedPremiumCalculator() {
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ delay: 0.3 }}
-                      className="mt-4 rounded-xl border-2 border-dashed border-[#00A9A6]/40 bg-[#00A9A6]/5 p-4"
+                      className="mt-4 rounded-xl border-2 border-dashed border-[#0EA5E9]/40 bg-[#0EA5E9]/5 p-4"
                     >
                       <div className="flex items-center gap-2 mb-2">
                         <IndianRupee className="size-4" style={{ color: ACCENT_TEAL }} />

@@ -33,10 +33,10 @@ function SpeechBubble({ message, visible }: { message: string; visible: boolean 
           <div
             className="relative text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-2xl shadow-xl max-w-[200px] sm:max-w-[240px] text-center whitespace-nowrap"
             style={{
-              background: 'linear-gradient(135deg, #00A9A6, #00838F)',
+              background: 'linear-gradient(135deg, #0EA5E9, #00838F)',
               color: 'white',
               border: '1px solid rgba(255,255,255,0.2)',
-              boxShadow: '0 8px 32px rgba(16,185,129,0.4), 0 0 60px rgba(16,185,129,0.15)',
+              boxShadow: '0 8px 32px rgba(16, 61, 185,0.4), 0 0 60px rgba(16, 61, 185,0.15)',
             }}
           >
             {message}
@@ -54,7 +54,7 @@ function SpeechBubble({ message, visible }: { message: string; visible: boolean 
 // ─────────────────────────────────────────────────────────────
 // Sparkle Particles
 // ─────────────────────────────────────────────────────────────
-const SPARKLE_COLORS = ['#00A9A6', '#F59E0B', '#C98A1C', '#C98A1C', '#10B981'];
+const SPARKLE_COLORS = ['#0EA5E9', '#F59E0B', '#38BDF8', '#38BDF8', '#103DB9'];
 
 function SparkleParticles({ active }: { active: boolean }) {
   if (!active) return null;
@@ -101,8 +101,8 @@ function FloatingRing({ size }: { size: number }) {
       style={{
         width: size * 1.6,
         height: size * 1.6,
-        border: '2px solid rgba(16,185,129,0.15)',
-        boxShadow: '0 0 20px rgba(16,185,129,0.08), inset 0 0 20px rgba(16,185,129,0.05)',
+        border: '2px solid rgba(16, 61, 185,0.15)',
+        boxShadow: '0 0 20px rgba(16, 61, 185,0.08), inset 0 0 20px rgba(16, 61, 185,0.05)',
       }}
       animate={{
         scale: [1, 1.15, 1],
@@ -200,8 +200,8 @@ export default function FormCharacter3D({
             <div
               className="w-full h-full rounded-full"
               style={{
-                background: 'linear-gradient(135deg, #00D4D2, #008B8A)',
-                boxShadow: 'inset -3px -3px 8px rgba(0,0,0,0.2), 3px 3px 12px rgba(0,0,0,0.15), 0 0 20px rgba(16,185,129,0.3)',
+                background: 'linear-gradient(135deg, #0039D4, #00258B)',
+                boxShadow: 'inset -3px -3px 8px rgba(0,0,0,0.2), 3px 3px 12px rgba(0,0,0,0.15), 0 0 20px rgba(16, 61, 185,0.3)',
               }}
             />
             <div
@@ -209,8 +209,8 @@ export default function FormCharacter3D({
               style={{
                 width: s.armWidth * 0.9,
                 height: s.armWidth * 0.9,
-                background: 'radial-gradient(circle at 40% 40%, #FFE0B2, #FFB74D)',
-                boxShadow: '2px 2px 6px rgba(0,0,0,0.2), 0 0 12px rgba(255,183,77,0.3)',
+                background: 'radial-gradient(circle at 40% 40%, #FFE0B2, #5AB8F2)',
+                boxShadow: '2px 2px 6px rgba(0,0,0,0.2), 0 0 12px rgba(77, 187, 255,0.3)',
               }}
             />
           </motion.div>
@@ -225,8 +225,8 @@ export default function FormCharacter3D({
             <div
               className="w-full h-full rounded-full"
               style={{
-                background: 'linear-gradient(135deg, #00D4D2, #008B8A)',
-                boxShadow: 'inset 3px -3px 8px rgba(0,0,0,0.2), -3px 3px 12px rgba(0,0,0,0.15), 0 0 20px rgba(16,185,129,0.3)',
+                background: 'linear-gradient(135deg, #0039D4, #00258B)',
+                boxShadow: 'inset 3px -3px 8px rgba(0,0,0,0.2), -3px 3px 12px rgba(0,0,0,0.15), 0 0 20px rgba(16, 61, 185,0.3)',
               }}
             />
             <div
@@ -234,8 +234,8 @@ export default function FormCharacter3D({
               style={{
                 width: s.armWidth * 0.9,
                 height: s.armWidth * 0.9,
-                background: 'radial-gradient(circle at 60% 40%, #FFE0B2, #FFB74D)',
-                boxShadow: '-2px 2px 6px rgba(0,0,0,0.2), 0 0 12px rgba(255,183,77,0.3)',
+                background: 'radial-gradient(circle at 60% 40%, #FFE0B2, #5AB8F2)',
+                boxShadow: '-2px 2px 6px rgba(0,0,0,0.2), 0 0 12px rgba(77, 187, 255,0.3)',
               }}
             />
           </motion.div>
@@ -247,12 +247,12 @@ export default function FormCharacter3D({
             whileHover={{ scale: 1.08, rotateY: 8 }}
             transition={{ type: 'spring' as const, stiffness: 300, damping: 20 }}
           >
-            <svg viewBox="0 0 100 115" width={s.body} height={s.body * 1.15} style={{ filter: 'drop-shadow(0 12px 32px rgba(16,185,129,0.4)) drop-shadow(0 0 60px rgba(16,185,129,0.15))' }}>
+            <svg viewBox="0 0 100 115" width={s.body} height={s.body * 1.15} style={{ filter: 'drop-shadow(0 12px 32px rgba(16, 61, 185,0.4)) drop-shadow(0 0 60px rgba(16, 61, 185,0.15))' }}>
               <defs>
                 <linearGradient id="shieldGrad3D" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stopColor="#00E5E2" />
-                  <stop offset="40%" stopColor="#00A9A6" />
-                  <stop offset="100%" stopColor="#00695C" />
+                  <stop offset="0%" stopColor="#003DE5" />
+                  <stop offset="40%" stopColor="#0EA5E9" />
+                  <stop offset="100%" stopColor="#001C69" />
                 </linearGradient>
                 <linearGradient id="shieldHighlight3D" x1="0%" y1="0%" x2="100%" y2="100%">
                   <stop offset="0%" stopColor="rgba(255,255,255,0.5)" />
@@ -260,17 +260,17 @@ export default function FormCharacter3D({
                 </linearGradient>
                 <filter id="innerGlow">
                   <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur" />
-                  <feFlood floodColor="#00A9A6" floodOpacity="0.3" />
+                  <feFlood floodColor="#0EA5E9" floodOpacity="0.3" />
                   <feComposite in2="blur" operator="in" />
                   <feComposite in="SourceGraphic" />
                 </filter>
               </defs>
 
               {/* Outer glow ring */}
-              <path d="M 50 3 L 92 18 L 92 55 Q 92 92 50 112 Q 8 92 8 55 L 8 18 Z" fill="none" stroke="rgba(16,185,129,0.2)" strokeWidth="1.5" />
+              <path d="M 50 3 L 92 18 L 92 55 Q 92 92 50 112 Q 8 92 8 55 L 8 18 Z" fill="none" stroke="rgba(16, 61, 185,0.2)" strokeWidth="1.5" />
 
               {/* Shield main body */}
-              <path d="M 50 5 L 90 20 L 90 55 Q 90 90 50 110 Q 10 90 10 55 L 10 20 Z" fill="url(#shieldGrad3D)" stroke="#004D40" strokeWidth="1.5" />
+              <path d="M 50 5 L 90 20 L 90 55 Q 90 90 50 110 Q 10 90 10 55 L 10 20 Z" fill="url(#shieldGrad3D)" stroke="#00154D" strokeWidth="1.5" />
 
               {/* Glass reflection */}
               <path d="M 50 5 L 90 20 L 90 55 Q 90 90 50 110 Q 10 90 10 55 L 10 20 Z" fill="url(#shieldHighlight3D)" opacity="0.4" />
@@ -283,12 +283,12 @@ export default function FormCharacter3D({
 
               {/* EYES */}
               <ellipse cx="38" cy="42" rx={s.eyeSize * 0.55} ry={blinkState ? s.eyeSize * 0.08 : s.eyeSize * 0.58} fill="white" style={{ transform: `translateY(${eyeY}px)`, transition: 'ry 0.1s' }} />
-              <ellipse cx={38 + pupilOffsetX} cy={42 + pupilOffsetY} rx={s.pupilSize * 0.5} ry={blinkState ? s.pupilSize * 0.06 : s.pupilSize * 0.58} fill="#1a1a2e" style={{ transform: `translateY(${eyeY}px)`, transition: 'ry 0.1s' }} />
+              <ellipse cx={38 + pupilOffsetX} cy={42 + pupilOffsetY} rx={s.pupilSize * 0.5} ry={blinkState ? s.pupilSize * 0.06 : s.pupilSize * 0.58} fill="#101B38" style={{ transform: `translateY(${eyeY}px)`, transition: 'ry 0.1s' }} />
               {!blinkState && <circle cx={38 + pupilOffsetX + 2} cy={42 + pupilOffsetY - 2} r={s.pupilSize * 0.22} fill="white" style={{ transform: `translateY(${eyeY}px)` }} />}
               {!blinkState && <circle cx={38 + pupilOffsetX - 1} cy={42 + pupilOffsetY + 1} r={s.pupilSize * 0.1} fill="rgba(255,255,255,0.5)" style={{ transform: `translateY(${eyeY}px)` }} />}
 
               <ellipse cx="62" cy="42" rx={s.eyeSize * 0.55} ry={blinkState ? s.eyeSize * 0.08 : s.eyeSize * 0.58} fill="white" style={{ transform: `translateY(${eyeY}px)`, transition: 'ry 0.1s' }} />
-              <ellipse cx={62 + pupilOffsetX} cy={42 + pupilOffsetY} rx={s.pupilSize * 0.5} ry={blinkState ? s.pupilSize * 0.06 : s.pupilSize * 0.58} fill="#1a1a2e" style={{ transform: `translateY(${eyeY}px)`, transition: 'ry 0.1s' }} />
+              <ellipse cx={62 + pupilOffsetX} cy={42 + pupilOffsetY} rx={s.pupilSize * 0.5} ry={blinkState ? s.pupilSize * 0.06 : s.pupilSize * 0.58} fill="#101B38" style={{ transform: `translateY(${eyeY}px)`, transition: 'ry 0.1s' }} />
               {!blinkState && <circle cx={62 + pupilOffsetX + 2} cy={42 + pupilOffsetY - 2} r={s.pupilSize * 0.22} fill="white" style={{ transform: `translateY(${eyeY}px)` }} />}
               {!blinkState && <circle cx={62 + pupilOffsetX - 1} cy={42 + pupilOffsetY + 1} r={s.pupilSize * 0.1} fill="rgba(255,255,255,0.5)" style={{ transform: `translateY(${eyeY}px)` }} />}
 
@@ -344,8 +344,8 @@ export default function FormCharacter3D({
               style={{
                 width: s.armWidth * 1.2,
                 height: s.armWidth * 0.65,
-                background: 'linear-gradient(135deg, #00838F, #004D40)',
-                boxShadow: '0 4px 12px rgba(0,0,0,0.2), 0 0 16px rgba(16,185,129,0.2)',
+                background: 'linear-gradient(135deg, #00838F, #00154D)',
+                boxShadow: '0 4px 12px rgba(0,0,0,0.2), 0 0 16px rgba(16, 61, 185,0.2)',
               }}
               animate={mood === 'excited' ? { y: [0, -4, 0, -4, 0] } : mood === 'happy' ? { y: [0, -3, 0] } : { y: 0 }}
               transition={mood === 'excited' ? { duration: 0.35, repeat: Infinity } : { duration: 2, repeat: Infinity, ease: 'easeInOut' as const }}
@@ -355,8 +355,8 @@ export default function FormCharacter3D({
               style={{
                 width: s.armWidth * 1.2,
                 height: s.armWidth * 0.65,
-                background: 'linear-gradient(135deg, #00838F, #004D40)',
-                boxShadow: '0 4px 12px rgba(0,0,0,0.2), 0 0 16px rgba(16,185,129,0.2)',
+                background: 'linear-gradient(135deg, #00838F, #00154D)',
+                boxShadow: '0 4px 12px rgba(0,0,0,0.2), 0 0 16px rgba(16, 61, 185,0.2)',
               }}
               animate={mood === 'excited' ? { y: [0, -4, 0, -4, 0] } : mood === 'happy' ? { y: [0, -3, 0] } : { y: 0 }}
               transition={mood === 'excited' ? { duration: 0.35, repeat: Infinity, delay: 0.15 } : { duration: 2, repeat: Infinity, ease: 'easeInOut' as const, delay: 0.3 }}
@@ -382,10 +382,10 @@ export default function FormCharacter3D({
         className="mt-3 font-extrabold tracking-tight"
         style={{
           fontSize: s.fontSize === 'text-xs' ? '0.75rem' : s.fontSize === 'text-sm' ? '0.875rem' : '1rem',
-          background: 'linear-gradient(135deg, #00A9A6, #00D4D2)',
+          background: 'linear-gradient(135deg, #0EA5E9, #0039D4)',
           WebkitBackgroundClip: 'text',
           WebkitTextFillColor: 'transparent',
-          filter: 'drop-shadow(0 0 8px rgba(16,185,129,0.3))',
+          filter: 'drop-shadow(0 0 8px rgba(16, 61, 185,0.3))',
         }}
         animate={mood === 'excited' ? { scale: [1, 1.12, 1] } : {}}
         transition={{ duration: 0.5, repeat: mood === 'excited' ? Infinity : 0 }}

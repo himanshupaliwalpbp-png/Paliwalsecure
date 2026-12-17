@@ -60,17 +60,17 @@ export default function IDVCalculationClientContent() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero */}
-      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#06140E] to-background overflow-hidden">
+      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#060D1F] to-background overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
-          <div className="nl-eyebrow nl-eyebrow-center text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <Car className="w-3.5 h-3.5 shrink-0" />
             {lang === 'hi' ? 'मोटर इंश्योरेंस गाइड 2026' : 'Motor Insurance Guide 2026'}
           </div>
-          <h1 className="nl-h2 text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
-            <span className="bg-gradient-to-r from-[#6FEFC9] via-[#4FD8A8] to-[#E8C872] bg-clip-text text-transparent">IDV Calculation</span>{' '}
+          <h1 className="nl-h2 text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
+            <span className="bg-gradient-to-r from-[#7DD3FC] via-[#4FC3E8] to-[#9FD5FF] bg-clip-text text-transparent">IDV Calculation</span>{' '}
             <span>{lang === 'hi' ? 'आपकी कार का मूल्य कैसे तय होता है' : "How Your Car's Value is Decided"}</span>
           </h1>
-          <p className="nl-sub text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {lang === 'hi'
               ? 'IDV (इंश्योर्ड डिक्लेयर्ड वैल्यू) आपकी कार का अधिकतम बीमा मूल्य है। समझें कि यह कैसे गणना होता है, डेप्रिसिएशन दरें, और सही IDV कैसे सेट करें।'
               : 'IDV (Insured Declared Value) is the maximum insured value of your car. Understand how it\'s calculated, depreciation rates, and how to set the right IDV.'}
@@ -80,10 +80,10 @@ export default function IDVCalculationClientContent() {
 
       {/* What is IDV */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
-        <Card className="rounded-2xl border-[#C98A1C]/20">
+        <Card className="rounded-2xl border-[#38BDF8]/20">
           <CardContent className="p-6">
             <h2 className="text-2xl font-bold text-foreground mb-4 flex items-center gap-2">
-              <Info className="w-6 h-6 text-[#C98A1C]" />
+              <Info className="w-6 h-6 text-[#38BDF8]" />
               What is IDV?
             </h2>
             <p className="text-muted-foreground leading-relaxed">
@@ -98,10 +98,10 @@ export default function IDVCalculationClientContent() {
       {/* IDV Calculator */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
         <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-8 flex items-center gap-3">
-          <Calculator className="w-7 h-7 text-[#C98A1C]" />
+          <Calculator className="w-7 h-7 text-[#38BDF8]" />
           {lang === 'hi' ? 'IDV कैलकुलेटर' : 'IDV Calculator'}
         </h2>
-        <Card className="rounded-2xl border-[#C98A1C]/20">
+        <Card className="rounded-2xl border-[#38BDF8]/20">
           <CardContent className="p-6">
             <div className="grid sm:grid-cols-2 gap-6">
               <div className="space-y-4">
@@ -158,9 +158,9 @@ export default function IDVCalculationClientContent() {
 
               {/* Result */}
               <div className="space-y-4">
-                <div className="p-6 bg-gradient-to-br from-[#C98A1C]/10 to-[#7ED3E6]/10 rounded-2xl text-center">
+                <div className="p-6 bg-gradient-to-br from-[#38BDF8]/10 to-[#7DD3FC]/10 rounded-2xl text-center">
                   <p className="text-sm text-muted-foreground mb-2">{lang === 'hi' ? 'आपकी कार का IDV' : 'Your Car\'s IDV'}</p>
-                  <p className="text-4xl font-extrabold text-[#C98A1C]">₹{(idv / 100000).toFixed(2)} L</p>
+                  <p className="text-4xl font-extrabold text-[#38BDF8]">₹{(idv / 100000).toFixed(2)} L</p>
                   <p className="text-xs text-muted-foreground mt-2">₹{idv.toLocaleString('en-IN')}</p>
                 </div>
 
@@ -249,9 +249,9 @@ export default function IDVCalculationClientContent() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {(relatedArticlesMap['motor'] || []).map((link) => (
             <Link key={link.slug} href={link.slug} className="group">
-              <Card className="rounded-2xl h-full hover:border-[#C98A1C]/50 transition-colors">
+              <Card className="rounded-2xl h-full hover:border-[#38BDF8]/50 transition-colors">
                 <CardContent className="p-4 flex items-center gap-3">
-                  <ArrowRight className="w-4 h-4 text-[#C98A1C] group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="w-4 h-4 text-[#38BDF8] group-hover:translate-x-1 transition-transform" />
                   <span className="text-sm font-medium text-foreground">{pt(link.title, lang)}</span>
                 </CardContent>
               </Card>
@@ -261,7 +261,7 @@ export default function IDVCalculationClientContent() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
             {lang === 'hi' ? 'सही IDV सेट करने में मदद चाहिए?' : 'Need help setting the right IDV?'}

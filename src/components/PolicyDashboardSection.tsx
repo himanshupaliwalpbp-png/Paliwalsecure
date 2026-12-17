@@ -25,7 +25,7 @@ export default function PolicyDashboardSection() {
             <Settings className="w-3.5 h-3.5 mr-1" />Dashboard
           </Badge>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground tracking-tight">
-            Your Policy <span className="text-teal-700 dark:text-[#00A9A6]">Settings</span>
+            Your Policy <span className="text-teal-700 dark:text-[#0EA5E9]">Settings</span>
           </h2>
           <p className="mt-3 text-sm sm:text-base text-muted-foreground">Manage your policy preferences — toggle auto-pay, alerts, and more</p>
         </motion.div>
@@ -33,9 +33,9 @@ export default function PolicyDashboardSection() {
         <div className="grid md:grid-cols-3 gap-6">
           {/* Active Policy Card */}
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}>
-            <Card className="rounded-3xl border-2 border-[#00A9A6]/20 hover:border-[#00A9A6]/40 transition-colors h-full">
+            <Card className="rounded-3xl border-2 border-[#0EA5E9]/20 hover:border-[#0EA5E9]/40 transition-colors h-full">
               <CardHeader className="pb-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#00A9A6] to-teal-600 flex items-center justify-center mb-3">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0EA5E9] to-teal-600 flex items-center justify-center mb-3">
                   <Shield className="w-5 h-5 text-white" />
                 </div>
                 <CardTitle className="text-base">Active Policy</CardTitle>
@@ -64,7 +64,7 @@ export default function PolicyDashboardSection() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}>
             <Card className="rounded-3xl h-full">
               <CardHeader className="pb-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#00A9A6] to-teal-600 flex items-center justify-center mb-3">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0EA5E9] to-teal-600 flex items-center justify-center mb-3">
                   <Settings className="w-5 h-5 text-white" />
                 </div>
                 <CardTitle className="text-base">Quick Settings</CardTitle>
@@ -102,7 +102,7 @@ export default function PolicyDashboardSection() {
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}>
             <Card className="rounded-3xl h-full">
               <CardHeader className="pb-3">
-                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500 to-orange-500 flex items-center justify-center mb-3">
+                <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#1D5CFF] to-[#38BDF8] flex items-center justify-center mb-3">
                   <CreditCard className="w-5 h-5 text-white" />
                 </div>
                 <CardTitle className="text-base">Recent Activity</CardTitle>
@@ -136,9 +136,9 @@ export default function PolicyDashboardSection() {
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
-            className="fixed bottom-24 left-1/2 -translate-x-1/2 z-[100] bg-foreground text-background dark:bg-[#0A2540] dark:text-white border border-transparent dark:border-[#00A9A6]/30 px-6 py-3 rounded-2xl shadow-2xl text-sm font-medium flex items-center gap-2"
+            className="fixed bottom-24 left-1/2 -translate-x-1/2 z-[100] bg-foreground text-background dark:bg-[#0A2540] dark:text-white border border-transparent dark:border-[#0EA5E9]/30 px-6 py-3 rounded-2xl shadow-2xl text-sm font-medium flex items-center gap-2"
           >
-            <Bell className="w-4 h-4 text-[#00A9A6]" />
+            <Bell className="w-4 h-4 text-[#0EA5E9]" />
             {toastMsg}
           </motion.div>
         )}

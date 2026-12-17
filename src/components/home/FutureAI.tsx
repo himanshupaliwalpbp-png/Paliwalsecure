@@ -66,7 +66,7 @@ const featureDescs: Record<string, { en: string; hi: string; hg: string }> = {
 };
 
 /* Alternating sienna + teal accent dots for feature cards (dark palette) */
-const featureColors = ['#12A878', '#12967E', '#12A878', '#12967E'];
+const featureColors = ['#3D7BFF', '#2293E0', '#3D7BFF', '#2293E0'];
 
 /* ── Feature Card ──────────────────────────────────────────────── */
 function FeatureCard({
@@ -108,8 +108,8 @@ function FeatureCard({
         {desc}
       </p>
 
-      <div className="flex items-center justify-between pt-4 border-t border-[rgba(201,168,76,0.15)]">
-        <span className="text-xs font-semibold uppercase tracking-[0.12em] text-brass-heading px-3.5 py-1.5 rounded-full border border-[rgba(201,168,76,0.35)] bg-[rgba(201,168,76,0.10)]">
+      <div className="flex items-center justify-between pt-4 border-t border-[rgba(76, 153, 201,0.15)]">
+        <span className="text-xs font-semibold uppercase tracking-[0.12em] text-brass-heading px-3.5 py-1.5 rounded-full border border-[rgba(76, 153, 201,0.35)] bg-[rgba(76, 153, 201,0.10)]">
           {comingSoon}
         </span>
       </div>
@@ -218,10 +218,10 @@ export default function FutureAI() {
 
   // Tier color for the badge
   const tierColors: Record<ScoreResult['tier'], string> = {
-    excellent: '#4FB3A9', // teal
-    good: '#4FB3A9',
-    fair: '#C9A84C',      // brass
-    risk: '#12A878',      // sienna
+    excellent: '#4F6AB3', // teal
+    good: '#4F6AB3',
+    fair: '#4C99C9',      // brass
+    risk: '#3D7BFF',      // sienna
   };
 
   const freeAnalysis = isHindi ? 'मुफ्त सुरक्षा विश्लेषण' : isEnglish ? 'Free Protection Analysis' : 'Free Suraksha Analysis';
@@ -290,28 +290,28 @@ export default function FutureAI() {
   return (
     <section
       className="section-luxury dark overflow-hidden relative"
-      style={{ backgroundColor: '#0C1712', color: '#F5F4ED' }}
+      style={{ backgroundColor: '#0A1128', color: '#F5F8FF' }}
     >
       {/* Premium ambient background — layered depth */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {/* Primary glow — top-left (sienna) */}
-        <div className="absolute -top-32 -left-32 w-[600px] h-[600px] bg-[#12A878]/[0.10] rounded-full blur-[120px]" />
+        <div className="absolute -top-32 -left-32 w-[600px] h-[600px] bg-[#3D7BFF]/[0.10] rounded-full blur-[120px]" />
         {/* Secondary glow — bottom-right (teal) */}
-        <div className="absolute -bottom-32 -right-32 w-[500px] h-[500px] bg-[#12967E]/[0.08] rounded-full blur-[120px]" />
+        <div className="absolute -bottom-32 -right-32 w-[500px] h-[500px] bg-[#2293E0]/[0.08] rounded-full blur-[120px]" />
         {/* Center accent glow (sienna) */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[#12A878]/[0.06] rounded-full blur-[150px]" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] bg-[#3D7BFF]/[0.06] rounded-full blur-[150px]" />
         {/* Subtle dot grid pattern */}
         <div
           className="absolute inset-0 opacity-[0.03]"
           style={{
-            backgroundImage: `radial-gradient(circle at 1px 1px, rgba(245,244,237,0.5) 1px, transparent 0)`,
+            backgroundImage: `radial-gradient(circle at 1px 1px, rgba(245, 248, 255,0.5) 1px, transparent 0)`,
             backgroundSize: '32px 32px',
           }}
         />
       </div>
 
       {/* Top gradient edge — bone hairline */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[rgba(245,244,237,0.10)] to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[rgba(245, 248, 255,0.10)] to-transparent" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 xl:gap-24 items-center">
@@ -322,18 +322,18 @@ export default function FutureAI() {
             viewport={{ once: true }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           >
-            <div className="nl-eyebrow nl-eyebrow-center text-[#E0F1E8]! mb-8">
-              <span className="h-2 w-2 rounded-full bg-[#12A878] animate-pulse shrink-0" />
-              <Shield className="h-3.5 w-3.5 shrink-0 text-[#12A878]" />
+            <div className="nl-eyebrow nl-eyebrow-center text-[#E3F0FF]! mb-8">
+              <span className="h-2 w-2 rounded-full bg-[#3D7BFF] animate-pulse shrink-0" />
+              <Shield className="h-3.5 w-3.5 shrink-0 text-[#3D7BFF]" />
               <span>{freeAnalysis}</span>
             </div>
 
-            <h2 className="nl-h2 text-[#F5F4ED]! mb-6">
+            <h2 className="nl-h2 text-[#F5F8FF]! mb-6">
               {heading}{' '}
-              <span className="bg-gradient-to-r from-[#6FEFC9] via-[#4FD8A8] to-[#E8C872] bg-clip-text text-transparent">{headingAccent}</span>
+              <span className="bg-gradient-to-r from-[#7DD3FC] via-[#4FC3E8] to-[#9FD5FF] bg-clip-text text-transparent">{headingAccent}</span>
             </h2>
 
-            <p className="nl-sub text-[#9DB4A8]! mb-10 max-w-lg">
+            <p className="nl-sub text-[#9FB3D1]! mb-10 max-w-lg">
               {subtitle}
             </p>
 
@@ -347,10 +347,10 @@ export default function FutureAI() {
                   viewport={{ once: true }}
                   transition={{ delay: 0.1 * index, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 >
-                  <div className="flex-shrink-0 w-7 h-7 rounded-lg bg-[#12967E]/[0.18] border border-[#12967E]/[0.30] flex items-center justify-center">
-                    <Check className="h-3.5 w-3.5 text-[#12967E]" strokeWidth={2.5} />
+                  <div className="flex-shrink-0 w-7 h-7 rounded-lg bg-[#2293E0]/[0.18] border border-[#2293E0]/[0.30] flex items-center justify-center">
+                    <Check className="h-3.5 w-3.5 text-[#2293E0]" strokeWidth={2.5} />
                   </div>
-                  <span className="text-base text-[#F5F4ED]">
+                  <span className="text-base text-[#F5F8FF]">
                     {isHindi ? item.hi : isEnglish ? item.en : item.hg}
                   </span>
                 </motion.div>
@@ -361,14 +361,14 @@ export default function FutureAI() {
               <button
                 onClick={() => { resetQuiz(); setQuizOpen(true); }}
                 className="btn-stripe group"
-                style={{ backgroundColor: '#F5F4ED', color: '#0C1712' }}
+                style={{ backgroundColor: '#F5F8FF', color: '#0A1128' }}
                 onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.backgroundColor = '#12A878';
+                  (e.currentTarget as HTMLElement).style.backgroundColor = '#3D7BFF';
                   (e.currentTarget as HTMLElement).style.color = '#FFFFFF';
                 }}
                 onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.backgroundColor = '#F5F4ED';
-                  (e.currentTarget as HTMLElement).style.color = '#0C1712';
+                  (e.currentTarget as HTMLElement).style.backgroundColor = '#F5F8FF';
+                  (e.currentTarget as HTMLElement).style.color = '#0A1128';
                 }}
               >
                 {hasUserScore ? recalcText : ctaText}
@@ -377,14 +377,14 @@ export default function FutureAI() {
               {hasUserScore && (
                 <button
                   onClick={() => setQuizOpen(true)}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[rgba(201,168,76,0.35)] bg-[rgba(201,168,76,0.10)] text-[#C9A84C] text-sm font-body font-medium hover:bg-[rgba(201,168,76,0.18)] transition-colors"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[rgba(76, 153, 201,0.35)] bg-[rgba(76, 153, 201,0.10)] text-[#4C99C9] text-sm font-body font-medium hover:bg-[rgba(76, 153, 201,0.18)] transition-colors"
                 >
                   <RefreshCw className="w-3.5 h-3.5" />
                   {isHindi ? 'विवरण देखें' : isEnglish ? 'View breakdown' : 'Breakdown dekhein'}
                 </button>
               )}
             </div>
-            <p className="text-sm text-[#68756D] mt-3">{scoreNote}</p>
+            <p className="text-sm text-[#5A6B85] mt-3">{scoreNote}</p>
           </motion.div>
 
           {/* Visual: Animated Score Circle */}
@@ -397,14 +397,14 @@ export default function FutureAI() {
           >
             <div className="relative w-full max-w-md mx-auto">
               {/* Outer ring glow — sienna → teal */}
-              <div className="absolute inset-[-20px] rounded-full bg-gradient-to-br from-[#12A878]/[0.14] via-transparent to-[#12967E]/[0.10] blur-xl" />
+              <div className="absolute inset-[-20px] rounded-full bg-gradient-to-br from-[#3D7BFF]/[0.14] via-transparent to-[#2293E0]/[0.10] blur-xl" />
 
               <div className="aspect-square relative">
                 <svg className="w-full h-full -rotate-90" viewBox="0 0 200 200">
                   {/* Background track */}
-                  <circle cx="100" cy="100" r="85" fill="none" stroke="rgba(245,244,237,0.06)" strokeWidth="10" />
+                  <circle cx="100" cy="100" r="85" fill="none" stroke="rgba(245, 248, 255,0.06)" strokeWidth="10" />
                   {/* Subtle outer track */}
-                  <circle cx="100" cy="100" r="85" fill="none" stroke="rgba(245,244,237,0.03)" strokeWidth="14" />
+                  <circle cx="100" cy="100" r="85" fill="none" stroke="rgba(245, 248, 255,0.03)" strokeWidth="14" />
                   {/* Animated progress — reactive to displayScore */}
                   <motion.circle
                     cx="100"
@@ -420,9 +420,9 @@ export default function FutureAI() {
                   />
                   <defs>
                     <linearGradient id="scoreGradientDark" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stopColor="#12A878" />
-                      <stop offset="50%" stopColor="#E0F1E8" />
-                      <stop offset="100%" stopColor="#12967E" />
+                      <stop offset="0%" stopColor="#3D7BFF" />
+                      <stop offset="50%" stopColor="#E3F0FF" />
+                      <stop offset="100%" stopColor="#2293E0" />
                     </linearGradient>
                   </defs>
                 </svg>
@@ -436,17 +436,17 @@ export default function FutureAI() {
                       {displayScore}
                     </div>
                   </div>
-                  <div className="text-base sm:text-lg text-[#68756D] mt-1">{outOf}</div>
+                  <div className="text-base sm:text-lg text-[#5A6B85] mt-1">{outOf}</div>
                   <div
                     className="mt-5 px-4 py-2 rounded-full border backdrop-blur-sm transition-colors duration-300"
                     style={{
-                      backgroundColor: `${result ? tierColors[result.tier] : '#12967E'}20`,
-                      borderColor: `${result ? tierColors[result.tier] : '#12967E'}59`,
+                      backgroundColor: `${result ? tierColors[result.tier] : '#2293E0'}20`,
+                      borderColor: `${result ? tierColors[result.tier] : '#2293E0'}59`,
                     }}
                   >
                     <span
                       className="text-sm font-semibold font-display tracking-wide"
-                      style={{ color: result ? tierColors[result.tier] : '#E3F2EC' }}
+                      style={{ color: result ? tierColors[result.tier] : '#E3F0FC' }}
                     >
                       {tierLabel}
                     </span>
@@ -495,10 +495,10 @@ export default function FutureAI() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
           transition={{ duration: 0.7, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-          className="mt-20 pt-16 border-t border-[rgba(245,244,237,0.10)]"
+          className="mt-20 pt-16 border-t border-[rgba(245, 248, 255,0.10)]"
         >
           <div className="text-center mb-10">
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-[#12A878]/[0.12] rounded-full border border-[#12A878]/[0.25] text-sm font-semibold uppercase tracking-[0.12em] text-[#E0F1E8] font-display mb-4">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-[#3D7BFF]/[0.12] rounded-full border border-[#3D7BFF]/[0.25] text-sm font-semibold uppercase tracking-[0.12em] text-[#E3F0FF] font-display mb-4">
               <Shield className="h-4 w-4" />
               {badge}
             </span>
@@ -521,7 +521,7 @@ export default function FutureAI() {
       </div>
 
       {/* Bottom gradient edge — bone hairline */}
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[rgba(245,244,237,0.10)] to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[rgba(245, 248, 255,0.10)] to-transparent" />
 
       {/* ═══ PROTECTION SCORE QUIZ MODAL ═══ */}
       <AnimatePresence>
@@ -554,7 +554,7 @@ export default function FutureAI() {
               {/* Close button */}
               <button
                 onClick={closeQuiz}
-                className="absolute top-4 right-4 w-9 h-9 rounded-full flex items-center justify-center text-brass-body hover:text-brass-heading hover:bg-[rgba(201,168,76,0.10)] transition-colors"
+                className="absolute top-4 right-4 w-9 h-9 rounded-full flex items-center justify-center text-brass-body hover:text-brass-heading hover:bg-[rgba(76, 153, 201,0.10)] transition-colors"
                 aria-label="Close"
               >
                 <X className="w-5 h-5" />
@@ -578,7 +578,7 @@ export default function FutureAI() {
                           className="h-1.5 rounded-full transition-all duration-300"
                           style={{
                             width: i === quizStep ? '28px' : '10px',
-                            backgroundColor: i <= quizStep ? '#C9A84C' : 'rgba(201,168,76,0.20)',
+                            backgroundColor: i <= quizStep ? '#4C99C9' : 'rgba(76, 153, 201,0.20)',
                           }}
                         />
                       ))}
@@ -588,7 +588,7 @@ export default function FutureAI() {
                     </div>
 
                     {/* Question */}
-                    <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[rgba(201,168,76,0.25)] bg-[rgba(201,168,76,0.08)] mb-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-[rgba(76, 153, 201,0.25)] bg-[rgba(76, 153, 201,0.08)] mb-4">
                       <Shield className="w-3.5 h-3.5 text-brass-accent" />
                       <span className="text-caption-premium text-brass-accent">
                         {isHindi ? 'सुरक्षा जांच' : isEnglish ? 'Protection Check' : 'Suraksha Check'}
@@ -608,8 +608,8 @@ export default function FutureAI() {
                             onClick={() => handleAnswer(quizQuestions[quizStep].key, opt.value)}
                             className={`w-full flex items-center justify-between gap-3 px-5 py-4 rounded-xl border text-left transition-all duration-200 ${
                               selected
-                                ? 'border-[#C9A84C] bg-[rgba(201,168,76,0.14)]'
-                                : 'border-[rgba(201,168,76,0.18)] bg-[rgba(255,255,255,0.02)] hover:border-[rgba(201,168,76,0.35)] hover:bg-[rgba(201,168,76,0.06)]'
+                                ? 'border-[#4C99C9] bg-[rgba(76, 153, 201,0.14)]'
+                                : 'border-[rgba(76, 153, 201,0.18)] bg-[rgba(255,255,255,0.02)] hover:border-[rgba(76, 153, 201,0.35)] hover:bg-[rgba(76, 153, 201,0.06)]'
                             }`}
                           >
                             <span className={`font-body text-base ${selected ? 'text-brass-heading' : 'text-brass-body'}`}>
@@ -617,7 +617,7 @@ export default function FutureAI() {
                             </span>
                             <span
                               className={`flex-shrink-0 w-5 h-5 rounded-full border-2 flex items-center justify-center transition-colors ${
-                                selected ? 'border-[#C9A84C] bg-[#C9A84C]' : 'border-[rgba(201,168,76,0.35)]'
+                                selected ? 'border-[#4C99C9] bg-[#4C99C9]' : 'border-[rgba(76, 153, 201,0.35)]'
                               }`}
                             >
                               {selected && <Check className="w-3 h-3 text-[#0E1424]" strokeWidth={3} />}
@@ -697,7 +697,7 @@ export default function FutureAI() {
                           <div className="h-1.5 rounded-full bg-[rgba(255,255,255,0.06)] overflow-hidden">
                             <motion.div
                               className="h-full rounded-full"
-                              style={{ backgroundColor: row.val > 0 ? '#C9A84C' : 'rgba(255,255,255,0.15)' }}
+                              style={{ backgroundColor: row.val > 0 ? '#4C99C9' : 'rgba(255,255,255,0.15)' }}
                               initial={{ width: 0 }}
                               animate={{ width: `${(row.val / row.max) * 100}%` }}
                               transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
@@ -709,9 +709,9 @@ export default function FutureAI() {
 
                     {/* Gaps + recommendations */}
                     {result!.gaps.length > 0 ? (
-                      <div className="rounded-xl border border-[rgba(18,168,120,0.25)] bg-[rgba(18,168,120,0.08)] p-4 mb-6">
+                      <div className="rounded-xl border border-[rgba(61, 123, 255,0.25)] bg-[rgba(61, 123, 255,0.08)] p-4 mb-6">
                         <div className="flex items-center gap-2 mb-3">
-                          <AlertTriangle className="w-4 h-4 text-[#12A878] flex-shrink-0" />
+                          <AlertTriangle className="w-4 h-4 text-[#3D7BFF] flex-shrink-0" />
                           <span className="text-sm font-semibold text-brass-heading font-body">
                             {isHindi ? `${result!.gaps.length} कमी मिली` : isEnglish ? `${result!.gaps.length} gap${result!.gaps.length > 1 ? 's' : ''} found` : `${result!.gaps.length} gap mili`}
                           </span>
@@ -719,15 +719,15 @@ export default function FutureAI() {
                         <ul className="space-y-2.5">
                           {result!.gaps.map((g) => (
                             <li key={g} className="flex items-start gap-2.5 text-sm text-brass-body font-body">
-                              <span className="flex-shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-[#12A878]" />
+                              <span className="flex-shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-[#3D7BFF]" />
                               <span>{isHindi ? gapRecommendations[g]?.hi : isEnglish ? gapRecommendations[g]?.en : gapRecommendations[g]?.hg}</span>
                             </li>
                           ))}
                         </ul>
                       </div>
                     ) : (
-                      <div className="rounded-xl border border-[rgba(79,179,169,0.30)] bg-[rgba(79,179,169,0.08)] p-4 mb-6 flex items-center gap-2.5">
-                        <Check className="w-4 h-4 text-[#4FB3A9] flex-shrink-0" />
+                      <div className="rounded-xl border border-[rgba(79, 106, 179,0.30)] bg-[rgba(79, 106, 179,0.08)] p-4 mb-6 flex items-center gap-2.5">
+                        <Check className="w-4 h-4 text-[#4F6AB3] flex-shrink-0" />
                         <span className="text-sm text-brass-heading font-body">
                           {isHindi ? 'बधाई! आपके पास सभी ज़रूरी कवर हैं।' : isEnglish ? 'Great! You have all essential covers.' : 'Badhai! Aapke paas saari zaroori covers hain.'}
                         </span>
@@ -746,14 +746,14 @@ export default function FutureAI() {
                             setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 200);
                           }
                         }}
-                        className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-[#F5F4ED] text-[#0C1712] font-body font-semibold text-sm hover:bg-[#12A878] hover:text-white transition-colors"
+                        className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-[#F5F8FF] text-[#0A1128] font-body font-semibold text-sm hover:bg-[#3D7BFF] hover:text-white transition-colors"
                       >
                         {isHindi ? 'फ्री सलाह लें' : isEnglish ? 'Get free advice' : 'Free salah lein'}
                         <ArrowUpRight className="w-4 h-4" />
                       </button>
                       <button
                         onClick={resetQuiz}
-                        className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-[rgba(201,168,76,0.35)] bg-[rgba(201,168,76,0.08)] text-[#C9A84C] font-body font-medium text-sm hover:bg-[rgba(201,168,76,0.16)] transition-colors"
+                        className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-[rgba(76, 153, 201,0.35)] bg-[rgba(76, 153, 201,0.08)] text-[#4C99C9] font-body font-medium text-sm hover:bg-[rgba(76, 153, 201,0.16)] transition-colors"
                       >
                         <RefreshCw className="w-4 h-4" />
                         {recalcText}

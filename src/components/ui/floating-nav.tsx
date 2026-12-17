@@ -86,9 +86,9 @@ const FloatingNav: React.FC<FloatingNavProps> = ({
         ref={containerRef}
         className="relative flex items-center justify-between rounded-2xl px-2 py-2.5 shadow-2xl"
         style={{
-          background: 'linear-gradient(135deg, #06140E 0%, #0F1C40 100%)',
-          border: '1px solid rgba(201, 138, 28, 0.25)',
-          boxShadow: '0 8px 32px rgba(0, 0, 0, 0.4), 0 0 20px rgba(201, 138, 28, 0.08)',
+          background: 'linear-gradient(135deg, #060D1F 0%, #0F1C40 100%)',
+          border: '1px solid rgba(56, 189, 248, 0.25)',
+          boxShadow: '0 8px 32px rgba(0, 0, 0, 0.4), 0 0 20px rgba(56, 189, 248, 0.08)',
         }}
       >
         {items.map((item, index) => (
@@ -98,7 +98,7 @@ const FloatingNav: React.FC<FloatingNavProps> = ({
             onClick={() => handleItemClick(item.id, item)}
             className={`relative flex flex-col items-center justify-center flex-1 px-1.5 py-2 text-sm font-medium rounded-xl transition-all duration-200 ${
               active === item.id
-                ? "text-[#C98A1C]"
+                ? "text-[#38BDF8]"
                 : "text-white/50 hover:text-white/70"
             }`}
           >
@@ -118,9 +118,9 @@ const FloatingNav: React.FC<FloatingNavProps> = ({
           transition={{ type: "spring", stiffness: 400, damping: 30 }}
           className="absolute top-1.5 bottom-1.5 rounded-xl"
           style={{
-            background: 'linear-gradient(135deg, rgba(201, 138, 28, 0.15) 0%, rgba(212, 162, 76, 0.1) 100%)',
-            border: '1px solid rgba(201, 138, 28, 0.25)',
-            boxShadow: '0 0 12px rgba(201, 138, 28, 0.15)',
+            background: 'linear-gradient(135deg, rgba(56, 189, 248, 0.15) 0%, rgba(76, 160, 212, 0.1) 100%)',
+            border: '1px solid rgba(56, 189, 248, 0.25)',
+            boxShadow: '0 0 12px rgba(56, 189, 248, 0.15)',
           }}
         />
 
@@ -128,7 +128,7 @@ const FloatingNav: React.FC<FloatingNavProps> = ({
         <div
           className="absolute top-0 left-4 right-4 h-px"
           style={{
-            background: 'linear-gradient(90deg, transparent, rgba(201, 138, 28, 0.4), transparent)',
+            background: 'linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.4), transparent)',
           }}
         />
       </div>

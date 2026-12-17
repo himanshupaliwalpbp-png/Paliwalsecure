@@ -328,16 +328,16 @@ export default function ClientContent() {
         <div className="orb orb-2" />
         <div className="orb orb-3" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 py-8 text-center">
-          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
             <span>{pt(T.hero.badge, language)}</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+          <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
             {pt(T.hero.title1, language)}{' '}
-            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(T.hero.title2, language)}</span>{' '}
+            <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">{pt(T.hero.title2, language)}</span>{' '}
             {pt(T.hero.titleSuffix, language)}
           </h1>
-          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {pt(T.hero.desc, language)}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 nl-rise nl-rise-4">
@@ -365,7 +365,7 @@ export default function ClientContent() {
               { icon: '⚡', text: pt(T.hero.trustBadge3, language) },
               { icon: '🤝', text: pt(T.hero.trustBadge4, language) },
             ].map((badge, i) => (
-              <div key={i} className="nl-chip dark:bg-[#12201A]! dark:text-[#9DB4A8]! dark:border-[rgba(232,200,114,0.18)]!">
+              <div key={i} className="nl-chip dark:bg-[#101B33]! dark:text-[#9FB3D1]! dark:border-[rgba(159, 213, 255,0.18)]!">
                 <span>{badge.icon}</span>
                 <span>{badge.text}</span>
               </div>

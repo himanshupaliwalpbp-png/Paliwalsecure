@@ -6,11 +6,11 @@ import { motion, useMotionValue, useSpring } from 'framer-motion';
 // ── Configuration ─────────────────────────────────────────────────────────────
 const CURSOR_SIZE = 16;
 const CURSOR_EXPANDED_SIZE = 40;
-const CURSOR_COLOR = 'rgba(9, 74, 54, 0.8)'; // Royal Blue
+const CURSOR_COLOR = 'rgba(10, 46, 140, 0.8)'; // Royal Blue
 const CURSOR_COLOR_DARK = 'rgba(96, 165, 250, 0.8)'; // Blue-400 for dark mode
-const CURSOR_EXPANDED_COLOR = 'rgba(9, 74, 54, 0.15)';
+const CURSOR_EXPANDED_COLOR = 'rgba(10, 46, 140, 0.15)';
 const CURSOR_EXPANDED_COLOR_DARK = 'rgba(96, 165, 250, 0.15)';
-const CURSOR_BORDER_COLOR = 'rgba(9, 74, 54, 0.4)';
+const CURSOR_BORDER_COLOR = 'rgba(10, 46, 140, 0.4)';
 const CURSOR_BORDER_COLOR_DARK = 'rgba(96, 165, 250, 0.4)';
 
 // Spring config for smooth trailing effect

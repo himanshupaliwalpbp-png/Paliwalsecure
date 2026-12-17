@@ -61,10 +61,10 @@ function StarRating({ rating }: { rating: number }) {
           key={i}
           className={`w-4 h-4 ${
             i < fullStars
-              ? 'fill-[#0C6B4F] text-[#0C6B4F]'
+              ? 'fill-[#1D5CFF] text-[#1D5CFF]'
               : i === fullStars && hasHalf
-                ? 'fill-[#0C6B4F]/50 text-[#0C6B4F]'
-                : 'fill-transparent text-[#E8E2D6] dark:text-white/20'
+                ? 'fill-[#1D5CFF]/50 text-[#1D5CFF]'
+                : 'fill-transparent text-[#D3DCEB] dark:text-white/20'
           }`}
         />
       ))}
@@ -126,10 +126,10 @@ export default function TestimonialsSection() {
             <Award className="h-3.5 w-3.5" />
             <span className="font-body">{badgeText}</span>
           </div>
-          <h2 className="text-3xl md:text-5xl font-bold text-[#0C1712] dark:text-[#EFE9D8] mb-4 font-display tracking-tight leading-[1.1]">
+          <h2 className="text-3xl md:text-5xl font-bold text-[#0A1128] dark:text-[#EDF1FB] mb-4 font-display tracking-tight leading-[1.1]">
             {heading} <span className="gradient-text-blue-emerald">{headingAccent}</span>
           </h2>
-          <p className="text-base md:text-lg text-[#374151] dark:text-[#9DB4A8] max-w-2xl mx-auto font-body leading-relaxed">
+          <p className="text-base md:text-lg text-[#374151] dark:text-[#9FB3D1] max-w-2xl mx-auto font-body leading-relaxed">
             {subtitle}
           </p>
         </motion.div>
@@ -147,16 +147,16 @@ export default function TestimonialsSection() {
               {/* Avatar + Name */}
               <div className="mb-5">
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="w-14 h-14 rounded-full bg-gradient-to-br from-[#0C6B4F]/15 to-[#10B981]/15 dark:from-[#0C6B4F]/20 dark:to-[#10B981]/20 flex items-center justify-center ring-2 ring-white dark:ring-[#1E293B] shadow-sm">
-                    <span className="text-xl font-bold text-[#0C1712] dark:text-[#EFE9D8] font-display">
+                  <div className="w-14 h-14 rounded-full bg-gradient-to-br from-[#1D5CFF]/15 to-[#103DB9]/15 dark:from-[#1D5CFF]/20 dark:to-[#103DB9]/20 flex items-center justify-center ring-2 ring-white dark:ring-[#1E293B] shadow-sm">
+                    <span className="text-xl font-bold text-[#0A1128] dark:text-[#EDF1FB] font-display">
                       {tr(advisor.name, isHindi, isEnglish).charAt(0)}
                     </span>
                   </div>
                   <div>
-                    <h3 className="text-lg font-semibold text-[#0C1712] dark:text-[#EFE9D8] font-display tracking-tight">
+                    <h3 className="text-lg font-semibold text-[#0A1128] dark:text-[#EDF1FB] font-display tracking-tight">
                       {tr(advisor.name, isHindi, isEnglish)}
                     </h3>
-                    <p className="text-sm text-[#374151] dark:text-[#9DB4A8] font-body">{tr(advisor.role, isHindi, isEnglish)}</p>
+                    <p className="text-sm text-[#374151] dark:text-[#9FB3D1] font-body">{tr(advisor.role, isHindi, isEnglish)}</p>
                   </div>
                 </div>
               </div>
@@ -164,23 +164,23 @@ export default function TestimonialsSection() {
               {/* Stats */}
               <div className="space-y-3 mb-5 flex-1">
                 <div className="flex items-center justify-between text-sm">
-                  <span className="text-[#374151] dark:text-[#9DB4A8] font-body">{experienceLabel}</span>
-                  <span className="font-semibold text-[#0C1712] dark:text-[#EFE9D8] font-body">{advisor.experience}</span>
+                  <span className="text-[#374151] dark:text-[#9FB3D1] font-body">{experienceLabel}</span>
+                  <span className="font-semibold text-[#0A1128] dark:text-[#EDF1FB] font-body">{advisor.experience}</span>
                 </div>
                 <div className="flex items-center justify-between text-sm">
-                  <span className="text-[#374151] dark:text-[#9DB4A8] font-body">{specializationLabel}</span>
-                  <span className="font-medium text-[#0C1712] dark:text-[#EFE9D8] text-right text-xs font-body">
+                  <span className="text-[#374151] dark:text-[#9FB3D1] font-body">{specializationLabel}</span>
+                  <span className="font-medium text-[#0A1128] dark:text-[#EDF1FB] text-right text-xs font-body">
                     {tr(advisor.specialization, isHindi, isEnglish)}
                   </span>
                 </div>
               </div>
 
               {/* Rating + Badge */}
-              <div className="pt-4 border-t border-[#E8E2D6] dark:border-white/10 flex items-center justify-between">
+              <div className="pt-4 border-t border-[#D3DCEB] dark:border-white/10 flex items-center justify-between">
                 <div className="flex items-center gap-2">
                   <StarRating rating={advisor.rating} />
-                  <span className="font-semibold text-[#0C1712] dark:text-[#EFE9D8] text-sm font-body">{advisor.rating}</span>
-                  <span className="text-xs text-[#374151] dark:text-[#9DB4A8] font-body">
+                  <span className="font-semibold text-[#0A1128] dark:text-[#EDF1FB] text-sm font-body">{advisor.rating}</span>
+                  <span className="text-xs text-[#374151] dark:text-[#9FB3D1] font-body">
                     ({advisor.reviews} {reviewsLabel})
                   </span>
                 </div>
@@ -205,18 +205,18 @@ export default function TestimonialsSection() {
                 className="premium-card premium-card-compact"
               >
                 <div className="flex items-start gap-4">
-                  <div className="p-2.5 rounded-xl flex-shrink-0 bg-[#EFF6FF] dark:bg-[#0C6B4F]/10">
-                    <Icon className="h-5 w-5 text-[#0C6B4F] dark:text-[#60A5FA]" strokeWidth={1.8} />
+                  <div className="p-2.5 rounded-xl flex-shrink-0 bg-[#EFF6FF] dark:bg-[#1D5CFF]/10">
+                    <Icon className="h-5 w-5 text-[#1D5CFF] dark:text-[#60A5FA]" strokeWidth={1.8} />
                   </div>
                   <div className="flex-1">
-                    <h4 className="font-semibold text-[#0C1712] dark:text-[#EFE9D8] font-display text-sm mb-1">
+                    <h4 className="font-semibold text-[#0A1128] dark:text-[#EDF1FB] font-display text-sm mb-1">
                       {tr(achievement.title, isHindi, isEnglish)}
                     </h4>
                     <span className={`${badgeClassMap[achievement.badgeVariant]} mb-2`}>
                       <Icon className="w-3 h-3" />
                       Verified
                     </span>
-                    <p className="text-sm text-[#374151] dark:text-[#9DB4A8] font-body leading-relaxed">{tr(achievement.description, isHindi, isEnglish)}</p>
+                    <p className="text-sm text-[#374151] dark:text-[#9FB3D1] font-body leading-relaxed">{tr(achievement.description, isHindi, isEnglish)}</p>
                   </div>
                 </div>
               </motion.div>
@@ -233,7 +233,7 @@ export default function TestimonialsSection() {
         >
           <Button
             size="lg"
-            className="gap-2 bg-[#0C6B4F] hover:bg-[#094A36] text-white shadow-premium-lg font-body"
+            className="gap-2 bg-[#1D5CFF] hover:bg-[#0A2E8C] text-white shadow-premium-lg font-body"
             asChild
           >
             <a href="https://wa.me/919257877312" target="_blank" rel="noopener noreferrer">

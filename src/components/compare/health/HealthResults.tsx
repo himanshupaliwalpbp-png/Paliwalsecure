@@ -113,9 +113,9 @@ function Section80DCalculator({ premium, isFloater, adults, childCount }: {
             </div>
           </div>
 
-          <div className="flex items-start gap-2 p-2 rounded-md bg-[#C98A1C]/[0.08] dark:bg-[#C98A1C]/10 border border-[#C98A1C]/30 dark:border-[#C98A1C]/30">
-            <Info className="h-3.5 w-3.5 text-[#0C6B4F] dark:text-[#E8C97E] shrink-0 mt-0.5" />
-            <p className="text-[10px] text-[#094A36] dark:text-[#E8C97E] leading-tight">
+          <div className="flex items-start gap-2 p-2 rounded-md bg-[#38BDF8]/[0.08] dark:bg-[#38BDF8]/10 border border-[#38BDF8]/30 dark:border-[#38BDF8]/30">
+            <Info className="h-3.5 w-3.5 text-[#1D5CFF] dark:text-[#A5D8FF] shrink-0 mt-0.5" />
+            <p className="text-[10px] text-[#0A2E8C] dark:text-[#A5D8FF] leading-tight">
               Under Section 80D, you can claim deduction up to ₹25,000 (₹50,000 for senior citizens)
               for health insurance premium paid for self, spouse, and children. Additional ₹25,000 (₹50,000
               for senior citizens) for parents. GST exemption means more of your premium is now deductible.

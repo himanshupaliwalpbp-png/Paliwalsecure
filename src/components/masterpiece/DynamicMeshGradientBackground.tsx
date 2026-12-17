@@ -12,8 +12,8 @@ interface DynamicMeshGradientBackgroundProps {
 
 export default function DynamicMeshGradientBackground({
   className = '',
-  colors = ['#0A192F', '#1A4A8A', '#00BFA5', '#FACC15'],
-  lightColors = ['#E0F2FE', '#BAE6FD', '#CCFBF1', '#FEF9C3'],
+  colors = ['#0A192F', '#1A4A8A', '#0033BF', '#FACC15'],
+  lightColors = ['#E0F2FE', '#BAE6FD', '#CCD9FB', '#FEF9C3'],
   animationSpeed = 8,
 }: DynamicMeshGradientBackgroundProps) {
   const containerRef = useRef<HTMLDivElement>(null);

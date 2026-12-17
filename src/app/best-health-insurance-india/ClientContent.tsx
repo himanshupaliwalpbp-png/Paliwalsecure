@@ -166,14 +166,14 @@ export default function BestHealthInsuranceClientContent() {
       <section className="relative overflow-hidden py-12 md:py-20">
         <div className="max-w-7xl mx-auto px-4 py-6">
           <div className="text-center mb-8">
-            <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+            <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
               <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
               <span>{pt(t.hero.badge, language)}</span>
             </div>
-            <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
-              {pt(t.hero.title1, language)} <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(t.hero.titleHighlight, language)}</span>
+            <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
+              {pt(t.hero.title1, language)} <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">{pt(t.hero.titleHighlight, language)}</span>
             </h1>
-            <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">{pt(t.hero.desc, language)}</p>
+            <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">{pt(t.hero.desc, language)}</p>
             <div className="flex flex-wrap items-center justify-center gap-4 nl-rise nl-rise-4">
               <a href="https://wa.me/919257877312?text=Hi%20Himanshu%2C%20I%20need%20help%20choosing%20the%20best%20health%20insurance%20plan" target="_blank" rel="noopener noreferrer">
                 <ShinyButton variant="blue"><span>{pt(t.hero.ctaRecommend, language)}</span></ShinyButton>

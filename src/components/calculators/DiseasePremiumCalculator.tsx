@@ -404,7 +404,7 @@ export default function DiseasePremiumCalculator() {
         </div>
 
         {/* Calculate Button */}
-        <Button onClick={handleCalculate} className="w-full bg-[#0C6B4F] hover:bg-[#094A36] text-white" size="lg">
+        <Button onClick={handleCalculate} className="w-full bg-[#1D5CFF] hover:bg-[#0A2E8C] text-white" size="lg">
           <Calculator className="w-4 h-4 mr-2" />
           Calculate My Premium
         </Button>
@@ -421,76 +421,76 @@ export default function DiseasePremiumCalculator() {
               <Separator />
 
               {/* Main Result */}
-              <div className="rounded-xl bg-gradient-to-br from-[#E0F1E8] to-[#E0F1E8] dark:from-[rgba(12,107,79,0.15)] dark:to-[rgba(12,107,79,0.05)] p-5 border border-[rgba(12,107,79,0.20)]">
+              <div className="rounded-xl bg-gradient-to-br from-[#E3F0FF] to-[#E3F0FF] dark:from-[rgba(29, 92, 255,0.15)] dark:to-[rgba(29, 92, 255,0.05)] p-5 border border-[rgba(29, 92, 255,0.20)]">
                 <div className="flex items-center gap-2 mb-3">
                   <span className="text-2xl">{result.diseaseEmoji}</span>
-                  <span className="text-sm font-semibold text-[#0C6B4F] dark:text-[#6FEFC9]">
+                  <span className="text-sm font-semibold text-[#1D5CFF] dark:text-[#7DD3FC]">
                     Estimated Premium
                   </span>
                 </div>
                 <div className="space-y-2">
                   <div className="flex items-baseline gap-2">
-                    <span className="text-3xl sm:text-4xl font-bold text-[#0C1712] dark:text-[#F5F4ED]">
+                    <span className="text-3xl sm:text-4xl font-bold text-[#0A1128] dark:text-[#F5F8FF]">
                       {formatCurrencyFull(Math.round(result.loadedPremiumMonthly))}
                     </span>
-                    <span className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">/month</span>
+                    <span className="text-sm text-[#2A3A5C] dark:text-[#9FB3D1]">/month</span>
                   </div>
-                  <div className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">
+                  <div className="text-sm text-[#2A3A5C] dark:text-[#9FB3D1]">
                     Annual: <span className="font-semibold">{formatCurrencyFull(Math.round(result.loadedPremiumAnnual))}</span>
                   </div>
-                  <div className="text-xs text-[#2D6A4F] dark:text-[#6EE7B7] font-medium">
+                  <div className="text-xs text-[#2451B8] dark:text-[#67E8F9] font-medium">
                     💰 Tax saved (80D): {formatCurrencyFull(Math.round(result.taxSaved))}/yr
                   </div>
                 </div>
               </div>
 
               {/* Loading Breakdown */}
-              <div className="rounded-xl bg-[#F5F4ED] dark:bg-[#12201A] p-4 space-y-2">
-                <h4 className="text-sm font-semibold mb-2 text-[#0C1712] dark:text-[#F5F4ED]">Premium Breakdown</h4>
+              <div className="rounded-xl bg-[#F5F8FF] dark:bg-[#101B33] p-4 space-y-2">
+                <h4 className="text-sm font-semibold mb-2 text-[#0A1128] dark:text-[#F5F8FF]">Premium Breakdown</h4>
                 <div className="flex justify-between text-sm">
-                  <span className="text-[#3A463F] dark:text-[#9DB4A8]">Base premium (annual)</span>
-                  <span className="font-medium text-[#0C1712] dark:text-[#F5F4ED]">{formatCurrencyFull(result.basePremiumAnnual)}</span>
+                  <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Base premium (annual)</span>
+                  <span className="font-medium text-[#0A1128] dark:text-[#F5F8FF]">{formatCurrencyFull(result.basePremiumAnnual)}</span>
                 </div>
                 <div className="flex justify-between text-sm">
-                  <span className="text-[#3A463F] dark:text-[#9DB4A8]">+ Age loading ({age} yrs)</span>
+                  <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">+ Age loading ({age} yrs)</span>
                   <span className="font-medium text-orange-600 dark:text-orange-400">+{formatCurrencyFull(result.ageLoading)}</span>
                 </div>
                 <div className="flex justify-between text-sm">
-                  <span className="text-[#3A463F] dark:text-[#9DB4A8]">+ Disease loading ({DISEASE_CONFIG[disease].label})</span>
+                  <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">+ Disease loading ({DISEASE_CONFIG[disease].label})</span>
                   <span className="font-medium text-red-600 dark:text-red-400">+{formatCurrencyFull(result.diseaseLoading)}</span>
                 </div>
                 <div className="flex justify-between text-sm">
-                  <span className="text-[#3A463F] dark:text-[#9DB4A8]">+ City adjustment</span>
+                  <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">+ City adjustment</span>
                   <span className={`font-medium ${result.cityLoading >= 0 ? 'text-orange-600 dark:text-orange-400' : 'text-green-600 dark:text-green-400'}`}>
                     {result.cityLoading >= 0 ? '+' : ''}{formatCurrencyFull(result.cityLoading)}
                   </span>
                 </div>
                 <Separator className="my-2" />
                 <div className="flex justify-between text-sm font-semibold">
-                  <span className="text-[#0C1712] dark:text-[#F5F4ED]">Total annual premium</span>
-                  <span className="text-[#0C6B4F] dark:text-[#6FEFC9]">{formatCurrencyFull(Math.round(result.loadedPremiumAnnual))}</span>
+                  <span className="text-[#0A1128] dark:text-[#F5F8FF]">Total annual premium</span>
+                  <span className="text-[#1D5CFF] dark:text-[#7DD3FC]">{formatCurrencyFull(Math.round(result.loadedPremiumAnnual))}</span>
                 </div>
               </div>
 
               {/* Disease-specific Info */}
               {disease !== 'none' && (
-                <div className="rounded-xl bg-[#E6F4EF] dark:bg-[rgba(45,106,79,0.12)] p-4 border border-[rgba(45,106,79,0.20)]">
-                  <h4 className="text-sm font-semibold mb-2 text-[#2D6A4F] dark:text-[#6EE7B7] flex items-center gap-2">
+                <div className="rounded-xl bg-[#E6F2FF] dark:bg-[rgba(36, 81, 184,0.12)] p-4 border border-[rgba(36, 81, 184,0.20)]">
+                  <h4 className="text-sm font-semibold mb-2 text-[#2451B8] dark:text-[#67E8F9] flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4" />
                     {DISEASE_CONFIG[disease].label} — Insurance Info
                   </h4>
                   <div className="space-y-1.5 text-sm">
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">PED Waiting Period</span>
-                      <span className="font-medium text-[#0C1712] dark:text-[#F5F4ED]">{result.pedWaitingMonths} months</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">PED Waiting Period</span>
+                      <span className="font-medium text-[#0A1128] dark:text-[#F5F8FF]">{result.pedWaitingMonths} months</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Best insurer for this disease</span>
-                      <span className="font-medium text-[#0C1712] dark:text-[#F5F4ED]">{result.recommendedInsurer}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Best insurer for this disease</span>
+                      <span className="font-medium text-[#0A1128] dark:text-[#F5F8FF]">{result.recommendedInsurer}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Insurer CSR</span>
-                      <span className="font-medium text-[#0C1712] dark:text-[#F5F4ED]">{result.recommendedCsr}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Insurer CSR</span>
+                      <span className="font-medium text-[#0A1128] dark:text-[#F5F8FF]">{result.recommendedCsr}</span>
                     </div>
                   </div>
                 </div>
@@ -517,7 +517,7 @@ export default function DiseasePremiumCalculator() {
                   rel="noopener noreferrer"
                   className="flex-1"
                 >
-                  <Button className="w-full bg-[#2D6A4F] hover:bg-[#235541] text-white" size="sm">
+                  <Button className="w-full bg-[#2451B8] hover:bg-[#233055] text-white" size="sm">
                     <TrendingUp className="w-4 h-4 mr-2" />
                     Get Personalized Quote
                   </Button>
@@ -526,13 +526,13 @@ export default function DiseasePremiumCalculator() {
                   href="/compare/health"
                   className="flex-1"
                 >
-                  <Button variant="outline" className="w-full border-[#0C6B4F] text-[#0C6B4F] hover:bg-[#E0F1E8]" size="sm">
+                  <Button variant="outline" className="w-full border-[#1D5CFF] text-[#1D5CFF] hover:bg-[#E3F0FF]" size="sm">
                     Compare Health Plans
                   </Button>
                 </a>
               </div>
 
-              <p className="text-[10px] text-center text-[#68756D] dark:text-[#9DB4A8] mt-2">
+              <p className="text-[10px] text-center text-[#5A6B85] dark:text-[#9FB3D1] mt-2">
                 * Estimates based on IRDAI Annual Report 2025-26 rates. Actual premium may vary based on medical underwriting.
               </p>
             </motion.div>

@@ -281,7 +281,7 @@ function SavingsCalculator({ language }: { language: string }) {
             step={5000}
             value={repairBill}
             onChange={e => setRepairBill(Number(e.target.value))}
-            className="w-full accent-[#C98A1C]"
+            className="w-full accent-[#38BDF8]"
           />
           <div className="text-sm font-bold mt-1">₹{repairBill.toLocaleString('en-IN')}</div>
         </div>
@@ -386,19 +386,19 @@ export default function ClientContent() {
         <div className="orb orb-3" />
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 text-center">
           {/* Badge */}
-          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
             <span>{tr(pageText.hero.badge)}</span>
           </div>
 
           {/* Heading */}
-          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+          <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
             {tr(pageText.hero.title1)}{' '}
-            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{tr(pageText.hero.title2)}</span>
+            <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">{tr(pageText.hero.title2)}</span>
           </h1>
 
           {/* Description */}
-          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {tr(pageText.hero.description)}
           </p>
 

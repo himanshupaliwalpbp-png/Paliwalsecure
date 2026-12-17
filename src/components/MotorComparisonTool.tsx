@@ -345,8 +345,8 @@ function StepIndicator({ currentStep, isDark }: { currentStep: number; isDark: b
           <div
             className={`w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold transition-all duration-300 ${
               currentStep >= step.num
-                ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#060B1E] shadow-lg shadow-[#C98A1C]/30'
-                : `${isDark ? 'bg-[#0A0E18]' : 'bg-gray-100'} border border-[#C98A1C]/20 ${isDark ? 'text-[#8A96A8]' : 'text-[#6B7280]'}`
+                ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060B1E] shadow-lg shadow-[#38BDF8]/30'
+                : `${isDark ? 'bg-[#0A0E18]' : 'bg-gray-100'} border border-[#38BDF8]/20 ${isDark ? 'text-[#8A96A8]' : 'text-[#6B7280]'}`
             }`}
           >
             {currentStep > step.num ? (
@@ -357,7 +357,7 @@ function StepIndicator({ currentStep, isDark }: { currentStep: number; isDark: b
           </div>
           <span
             className={`text-xs lg:text-sm font-medium hidden sm:inline transition-colors ${
-              currentStep >= step.num ? 'text-[#C98A1C]' : isDark ? 'text-[#8A96A8]' : 'text-[#6B7280]'
+              currentStep >= step.num ? 'text-[#38BDF8]' : isDark ? 'text-[#8A96A8]' : 'text-[#6B7280]'
             }`}
           >
             {step.label}
@@ -365,7 +365,7 @@ function StepIndicator({ currentStep, isDark }: { currentStep: number; isDark: b
           {idx < steps.length - 1 && (
             <div
               className={`w-8 sm:w-12 h-0.5 rounded-full transition-colors ${
-                currentStep > step.num ? 'bg-[#C98A1C]' : 'bg-[#C98A1C]/20'
+                currentStep > step.num ? 'bg-[#38BDF8]' : 'bg-[#38BDF8]/20'
               }`}
             />
           )}
@@ -580,7 +580,7 @@ export default function MotorComparisonTool() {
   // =============================================================================
   return (
     <TooltipProvider delayDuration={300}>
-      <section id="motor-comparison" className={`w-full ${isDark ? 'bg-[#060B1E]' : 'bg-[#FAFAF8]'} py-8 sm:py-12 lg:py-20 px-4 sm:px-6`}>
+      <section id="motor-comparison" className={`w-full ${isDark ? 'bg-[#060B1E]' : 'bg-[#FAFBFE]'} py-8 sm:py-12 lg:py-20 px-4 sm:px-6`}>
         <div className="max-w-5xl mx-auto">
           {/* ── Header ──────────────────────────────────────────────────────── */}
           <motion.div
@@ -588,11 +588,11 @@ export default function MotorComparisonTool() {
             animate={{ opacity: 1, y: 0 }}
             className="text-center mb-8"
           >
-            <Badge className="bg-[#C98A1C]/15 text-[#C98A1C] border-[#C98A1C]/30 mb-3 text-xs px-3 py-1">
+            <Badge className="bg-[#38BDF8]/15 text-[#38BDF8] border-[#38BDF8]/30 mb-3 text-xs px-3 py-1">
               <Sparkles className="w-3 h-3 mr-1" />
               {t('motor.header.badge')}
             </Badge>
-            <h2 className={`text-2xl sm:text-3xl lg:text-5xl xl:text-6xl font-bold ${isDark ? 'text-white' : 'text-[#06140E]'} mb-2`}>
+            <h2 className={`text-2xl sm:text-3xl lg:text-5xl xl:text-6xl font-bold ${isDark ? 'text-white' : 'text-[#060D1F]'} mb-2`}>
               {t('motor.header.title')}
             </h2>
             <p className={`${isDark ? 'text-[#8A96A8]' : 'text-[#6B7280]'} text-sm sm:text-base lg:text-lg xl:text-xl max-w-xl mx-auto`}>
@@ -617,9 +617,9 @@ export default function MotorComparisonTool() {
                 exit="exit"
                 transition={{ duration: 0.35, ease: 'easeInOut' }}
               >
-                <Card className={`${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border-[#C98A1C]/20 shadow-xl`}>
+                <Card className={`${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border-[#38BDF8]/20 shadow-xl`}>
                   <CardHeader className="pb-4">
-                    <CardTitle className="text-[#C98A1C] text-lg lg:text-xl flex items-center gap-2">
+                    <CardTitle className="text-[#38BDF8] text-lg lg:text-xl flex items-center gap-2">
                       <Car className="w-5 h-5" />
                       {t('motor.step1.title')}
                     </CardTitle>
@@ -632,7 +632,7 @@ export default function MotorComparisonTool() {
                         setVehicleTypeTab(val);
                         if (searchQuery) handleSearch(searchQuery);
                       }}>
-                        <TabsList className="bg-[#060B1E] border border-[#C98A1C]/20 h-auto p-1 w-full overflow-x-auto">
+                        <TabsList className="bg-[#060B1E] border border-[#38BDF8]/20 h-auto p-1 w-full overflow-x-auto">
                           {[
                             { value: 'all', label: t('motor.all'), icon: null },
                             { value: 'BIKE', label: t('motor.bikes'), icon: Bike },
@@ -643,7 +643,7 @@ export default function MotorComparisonTool() {
                             <TabsTrigger
                               key={tab.value}
                               value={tab.value}
-                              className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-[#C98A1C] data-[state=active]:to-[#E0A830] data-[state=active]:text-[#060B1E] text-[#8A96A8] text-xs px-3 py-2 gap-1.5"
+                              className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-[#38BDF8] data-[state=active]:to-[#45B8F0] data-[state=active]:text-[#060B1E] text-[#8A96A8] text-xs px-3 py-2 gap-1.5"
                             >
                               {tab.icon && <tab.icon className="w-3.5 h-3.5" />}
                               {tab.label}
@@ -663,10 +663,10 @@ export default function MotorComparisonTool() {
                           onChange={(e) => handleSearch(e.target.value)}
                           onFocus={() => searchResults.length > 0 && setShowDropdown(true)}
                           placeholder={t('motor.step1.searchPlaceholder')}
-                          className="pl-10 pr-10 bg-[#060B1E] border-[#C98A1C]/20 text-white placeholder:text-[#8A96A8]/50 focus:border-[#C98A1C] h-12"
+                          className="pl-10 pr-10 bg-[#060B1E] border-[#38BDF8]/20 text-white placeholder:text-[#8A96A8]/50 focus:border-[#38BDF8] h-12"
                         />
                         {isSearching && (
-                          <Loader2 className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#C98A1C] animate-spin" />
+                          <Loader2 className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#38BDF8] animate-spin" />
                         )}
                         {searchQuery && !isSearching && (
                           <button
@@ -680,18 +680,18 @@ export default function MotorComparisonTool() {
 
                       {/* Search Dropdown */}
                       {showDropdown && searchResults.length > 0 && (
-                        <div className="absolute z-50 w-full mt-1 bg-[#0A0E18] border border-[#C98A1C]/20 rounded-lg shadow-2xl max-h-64 overflow-y-auto">
+                        <div className="absolute z-50 w-full mt-1 bg-[#0A0E18] border border-[#38BDF8]/20 rounded-lg shadow-2xl max-h-64 overflow-y-auto">
                           {searchResults.map(v => {
                             const TypeIcon = getVehicleTypeIcon(v.type);
                             return (
                               <button
                                 key={v.id}
                                 onClick={() => handleVehicleSelect(v)}
-                                className={`w-full flex items-center gap-3 px-4 py-3 text-left hover:bg-[#C98A1C]/10 transition-colors ${
-                                  selectedVehicle?.id === v.id ? 'bg-[#C98A1C]/15 border-l-2 border-[#C98A1C]' : ''
+                                className={`w-full flex items-center gap-3 px-4 py-3 text-left hover:bg-[#38BDF8]/10 transition-colors ${
+                                  selectedVehicle?.id === v.id ? 'bg-[#38BDF8]/15 border-l-2 border-[#38BDF8]' : ''
                                 }`}
                               >
-                                <TypeIcon className="w-4 h-4 text-[#C98A1C] shrink-0" />
+                                <TypeIcon className="w-4 h-4 text-[#38BDF8] shrink-0" />
                                 <div className="flex-1 min-w-0">
                                   <p className="text-white text-sm font-medium truncate">
                                     {v.make} {v.model}
@@ -701,7 +701,7 @@ export default function MotorComparisonTool() {
                                   </p>
                                 </div>
                                 {v.popular && (
-                                  <Badge className="bg-[#C98A1C]/20 text-[#C98A1C] text-[9px] px-1.5 shrink-0">
+                                  <Badge className="bg-[#38BDF8]/20 text-[#38BDF8] text-[9px] px-1.5 shrink-0">
                                     {t('motor.step1.popular')}
                                   </Badge>
                                 )}
@@ -722,8 +722,8 @@ export default function MotorComparisonTool() {
                             onClick={() => handlePopularSelect(pv.id)}
                             className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition-all ${
                               selectedVehicle?.id === pv.id
-                                ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#060B1E] border-[#C98A1C]'
-                                : 'bg-[#060B1E] border-[#C98A1C]/20 text-[#C98A1C] hover:border-[#C98A1C]/50 hover:bg-[#C98A1C]/10'
+                                ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060B1E] border-[#38BDF8]'
+                                : 'bg-[#060B1E] border-[#38BDF8]/20 text-[#38BDF8] hover:border-[#38BDF8]/50 hover:bg-[#38BDF8]/10'
                             }`}
                           >
                             <span>{pv.icon}</span>
@@ -738,10 +738,10 @@ export default function MotorComparisonTool() {
                       <motion.div
                         initial={{ opacity: 0, scale: 0.95 }}
                         animate={{ opacity: 1, scale: 1 }}
-                        className="bg-[#060B1E] border border-[#C98A1C]/30 rounded-xl p-4"
+                        className="bg-[#060B1E] border border-[#38BDF8]/30 rounded-xl p-4"
                       >
                         <div className="flex items-start gap-4">
-                          <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-[#C98A1C]/20 to-[#E0A830]/10 flex items-center justify-center text-2xl shrink-0">
+                          <div className="w-16 h-16 rounded-lg bg-gradient-to-br from-[#38BDF8]/20 to-[#45B8F0]/10 flex items-center justify-center text-2xl shrink-0">
                             {getVehicleTypeEmoji(selectedVehicle.type)}
                           </div>
                           <div className="flex-1 min-w-0">
@@ -749,17 +749,17 @@ export default function MotorComparisonTool() {
                               {selectedVehicle.make} {selectedVehicle.model}
                             </h4>
                             <div className="flex flex-wrap gap-2 mt-1.5">
-                              <Badge variant="outline" className="border-[#C98A1C]/30 text-[#C98A1C] text-[10px]">
+                              <Badge variant="outline" className="border-[#38BDF8]/30 text-[#38BDF8] text-[10px]">
                                 {selectedVehicle.cc ? `${selectedVehicle.cc}cc` : selectedVehicle.kw ? `${selectedVehicle.kw}kW` : ''}
                               </Badge>
-                              <Badge variant="outline" className="border-[#C98A1C]/30 text-[#C98A1C] text-[10px]">
+                              <Badge variant="outline" className="border-[#38BDF8]/30 text-[#38BDF8] text-[10px]">
                                 {selectedVehicle.fuelType}
                               </Badge>
-                              <Badge variant="outline" className="border-[#C98A1C]/30 text-[#C98A1C] text-[10px]">
+                              <Badge variant="outline" className="border-[#38BDF8]/30 text-[#38BDF8] text-[10px]">
                                 {selectedVehicle.type}
                               </Badge>
                             </div>
-                            <p className="text-[#C98A1C] font-bold text-sm mt-2">
+                            <p className="text-[#38BDF8] font-bold text-sm mt-2">
                               {t('motor.exShowroomLabel')} {formatINR(selectedVehicle.exShowroom)}
                             </p>
                           </div>
@@ -767,7 +767,7 @@ export default function MotorComparisonTool() {
                       </motion.div>
                     )}
 
-                    <Separator className="bg-[#C98A1C]/10" />
+                    <Separator className="bg-[#38BDF8]/10" />
 
                     {/* Year & Zone Selection */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -780,7 +780,7 @@ export default function MotorComparisonTool() {
                           <select
                             value={selectedYear}
                             onChange={(e) => setSelectedYear(Number(e.target.value))}
-                            className="w-full h-12 bg-[#060B1E] border border-[#C98A1C]/20 rounded-lg px-4 text-white text-sm focus:border-[#C98A1C] focus:outline-none appearance-none cursor-pointer"
+                            className="w-full h-12 bg-[#060B1E] border border-[#38BDF8]/20 rounded-lg px-4 text-white text-sm focus:border-[#38BDF8] focus:outline-none appearance-none cursor-pointer"
                           >
                             {yearOptions.map(y => (
                               <option key={y} value={y} className="bg-[#0A0E18]">{y}</option>
@@ -798,7 +798,7 @@ export default function MotorComparisonTool() {
                             <TooltipTrigger asChild>
                               <Info className="w-3 h-3 text-[#8A96A8] cursor-help" />
                             </TooltipTrigger>
-                            <TooltipContent side="top" className="max-w-xs text-xs bg-[#0A0E18] border-[#C98A1C]/20">
+                            <TooltipContent side="top" className="max-w-xs text-xs bg-[#0A0E18] border-[#38BDF8]/20">
                               {t('motor.step1.zoneTooltip')}
                             </TooltipContent>
                           </Tooltip>
@@ -808,8 +808,8 @@ export default function MotorComparisonTool() {
                             onClick={() => setSelectedZone('A')}
                             className={`h-12 rounded-lg border text-sm font-medium transition-all ${
                               selectedZone === 'A'
-                                ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#060B1E] border-[#C98A1C]'
-                                : 'bg-[#060B1E] border-[#C98A1C]/20 text-[#8A96A8] hover:border-[#C98A1C]/50'
+                                ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060B1E] border-[#38BDF8]'
+                                : 'bg-[#060B1E] border-[#38BDF8]/20 text-[#8A96A8] hover:border-[#38BDF8]/50'
                             }`}
                           >
                             🏙️ Zone A
@@ -819,8 +819,8 @@ export default function MotorComparisonTool() {
                             onClick={() => setSelectedZone('B')}
                             className={`h-12 rounded-lg border text-sm font-medium transition-all ${
                               selectedZone === 'B'
-                                ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#060B1E] border-[#C98A1C]'
-                                : 'bg-[#060B1E] border-[#C98A1C]/20 text-[#8A96A8] hover:border-[#C98A1C]/50'
+                                ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060B1E] border-[#38BDF8]'
+                                : 'bg-[#060B1E] border-[#38BDF8]/20 text-[#8A96A8] hover:border-[#38BDF8]/50'
                             }`}
                           >
                             🏘️ Zone B
@@ -832,11 +832,11 @@ export default function MotorComparisonTool() {
 
                     {/* Estimated IDV Preview */}
                     {selectedVehicle && selectedYear && (
-                      <div className="bg-[#C98A1C]/5 border border-[#C98A1C]/15 rounded-lg p-3 flex items-center gap-3">
-                        <Shield className="w-5 h-5 text-[#C98A1C] shrink-0" />
+                      <div className="bg-[#38BDF8]/5 border border-[#38BDF8]/15 rounded-lg p-3 flex items-center gap-3">
+                        <Shield className="w-5 h-5 text-[#38BDF8] shrink-0" />
                         <div>
                           <p className="text-[#8A96A8] text-xs">{t('motor.step1.estimatedIDV')}</p>
-                          <p className="text-[#C98A1C] font-bold text-sm lg:text-xl">{formatINR(estimatedIDV)}</p>
+                          <p className="text-[#38BDF8] font-bold text-sm lg:text-xl">{formatINR(estimatedIDV)}</p>
                         </div>
                         <div className="ml-auto text-right">
                           <p className="text-[#8A96A8] text-[10px]">
@@ -875,9 +875,9 @@ export default function MotorComparisonTool() {
                 exit="exit"
                 transition={{ duration: 0.35, ease: 'easeInOut' }}
               >
-                <Card className={`${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border-[#C98A1C]/20 shadow-xl`}>
+                <Card className={`${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border-[#38BDF8]/20 shadow-xl`}>
                   <CardHeader className="pb-4">
-                    <CardTitle className="text-[#C98A1C] text-lg lg:text-xl flex items-center gap-2">
+                    <CardTitle className="text-[#38BDF8] text-lg lg:text-xl flex items-center gap-2">
                       <Shield className="w-5 h-5" />
                       {t('motor.step2.title')}
                     </CardTitle>
@@ -901,29 +901,29 @@ export default function MotorComparisonTool() {
                             onClick={() => setNcbYears(slab.years)}
                             className={`relative flex flex-col items-center p-3 rounded-xl border-2 transition-all min-h-[70px] ${
                               ncbYears === slab.years
-                                ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] border-[#C98A1C] text-[#060B1E] shadow-lg shadow-[#C98A1C]/20'
-                                : 'bg-[#060B1E] border-[#C98A1C]/20 text-[#8A96A8] hover:border-[#C98A1C]/50'
+                                ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] border-[#38BDF8] text-[#060B1E] shadow-lg shadow-[#38BDF8]/20'
+                                : 'bg-[#060B1E] border-[#38BDF8]/20 text-[#8A96A8] hover:border-[#38BDF8]/50'
                             }`}
                           >
                             <span className="text-lg font-bold">{slab.years}</span>
-                            <span className={`text-[10px] font-medium ${ncbYears === slab.years ? 'text-[#060B1E]/70' : 'text-[#C98A1C]/70'}`}>
+                            <span className={`text-[10px] font-medium ${ncbYears === slab.years ? 'text-[#060B1E]/70' : 'text-[#38BDF8]/70'}`}>
                               {slab.label} {t('motor.ncbSlabOff')}
                             </span>
                           </button>
                         ))}
                       </div>
                       {ncbYears > 0 && (
-                        <p className="text-[#C98A1C] text-xs mt-2 flex items-center gap-1">
+                        <p className="text-[#38BDF8] text-xs mt-2 flex items-center gap-1">
                           <Trophy className="w-3 h-3" />
                           {t('motor.youSaveLabel')} {NCB_SLABS[ncbYears].label} {t('motor.step2.onODPremium')}
                         </p>
                       )}
                     </div>
 
-                    <Separator className="bg-[#C98A1C]/10" />
+                    <Separator className="bg-[#38BDF8]/10" />
 
                     {/* New Vehicle Toggle */}
-                    <div className="flex items-center justify-between bg-[#060B1E] border border-[#C98A1C]/15 rounded-xl p-4">
+                    <div className="flex items-center justify-between bg-[#060B1E] border border-[#38BDF8]/15 rounded-xl p-4">
                       <div>
                         <Label className="text-white text-sm font-medium">{t('motor.step2.brandNewVehicle')}</Label>
                         <p className="text-[#8A96A8] text-xs mt-0.5">
@@ -935,18 +935,18 @@ export default function MotorComparisonTool() {
                       <Switch
                         checked={isNewVehicle}
                         onCheckedChange={setIsNewVehicle}
-                        className="data-[state=checked]:bg-[#C98A1C]"
+                        className="data-[state=checked]:bg-[#38BDF8]"
                       />
                     </div>
 
-                    <Separator className="bg-[#C98A1C]/10" />
+                    <Separator className="bg-[#38BDF8]/10" />
 
                     {/* Add-ons Selection */}
                     <div>
                       <Label className="text-[#8A96A8] text-xs mb-3 flex items-center gap-1.5">
                         <Wrench className="w-3.5 h-3.5" />
                         {t('motor.step2.chooseAddons')}
-                        <span className="text-[#C98A1C] ml-1">({selectedAddOns.length} {t('motor.step2.selected')})</span>
+                        <span className="text-[#38BDF8] ml-1">({selectedAddOns.length} {t('motor.step2.selected')})</span>
                       </Label>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         {availableAddOns.map(addon => {
@@ -958,27 +958,27 @@ export default function MotorComparisonTool() {
                               onClick={() => toggleAddon(addon.id)}
                               className={`text-left p-4 rounded-xl border-2 transition-all ${
                                 isSelected
-                                  ? 'bg-[#C98A1C]/10 border-[#C98A1C] shadow-md shadow-[#C98A1C]/10'
-                                  : 'bg-[#060B1E] border-[#C98A1C]/15 hover:border-[#C98A1C]/40'
+                                  ? 'bg-[#38BDF8]/10 border-[#38BDF8] shadow-md shadow-[#38BDF8]/10'
+                                  : 'bg-[#060B1E] border-[#38BDF8]/15 hover:border-[#38BDF8]/40'
                               }`}
                               whileTap={{ scale: 0.98 }}
                             >
                               <div className="flex items-start gap-3">
                                 <div className={`w-5 h-5 mt-0.5 rounded border-2 flex items-center justify-center shrink-0 transition-all ${
                                   isSelected
-                                    ? 'bg-[#C98A1C] border-[#C98A1C]'
-                                    : 'border-[#C98A1C]/30'
+                                    ? 'bg-[#38BDF8] border-[#38BDF8]'
+                                    : 'border-[#38BDF8]/30'
                                 }`}>
                                   {isSelected && <CheckCircle2 className="w-3.5 h-3.5 text-[#060B1E]" />}
                                 </div>
                                 <div className="flex-1 min-w-0">
                                   <div className="flex items-center gap-2 flex-wrap">
                                     <span className="text-sm">{addon.icon}</span>
-                                    <span className={`text-sm lg:text-base font-semibold ${isSelected ? 'text-[#C98A1C]' : 'text-white'}`}>
+                                    <span className={`text-sm lg:text-base font-semibold ${isSelected ? 'text-[#38BDF8]' : 'text-white'}`}>
                                       {ADDON_I18N_KEYS[addon.id] ? t(ADDON_I18N_KEYS[addon.id].nameKey) : addon.name}
                                     </span>
                                     {isRecommended && (
-                                      <Badge className="bg-[#C98A1C]/20 text-[#C98A1C] text-[9px] px-1.5 py-0 border-0">
+                                      <Badge className="bg-[#38BDF8]/20 text-[#38BDF8] text-[9px] px-1.5 py-0 border-0">
                                         {t('motor.step2.recommended')}
                                       </Badge>
                                     )}
@@ -986,7 +986,7 @@ export default function MotorComparisonTool() {
                                   <p className="text-[#8A96A8] text-xs lg:text-sm mt-1 leading-relaxed">
                                     {ADDON_I18N_KEYS[addon.id] ? t(ADDON_I18N_KEYS[addon.id].descKey) : addon.description}
                                   </p>
-                                  <p className={`text-xs mt-1.5 font-medium ${isSelected ? 'text-[#C98A1C]' : 'text-[#8A96A8]/60'}`}>
+                                  <p className={`text-xs mt-1.5 font-medium ${isSelected ? 'text-[#38BDF8]' : 'text-[#8A96A8]/60'}`}>
                                     ~{formatINR(addon.estimatedCostRange[0])} – {formatINR(addon.estimatedCostRange[1])}{t('motor.perYear')}
                                   </p>
                                 </div>
@@ -998,18 +998,18 @@ export default function MotorComparisonTool() {
                     </div>
 
                     {/* Estimated IDV */}
-                    <div className="bg-[#C98A1C]/5 border border-[#C98A1C]/15 rounded-lg p-4">
+                    <div className="bg-[#38BDF8]/5 border border-[#38BDF8]/15 rounded-lg p-4">
                       <div className="flex items-center justify-between">
                         <div className="flex items-center gap-3">
-                          <Shield className="w-5 h-5 text-[#C98A1C]" />
+                          <Shield className="w-5 h-5 text-[#38BDF8]" />
                           <div>
                             <p className="text-[#8A96A8] text-xs">{t('motor.estimatedIDVFull')}</p>
-                            <p className="text-[#C98A1C] font-bold text-lg lg:text-xl">{formatINR(estimatedIDV)}</p>
+                            <p className="text-[#38BDF8] font-bold text-lg lg:text-xl">{formatINR(estimatedIDV)}</p>
                           </div>
                         </div>
                         <div className="text-right">
                           <p className="text-[#8A96A8] text-[10px]">{t('motor.ncbDiscountLabel')}</p>
-                          <p className="text-[#C98A1C] font-bold">{NCB_SLABS[ncbYears].label}</p>
+                          <p className="text-[#38BDF8] font-bold">{NCB_SLABS[ncbYears].label}</p>
                         </div>
                       </div>
                     </div>
@@ -1057,12 +1057,12 @@ export default function MotorComparisonTool() {
               >
                 {/* Loading State */}
                 {isLoading && (
-                  <Card className={`${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border-[#C98A1C]/20 shadow-xl`}>
+                  <Card className={`${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border-[#38BDF8]/20 shadow-xl`}>
                     <CardContent className="p-8 space-y-6">
                       <div className="flex flex-col items-center gap-4">
                         <div className="relative">
-                          <div className="w-16 h-16 rounded-full border-4 border-[#C98A1C]/20 border-t-[#C98A1C] animate-spin" />
-                          <Sparkles className="w-6 h-6 text-[#C98A1C] absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+                          <div className="w-16 h-16 rounded-full border-4 border-[#38BDF8]/20 border-t-[#38BDF8] animate-spin" />
+                          <Sparkles className="w-6 h-6 text-[#38BDF8] absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
                         </div>
                         <div className="text-center">
                           <p className="text-white font-semibold">{t('motor.comparing')}</p>
@@ -1071,8 +1071,8 @@ export default function MotorComparisonTool() {
                       </div>
                       {[1, 2, 3].map(i => (
                         <div key={i} className="space-y-3">
-                          <Skeleton className="h-4 w-3/4 bg-[#C98A1C]/10" />
-                          <Skeleton className="h-10 w-full bg-[#C98A1C]/5" />
+                          <Skeleton className="h-4 w-3/4 bg-[#38BDF8]/10" />
+                          <Skeleton className="h-10 w-full bg-[#38BDF8]/5" />
                         </div>
                       ))}
                     </CardContent>
@@ -1083,7 +1083,7 @@ export default function MotorComparisonTool() {
                 {!isLoading && quotes.length > 0 && (
                   <div className="space-y-6">
                     {/* Vehicle Info Banner */}
-                    <div className="bg-gradient-to-r from-[#C98A1C]/10 to-[#E0A830]/5 border border-[#C98A1C]/20 rounded-xl p-4">
+                    <div className="bg-gradient-to-r from-[#38BDF8]/10 to-[#45B8F0]/5 border border-[#38BDF8]/20 rounded-xl p-4">
                       <div className="flex flex-wrap items-center gap-3 text-sm">
                         <span className="text-lg">
                           {vehicleInfo ? getVehicleTypeEmoji(vehicleInfo.type) : '🚗'}
@@ -1092,7 +1092,7 @@ export default function MotorComparisonTool() {
                           {vehicleInfo ? `${vehicleInfo.make} ${vehicleInfo.model}` : t('motor.vehicle')}
                         </span>
                         <span className="text-[#8A96A8]">|</span>
-                        <span className="text-[#C98A1C]">
+                        <span className="text-[#38BDF8]">
                           {t('motor.idvLabel')} {formatINR(metaInfo?.estimatedIDV ?? estimatedIDV)}
                         </span>
                         <span className="text-[#8A96A8]">|</span>
@@ -1100,7 +1100,7 @@ export default function MotorComparisonTool() {
                           {t('motor.zoneLabel')} {metaInfo?.zone ?? selectedZone} · {metaInfo?.year ?? selectedYear}
                         </span>
                         <span className="text-[#8A96A8]">|</span>
-                        <span className="text-[#C98A1C]">
+                        <span className="text-[#38BDF8]">
                           {t('motor.ncbLabelShort')} {metaInfo?.ncbDiscountPercent ?? 0}%
                         </span>
                       </div>
@@ -1114,10 +1114,10 @@ export default function MotorComparisonTool() {
                         transition={{ delay: 0.2 }}
                         className="relative"
                       >
-                        <div className="absolute inset-0 bg-gradient-to-r from-[#C98A1C] to-[#E0A830] rounded-xl blur-sm opacity-30" />
-                        <Card className={`relative ${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border-[#C98A1C]/50 shadow-xl`}>
+                        <div className="absolute inset-0 bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] rounded-xl blur-sm opacity-30" />
+                        <Card className={`relative ${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border-[#38BDF8]/50 shadow-xl`}>
                           <CardHeader className="pb-3">
-                            <CardTitle className="text-[#C98A1C] text-base flex items-center gap-2">
+                            <CardTitle className="text-[#38BDF8] text-base flex items-center gap-2">
                               <Sparkles className="w-5 h-5" />
                               {t('motor.smartAIRecommendation')}
                             </CardTitle>
@@ -1125,12 +1125,12 @@ export default function MotorComparisonTool() {
                           <CardContent className="space-y-4">
                             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                               {/* Winner */}
-                              <div className="bg-[#C98A1C]/10 border border-[#C98A1C]/20 rounded-lg p-3">
+                              <div className="bg-[#38BDF8]/10 border border-[#38BDF8]/20 rounded-lg p-3">
                                 <p className="text-[#8A96A8] text-xs flex items-center gap-1">
                                   <Trophy className="w-3 h-3" />
                                   {t('motor.bestValue')}
                                 </p>
-                                <p className="text-[#C98A1C] font-bold text-lg lg:text-2xl mt-1">{recommendation.winnerDisplayName || recommendation.winner}</p>
+                                <p className="text-[#38BDF8] font-bold text-lg lg:text-2xl mt-1">{recommendation.winnerDisplayName || recommendation.winner}</p>
                               </div>
                               {/* Cheapest */}
                               <div className="bg-emerald-500/10 border border-emerald-500/20 rounded-lg p-3">
@@ -1141,12 +1141,12 @@ export default function MotorComparisonTool() {
                                 <p className="text-emerald-400 font-bold text-lg lg:text-2xl mt-1">{recommendation.cheapestDisplayName || recommendation.cheapest}</p>
                               </div>
                               {/* Savings */}
-                              <div className="bg-[#C98A1C]/10 border border-[#C98A1C]/20 rounded-lg p-3">
-                                <p className="text-[#C98A1C]/70 text-xs flex items-center gap-1">
+                              <div className="bg-[#38BDF8]/10 border border-[#38BDF8]/20 rounded-lg p-3">
+                                <p className="text-[#38BDF8]/70 text-xs flex items-center gap-1">
                                   <ArrowDown className="w-3 h-3" />
                                   {t('motor.savingsVsTop')}
                                 </p>
-                                <p className="text-[#C98A1C] font-bold text-lg lg:text-2xl mt-1">{formatINR(recommendation.savingVsTop)}</p>
+                                <p className="text-[#38BDF8] font-bold text-lg lg:text-2xl mt-1">{formatINR(recommendation.savingVsTop)}</p>
                               </div>
                             </div>
 
@@ -1163,8 +1163,8 @@ export default function MotorComparisonTool() {
                             )}
 
                             {/* AI Tip */}
-                            <div className="bg-[#C98A1C]/5 border border-[#C98A1C]/10 rounded-lg p-3 flex items-start gap-2">
-                              <Sparkles className="w-4 h-4 text-[#C98A1C] mt-0.5 shrink-0" />
+                            <div className="bg-[#38BDF8]/5 border border-[#38BDF8]/10 rounded-lg p-3 flex items-start gap-2">
+                              <Sparkles className="w-4 h-4 text-[#38BDF8] mt-0.5 shrink-0" />
                               <p className="text-[#8A96A8] text-xs leading-relaxed">{recommendation.tip}</p>
                             </div>
                           </CardContent>
@@ -1179,8 +1179,8 @@ export default function MotorComparisonTool() {
                       transition={{ delay: 0.4 }}
                     >
                       <div className="flex items-center gap-2 mb-4">
-                        <IndianRupee className="w-5 h-5 text-[#C98A1C]" />
-                        <h3 className="text-[#C98A1C] text-base font-semibold">{t('motor.premiumBreakdownTitle')}</h3>
+                        <IndianRupee className="w-5 h-5 text-[#38BDF8]" />
+                        <h3 className="text-[#38BDF8] text-base font-semibold">{t('motor.premiumBreakdownTitle')}</h3>
                         <span className="text-[#8A96A8] text-xs ml-auto">{quotes.length} insurers · sorted by price</span>
                       </div>
                       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
@@ -1192,10 +1192,10 @@ export default function MotorComparisonTool() {
                           const borderClass = isCheapest
                             ? 'border-emerald-500/50 shadow-lg shadow-emerald-500/10'
                             : isBestValue
-                              ? 'border-[#C98A1C]/50 shadow-lg shadow-[#C98A1C]/15'
+                              ? 'border-[#38BDF8]/50 shadow-lg shadow-[#38BDF8]/15'
                               : isMostExpensive
                                 ? 'border-[#8A96A8]/20 opacity-75'
-                                : 'border-[#C98A1C]/20';
+                                : 'border-[#38BDF8]/20';
 
                           return (
                             <motion.div
@@ -1214,7 +1214,7 @@ export default function MotorComparisonTool() {
                                   </Badge>
                                 )}
                                 {isBestValue && !isCheapest && (
-                                  <Badge className="bg-[#C98A1C]/20 text-[#C98A1C] text-[10px] px-2 border-0">
+                                  <Badge className="bg-[#38BDF8]/20 text-[#38BDF8] text-[10px] px-2 border-0">
                                     <Sparkles className="w-3 h-3 mr-0.5" />
                                     Best Value
                                   </Badge>
@@ -1231,15 +1231,15 @@ export default function MotorComparisonTool() {
                                 <h4 className="text-white font-bold text-base leading-tight">
                                   {q.insurerDisplayName || q.insurer}
                                 </h4>
-                                <p className="text-[#C98A1C] font-bold text-2xl mt-1.5">
+                                <p className="text-[#38BDF8] font-bold text-2xl mt-1.5">
                                   {formatINR(q.totalPremium)}
                                 </p>
                                 <div className="flex items-center gap-2 mt-2">
-                                  <Badge variant="outline" className="border-[#C98A1C]/20 text-[#C98A1C] text-[10px] px-1.5">
+                                  <Badge variant="outline" className="border-[#38BDF8]/20 text-[#38BDF8] text-[10px] px-1.5">
                                     <CheckCircle2 className="w-3 h-3 mr-0.5" />
                                     CSR {q.csr}%
                                   </Badge>
-                                  <Badge variant="outline" className="border-[#C98A1C]/20 text-[#8A96A8] text-[10px] px-1.5">
+                                  <Badge variant="outline" className="border-[#38BDF8]/20 text-[#8A96A8] text-[10px] px-1.5">
                                     <Wrench className="w-3 h-3 mr-0.5" />
                                     {q.garages.toLocaleString()} garages
                                   </Badge>
@@ -1252,7 +1252,7 @@ export default function MotorComparisonTool() {
                               {/* Expand/Collapse Toggle */}
                               <button
                                 onClick={() => toggleCardExpand(q.insurerId)}
-                                className="w-full flex items-center justify-center gap-1.5 py-2 border-t border-[#C98A1C]/10 text-[#8A96A8] hover:text-[#C98A1C] hover:bg-[#C98A1C]/5 transition-colors text-xs"
+                                className="w-full flex items-center justify-center gap-1.5 py-2 border-t border-[#38BDF8]/10 text-[#8A96A8] hover:text-[#38BDF8] hover:bg-[#38BDF8]/5 transition-colors text-xs"
                               >
                                 {isExpanded ? 'Hide' : 'Show'} Breakdown
                                 <motion.div
@@ -1273,7 +1273,7 @@ export default function MotorComparisonTool() {
                                     transition={{ duration: 0.25 }}
                                     className="overflow-hidden"
                                   >
-                                    <div className="px-4 pb-4 space-y-1.5 border-t border-[#C98A1C]/10 pt-3">
+                                    <div className="px-4 pb-4 space-y-1.5 border-t border-[#38BDF8]/10 pt-3">
                                       <BreakdownRow label={t('motor.basicOD')} value={formatINR(q.basicOD)} />
                                       {q.ncbDiscount > 0 && (
                                         <BreakdownRow label={t('motor.ncbDiscount')} value={`- ${formatINR(q.ncbDiscount)}`} className="text-emerald-400" />
@@ -1281,7 +1281,7 @@ export default function MotorComparisonTool() {
                                       <BreakdownRow label={t('motor.odAfterNCB')} value={formatINR(q.odAfterNCB)} />
                                       {q.addOns.length > 0 && (
                                         <>
-                                          <div className="border-t border-[#C98A1C]/8 pt-1.5 mt-1">
+                                          <div className="border-t border-[#38BDF8]/8 pt-1.5 mt-1">
                                             <span className="text-[#8A96A8] text-[10px] font-medium uppercase tracking-wide">Add-ons</span>
                                           </div>
                                           {q.addOns.map((addon, aIdx) => (
@@ -1294,9 +1294,9 @@ export default function MotorComparisonTool() {
                                       <BreakdownRow label={t('motor.paCover')} value={formatINR(q.paCover)} />
                                       <BreakdownRow label={t('motor.netPremium')} value={formatINR(q.netPremium)} bold />
                                       <BreakdownRow label={t('motor.gst18')} value={formatINR(q.gst)} className="text-[#8A96A8]" />
-                                      <div className="border-t border-[#C98A1C]/20 pt-2 mt-2 flex justify-between items-center">
-                                        <span className="text-[#C98A1C] font-bold text-sm">{t('motor.totalPremium')}</span>
-                                        <span className="text-[#C98A1C] font-bold text-lg">{formatINR(q.totalPremium)}</span>
+                                      <div className="border-t border-[#38BDF8]/20 pt-2 mt-2 flex justify-between items-center">
+                                        <span className="text-[#38BDF8] font-bold text-sm">{t('motor.totalPremium')}</span>
+                                        <span className="text-[#38BDF8] font-bold text-lg">{formatINR(q.totalPremium)}</span>
                                       </div>
                                     </div>
                                   </motion.div>
@@ -1327,7 +1327,7 @@ export default function MotorComparisonTool() {
                         <CheckCircle2 className="w-3 h-3 mr-1" />
                         {t('motor.irdaiVerifiedRates')}
                       </Badge>
-                      <Badge className="bg-[#C98A1C]/10 text-[#C98A1C] border-[#C98A1C]/20 text-xs px-3 py-1">
+                      <Badge className="bg-[#38BDF8]/10 text-[#38BDF8] border-[#38BDF8]/20 text-xs px-3 py-1">
                         <Clock className="w-3 h-3 mr-1" />
                         {t('motor.updatedLabel')} {metaInfo?.generatedAt ? new Date(metaInfo.generatedAt).toLocaleDateString('en-IN', {timeZone: 'Asia/Kolkata',  month: 'short', year: 'numeric' }) : 'Mar 2026'}
                       </Badge>
@@ -1343,8 +1343,8 @@ export default function MotorComparisonTool() {
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ delay: 0.6 }}
                     >
-                      <Card className="bg-gradient-to-r from-[#C98A1C]/10 to-[#E0A830]/5 border-[#C98A1C]/30 overflow-hidden relative">
-                        <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#C98A1C] to-[#E0A830]" />
+                      <Card className="bg-gradient-to-r from-[#38BDF8]/10 to-[#45B8F0]/5 border-[#38BDF8]/30 overflow-hidden relative">
+                        <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#38BDF8] to-[#45B8F0]" />
                         <CardContent className="p-6 text-center space-y-4">
                           <h3 className="text-white font-bold text-lg lg:text-2xl">
                             {t('motor.getQuoteWhatsApp')}
@@ -1368,12 +1368,12 @@ export default function MotorComparisonTool() {
 
                     {/* Accuracy Disclaimer */}
                     <div
-                      className={`${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border border-[#C98A1C]/10 rounded-lg p-4`}
+                      className={`${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border border-[#38BDF8]/10 rounded-lg p-4`}
                     >
                       <div className="flex items-start gap-2">
                         <Info className="w-4 h-4 text-[#8A96A8] mt-0.5 shrink-0" />
                         <p className="text-[#8A96A8] text-[11px] lg:text-sm leading-relaxed">
-                          <strong className="text-[#C98A1C]">Disclaimer:</strong> {t('motor.disclaimerText')}
+                          <strong className="text-[#38BDF8]">Disclaimer:</strong> {t('motor.disclaimerText')}
                         </p>
                       </div>
                     </div>
@@ -1394,9 +1394,9 @@ export default function MotorComparisonTool() {
 
                 {/* No Results */}
                 {!isLoading && quotes.length === 0 && currentStep === 3 && (
-                  <Card className={`${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border-[#C98A1C]/20 shadow-xl`}>
+                  <Card className={`${isDark ? 'bg-[#0A0E18]' : 'bg-white'} border-[#38BDF8]/20 shadow-xl`}>
                     <CardContent className="p-8 text-center">
-                      <AlertTriangle className="w-12 h-12 text-[#C98A1C] mx-auto mb-4" />
+                      <AlertTriangle className="w-12 h-12 text-[#38BDF8] mx-auto mb-4" />
                       <h3 className="text-white font-semibold text-lg mb-2">{t('motor.noQuotesFound')}</h3>
                       <p className="text-[#8A96A8] text-sm mb-4">
                         {t('motor.noQuotesDesc')}

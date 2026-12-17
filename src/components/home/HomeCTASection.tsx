@@ -33,23 +33,23 @@ export default function HomeCTASection() {
   ];
 
   return (
-    <section className="section-premium nl-dark relative bg-[#0C1712] text-[#F5F4ED] overflow-hidden">
+    <section className="section-premium nl-dark relative bg-[#0A1128] text-[#F5F8FF] overflow-hidden">
       {/* Premium layered background */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {/* Single subtle sienna glow — top center */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-[#0C6B4F]/[0.18] rounded-full blur-[150px]" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-[#1D5CFF]/[0.18] rounded-full blur-[150px]" />
         {/* Subtle grid pattern */}
         <div
           className="absolute inset-0 opacity-[0.03]"
           style={{
-            backgroundImage: `radial-gradient(circle at 1px 1px, rgba(245,244,237,0.35) 1px, transparent 0)`,
+            backgroundImage: `radial-gradient(circle at 1px 1px, rgba(245, 248, 255,0.35) 1px, transparent 0)`,
             backgroundSize: '40px 40px',
           }}
         />
       </div>
 
       {/* Top gradient edge */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[rgba(245,244,237,0.08)] to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[rgba(245, 248, 255,0.08)] to-transparent" />
 
       <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -81,22 +81,22 @@ export default function HomeCTASection() {
 
           {/* Icon */}
           <motion.div
-            className="inline-flex p-4 bg-white/[0.06] backdrop-blur-sm rounded-2xl border border-[rgba(201,138,28,0.30)] mb-8"
+            className="inline-flex p-4 bg-white/[0.06] backdrop-blur-sm rounded-2xl border border-[rgba(56, 189, 248,0.30)] mb-8"
             initial={{ scale: 0.8, opacity: 0 }}
             whileInView={{ scale: 1, opacity: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1, duration: 0.5 }}
           >
-            <Shield className="h-10 w-10 text-[#F5F4ED]" strokeWidth={1.8} />
+            <Shield className="h-10 w-10 text-[#F5F8FF]" strokeWidth={1.8} />
           </motion.div>
 
           {/* Headline — v19 display serif */}
-          <h2 className="nl-h2 text-[#F5F4ED]! mb-6">
+          <h2 className="nl-h2 text-[#F5F8FF]! mb-6">
             {heading}{' '}
             <span className="text-accent-gradient">{headingAccent}</span>
           </h2>
 
-          <p className="text-lead-premium text-[#68756D] mb-12 max-w-2xl mx-auto">
+          <p className="text-lead-premium text-[#5A6B85] mb-12 max-w-2xl mx-auto">
             {subtitle}
           </p>
 
@@ -131,7 +131,7 @@ export default function HomeCTASection() {
 
           {/* Trust Indicators */}
           <motion.div
-            className="mt-16 pt-10 border-t border-[rgba(201,138,28,0.25)]"
+            className="mt-16 pt-10 border-t border-[rgba(56, 189, 248,0.25)]"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
@@ -140,8 +140,8 @@ export default function HomeCTASection() {
             <div className="flex flex-wrap justify-center gap-x-8 gap-y-4">
               {trustIndicators.map((indicator, index) => (
                 <div key={index} className="flex items-center gap-2.5">
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#C98A1C] shadow-[0_0_6px_rgba(201,138,28,0.45)]" />
-                  <span className="text-sm text-[#F5F4ED]/70 font-body tracking-[-0.01em]">
+                  <div className="w-1.5 h-1.5 rounded-full bg-[#38BDF8] shadow-[0_0_6px_rgba(56, 189, 248,0.45)]" />
+                  <span className="text-sm text-[#F5F8FF]/70 font-body tracking-[-0.01em]">
                     {isHindi ? indicator.hi : isEnglish ? indicator.en : indicator.hg}
                   </span>
                 </div>
@@ -154,7 +154,7 @@ export default function HomeCTASection() {
       </div>
 
       {/* Bottom gradient edge */}
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[rgba(245,244,237,0.08)] to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[rgba(245, 248, 255,0.08)] to-transparent" />
     </section>
   );
 }

@@ -143,7 +143,7 @@ function StatCard({
 
   return (
     <motion.div
-      className="group relative rounded-2xl p-6 sm:p-7 bg-white/[0.06] dark:bg-white/[0.06] bg-[#F5F4F0] dark:backdrop-blur-sm border border-[#C98A1C]/15 dark:border-[#C98A1C]/15 text-center transition-all duration-300 hover:bg-white/[0.1] dark:hover:bg-white/[0.1] hover:bg-[#FDF0D5] hover:border-[#C98A1C]/25 hover:shadow-lg hover:shadow-[#C98A1C]/5"
+      className="group relative rounded-2xl p-6 sm:p-7 bg-white/[0.06] dark:bg-white/[0.06] bg-[#EEF1F7] dark:backdrop-blur-sm border border-[#38BDF8]/15 dark:border-[#38BDF8]/15 text-center transition-all duration-300 hover:bg-white/[0.1] dark:hover:bg-white/[0.1] hover:bg-[#FDF0D5] hover:border-[#38BDF8]/25 hover:shadow-lg hover:shadow-[#38BDF8]/5"
       variants={cardVariants}
       custom={index}
     >
@@ -151,7 +151,7 @@ function StatCard({
       <div
         className="absolute top-0 left-1/2 -translate-x-1/2 w-16 h-px opacity-0 group-hover:opacity-100 transition-opacity duration-500"
         style={{
-          background: 'linear-gradient(90deg, transparent, rgba(201, 138, 28, 0.6), transparent)',
+          background: 'linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.6), transparent)',
         }}
       />
 
@@ -160,20 +160,20 @@ function StatCard({
         <div
           className="w-12 h-12 rounded-xl flex items-center justify-center transition-transform duration-300 group-hover:scale-110"
           style={{
-            background: 'linear-gradient(135deg, rgba(201, 138, 28, 0.15), rgba(10, 19, 48, 0.15))',
-            border: '1px solid rgba(201, 138, 28, 0.2)',
+            background: 'linear-gradient(135deg, rgba(56, 189, 248, 0.15), rgba(10, 19, 48, 0.15))',
+            border: '1px solid rgba(56, 189, 248, 0.2)',
           }}
         >
-          <Icon className="w-5 h-5 text-[#C98A1C]" aria-hidden="true" />
+          <Icon className="w-5 h-5 text-[#38BDF8]" aria-hidden="true" />
         </div>
       </div>
 
       {/* Animated number */}
       <span
         ref={ref}
-        className="block text-3xl sm:text-4xl font-extrabold text-[#C98A1C] tabular-nums font-heading leading-tight"
+        className="block text-3xl sm:text-4xl font-extrabold text-[#38BDF8] tabular-nums font-heading leading-tight"
         style={{
-          textShadow: '0 0 20px rgba(201, 138, 28, 0.2), 0 0 40px rgba(201, 138, 28, 0.06)',
+          textShadow: '0 0 20px rgba(56, 189, 248, 0.2), 0 0 40px rgba(56, 189, 248, 0.06)',
         }}
       >
         {prefix}
@@ -203,8 +203,8 @@ export default function StatsSection() {
       className="relative py-20 sm:py-24 lg:py-28 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(165deg, #07231A 0%, #0A1F3D 40%, #081221 100%)'
-          : 'linear-gradient(165deg, #F5F1E6 0%, #FDF0D5 40%, #FEF7E8 100%)',
+          ? 'linear-gradient(165deg, #071426 0%, #0A1F3D 40%, #081221 100%)'
+          : 'linear-gradient(165deg, #E7ECF4 0%, #FDF0D5 40%, #FEF7E8 100%)',
       }}
     >
       {/* Subtle noise texture */}
@@ -223,19 +223,19 @@ export default function StatsSection() {
         <div
           className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[400px] opacity-12"
           style={{
-            background: 'radial-gradient(ellipse at center, rgba(244, 180, 0, 0.1) 0%, transparent 70%)',
+            background: 'radial-gradient(ellipse at center, rgba(56, 189, 248, 0.1) 0%, transparent 70%)',
           }}
         />
         <div
           className="absolute bottom-0 left-0 w-[500px] h-[300px] opacity-8"
           style={{
-            background: 'radial-gradient(ellipse at center, rgba(12, 107, 79, 0.15) 0%, transparent 70%)',
+            background: 'radial-gradient(ellipse at center, rgba(29, 92, 255, 0.15) 0%, transparent 70%)',
           }}
         />
         <div
           className="absolute top-1/2 right-0 w-[400px] h-[400px] opacity-6"
           style={{
-            background: 'radial-gradient(ellipse at center, rgba(244, 180, 0, 0.08) 0%, transparent 70%)',
+            background: 'radial-gradient(ellipse at center, rgba(56, 189, 248, 0.08) 0%, transparent 70%)',
           }}
         />
       </div>
@@ -249,18 +249,18 @@ export default function StatsSection() {
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
-          <div className="inline-flex items-center gap-2 bg-white/[0.06] dark:bg-white/[0.06] bg-[#FEF7E8] backdrop-blur-sm border border-[#C98A1C]/15 dark:border-[#C98A1C]/15 rounded-full px-4 py-1.5 mb-6">
-            <TrendingUp className="w-4 h-4 text-[#C98A1C]" />
+          <div className="inline-flex items-center gap-2 bg-white/[0.06] dark:bg-white/[0.06] bg-[#FEF7E8] backdrop-blur-sm border border-[#38BDF8]/15 dark:border-[#38BDF8]/15 rounded-full px-4 py-1.5 mb-6">
+            <TrendingUp className="w-4 h-4 text-[#38BDF8]" />
             <span className="text-xs sm:text-sm text-white/70 dark:text-white/70 text-[#6B7280] font-medium">{t('stats.badge')}</span>
           </div>
           <h2
-            className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white dark:text-white text-[#06140E] tracking-tight font-heading"
+            className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white dark:text-white text-[#060D1F] tracking-tight font-heading"
           >
             Paliwal Secure{' '}
             <span
-              className="text-[#C98A1C] inline-block"
+              className="text-[#38BDF8] inline-block"
               style={{
-                textShadow: '0 0 30px rgba(201, 138, 28, 0.25), 0 0 60px rgba(201, 138, 28, 0.08)',
+                textShadow: '0 0 30px rgba(56, 189, 248, 0.25), 0 0 60px rgba(56, 189, 248, 0.08)',
               }}
             >
               AI in Numbers
@@ -303,7 +303,7 @@ export default function StatsSection() {
           <div
             className="h-px w-48 sm:w-64"
             style={{
-              background: 'linear-gradient(90deg, transparent, rgba(201, 138, 28, 0.4), transparent)',
+              background: 'linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.4), transparent)',
             }}
           />
         </motion.div>

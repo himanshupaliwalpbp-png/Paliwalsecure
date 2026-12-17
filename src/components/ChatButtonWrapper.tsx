@@ -64,8 +64,8 @@ function QuickPill({
       onClick={onClick}
       disabled={disabled}
       className="flex items-center gap-1 px-3 py-1.5 rounded-full text-[11px] font-medium
-                 dark:bg-[#06140E] bg-sky-50 dark:text-[#8A96A8] text-slate-600 border border-[#C98A1C]/15
-                 hover:bg-[#C98A1C]/10 hover:border-[#C98A1C]/30 hover:text-[#C98A1C]
+                 dark:bg-[#060D1F] bg-sky-50 dark:text-[#8A96A8] text-slate-600 border border-[#38BDF8]/15
+                 hover:bg-[#38BDF8]/10 hover:border-[#38BDF8]/30 hover:text-[#38BDF8]
                  transition-all duration-200 shrink-0
                  disabled:opacity-40 disabled:cursor-not-allowed
                  active:scale-95 whitespace-nowrap"
@@ -187,18 +187,18 @@ export default function ChatButtonWrapper() {
             exit={{ scale: 0, opacity: 0 }}
             transition={{ type: 'spring', stiffness: 260, damping: 20 }}
             onClick={() => setOpen(true)}
-            className="fixed bottom-20 md:bottom-8 right-4 md:right-8 z-[60] w-14 h-14 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] shadow-xl shadow-[#C98A1C]/30 hover:shadow-[#C98A1C]/50 flex items-center justify-center cursor-pointer transition-shadow duration-300 group"
+            className="fixed bottom-20 md:bottom-8 right-4 md:right-8 z-[60] w-14 h-14 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] shadow-xl shadow-[#38BDF8]/30 hover:shadow-[#38BDF8]/50 flex items-center justify-center cursor-pointer transition-shadow duration-300 group"
             aria-label="Chat with InsureGPT"
             data-insuregpt-trigger
           >
             {/* Pulse animation — gold glow */}
-            <span className="absolute inset-0 rounded-full animate-ping bg-[#C98A1C]/20" />
-            <span className="absolute -inset-1 rounded-full animate-pulse bg-[#C98A1C]/10" />
+            <span className="absolute inset-0 rounded-full animate-ping bg-[#38BDF8]/20" />
+            <span className="absolute -inset-1 rounded-full animate-pulse bg-[#38BDF8]/10" />
 
             <MessageCircle className="w-6 h-6 text-[#060B1E] relative z-10 group-hover:scale-110 transition-transform duration-200" />
 
             {/* Green online dot */}
-            <span className="absolute bottom-0.5 right-0.5 w-3 h-3 bg-[#22C55E] rounded-full border-2 border-[#C98A1C] z-10" />
+            <span className="absolute bottom-0.5 right-0.5 w-3 h-3 bg-[#22C55E] rounded-full border-2 border-[#38BDF8] z-10" />
 
             <span className="sr-only">Chat with InsureGPT</span>
           </motion.button>
@@ -208,25 +208,25 @@ export default function ChatButtonWrapper() {
       {/* ── Chat Dialog ─────────────────────────────────────────────────── */}
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent
-          className="glass-card border-[#C98A1C]/30 dark:bg-[#06140E]/95 bg-white/95 backdrop-blur-xl dark:text-white text-slate-900 p-0 gap-0 overflow-hidden flex flex-col top-auto left-0 right-0 bottom-0 translate-x-0 translate-y-0 h-[85dvh] max-w-full rounded-t-2xl rounded-b-none sm:top-[50%] sm:left-[50%] sm:right-auto sm:bottom-auto sm:translate-x-[-50%] sm:translate-y-[-50%] sm:h-auto sm:max-h-[80vh] sm:max-w-lg sm:rounded-2xl"
+          className="glass-card border-[#38BDF8]/30 dark:bg-[#060D1F]/95 bg-white/95 backdrop-blur-xl dark:text-white text-slate-900 p-0 gap-0 overflow-hidden flex flex-col top-auto left-0 right-0 bottom-0 translate-x-0 translate-y-0 h-[85dvh] max-w-full rounded-t-2xl rounded-b-none sm:top-[50%] sm:left-[50%] sm:right-auto sm:bottom-auto sm:translate-x-[-50%] sm:translate-y-[-50%] sm:h-auto sm:max-h-[80vh] sm:max-w-lg sm:rounded-2xl"
           showCloseButton={false}
         >
           {/* ── Chat Header ── */}
           <DialogHeader className="p-0">
-            <div className="relative bg-gradient-to-r from-slate-100 via-sky-50 to-slate-100 dark:from-[#06140E] dark:via-[#0F1C40] dark:to-[#06140E] px-4 py-3 border-b border-[#C98A1C]/20">
+            <div className="relative bg-gradient-to-r from-slate-100 via-sky-50 to-slate-100 dark:from-[#060D1F] dark:via-[#0F1C40] dark:to-[#060D1F] px-4 py-3 border-b border-[#38BDF8]/20">
               {/* Decorative circles */}
-              <div className="absolute -top-8 -right-8 w-24 h-24 bg-[#C98A1C]/5 rounded-full" />
-              <div className="absolute -bottom-6 -left-6 w-20 h-20 bg-[#C98A1C]/5 rounded-full" />
+              <div className="absolute -top-8 -right-8 w-24 h-24 bg-[#38BDF8]/5 rounded-full" />
+              <div className="absolute -bottom-6 -left-6 w-20 h-20 bg-[#38BDF8]/5 rounded-full" />
 
               <div className="relative z-10 flex items-center justify-between">
                 {/* Left: Avatar + Info */}
                 <div className="flex items-center gap-3">
                   <div className="relative">
-                    <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shadow-lg shadow-[#C98A1C]/20">
+                    <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center shadow-lg shadow-[#38BDF8]/20">
                       <Bot className="w-5 h-5 text-[#060B1E]" />
                     </div>
                     {/* Online status indicator */}
-                    <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-[#22C55E] rounded-full border-2 dark:border-[#06140E] border-white" />
+                    <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-[#22C55E] rounded-full border-2 dark:border-[#060D1F] border-white" />
                   </div>
                   <div>
                     <DialogTitle className="text-base font-bold dark:text-white text-slate-900 leading-tight">
@@ -257,7 +257,7 @@ export default function ChatButtonWrapper() {
           </DialogHeader>
 
           {/* ── Quick Pills ── */}
-          <div className="px-4 py-2.5 border-b border-[#C98A1C]/10 dark:bg-[#060B1E]/50 bg-slate-100/50 flex gap-1.5 overflow-x-auto scrollbar-none">
+          <div className="px-4 py-2.5 border-b border-[#38BDF8]/10 dark:bg-[#060B1E]/50 bg-slate-100/50 flex gap-1.5 overflow-x-auto scrollbar-none">
             <QuickPill
               label={t('v2.chat.pillHealth')}
               onClick={() => handleQuickPill('Health Insurance')}
@@ -290,7 +290,7 @@ export default function ChatButtonWrapper() {
                 >
                   {/* Avatar */}
                   {msg.role === 'bot' ? (
-                    <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0 shadow-md shadow-[#C98A1C]/15">
+                    <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center shrink-0 shadow-md shadow-[#38BDF8]/15">
                       <Bot className="w-4 h-4 text-[#060B1E]" />
                     </div>
                   ) : (
@@ -303,8 +303,8 @@ export default function ChatButtonWrapper() {
                   <div
                     className={`max-w-[80%] break-words rounded-2xl px-4 py-2.5 text-[13.5px] leading-relaxed ${
                       msg.role === 'user'
-                        ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#060B1E] rounded-tr-sm shadow-md shadow-[#C98A1C]/15'
-                        : 'dark:bg-[#06140E] bg-sky-50 border border-[#C98A1C]/15 dark:text-[#8A96A8] text-slate-600 rounded-tl-sm'
+                        ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060B1E] rounded-tr-sm shadow-md shadow-[#38BDF8]/15'
+                        : 'dark:bg-[#060D1F] bg-sky-50 border border-[#38BDF8]/15 dark:text-[#8A96A8] text-slate-600 rounded-tl-sm'
                     }`}
                   >
                     {msg.content}
@@ -315,15 +315,15 @@ export default function ChatButtonWrapper() {
               {/* Typing indicator */}
               {isTyping && (
                 <div className="flex items-start gap-2.5">
-                  <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0 shadow-md shadow-[#C98A1C]/15">
+                  <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center shrink-0 shadow-md shadow-[#38BDF8]/15">
                     <Bot className="w-4 h-4 text-[#060B1E]" />
                   </div>
-                  <div className="dark:bg-[#06140E] bg-sky-50 border border-[#C98A1C]/15 rounded-2xl rounded-tl-sm px-4 py-3">
+                  <div className="dark:bg-[#060D1F] bg-sky-50 border border-[#38BDF8]/15 rounded-2xl rounded-tl-sm px-4 py-3">
                     <div className="flex items-center gap-1.5">
                       {[0, 1, 2].map((i) => (
                         <motion.span
                           key={i}
-                          className="w-2 h-2 rounded-full bg-[#C98A1C]"
+                          className="w-2 h-2 rounded-full bg-[#38BDF8]"
                           animate={{ opacity: [0.3, 1, 0.3], scale: [0.8, 1.2, 0.8] }}
                           transition={{
                             duration: 1.2,
@@ -342,7 +342,7 @@ export default function ChatButtonWrapper() {
           </div>
 
           {/* ── Input Area ── */}
-          <div className="px-4 py-3 border-t border-[#C98A1C]/15 dark:bg-[#06140E]/80 bg-white/80">
+          <div className="px-4 py-3 border-t border-[#38BDF8]/15 dark:bg-[#060D1F]/80 bg-white/80">
             <form onSubmit={handleSubmit} className="flex items-center gap-2">
               <Input
                 ref={inputRef}
@@ -350,13 +350,13 @@ export default function ChatButtonWrapper() {
                 onChange={(e) => setInputValue(e.target.value)}
                 placeholder={t('v2.chat.placeholder')}
                 disabled={isTyping}
-                className="flex-1 h-10 rounded-full text-sm border-[#C98A1C]/20 dark:bg-[#060B1E] bg-slate-100 dark:text-white text-slate-900 dark:placeholder:text-[#8A96A8]/50 placeholder:text-slate-400 focus-visible:ring-[#C98A1C]/30 focus-visible:border-[#C98A1C]/40 px-4"
+                className="flex-1 h-10 rounded-full text-sm border-[#38BDF8]/20 dark:bg-[#060B1E] bg-slate-100 dark:text-white text-slate-900 dark:placeholder:text-[#8A96A8]/50 placeholder:text-slate-400 focus-visible:ring-[#38BDF8]/30 focus-visible:border-[#38BDF8]/40 px-4"
               />
               <Button
                 type="submit"
                 size="icon"
                 disabled={!inputValue.trim() || isTyping}
-                className="h-10 w-10 rounded-full bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#060B1E] shadow-lg shadow-[#C98A1C]/20 disabled:opacity-40 shrink-0 transition-all duration-200 hover:shadow-[#C98A1C]/40"
+                className="h-10 w-10 rounded-full bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060B1E] shadow-lg shadow-[#38BDF8]/20 disabled:opacity-40 shrink-0 transition-all duration-200 hover:shadow-[#38BDF8]/40"
                 aria-label="Send message"
               >
                 <Send className="w-4 h-4" />
@@ -365,7 +365,7 @@ export default function ChatButtonWrapper() {
 
             {/* Footer note */}
             <div className="flex items-center justify-center gap-2 mt-2">
-              <Sparkles className="w-2.5 h-2.5 text-[#C98A1C]" />
+              <Sparkles className="w-2.5 h-2.5 text-[#38BDF8]" />
               <span className="text-[9px] dark:text-[#8A96A8] text-slate-400/60">
                 IRDAI Registered POSP • AI Powered
               </span>

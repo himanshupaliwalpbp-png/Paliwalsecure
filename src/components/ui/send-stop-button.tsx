@@ -19,9 +19,9 @@ type SendStopButtonProps = {
 
 /* ────────────────────────────────────────────────────────────────────────────
    SendStopButton — Morphs between Send and Loading Spinner when AI is answering
-   Loading state: Gold (#C98A1C) spinner with stop-on-click
+   Loading state: Gold (#38BDF8) spinner with stop-on-click
    Idle state: Gold-themed send button with hover animation
-   Brand colors: Gold (#C98A1C) accent, Cyan (#7ED3E6) glow
+   Brand colors: Gold (#38BDF8) accent, Cyan (#7DD3FC) glow
    ──────────────────────────────────────────────────────────────────────────── */
 
 export const SendStopButton = ({
@@ -37,8 +37,8 @@ export const SendStopButton = ({
         onClick={onStop}
         className={cn(
           'relative overflow-hidden border shadow group',
-          'border-[#C98A1C]/40 text-[#C98A1C] bg-[#C98A1C]/10',
-          'hover:bg-[#C98A1C]/20 hover:border-[#C98A1C]/60',
+          'border-[#38BDF8]/40 text-[#38BDF8] bg-[#38BDF8]/10',
+          'hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/60',
           'h-10 w-10 rounded-xl shrink-0 transition-all duration-300 px-0',
           rest.className,
         )}
@@ -57,17 +57,17 @@ export const SendStopButton = ({
       className={cn(
         'relative overflow-hidden border shadow group',
         // light mode
-        'border-[#C98A1C]/30 text-[#C98A1C] bg-[#C98A1C]/8',
+        'border-[#38BDF8]/30 text-[#38BDF8] bg-[#38BDF8]/8',
         // dark mode
-        'dark:border-[#C98A1C]/30 dark:text-[#C98A1C] dark:bg-[#C98A1C]/10',
-        'hover:bg-[#C98A1C]/20 hover:border-[#C98A1C]/50',
-        'dark:hover:bg-[#C98A1C]/20 dark:hover:border-[#C98A1C]/50',
+        'dark:border-[#38BDF8]/30 dark:text-[#38BDF8] dark:bg-[#38BDF8]/10',
+        'hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50',
+        'dark:hover:bg-[#38BDF8]/20 dark:hover:border-[#38BDF8]/50',
         'h-10 w-10 rounded-xl shrink-0 transition-all duration-300 px-0',
         rest.className,
       )}
       aria-label="Send message"
     >
-      <span className="absolute inset-0 rounded-sm flex items-center justify-center size-full duration-700 ease-[cubic-bezier(0.50,0.20,0,1)] -translate-x-full group-hover:translate-x-0 bg-[#C98A1C] dark:bg-[#C98A1C] text-[#06140E] dark:text-[#06140E]">
+      <span className="absolute inset-0 rounded-sm flex items-center justify-center size-full duration-700 ease-[cubic-bezier(0.50,0.20,0,1)] -translate-x-full group-hover:translate-x-0 bg-[#38BDF8] dark:bg-[#38BDF8] text-[#060D1F] dark:text-[#060D1F]">
         <IoSend size="18" />
       </span>
       <span className="absolute flex items-center justify-center w-full h-full transition-all duration-500 ease-out transform group-hover:translate-x-full">
@@ -97,8 +97,8 @@ export const InlineSendStopButton = ({
         onClick={onStop}
         className={cn(
           'h-10 w-10 rounded-xl shrink-0 transition-all duration-300 px-0',
-          'border border-[#C98A1C]/40 text-[#C98A1C] bg-[#C98A1C]/10',
-          'hover:bg-[#C98A1C]/20 hover:border-[#C98A1C]/60',
+          'border border-[#38BDF8]/40 text-[#38BDF8] bg-[#38BDF8]/10',
+          'hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/60',
           rest.className,
         )}
         aria-label="Stop generating"
@@ -114,8 +114,8 @@ export const InlineSendStopButton = ({
       type="submit"
       className={cn(
         'h-10 w-10 rounded-xl shrink-0 transition-all duration-300 px-0',
-        'border border-[#C98A1C]/30 text-[#C98A1C] bg-[#C98A1C]/10',
-        'hover:bg-[#C98A1C]/20 hover:border-[#C98A1C]/50',
+        'border border-[#38BDF8]/30 text-[#38BDF8] bg-[#38BDF8]/10',
+        'hover:bg-[#38BDF8]/20 hover:border-[#38BDF8]/50',
         rest.className,
       )}
       aria-label="Send message"

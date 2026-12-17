@@ -857,7 +857,7 @@ function MotorTab() {
             {/* Calculate button */}
             <Button
               onClick={calculate}
-              className="w-full bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#0F1C40] text-white rounded-xl h-12 text-base font-semibold gap-2 shadow-lg shadow-[#C98A1C]/20 transition-all duration-300"
+              className="w-full bg-gradient-to-r from-[#38BDF8] to-[#060D1F] hover:from-[#060D1F] hover:to-[#0F1C40] text-white rounded-xl h-12 text-base font-semibold gap-2 shadow-lg shadow-[#38BDF8]/20 transition-all duration-300"
             >
               <Calculator className="w-4 h-4" />
               Calculate {isHindi ? 'मोटर प्रीमियम' : 'Motor Premium'}
@@ -936,7 +936,7 @@ export default function PremiumCalculator() {
           </TabsTrigger>
           <TabsTrigger
             value="motor"
-            className="text-xs sm:text-sm py-2.5 gap-1.5 rounded-lg data-[state=active]:bg-gradient-to-r data-[state=active]:from-amber-500 data-[state=active]:to-orange-600 data-[state=active]:text-white data-[state=active]:shadow-md data-[state=active]:shadow-amber-500/20 transition-all duration-300"
+            className="text-xs sm:text-sm py-2.5 gap-1.5 rounded-lg data-[state=active]:bg-gradient-to-r data-[state=active]:from-amber-500 data-[state=active]:to-orange-600 data-[state=active]:text-white data-[state=active]:shadow-md data-[state=active]:shadow-[#1D5CFF]/25 transition-all duration-300"
           >
             <Car className="w-4 h-4" />
             <span className="hidden sm:inline">Motor</span>

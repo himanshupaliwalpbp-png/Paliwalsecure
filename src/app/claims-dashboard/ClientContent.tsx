@@ -51,7 +51,7 @@ const complaintReasons = [
   { reason: 'Claim repudiation / delay', percentage: 69, color: '#EF4444' },
   { reason: 'Policy servicing issues', percentage: 15, color: '#F97316' },
   { reason: 'Premium / refund disputes', percentage: 10, color: '#FBBF24' },
-  { reason: 'Mis-selling / transparency', percentage: 6, color: '#C98A1C' },
+  { reason: 'Mis-selling / transparency', percentage: 6, color: '#38BDF8' },
 ];
 
 const pendingGrievancesData = [
@@ -147,7 +147,7 @@ export default function ClaimsDashboardPage() {
           <Card className="bg-white/90 dark:bg-white/10 border-slate-200 dark:border-white/10 backdrop-blur-sm">
             <CardHeader className="pb-2">
               <CardTitle className="text-sm font-medium text-slate-500 dark:text-slate-400 flex items-center gap-2">
-                <FileCheck className="h-4 w-4 text-teal-700 dark:text-[#00A9A6]" /> Claims Settled (FY25)
+                <FileCheck className="h-4 w-4 text-teal-700 dark:text-[#0EA5E9]" /> Claims Settled (FY25)
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -192,7 +192,7 @@ export default function ClaimsDashboardPage() {
           <Card className="bg-white/90 dark:bg-white/10 border-slate-200 dark:border-white/10 backdrop-blur-sm">
             <CardHeader className="pb-2">
               <CardTitle className="text-sm font-medium text-slate-500 dark:text-slate-400 flex items-center gap-2">
-                <ThumbsUp className="h-4 w-4 text-teal-700 dark:text-[#00A9A6]" /> Average Claim Payout
+                <ThumbsUp className="h-4 w-4 text-teal-700 dark:text-[#0EA5E9]" /> Average Claim Payout
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -240,7 +240,7 @@ export default function ClaimsDashboardPage() {
                           }}
                         />
                         <Legend />
-                        <Bar yAxisId="left" dataKey="claimsSettled" name="Claims Settled" fill="#0d9488" radius={[4, 4, 0, 0]} />
+                        <Bar yAxisId="left" dataKey="claimsSettled" name="Claims Settled" fill="#0891B2" radius={[4, 4, 0, 0]} />
                         <Line yAxisId="right" type="monotone" dataKey="settlementRatio" name="Settlement Ratio %" stroke="#F97316" strokeWidth={3} />
                       </ComposedChart>
                     </ResponsiveContainer>
@@ -269,8 +269,8 @@ export default function ClaimsDashboardPage() {
                           }}
                         />
                         <Legend />
-                        <Bar yAxisId="left" dataKey="totalPayout" name="Total Payout (₹ Cr)" fill="#10B981" radius={[4, 4, 0, 0]} />
-                        <Line yAxisId="right" type="monotone" dataKey="avgPayout" name="Avg Payout (₹)" stroke="#C98A1C" strokeWidth={3} />
+                        <Bar yAxisId="left" dataKey="totalPayout" name="Total Payout (₹ Cr)" fill="#103DB9" radius={[4, 4, 0, 0]} />
+                        <Line yAxisId="right" type="monotone" dataKey="avgPayout" name="Avg Payout (₹)" stroke="#38BDF8" strokeWidth={3} />
                       </ComposedChart>
                     </ResponsiveContainer>
                   </CardContent>
@@ -428,7 +428,7 @@ export default function ClaimsDashboardPage() {
                             color: '#1e293b',
                           }}
                         />
-                        <Bar dataKey="csr" name="CSR %" fill="#0d9488" radius={[0, 8, 8, 0]} />
+                        <Bar dataKey="csr" name="CSR %" fill="#0891B2" radius={[0, 8, 8, 0]} />
                       </BarChart>
                     </ResponsiveContainer>
                   </CardContent>

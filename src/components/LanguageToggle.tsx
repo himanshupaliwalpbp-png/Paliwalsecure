@@ -77,12 +77,12 @@ export function LanguageToggle() {
         className="
           relative flex items-center gap-1.5 h-9 px-3 rounded-full
           transition-all duration-300
-          bg-[#F5F4ED] dark:bg-[#12201A]
+          bg-[#F5F8FF] dark:bg-[#101B33]
           hover:bg-white dark:hover:bg-[#242935]
-          border border-[rgba(6,20,15,0.10)] dark:border-[rgba(201,168,76,0.18)]
-          text-[#0C1712] dark:text-[#F5F4ED]
+          border border-[rgba(6, 10, 20,0.10)] dark:border-[rgba(76, 153, 201,0.18)]
+          text-[#0A1128] dark:text-[#F5F8FF]
           text-xs font-semibold
-          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0C6B4F]/40 dark:focus-visible:ring-[#E8C872]/40
+          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D5CFF]/40 dark:focus-visible:ring-[#9FD5FF]/40
           min-w-[78px] justify-center
           shadow-sm hover:shadow-md
         "
@@ -90,7 +90,7 @@ export function LanguageToggle() {
         aria-expanded={isOpen}
         aria-haspopup="menu"
       >
-        <Globe className="w-3.5 h-3.5 text-[#0C6B4F] dark:text-[#E8C872]" />
+        <Globe className="w-3.5 h-3.5 text-[#1D5CFF] dark:text-[#9FD5FF]" />
         <span>{currentOption.label}</span>
         <motion.span
           animate={{ rotate: isOpen ? 180 : 0 }}
@@ -112,18 +112,18 @@ export function LanguageToggle() {
             className="
               absolute right-0 top-full mt-2 z-[100]
               bg-white dark:bg-[#161A24]
-              border border-[rgba(6,20,15,0.10)] dark:border-[rgba(201,168,76,0.20)]
+              border border-[rgba(6, 10, 20,0.10)] dark:border-[rgba(76, 153, 201,0.20)]
               rounded-xl shadow-2xl shadow-black/10 dark:shadow-black/40
               overflow-hidden min-w-[280px] sm:min-w-[320px]
             "
             role="menu"
           >
             {/* Header */}
-            <div className="px-4 py-3 border-b border-[rgba(6,20,15,0.06)] dark:border-[rgba(201,168,76,0.12)] bg-[#F5F4ED] dark:bg-[#12201A]">
-              <p className="text-[10px] font-bold uppercase tracking-wider text-[#0C6B4F] dark:text-[#E8C872]">
+            <div className="px-4 py-3 border-b border-[rgba(6, 10, 20,0.06)] dark:border-[rgba(76, 153, 201,0.12)] bg-[#F5F8FF] dark:bg-[#101B33]">
+              <p className="text-[10px] font-bold uppercase tracking-wider text-[#1D5CFF] dark:text-[#9FD5FF]">
                 🌐 Choose Language / भाषा चुनें
               </p>
-              <p className="text-[10px] text-[#3A463F] dark:text-[#9DB4A8] mt-0.5">
+              <p className="text-[10px] text-[#2A3A5C] dark:text-[#9FB3D1] mt-0.5">
                 All 3 languages supported equally — sabhi equal hain
               </p>
             </div>
@@ -145,8 +145,8 @@ export function LanguageToggle() {
                       w-full flex items-start gap-3 px-4 py-3 text-left
                       transition-all duration-150
                       ${isActive
-                        ? 'bg-[#E0F1E8] dark:bg-[rgba(12,107,79,0.10)]'
-                        : 'hover:bg-[#F5F4ED] dark:hover:bg-[#12201A]'
+                        ? 'bg-[#E3F0FF] dark:bg-[rgba(29, 92, 255,0.10)]'
+                        : 'hover:bg-[#F5F8FF] dark:hover:bg-[#101B33]'
                       }
                     `}
                   >
@@ -156,17 +156,17 @@ export function LanguageToggle() {
                     {/* Language info */}
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center gap-2">
-                        <span className={`text-sm font-bold ${isActive ? 'text-[#0C6B4F] dark:text-[#E8C872]' : 'text-[#0C1712] dark:text-[#F5F4ED]'}`}>
+                        <span className={`text-sm font-bold ${isActive ? 'text-[#1D5CFF] dark:text-[#9FD5FF]' : 'text-[#0A1128] dark:text-[#F5F8FF]'}`}>
                           {option.display}
                         </span>
-                        <span className="text-[10px] text-[#68756D] dark:text-[#9DB4A8] uppercase tracking-wider">
+                        <span className="text-[10px] text-[#5A6B85] dark:text-[#9FB3D1] uppercase tracking-wider">
                           {option.label}
                         </span>
                       </div>
-                      <p className="text-[11px] text-[#3A463F] dark:text-[#9DB4A8] mt-0.5 leading-snug">
+                      <p className="text-[11px] text-[#2A3A5C] dark:text-[#9FB3D1] mt-0.5 leading-snug">
                         {option.description}
                       </p>
-                      <p className="text-[11px] italic text-[#68756D] dark:text-[#68756D] mt-1 leading-snug">
+                      <p className="text-[11px] italic text-[#5A6B85] dark:text-[#5A6B85] mt-1 leading-snug">
                         &ldquo;{option.sample}&rdquo;
                       </p>
                     </div>
@@ -179,7 +179,7 @@ export function LanguageToggle() {
                         transition={{ duration: 0.2 }}
                         className="flex-shrink-0 mt-1"
                       >
-                        <div className="w-5 h-5 rounded-full bg-[#0C6B4F] dark:bg-[#E8C872] flex items-center justify-center">
+                        <div className="w-5 h-5 rounded-full bg-[#1D5CFF] dark:bg-[#9FD5FF] flex items-center justify-center">
                           <Check className="w-3 h-3 text-white dark:text-[#161A24]" strokeWidth={3} />
                         </div>
                       </motion.div>
@@ -190,8 +190,8 @@ export function LanguageToggle() {
             </div>
 
             {/* Footer */}
-            <div className="px-4 py-2.5 border-t border-[rgba(6,20,15,0.06)] dark:border-[rgba(201,168,76,0.12)] bg-[#F5F4ED] dark:bg-[#12201A]">
-              <p className="text-[10px] text-[#68756D] dark:text-[#9DB4A8] text-center">
+            <div className="px-4 py-2.5 border-t border-[rgba(6, 10, 20,0.06)] dark:border-[rgba(76, 153, 201,0.12)] bg-[#F5F8FF] dark:bg-[#101B33]">
+              <p className="text-[10px] text-[#5A6B85] dark:text-[#9FB3D1] text-center">
                 InsureGPT + sabhi pages 3 bhashaon me available hain
               </p>
             </div>

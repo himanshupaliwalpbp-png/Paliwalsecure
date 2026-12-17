@@ -133,30 +133,30 @@ export function CinematicVideoBackground({
   const finalOpacity = loopOpacity * targetOpacity;
 
   // Smooth gradient overlay — no hard lines
-  // In light mode: fades to warm bone background (#F5F4ED)
-  // In dark mode: fades to dark background (#0C1712)
-  const bgColor = isDark ? '#0C1712' : '#F5F4ED';
+  // In light mode: fades to warm bone background (#F5F8FF)
+  // In dark mode: fades to dark background (#0A1128)
+  const bgColor = isDark ? '#0A1128' : '#F5F8FF';
   const overlayGradient = isDark
     ? `linear-gradient(to bottom,
         ${bgColor} 0%,
-        rgba(12, 23, 18, 0.7) 15%,
-        rgba(12, 23, 18, 0.3) 35%,
-        rgba(12, 23, 18, 0.3) 65%,
-        rgba(12, 23, 18, 0.7) 85%,
+        rgba(10, 17, 40, 0.7) 15%,
+        rgba(10, 17, 40, 0.3) 35%,
+        rgba(10, 17, 40, 0.3) 65%,
+        rgba(10, 17, 40, 0.7) 85%,
         ${bgColor} 100%)`
     : `linear-gradient(to bottom,
         ${bgColor} 0%,
-        rgba(245, 244, 237, 0.5) 15%,
-        rgba(245, 244, 237, 0.1) 35%,
-        rgba(245, 244, 237, 0.1) 65%,
-        rgba(245, 244, 237, 0.5) 85%,
+        rgba(245, 248, 255, 0.5) 15%,
+        rgba(245, 248, 255, 0.1) 35%,
+        rgba(245, 248, 255, 0.1) 65%,
+        rgba(245, 248, 255, 0.5) 85%,
         ${bgColor} 100%)`;
 
   // Text protection overlay — ensures headline is always readable
   // A semi-transparent layer between video and text
   const textProtection = isDark
-    ? 'rgba(12, 23, 18, 0.35)'
-    : 'rgba(245, 244, 237, 0.25)';
+    ? 'rgba(10, 17, 40, 0.35)'
+    : 'rgba(245, 248, 255, 0.25)';
 
   return (
     <div

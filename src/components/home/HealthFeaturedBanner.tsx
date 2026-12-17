@@ -9,11 +9,11 @@ import { ArrowRight, Shield } from 'lucide-react';
 
 export default function HealthFeaturedBanner() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#F5F4ED] dark:bg-[#0C1712] py-12 md:py-16">
+    <section className="relative w-full overflow-hidden bg-[#F5F8FF] dark:bg-[#0A1128] py-12 md:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Image */}
-          <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[rgba(201,138,28,0.35)] dark:border-[rgba(232,200,114,0.25)] order-first lg:order-last nl-rise nl-rise-2">
+          <div className="relative rounded-2xl overflow-hidden shadow-lg border border-[rgba(56, 189, 248,0.35)] dark:border-[rgba(159, 213, 255,0.25)] order-first lg:order-last nl-rise nl-rise-2">
             <picture>
               <source srcSet="/images/health-homepage.webp" type="image/webp" />
               <img
@@ -29,17 +29,17 @@ export default function HealthFeaturedBanner() {
 
           {/* Content */}
           <div className="flex flex-col gap-5">
-            <div className="nl-eyebrow dark:text-[#E8C97E]! w-fit nl-rise nl-rise-1">
+            <div className="nl-eyebrow dark:text-[#A5D8FF]! w-fit nl-rise nl-rise-1">
               <Shield className="w-3.5 h-3.5 shrink-0" />
               <span>Health Insurance</span>
             </div>
 
-            <h2 className="nl-h2 dark:text-[#F5F4ED]! nl-rise nl-rise-2">
+            <h2 className="nl-h2 dark:text-[#F5F8FF]! nl-rise nl-rise-2">
               Apne parivaar ki health ki{' '}
-              <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">raksha karein</span>
+              <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">raksha karein</span>
             </h2>
 
-            <p className="nl-sub dark:text-[#9DB4A8]! max-w-lg nl-rise nl-rise-3">
+            <p className="nl-sub dark:text-[#9FB3D1]! max-w-lg nl-rise nl-rise-3">
               Cashless treatment, family floater, critical illness cover — 51+ insurers se best
               health plan chunein. Premium starting ₹499/month. Pre-existing disease cover bhi
               available.
@@ -48,12 +48,12 @@ export default function HealthFeaturedBanner() {
             <div className="flex flex-wrap gap-3 items-center nl-rise nl-rise-4">
               <Link
                 href="/health-insurance"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#2D6A4F] text-white font-semibold text-sm hover:bg-[#0F5A44] transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#2451B8] text-white font-semibold text-sm hover:bg-[#1245C7] transition-colors"
               >
                 Explore Health Plans
                 <ArrowRight className="w-4 h-4" />
               </Link>
-              <span className="text-sm text-[#68756D]">
+              <span className="text-sm text-[#5A6B85]">
                 Starting ₹499/mo · Cashless at 10,000+ hospitals
               </span>
             </div>

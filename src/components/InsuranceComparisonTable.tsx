@@ -119,11 +119,11 @@ function ClaimStepsRenderer({
           >
             {/* Timeline line */}
             {!isLast && (
-              <div className="absolute left-[17px] top-10 bottom-0 w-0.5 bg-gradient-to-b from-[#C98A1C]/40 to-[#E0A830]/20 dark:from-[#C98A1C]/30 dark:to-[#E0A830]/10" />
+              <div className="absolute left-[17px] top-10 bottom-0 w-0.5 bg-gradient-to-b from-[#38BDF8]/40 to-[#45B8F0]/20 dark:from-[#38BDF8]/30 dark:to-[#45B8F0]/10" />
             )}
 
             {/* Step circle */}
-            <div className="relative z-10 flex-shrink-0 w-9 h-9 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center text-sm font-bold text-white shadow-lg shadow-[#C98A1C]/20">
+            <div className="relative z-10 flex-shrink-0 w-9 h-9 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center text-sm font-bold text-white shadow-lg shadow-[#38BDF8]/20">
               {stepNum}
             </div>
 
@@ -172,7 +172,7 @@ function FeatureComparisonRenderer({
       <div className="hidden md:block overflow-x-auto">
         <table className="w-full text-sm border-collapse" role="table">
           <thead>
-            <tr className="border-b-2 border-[#C98A1C]/20">
+            <tr className="border-b-2 border-[#38BDF8]/20">
               {columns.map((col, idx) => (
                 <th
                   key={col.key}
@@ -186,7 +186,7 @@ function FeatureComparisonRenderer({
                 >
                   {language === 'hi' && col.labelHindi ? col.labelHindi : language === 'hinglish' && col.labelHinglish ? col.labelHinglish : col.label}
                   {col.highlight && (
-                    <Badge className="ml-1.5 text-[8px] px-1 py-0 bg-[#C98A1C] text-white">
+                    <Badge className="ml-1.5 text-[8px] px-1 py-0 bg-[#38BDF8] text-white">
                       Best
                     </Badge>
                   )}
@@ -205,7 +205,7 @@ function FeatureComparisonRenderer({
                   'border-b border-border/30 transition-colors hover:bg-muted/30',
                   rowIdx % 2 === 1 && 'bg-muted/5',
                   highlightRow === rowIdx &&
-                    'bg-amber-50/60 dark:bg-amber-950/20 border-l-2 border-l-[#C98A1C]'
+                    'bg-amber-50/60 dark:bg-amber-950/20 border-l-2 border-l-[#38BDF8]'
                 )}
               >
                 {columns.map((col) => {
@@ -252,13 +252,13 @@ function FeatureComparisonRenderer({
               transition={{ delay: rowIdx * 0.06, duration: 0.3 }}
               className={cn(
                 'glass-card p-4 rounded-xl',
-                isHighlighted && 'ring-2 ring-[#C98A1C]/50'
+                isHighlighted && 'ring-2 ring-[#38BDF8]/50'
               )}
             >
               <div className="flex items-center justify-between mb-3">
                 <h4 className="font-semibold text-foreground">{planName}</h4>
                 {isHighlighted && (
-                  <Badge className="text-[10px] bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white border-0">
+                  <Badge className="text-[10px] bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white border-0">
                     <ShieldCheck className="w-2.5 h-2.5 mr-0.5" />
                     Recommended
                   </Badge>
@@ -314,7 +314,7 @@ function TaxSavingRenderer({
       <div className="hidden md:block overflow-x-auto">
         <table className="w-full text-sm border-collapse" role="table">
           <thead>
-            <tr className="border-b-2 border-[#C98A1C]/20">
+            <tr className="border-b-2 border-[#38BDF8]/20">
               {columns.map((col) => (
                 <th
                   key={col.key}
@@ -431,7 +431,7 @@ function PremiumRenderer({
       <div className="hidden md:block overflow-x-auto">
         <table className="w-full text-sm border-collapse" role="table">
           <thead>
-            <tr className="border-b-2 border-[#C98A1C]/20">
+            <tr className="border-b-2 border-[#38BDF8]/20">
               {columns.map((col) => (
                 <th
                   key={col.key}
@@ -445,7 +445,7 @@ function PremiumRenderer({
                 >
                   {language === 'hi' && col.labelHindi ? col.labelHindi : language === 'hinglish' && col.labelHinglish ? col.labelHinglish : col.label}
                   {col.highlight && (
-                    <Badge className="ml-1.5 text-[8px] px-1 py-0 bg-[#C98A1C] text-white">
+                    <Badge className="ml-1.5 text-[8px] px-1 py-0 bg-[#38BDF8] text-white">
                       Best
                     </Badge>
                   )}
@@ -468,7 +468,7 @@ function PremiumRenderer({
                     'border-b border-border/30 transition-colors hover:bg-muted/30',
                     rowIdx % 2 === 1 && 'bg-muted/5',
                     isHighlighted &&
-                      'bg-amber-50/60 dark:bg-amber-950/20 border-l-2 border-l-[#C98A1C]'
+                      'bg-amber-50/60 dark:bg-amber-950/20 border-l-2 border-l-[#38BDF8]'
                   )}
                 >
                   {columns.map((col, colIdx) => {
@@ -558,7 +558,7 @@ function PremiumRenderer({
               transition={{ delay: rowIdx * 0.06, duration: 0.3 }}
               className={cn(
                 'glass-card p-4 rounded-xl',
-                isHighlighted && 'ring-2 ring-[#C98A1C]/50'
+                isHighlighted && 'ring-2 ring-[#38BDF8]/50'
               )}
             >
               <div className="flex items-center justify-between mb-3">
@@ -566,7 +566,7 @@ function PremiumRenderer({
                   {planName}
                 </h4>
                 {isHighlighted && (
-                  <Badge className="text-[10px] bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white border-0">
+                  <Badge className="text-[10px] bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white border-0">
                     <ShieldCheck className="w-2.5 h-2.5 mr-0.5" />
                     Recommended
                   </Badge>
@@ -653,7 +653,7 @@ export function InsuranceComparisonTable({
       <div className="glass-card p-4 sm:p-6 rounded-2xl overflow-hidden">
         {/* Header */}
         <div className="flex items-center gap-2 mb-5">
-          <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-[#C98A1C]/10 to-[#E0A830]/10 dark:from-[#C98A1C]/20 dark:to-[#E0A830]/20 text-[#C98A1C] dark:text-[#C98A1C]">
+          <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-[#38BDF8]/10 to-[#45B8F0]/10 dark:from-[#38BDF8]/20 dark:to-[#45B8F0]/20 text-[#38BDF8] dark:text-[#38BDF8]">
             {typeIcons[type]}
           </div>
           <h3 className="text-base sm:text-lg font-bold text-foreground">

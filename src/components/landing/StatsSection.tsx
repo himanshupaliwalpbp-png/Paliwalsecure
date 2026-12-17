@@ -67,8 +67,8 @@ function StatItem({
       viewport={{ once: true, margin: '-40px' }}
       transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
     >
-      <div className="flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-2xl mb-1" style={{ background: isDark ? 'rgba(201,138,28,0.1)' : 'rgba(201,138,28,0.12)' }}>
-        <Icon className="w-5 h-5 sm:w-6 sm:h-6" style={{ color: isDark ? '#C98A1C' : '#A67C1A' }} aria-hidden="true" />
+      <div className="flex items-center justify-center w-12 h-12 sm:w-14 sm:h-14 rounded-2xl mb-1" style={{ background: isDark ? 'rgba(56, 189, 248,0.1)' : 'rgba(56, 189, 248,0.12)' }}>
+        <Icon className="w-5 h-5 sm:w-6 sm:h-6" style={{ color: isDark ? '#38BDF8' : '#1A70A6' }} aria-hidden="true" />
       </div>
       <div className="flex items-baseline gap-0.5">
         <span
@@ -82,7 +82,7 @@ function StatItem({
           {suffix}
         </span>
       </div>
-      <span className={`text-[10px] sm:text-xs lg:text-xl font-medium tracking-[0.15em] uppercase text-center ${isDark ? 'text-white/90' : 'text-[#06140E]/80'}`}>
+      <span className={`text-[10px] sm:text-xs lg:text-xl font-medium tracking-[0.15em] uppercase text-center ${isDark ? 'text-white/90' : 'text-[#060D1F]/80'}`}>
         {label}
       </span>
     </motion.div>
@@ -98,11 +98,11 @@ export default function StatsSection() {
 
   return (
     <section
-      className={`relative py-16 sm:py-20 lg:py-24 overflow-hidden ${isDark ? 'bg-[#050B18]' : 'bg-[#FAFAF8]'}`}
+      className={`relative py-16 sm:py-20 lg:py-24 overflow-hidden ${isDark ? 'bg-[#050B18]' : 'bg-[#FAFBFE]'}`}
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #050B18 0%, #06140E 50%, #0F1D30 100%)'
-          : 'linear-gradient(180deg, #FAFAF8 0%, #EFF6F1 50%, #FAFAF8 100%)',
+          ? 'linear-gradient(180deg, #050B18 0%, #060D1F 50%, #0F1D30 100%)'
+          : 'linear-gradient(180deg, #FAFBFE 0%, #EFF1F6 50%, #FAFBFE 100%)',
       }}
     >
       {/* Subtle radial glow */}
@@ -111,8 +111,8 @@ export default function StatsSection() {
         aria-hidden="true"
         style={{
           background: isDark
-            ? 'radial-gradient(ellipse at 50% 50%, rgba(201,138,28,0.06) 0%, transparent 70%)'
-            : 'radial-gradient(ellipse at 50% 50%, rgba(201,138,28,0.08) 0%, transparent 70%)',
+            ? 'radial-gradient(ellipse at 50% 50%, rgba(56, 189, 248,0.06) 0%, transparent 70%)'
+            : 'radial-gradient(ellipse at 50% 50%, rgba(56, 189, 248,0.08) 0%, transparent 70%)',
         }}
       />
 
@@ -129,7 +129,7 @@ export default function StatsSection() {
           />
 
           {/* Divider */}
-          <div className="hidden sm:block w-px h-20 lg:h-24" style={{ background: isDark ? 'rgba(201,138,28,0.2)' : 'rgba(201,138,28,0.25)' }} aria-hidden="true" />
+          <div className="hidden sm:block w-px h-20 lg:h-24" style={{ background: isDark ? 'rgba(56, 189, 248,0.2)' : 'rgba(56, 189, 248,0.25)' }} aria-hidden="true" />
 
           {/* Stat 2: 500+ Happy Families */}
           <StatItem
@@ -142,7 +142,7 @@ export default function StatsSection() {
           />
 
           {/* Divider */}
-          <div className="hidden sm:block w-px h-20 lg:h-24" style={{ background: isDark ? 'rgba(201,138,28,0.2)' : 'rgba(201,138,28,0.25)' }} aria-hidden="true" />
+          <div className="hidden sm:block w-px h-20 lg:h-24" style={{ background: isDark ? 'rgba(56, 189, 248,0.2)' : 'rgba(56, 189, 248,0.25)' }} aria-hidden="true" />
 
           {/* Stat 3: 98% Settlement Ratio */}
           <StatItem

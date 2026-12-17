@@ -101,7 +101,7 @@ function getRiskIcon(level: string) {
 }
 
 function getProbabilityColor(prob: number): string {
-  if (prob >= 75) return '#10b981';
+  if (prob >= 75) return '#103DB9';
   if (prob >= 40) return '#f59e0b';
   return '#ef4444';
 }

@@ -5,8 +5,8 @@
    text/colour/background combinations perfect. India's top insurance advisor."
 
    Design language — quiet authority meets warm craft:
-   • Canvas: warm ivory #F5F4ED · ink #0D1A13 (heritage serif)
-   • Authority: deep navy ledger panels #0A2418→#081226 with champagne gold
+   • Canvas: warm ivory #F5F8FF · ink #0D101A (heritage serif)
+   • Authority: deep navy ledger panels #0A1735→#081226 with champagne gold
    • Accent: oxblood→gold gradient (brand), gold hairline rules everywhere
    • Type discipline: display serif, tighter scale (no wall-of-text heroes)
    • CTAs: ink-navy primary w/ gold sweep + gold hairline ghost
@@ -19,11 +19,11 @@
   font-size: clamp(2.35rem, 1.05rem + 4.3vw, 4.1rem);
   line-height: 1.1;
   letter-spacing: -0.022em;
-  color: #0C1A12;
+  color: #0C101A;
   font-weight: 580;
 }
 .nl-headline .nl-accent {
-  background: linear-gradient(100deg, #0A5741 0%, #0D7A58 42%, #C98A1C 100%);
+  background: linear-gradient(100deg, #0A1F57 0%, #0D2A7A 42%, #38BDF8 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -31,7 +31,7 @@
 .nl-headline .nl-accent::after {
   height: 0.1em;
   bottom: 0.04em;
-  background: linear-gradient(90deg, rgba(10, 87, 65, 0.26), rgba(201, 138, 28, 0.38));
+  background: linear-gradient(90deg, rgba(10, 31, 87, 0.26), rgba(56, 189, 248, 0.38));
 }
 .nl-sub {
   color: #4E5C52;
@@ -43,9 +43,9 @@
   font-size: clamp(1.9rem, 1.15rem + 2.5vw, 2.9rem);
   letter-spacing: -0.015em;
   line-height: 1.16;
-  color: #0C1A12;
+  color: #0C101A;
 }
-.dark .nl-headline, .dark .nl-h2 { color: #F5EFE2; }
+.dark .nl-headline, .dark .nl-h2 { color: #E4EAF3; }
 
 /* ── 2. THE NAVY LEDGER PANEL — hero authority anchor ─────────────────────── */
 /* Applied to the Protection Score card (className "nl-ledger"). Deep navy
@@ -56,13 +56,13 @@
 .nl-ledger {
   position: relative;
   background:
-    radial-gradient(120% 140% at 85% -10%, rgba(201, 138, 28, 0.16), transparent 55%),
-    linear-gradient(165deg, #0B2A1E 0%, #082318 55%, #051A12 100%);
-  border: 1px solid rgba(201, 138, 28, 0.32);
+    radial-gradient(120% 140% at 85% -10%, rgba(56, 189, 248, 0.16), transparent 55%),
+    linear-gradient(165deg, #0B132A 0%, #080F23 55%, #050B1A 100%);
+  border: 1px solid rgba(56, 189, 248, 0.32);
   border-radius: 1.5rem;
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.08) inset,
-    0 0 0 1px rgba(201, 138, 28, 0.08) inset,
+    0 0 0 1px rgba(56, 189, 248, 0.08) inset,
     0 30px 70px -30px rgba(7, 16, 32, 0.65),
     0 10px 26px -12px rgba(7, 16, 32, 0.4);
   overflow: hidden;
@@ -75,25 +75,25 @@
   top: 0; left: 10%; right: 10%;
   height: 1.5px;
   border-radius: 99px;
-  background: linear-gradient(90deg, transparent, rgba(232, 201, 126, 0.75), transparent);
+  background: linear-gradient(90deg, transparent, rgba(165, 216, 255, 0.75), transparent);
 }
 /* Ledger inner text harmonisation (overrides hardcoded ink classes) */
-.nl-ledger .text-\[\#0C1712\] { color: #F5EFE2 !important; }
-.nl-ledger .text-\[\#68756D\] { color: #93A3BE !important; }
-.nl-ledger .text-\[\#3A463F\] { color: #A9B5CB !important; }
-.nl-ledger .text-\[\#0F5A44\] { color: #7BD8B8 !important; }
-.nl-ledger .text-\[\#7C867D\] { color: #93A3BE !important; }
-.nl-ledger [class*="bg-[rgba(12,23,18,0.06)]"] { background-color: rgba(255, 255, 255, 0.12) !important; }
-.nl-ledger .text-caption-premium { color: #C9B37A !important; letter-spacing: 0.14em; }
-.nl-ledger [class*="text-[rgba(12,23,18,0.06)]"] { color: rgba(255, 255, 255, 0.14) !important; }
+.nl-ledger .text-\[\#0A1128\] { color: #E4EAF3 !important; }
+.nl-ledger .text-\[\#5A6B85\] { color: #93A3BE !important; }
+.nl-ledger .text-\[\#2A3A5C\] { color: #A9B5CB !important; }
+.nl-ledger .text-\[\#1245C7\] { color: #7B94D8 !important; }
+.nl-ledger .text-\[\#7C8086\] { color: #93A3BE !important; }
+.nl-ledger [class*="bg-[rgba(10, 17, 40,0.06)]"] { background-color: rgba(255, 255, 255, 0.12) !important; }
+.nl-ledger .text-caption-premium { color: #7AABC9 !important; letter-spacing: 0.14em; }
+.nl-ledger [class*="text-[rgba(10, 17, 40,0.06)]"] { color: rgba(255, 255, 255, 0.14) !important; }
 /* Bar tracks + values inside ledger */
 .nl-ledger .h-1\.5 { border-radius: 99px; }
 
 /* ── 3. INK-NAVY PRIMARY CTA — the trust action ──────────────────────────── */
 .nl-cta {
-  background: linear-gradient(150deg, #0D3526 0%, #0A2A1E 55%, #072319 100%);
-  color: #F5EFE2;
-  border: 1px solid rgba(201, 138, 28, 0.38);
+  background: linear-gradient(150deg, #0C1E4A 0%, #0A132A 55%, #070E23 100%);
+  color: #E4EAF3;
+  border: 1px solid rgba(56, 189, 248, 0.38);
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.14) inset,
     0 0 0 1px rgba(7, 16, 32, 0.4) inset,
@@ -103,23 +103,23 @@
 .nl-cta:hover {
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.18) inset,
-    0 0 0 1px rgba(201, 138, 28, 0.35) inset,
+    0 0 0 1px rgba(56, 189, 248, 0.35) inset,
     0 18px 44px -12px rgba(10, 23, 48, 0.6),
-    0 0 30px rgba(201, 138, 28, 0.22);
+    0 0 30px rgba(56, 189, 248, 0.22);
 }
 .nl-cta::before {
   background: linear-gradient(105deg, transparent, rgba(245, 224, 170, 0.32), transparent);
 }
 .nl-cta-ghost {
-  color: #6E4A12;
+  color: #124B6E;
   background: rgba(255, 253, 248, 0.65);
-  border: 1.5px solid rgba(201, 138, 28, 0.45);
-  box-shadow: 0 2px 12px -6px rgba(201, 138, 28, 0.25);
+  border: 1.5px solid rgba(56, 189, 248, 0.45);
+  box-shadow: 0 2px 12px -6px rgba(56, 189, 248, 0.25);
 }
 .nl-cta-ghost:hover {
   background: rgba(255, 252, 244, 0.95);
-  border-color: rgba(201, 138, 28, 0.7);
-  box-shadow: 0 12px 28px -12px rgba(201, 138, 28, 0.4);
+  border-color: rgba(56, 189, 248, 0.7);
+  box-shadow: 0 12px 28px -12px rgba(56, 189, 248, 0.4);
 }
 
 /* ── 4. QUIET LEDGER STATS — proof without pill-boxes ─────────────────────── */
@@ -133,23 +133,23 @@
   flex: 1 1 0;
 }
 .nl-stat + .nl-stat {
-  border-left: 1px solid rgba(12, 26, 18, 0.12);
+  border-left: 1px solid rgba(12, 16, 26, 0.12);
   padding-left: 1.4rem;
 }
-.nl-stat:hover { transform: none; border-color: rgba(12, 26, 18, 0.12); }
+.nl-stat:hover { transform: none; border-color: rgba(12, 16, 26, 0.12); }
 .nl-stat-value {
   font-size: clamp(1.5rem, 1.2rem + 0.9vw, 1.9rem);
-  color: #0C1A12;
+  color: #0C101A;
   font-weight: 620;
 }
 .nl-stat-value em {
-  background: linear-gradient(120deg, #0A5741, #C98A1C);
+  background: linear-gradient(120deg, #0A1F57, #38BDF8);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 .nl-stat-label {
-  color: #7C867D;
+  color: #7C8086;
   letter-spacing: 0.12em;
   font-size: 0.68rem;
 }
@@ -160,15 +160,15 @@
 .nl-hero .btn-pill-dot {
   background: transparent;
   padding: 0;
-  color: #7C867D;
+  color: #7C8086;
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   box-shadow: none;
 }
 .nl-hero .btn-pill-dot::before {
-  background: #C98A1C;
-  box-shadow: 0 0 0 3px rgba(201, 138, 28, 0.15);
+  background: #38BDF8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
 }
 
 /* ── 6. HERO IMAGE FRAME — cinematic strip, capped height ─────────────────── */
@@ -185,68 +185,68 @@
 /* ── 7. GLASS SYSTEM HARMONISATION — one card voice sitewide ───────────────── */
 .nl-glass {
   background: linear-gradient(160deg, rgba(255, 255, 253, 0.94), rgba(252, 247, 239, 0.86));
-  border: 1px solid rgba(201, 138, 28, 0.24);
+  border: 1px solid rgba(56, 189, 248, 0.24);
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.9) inset,
     0 0 0 1px rgba(255, 255, 255, 0.45) inset,
-    0 20px 50px -26px rgba(12, 26, 18, 0.3),
-    0 6px 16px -10px rgba(12, 26, 18, 0.12);
+    0 20px 50px -26px rgba(12, 16, 26, 0.3),
+    0 6px 16px -10px rgba(12, 16, 26, 0.12);
 }
 .nl-glass:hover {
-  border-color: rgba(201, 138, 28, 0.5);
+  border-color: rgba(56, 189, 248, 0.5);
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.95) inset,
     0 0 0 1px rgba(255, 255, 255, 0.5) inset,
-    0 28px 64px -28px rgba(12, 26, 18, 0.34),
-    0 10px 24px -12px rgba(201, 138, 28, 0.18);
+    0 28px 64px -28px rgba(12, 16, 26, 0.34),
+    0 10px 24px -12px rgba(56, 189, 248, 0.18);
 }
 .glass-card {
   background: rgba(255, 255, 253, 0.92);
-  border: 1px solid rgba(201, 138, 28, 0.16);
+  border: 1px solid rgba(56, 189, 248, 0.16);
   border-radius: 1.25rem;
   box-shadow:
     0 1px 0 rgba(255, 255, 255, 0.85) inset,
-    0 16px 40px -24px rgba(12, 26, 18, 0.25),
-    0 4px 12px -8px rgba(12, 26, 18, 0.1);
+    0 16px 40px -24px rgba(12, 16, 26, 0.25),
+    0 4px 12px -8px rgba(12, 16, 26, 0.1);
 }
 .glass-card:hover {
-  border-color: rgba(201, 138, 28, 0.38);
+  border-color: rgba(56, 189, 248, 0.38);
 }
 
 /* Adviser form header — navy chip instead of sienna (ledger harmony) */
-#quick-adviser-card [class*="from-[#0D7A58]"] {
-  background: linear-gradient(140deg, #0D3526 0%, #0A2A1E 60%, #072319 100%) !important;
+#quick-adviser-card [class*="from-[#0D2A7A]"] {
+  background: linear-gradient(140deg, #0C1E4A 0%, #0A132A 60%, #070E23 100%) !important;
   box-shadow: 0 4px 14px -4px rgba(10, 23, 48, 0.55) !important;
 }
 /* Adviser form Next/Submit — ink navy to match the CTA system */
 #quick-adviser-card .btn-stripe {
-  background: linear-gradient(150deg, #0D3526 0%, #0A2A1E 55%, #072319 100%) !important;
-  color: #F5EFE2 !important;
-  border: 1px solid rgba(201, 138, 28, 0.35);
+  background: linear-gradient(150deg, #0C1E4A 0%, #0A132A 55%, #070E23 100%) !important;
+  color: #E4EAF3 !important;
+  border: 1px solid rgba(56, 189, 248, 0.35);
   box-shadow: 0 10px 24px -10px rgba(10, 23, 48, 0.55);
 }
 #quick-adviser-card .btn-stripe:hover {
-  box-shadow: 0 14px 32px -10px rgba(10, 23, 48, 0.6), 0 0 24px rgba(201, 138, 28, 0.2);
+  box-shadow: 0 14px 32px -10px rgba(10, 23, 48, 0.6), 0 0 24px rgba(56, 189, 248, 0.2);
 }
 
 /* ── 8. NAVBAR — ivory glass + gold hairline ──────────────────────────────── */
 .nl-nav {
-  background: rgba(245, 244, 237, 0.86);
+  background: rgba(245, 248, 255, 0.86);
   backdrop-filter: blur(18px) saturate(1.5);
   -webkit-backdrop-filter: blur(18px) saturate(1.5);
-  border-bottom: 1px solid rgba(201, 138, 28, 0.28);
-  box-shadow: 0 8px 30px -18px rgba(12, 26, 18, 0.25);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow: 0 8px 30px -18px rgba(12, 16, 26, 0.25);
 }
 
 /* ── 9. EYEBROW REFINEMENT — gold tick, oxblood caps ──────────────────────── */
 .nl-eyebrow {
-  color: #094A36;
+  color: #0A2E8C;
   letter-spacing: 0.24em;
   font-size: 0.72rem;
 }
 .nl-eyebrow::before {
   width: 2rem;
-  background: linear-gradient(90deg, #C98A1C, rgba(201, 138, 28, 0));
+  background: linear-gradient(90deg, #38BDF8, rgba(56, 189, 248, 0));
 }
 
 /* ── 10. SECTION DIVIDER MOTIF — hairline gold rules between worlds ───────── */
@@ -261,7 +261,7 @@
   transform: translateX(-50%);
   width: min(72rem, 92%);
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(201, 138, 28, 0.22), transparent);
+  background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.22), transparent);
   pointer-events: none;
 }
 
@@ -269,34 +269,34 @@
 /* nl-dark sections (Final CTA etc.) — ghost becomes champagne glass */
 .nl-dark .nl-cta-ghost {
   background: rgba(255, 253, 248, 0.07);
-  color: #F0DCA8;
-  border-color: rgba(232, 201, 126, 0.5);
+  color: #D2E7FF;
+  border-color: rgba(165, 216, 255, 0.5);
   backdrop-filter: blur(10px);
 }
 .nl-dark .nl-cta-ghost:hover {
   background: rgba(255, 253, 248, 0.13);
-  border-color: rgba(232, 201, 126, 0.75);
-  box-shadow: 0 0 26px rgba(201, 138, 28, 0.25);
+  border-color: rgba(165, 216, 255, 0.75);
+  box-shadow: 0 0 26px rgba(56, 189, 248, 0.25);
 }
 .dark .nl-cta {
-  background: linear-gradient(150deg, #0F4030 0%, #0C3024 60%, #0A2A1E 100%);
-  color: #F5EFE2;
+  background: linear-gradient(150deg, #0F1C40 0%, #0C1630 60%, #0A132A 100%);
+  color: #E4EAF3;
 }
 .dark .nl-cta-ghost {
   background: rgba(20, 28, 46, 0.6);
-  color: #E8C97E;
-  border-color: rgba(201, 138, 28, 0.45);
+  color: #A5D8FF;
+  border-color: rgba(56, 189, 248, 0.45);
 }
 .dark .nl-stat + .nl-stat { border-left-color: rgba(245, 239, 226, 0.14); }
-.dark .nl-stat-value { color: #F5EFE2; }
+.dark .nl-stat-value { color: #E4EAF3; }
 .dark .nl-stat-label { color: #9AA3B5; }
 .dark .glass-card {
   background: linear-gradient(160deg, rgba(22, 28, 44, 0.9), rgba(14, 19, 32, 0.85));
-  border-color: rgba(201, 138, 28, 0.24);
+  border-color: rgba(56, 189, 248, 0.24);
 }
 .dark .nl-nav {
   background: rgba(8, 14, 28, 0.82);
-  border-bottom-color: rgba(201, 138, 28, 0.3);
+  border-bottom-color: rgba(56, 189, 248, 0.3);
 }
 
 /* ── 12. MOTION + PRINT GUARDS ────────────────────────────────────────────── */
@@ -305,5 +305,5 @@
 }
 @media print {
   .nl-ledger { background: #fff !important; border-color: #ccc !important; }
-  .nl-ledger .text-\[\#0C1712\] { color: #111 !important; }
+  .nl-ledger .text-\[\#0A1128\] { color: #111 !important; }
 }

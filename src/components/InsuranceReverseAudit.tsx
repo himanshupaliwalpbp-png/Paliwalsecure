@@ -277,7 +277,7 @@ function getScoreColor(score: number): string {
   if (score <= 40) return '#EF4444';
   if (score <= 60) return '#F97316';
   if (score <= 80) return '#1E40AF';
-  return '#10B981';
+  return '#103DB9';
 }
 
 function getScoreLabel(score: number): string {
@@ -635,8 +635,8 @@ export default function InsuranceReverseAudit() {
     <motion.div key="intro" variants={phaseVariants} initial="enter" animate="center" exit="exit" className="max-w-5xl mx-auto">
       {/* Hero Banner */}
       <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-blue-900 to-violet-900 p-6 sm:p-10 text-white">
-        <div className="absolute top-0 right-0 w-72 h-72 bg-amber-400/10 rounded-full -translate-y-1/2 translate-x-1/3" />
-        <div className="absolute bottom-0 left-0 w-56 h-56 bg-[#C98A1C]/10 rounded-full translate-y-1/3 -translate-x-1/4" />
+        <div className="absolute top-0 right-0 w-72 h-72 bg-sky-400/10 rounded-full -translate-y-1/2 translate-x-1/3" />
+        <div className="absolute bottom-0 left-0 w-56 h-56 bg-[#38BDF8]/10 rounded-full translate-y-1/3 -translate-x-1/4" />
         <div className="relative z-10">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="flex flex-wrap items-center gap-2 mb-4">
             <Badge className="bg-amber-500/20 text-amber-300 border-amber-400/30 px-3 py-1 text-xs font-medium rounded-full">
@@ -706,7 +706,7 @@ export default function InsuranceReverseAudit() {
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.4 }} className="mt-8">
             <div className="flex flex-col sm:flex-row gap-3">
               <Button size="lg" onClick={() => setPhase('form')}
-                className="rounded-full gap-2 h-14 px-10 text-base font-bold shadow-2xl shadow-[#C98A1C]/30 bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#0F1C40] text-white text-lg">
+                className="rounded-full gap-2 h-14 px-10 text-base font-bold shadow-2xl shadow-[#38BDF8]/30 bg-gradient-to-r from-[#38BDF8] to-[#060D1F] hover:from-[#060D1F] hover:to-[#0F1C40] text-white text-lg">
                 Start Free Audit <ArrowRight className="w-5 h-5" />
               </Button>
               <a href="https://wa.me/919257877312?text=Hi%20I%20want%20to%20compare%20insurance%20plans" target="_blank" rel="noopener noreferrer">
@@ -747,7 +747,7 @@ export default function InsuranceReverseAudit() {
           {[
             { icon: Camera, title: 'Upload Policy or Fill Details', desc: 'Policy photo/PDF upload karo ya details bharo — AI auto-fill karega', gradient: 'from-blue-800 to-blue-600', step: 1 },
             { icon: Brain, title: 'AI Audit + IRDAI Compare', desc: '50+ parameters pe audit + IRDAI accurate rates se insurer comparison', gradient: 'from-amber-600 to-amber-500', step: 2 },
-            { icon: FileText, title: 'Save Money — Guaranteed', desc: 'Health score, red flags, savings breakdown, best plan recommendation + PDF report', gradient: 'from-[#C98A1C] to-[#E0A830]', step: 3 },
+            { icon: FileText, title: 'Save Money — Guaranteed', desc: 'Health score, red flags, savings breakdown, best plan recommendation + PDF report', gradient: 'from-[#38BDF8] to-[#45B8F0]', step: 3 },
           ].map((step) => (
             <motion.div key={step.step} variants={staggerItem} whileHover={{ y: -4 }}>
               <Card className="h-full rounded-3xl bg-white/80 dark:bg-white/5 backdrop-blur border-border/50 hover:shadow-lg transition-all duration-300">
@@ -1124,7 +1124,7 @@ export default function InsuranceReverseAudit() {
                   {showTravelFields && <Plane className="w-4 h-4 text-blue-500" />}
                   {showHomeFields && <HomeIcon className="w-4 h-4 text-orange-500" />}
                   {showMotorFields && !showEVFields && <Zap className="w-4 h-4 text-amber-500" />}
-                  {showEVFields && <Zap className="w-4 h-4 text-[#C98A1C]" />}
+                  {showEVFields && <Zap className="w-4 h-4 text-[#38BDF8]" />}
                   {showHealthFields ? 'Health Add-ons' : showTermFields ? 'Term Riders' : showTravelFields ? 'Travel Add-ons' : showHomeFields ? 'Home Add-ons' : showEVFields ? 'EV Add-ons' : 'Add-ons Selected'}
                   <span className="text-muted-foreground text-xs font-normal">— Select applicable ones</span>
                 </Label>
@@ -1292,7 +1292,7 @@ export default function InsuranceReverseAudit() {
 
         {/* Total Potential Savings Banner */}
         <motion.div initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.5 }}
-          className="rounded-2xl bg-gradient-to-r from-emerald-600 via-[#C98A1C] to-emerald-600 p-5 sm:p-6 text-white shadow-xl relative overflow-hidden">
+          className="rounded-2xl bg-gradient-to-r from-emerald-600 via-[#38BDF8] to-emerald-600 p-5 sm:p-6 text-white shadow-xl relative overflow-hidden">
           <div className="absolute top-0 right-0 w-40 h-40 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/3" />
           <div className="relative z-10 flex flex-col sm:flex-row items-center gap-4">
             <div className="w-14 h-14 rounded-2xl bg-white/20 flex items-center justify-center shrink-0">
@@ -1339,7 +1339,7 @@ export default function InsuranceReverseAudit() {
               <SavingsBar label={showHealthFields || showTermFields ? 'Sum Optimization' : showTravelFields ? 'Coverage Optimization' : showHomeFields ? 'Property Optimization' : 'IDV Optimization'} value={report.savingsBreakdown.idv} total={totalSavings} color="bg-blue-500" />
               <SavingsBar label="Add-on Optimization" value={report.savingsBreakdown.addOns} total={totalSavings} color="bg-amber-500" />
               <SavingsBar label="Insurer Switch" value={report.savingsBreakdown.insurerSwitch} total={totalSavings} color="bg-emerald-500" />
-              <SavingsBar label="NCB Utilization" value={report.savingsBreakdown.ncb} total={totalSavings} color="bg-[#C98A1C]" />
+              <SavingsBar label="NCB Utilization" value={report.savingsBreakdown.ncb} total={totalSavings} color="bg-[#38BDF8]" />
               <div className="pt-2 border-t border-emerald-200/60 dark:border-emerald-800/30 flex justify-between items-center">
                 <span className="text-sm font-bold text-emerald-800 dark:text-emerald-300">Total</span>
                 <span className="text-lg font-extrabold text-emerald-700 dark:text-emerald-300">{formatCurrency(totalSavings)}/yr</span>
@@ -1397,7 +1397,7 @@ export default function InsuranceReverseAudit() {
         {/* Current vs Recommended */}
         <Card className="rounded-3xl bg-white/80 dark:bg-white/5 backdrop-blur border-border/50 shadow-lg overflow-hidden">
           <CardHeader className="pb-3">
-            <CardTitle className="text-base font-bold flex items-center gap-2"><Zap className="w-5 h-5 text-[#C98A1C]" /> Current vs Recommended</CardTitle>
+            <CardTitle className="text-base font-bold flex items-center gap-2"><Zap className="w-5 h-5 text-[#38BDF8]" /> Current vs Recommended</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -1468,7 +1468,7 @@ export default function InsuranceReverseAudit() {
                   return (
                     <motion.div key={idx} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: idx * 0.1 }}
                       className={`rounded-2xl border p-4 sm:p-5 relative transition-all hover:shadow-md ${isBest ? 'bg-emerald-50/50 dark:bg-emerald-950/20 border-emerald-300 dark:border-emerald-700 ring-2 ring-emerald-200 dark:ring-emerald-800' : 'bg-white/60 dark:bg-white/5 border-border/50'}`}>
-                      {isBest && <div className="absolute -top-0 left-4 bg-gradient-to-r from-emerald-600 to-[#C98A1C] text-white text-[10px] font-bold px-3 py-1 rounded-b-lg shadow-sm">⭐ RECOMMENDED</div>}
+                      {isBest && <div className="absolute -top-0 left-4 bg-gradient-to-r from-emerald-600 to-[#38BDF8] text-white text-[10px] font-bold px-3 py-1 rounded-b-lg shadow-sm">⭐ RECOMMENDED</div>}
                       <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 mt-1">
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center gap-2 flex-wrap">
@@ -1544,7 +1544,7 @@ export default function InsuranceReverseAudit() {
                       )}
                       <div className="mt-4 flex flex-col sm:flex-row gap-2">
                         <Button size="sm" onClick={handleWhatsAppCTA}
-                          className={`rounded-full gap-2 text-xs font-bold shadow-sm ${isBest ? 'bg-gradient-to-r from-emerald-600 to-[#C98A1C] hover:from-emerald-700 hover:to-[#C98A1C]/80 text-white' : 'bg-gradient-to-r from-blue-800 to-blue-600 hover:from-blue-900 hover:to-blue-700 text-white'}`}>
+                          className={`rounded-full gap-2 text-xs font-bold shadow-sm ${isBest ? 'bg-gradient-to-r from-emerald-600 to-[#38BDF8] hover:from-emerald-700 hover:to-[#38BDF8]/80 text-white' : 'bg-gradient-to-r from-blue-800 to-blue-600 hover:from-blue-900 hover:to-blue-700 text-white'}`}>
                           <MessageCircle className="w-3.5 h-3.5" /> Get This Plan
                         </Button>
                         <a href="https://wa.me/919257877312"><Button variant="outline" size="sm" className="rounded-full gap-2 text-xs font-semibold w-full sm:w-auto"><Phone className="w-3.5 h-3.5" /> WhatsApp Us</Button></a>
@@ -1574,7 +1574,7 @@ export default function InsuranceReverseAudit() {
 
         {/* Switch & Save CTA */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }}
-          className="rounded-3xl bg-gradient-to-br from-emerald-600 to-[#C98A1C] p-6 sm:p-8 text-white text-center shadow-xl">
+          className="rounded-3xl bg-gradient-to-br from-emerald-600 to-[#38BDF8] p-6 sm:p-8 text-white text-center shadow-xl">
           <h3 className="text-xl sm:text-2xl font-bold mb-2">Ready to Save {formatCurrency(report.potentialSavings)}/year?</h3>
           <p className="text-sm text-emerald-100/90 mb-5 max-w-lg mx-auto">Abhi WhatsApp pe baat karo – hum aapko best deal dilaenge! Free consultation, no obligation.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">

@@ -6,11 +6,11 @@ import { Quote, Star, MapPin, Shield, CheckCircle } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 
 /* ── Design tokens ─────────────────────────────────────────────────────── */
-const NAVY_800 = '#06140E';
+const NAVY_800 = '#060D1F';
 const NAVY_900 = '#060B1E';
 const NAVY_600 = '#162D5A';
-const GOLD = '#C98A1C';
-const GOLD_400 = '#C98A1C';
+const GOLD = '#38BDF8';
+const GOLD_400 = '#38BDF8';
 const MUTED = '#8A96A8';
 
 /* ── Testimonial data (i18n keys) ──────────────────────────────────────── */
@@ -57,7 +57,7 @@ function TestimonialCard({
     <motion.div
       className="glass-card p-6 sm:p-8 flex flex-col h-full group transition-all duration-300 hover:-translate-y-1"
       style={{
-        border: '1px solid rgba(201,138,28,0.15)',
+        border: '1px solid rgba(56, 189, 248,0.15)',
       }}
       initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -70,7 +70,7 @@ function TestimonialCard({
           className="w-10 h-10 sm:w-12 sm:h-12 rounded-full flex items-center justify-center shadow-lg"
           style={{
             background: `linear-gradient(135deg, ${GOLD}, ${GOLD_400})`,
-            boxShadow: `0 4px 20px rgba(201,138,28,0.35)`,
+            boxShadow: `0 4px 20px rgba(56, 189, 248,0.35)`,
           }}
         >
           <Quote className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
@@ -98,7 +98,7 @@ function TestimonialCard({
       {/* Divider */}
       <div
         className="w-full h-px mb-4"
-        style={{ background: `linear-gradient(to right, transparent, rgba(201,138,28,0.25), transparent)` }}
+        style={{ background: `linear-gradient(to right, transparent, rgba(56, 189, 248,0.25), transparent)` }}
       />
 
       {/* Author info */}
@@ -167,7 +167,7 @@ export default function TestimonialsSection() {
     <section
       id="testimonials"
       dir="ltr"
-      className="relative py-16 sm:py-20 lg:py-20 overflow-hidden dark:bg-gradient-to-b dark:from-[#060B1E] dark:via-[#06140E] dark:to-[#060B1E] bg-gradient-to-b from-sky-50 via-white to-sky-50"
+      className="relative py-16 sm:py-20 lg:py-20 overflow-hidden dark:bg-gradient-to-b dark:from-[#060B1E] dark:via-[#060D1F] dark:to-[#060B1E] bg-gradient-to-b from-sky-50 via-white to-sky-50"
       aria-label="Customer testimonials"
     >
       {/* Decorative orbs */}
@@ -192,7 +192,7 @@ export default function TestimonialsSection() {
           {/* Badge */}
           <div
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-4"
-            style={{ background: 'rgba(201,138,28,0.12)', color: GOLD, border: '1px solid rgba(201,138,28,0.25)' }}
+            style={{ background: 'rgba(56, 189, 248,0.12)', color: GOLD, border: '1px solid rgba(56, 189, 248,0.25)' }}
           >
             ⭐ {t('testimonials.v2.badge')}
           </div>

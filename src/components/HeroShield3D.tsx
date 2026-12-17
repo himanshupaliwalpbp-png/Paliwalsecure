@@ -39,7 +39,7 @@ export default function HeroShield3D() {
             <div
               className="absolute inset-0 rounded-3xl overflow-hidden pointer-events-none"
               style={{
-                background: 'conic-gradient(from var(--border-angle, 0deg), transparent 40%, rgba(12,107,79,0.4) 50%, transparent 60%)',
+                background: 'conic-gradient(from var(--border-angle, 0deg), transparent 40%, rgba(29, 92, 255,0.4) 50%, transparent 60%)',
                 animation: 'rotateBorder 8s linear infinite',
               }}
             />

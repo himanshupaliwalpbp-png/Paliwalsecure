@@ -252,8 +252,8 @@ export default function BlogPostClient({
                     className={`
                       flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium transition-all duration-200 min-h-[32px]
                       ${isSelected
-                        ? 'bg-[#C98A1C] text-white shadow-sm shadow-[#C98A1C]/25'
-                        : 'bg-card border border-border/50 text-muted-foreground hover:text-foreground hover:border-[#C98A1C]/40'
+                        ? 'bg-[#38BDF8] text-white shadow-sm shadow-[#38BDF8]/25'
+                        : 'bg-card border border-border/50 text-muted-foreground hover:text-foreground hover:border-[#38BDF8]/40'
                       }
                     `}
                     aria-label={`Switch to ${opt.fullLabel}`}
@@ -282,7 +282,7 @@ export default function BlogPostClient({
               {readTime.replace(/\s*min read\s*/i, '')} {t('blog.readTime')}
             </span>
             {language !== 'en' && (
-              <Badge variant="secondary" className="text-[10px] px-2 py-0 bg-[#C98A1C]/10 dark:bg-[#C98A1C]/20 text-[#C98A1C] dark:text-[#C98A1C] border-[#C98A1C]/20 dark:border-[#C98A1C]/30">
+              <Badge variant="secondary" className="text-[10px] px-2 py-0 bg-[#38BDF8]/10 dark:bg-[#38BDF8]/20 text-[#38BDF8] dark:text-[#38BDF8] border-[#38BDF8]/20 dark:border-[#38BDF8]/30">
                 {language === 'hi' ? 'हिंदी' : 'Hinglish'}
               </Badge>
             )}
@@ -299,7 +299,7 @@ export default function BlogPostClient({
             <div
               className={`mt-4 flex items-center gap-2 px-4 py-3 rounded-lg text-sm font-medium border ${
                 isTranslating
-                  ? 'bg-[#C98A1C]/10 border-[#C98A1C]/20 text-[#C98A1C] dark:text-[#C98A1C]'
+                  ? 'bg-[#38BDF8]/10 border-[#38BDF8]/20 text-[#38BDF8] dark:text-[#38BDF8]'
                   : 'bg-amber-50 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800 text-amber-700 dark:text-amber-300'
               }`}
               role="status"
@@ -321,7 +321,7 @@ export default function BlogPostClient({
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mt-6 pt-6 border-t border-border/50">
             <div className="flex items-center gap-3">
               <div
-                className="w-10 h-10 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#06140E] flex items-center justify-center text-sm font-bold text-white"
+                className="w-10 h-10 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#060D1F] flex items-center justify-center text-sm font-bold text-white"
                 aria-hidden="true"
               >
                 HP
@@ -357,7 +357,7 @@ export default function BlogPostClient({
         <div className="relative">
           {isTranslating && language !== 'en' && (
             <div className="absolute inset-0 z-10 flex items-start justify-center pt-8 pointer-events-none">
-              <div className="flex items-center gap-2 px-5 py-3 rounded-full bg-[#C98A1C] text-white shadow-lg shadow-[#C98A1C]/25 text-sm font-semibold animate-pulse">
+              <div className="flex items-center gap-2 px-5 py-3 rounded-full bg-[#38BDF8] text-white shadow-lg shadow-[#38BDF8]/25 text-sm font-semibold animate-pulse">
                 <Loader2 className="w-4 h-4 animate-spin" />
                 <span>{translatingText}</span>
               </div>
@@ -369,7 +369,7 @@ export default function BlogPostClient({
         </div>
 
         {/* Inline CTA after content */}
-        <div className="mt-10 p-6 rounded-xl bg-gradient-to-r from-[#C98A1C]/5 to-[#06140E]/5 border border-primary/20">
+        <div className="mt-10 p-6 rounded-xl bg-gradient-to-r from-[#38BDF8]/5 to-[#060D1F]/5 border border-primary/20">
           <div className="flex items-start gap-3">
             <ShieldCheck className="w-6 h-6 text-primary shrink-0 mt-0.5" />
             <div>
@@ -382,7 +382,7 @@ export default function BlogPostClient({
               <div className="flex flex-wrap gap-3">
                 <Link
                   href="/insuregpt"
-                  className="inline-block bg-gradient-to-r from-[#C98A1C] to-[#06140E] text-white px-6 py-2.5 rounded-full font-semibold hover:shadow-lg transition text-sm"
+                  className="inline-block bg-gradient-to-r from-[#38BDF8] to-[#060D1F] text-white px-6 py-2.5 rounded-full font-semibold hover:shadow-lg transition text-sm"
                 >
                   🤖 {askInsureGPT}
                 </Link>
@@ -404,7 +404,7 @@ export default function BlogPostClient({
         <div className="mt-10 p-6 rounded-xl bg-card border border-border">
           <div className="flex items-start gap-4">
             <div
-              className="w-14 h-14 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#06140E] flex items-center justify-center text-lg font-bold text-white shrink-0"
+              className="w-14 h-14 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#060D1F] flex items-center justify-center text-lg font-bold text-white shrink-0"
               aria-hidden="true"
             >
               HP
@@ -506,7 +506,7 @@ export default function BlogPostClient({
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               href="/free-audit"
-              className="inline-block bg-gradient-to-r from-[#C98A1C] to-[#06140E] text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition"
+              className="inline-block bg-gradient-to-r from-[#38BDF8] to-[#060D1F] text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition"
             >
               {startAudit}
             </Link>

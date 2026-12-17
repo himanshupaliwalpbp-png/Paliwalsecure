@@ -201,9 +201,9 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
         `}
         style={{
           backgroundColor: scrolled ? 'rgba(6, 13, 26, 0.95)' : 'rgba(6, 13, 26, 0.85)',
-          borderBottom: '1px solid rgba(201, 138, 28, 0.2)',
+          borderBottom: '1px solid rgba(56, 189, 248, 0.2)',
           boxShadow: scrolled
-            ? '0 4px 30px rgba(201, 138, 28, 0.08), 0 1px 3px rgba(0, 0, 0, 0.3), 0 0 60px rgba(201, 138, 28, 0.04)'
+            ? '0 4px 30px rgba(56, 189, 248, 0.08), 0 1px 3px rgba(0, 0, 0, 0.3), 0 0 60px rgba(56, 189, 248, 0.04)'
             : '0 1px 3px rgba(0, 0, 0, 0.2)',
         }}
       >
@@ -212,11 +212,11 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
             {/* ── Logo ────────────────────────────────────────────────── */}
             <button
               onClick={() => onNavigate('hero')}
-              className="group flex shrink-0 items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50 rounded-2xl px-1 py-1 -ml-1"
+              className="group flex shrink-0 items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50 rounded-2xl px-1 py-1 -ml-1"
               aria-label="Go to top"
             >
-              <div className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#0F1C40] to-[#1a3a6a] shadow-md shadow-[#C98A1C]/15 transition-transform duration-200 group-hover:scale-105">
-                <Shield className="h-5 w-5 text-[#C98A1C]" strokeWidth={2.2} />
+              <div className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#0F1C40] to-[#1a3a6a] shadow-md shadow-[#38BDF8]/15 transition-transform duration-200 group-hover:scale-105">
+                <Shield className="h-5 w-5 text-[#38BDF8]" strokeWidth={2.2} />
               </div>
               <span className="text-lg font-bold tracking-tight text-white">
                 Paliwal
@@ -224,7 +224,7 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
               <span
                 className="text-lg font-bold tracking-tight bg-clip-text text-transparent"
                 style={{
-                  backgroundImage: 'linear-gradient(135deg, #C98A1C 0%, #C98A1C 100%)',
+                  backgroundImage: 'linear-gradient(135deg, #38BDF8 0%, #38BDF8 100%)',
                 }}
               >
                 Secure
@@ -243,11 +243,11 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
                       className={`
                         group relative flex items-center gap-1.5 rounded-2xl px-3 py-2 text-[13px] font-medium
                         transition-all duration-200 ease-out
-                        focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50
+                        focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50
                         ${
                           active
-                            ? 'text-[#C98A1C]'
-                            : 'text-white/80 hover:text-[#C98A1C] hover:bg-white/[0.06] hover:-translate-y-[1px]'
+                            ? 'text-[#38BDF8]'
+                            : 'text-white/80 hover:text-[#38BDF8] hover:bg-white/[0.06] hover:-translate-y-[1px]'
                         }
                       `}
                       aria-current={active ? 'page' : undefined}
@@ -255,8 +255,8 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
                       <Icon
                         className={`h-4 w-4 transition-colors duration-200 ${
                           active
-                            ? 'text-[#C98A1C]'
-                            : 'text-white/50 group-hover:text-[#C98A1C]'
+                            ? 'text-[#38BDF8]'
+                            : 'text-white/50 group-hover:text-[#38BDF8]'
                         }`}
                         strokeWidth={2}
                       />
@@ -267,7 +267,7 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
                           layoutId="navbar-active-underline"
                           className="absolute -bottom-1 left-2 right-2 h-[2px] rounded-full"
                           style={{
-                            background: 'linear-gradient(90deg, #C98A1C, #C98A1C, #C98A1C)',
+                            background: 'linear-gradient(90deg, #38BDF8, #38BDF8, #38BDF8)',
                           }}
                           transition={{ type: 'spring', stiffness: 500, damping: 30 }}
                         />
@@ -304,11 +304,11 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
                 className={`
                   lg:hidden relative flex h-10 w-10 items-center justify-center rounded-2xl
                   transition-colors duration-200
-                  focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50
+                  focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50
                   ${
                     mobileOpen
-                      ? 'bg-white/10 text-[#C98A1C]'
-                      : 'text-white/70 hover:bg-white/[0.06] hover:text-[#C98A1C]'
+                      ? 'bg-white/10 text-[#38BDF8]'
+                      : 'text-white/70 hover:bg-white/[0.06] hover:text-[#38BDF8]'
                   }
                 `}
                 aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
@@ -353,7 +353,7 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
               animate="visible"
               exit="hidden"
               className="lg:hidden overflow-hidden"
-              style={{ borderTop: '1px solid rgba(201, 138, 28, 0.15)' }}
+              style={{ borderTop: '1px solid rgba(56, 189, 248, 0.15)' }}
             >
               <div
                 className="max-h-[70vh] overflow-y-auto overscroll-contain backdrop-blur-2xl"
@@ -372,11 +372,11 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
                         className={`
                           group flex w-full items-center gap-3 rounded-2xl px-4 py-3 text-[15px] font-medium
                           transition-all duration-200
-                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50
+                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50
                           min-h-[44px]
                           ${
                             active
-                              ? 'text-[#C98A1C] bg-[#C98A1C]/10'
+                              ? 'text-[#38BDF8] bg-[#38BDF8]/10'
                               : 'text-white/80 hover:bg-white/[0.06] active:bg-white/[0.08]'
                           }
                         `}
@@ -388,8 +388,8 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
                             transition-colors duration-200
                             ${
                               active
-                                ? 'bg-[#C98A1C]/20 text-[#C98A1C]'
-                                : 'bg-white/[0.06] text-white/40 group-hover:text-[#C98A1C]'
+                                ? 'bg-[#38BDF8]/20 text-[#38BDF8]'
+                                : 'bg-white/[0.06] text-white/40 group-hover:text-[#38BDF8]'
                             }
                           `}
                         >
@@ -399,7 +399,7 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
                         {active && (
                           <Badge
                             variant="secondary"
-                            className="ml-auto bg-[#C98A1C]/20 text-[#C98A1C] border-0 text-[10px] px-2 py-0.5 rounded-full"
+                            className="ml-auto bg-[#38BDF8]/20 text-[#38BDF8] border-0 text-[10px] px-2 py-0.5 rounded-full"
                           >
                             {t('nav.active', language)}
                           </Badge>
@@ -410,7 +410,7 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
                 </div>
 
                 {/* Divider */}
-                <div className="mx-4" style={{ borderTop: '1px solid rgba(201, 138, 28, 0.12)' }} />
+                <div className="mx-4" style={{ borderTop: '1px solid rgba(56, 189, 248, 0.12)' }} />
 
                 {/* Mobile CTA */}
                 <div className="px-4 pt-3 pb-2">
@@ -438,10 +438,10 @@ export default function BrandNavbar({ onNavigate, onCTAClick }: BrandNavbarProps
                             flex-1 flex flex-col items-center justify-center gap-0.5
                             rounded-2xl py-2.5 px-2 text-sm font-medium
                             transition-all duration-200 min-h-[44px]
-                            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50
+                            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50
                             ${
                               isSelected
-                                ? 'bg-[#C98A1C]/15 text-[#C98A1C] ring-1 ring-[#C98A1C]/30'
+                                ? 'bg-[#38BDF8]/15 text-[#38BDF8] ring-1 ring-[#38BDF8]/30'
                                 : 'bg-white/[0.05] text-white/50 hover:bg-white/[0.08] hover:text-white/70'
                             }
                           `}

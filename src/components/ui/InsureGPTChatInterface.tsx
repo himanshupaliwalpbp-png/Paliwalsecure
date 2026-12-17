@@ -103,7 +103,7 @@ function renderInlineMarkdown(text: string): React.ReactNode[] {
       parts.push(<span key={`t-${lastIndex}`}>{text.slice(lastIndex, match.index)}</span>);
     }
     if (match[2]) {
-      parts.push(<strong key={`b-${match.index}`} className="font-semibold dark:text-amber-300 text-[#C98A1C]">{match[2]}</strong>);
+      parts.push(<strong key={`b-${match.index}`} className="font-semibold dark:text-amber-300 text-[#38BDF8]">{match[2]}</strong>);
     } else if (match[3]) {
       parts.push(<em key={`i-${match.index}`} className="dark:text-slate-400 text-slate-500">{match[3]}</em>);
     } else if (match[4]) {
@@ -145,7 +145,7 @@ function renderBotContent(content: string): React.ReactNode[] {
       const text = ulMatch ? ulMatch[1] : (olMatch as RegExpMatchArray)[1];
       nodes.push(
         <div key={`li-${lineIdx}`} className="flex gap-2 ml-1">
-          <span className="text-[#C98A1C] dark:text-amber-400 shrink-0 mt-0.5">{ulMatch ? '\u2022' : line.match(/^\d+/)?.[0] + '.'}</span>
+          <span className="text-[#38BDF8] dark:text-amber-400 shrink-0 mt-0.5">{ulMatch ? '\u2022' : line.match(/^\d+/)?.[0] + '.'}</span>
           <span>{renderInlineMarkdown(text)}</span>
         </div>
       );
@@ -205,7 +205,7 @@ function StreamingMessage({
           {[0, 1, 2].map((i) => (
             <motion.span
               key={i}
-              className="w-2 h-2 rounded-full bg-[#C98A1C] dark:bg-amber-400"
+              className="w-2 h-2 rounded-full bg-[#38BDF8] dark:bg-amber-400"
               animate={{ opacity: [0.3, 1, 0.3], scale: [0.8, 1.2, 0.8] }}
               transition={{ duration: 1.2, repeat: Infinity, delay: i * 0.2 }}
             />
@@ -219,7 +219,7 @@ function StreamingMessage({
           <div className="space-y-0.5 text-[13.5px] leading-relaxed">{renderBotContent(displayedContent)}</div>
           {stillStreaming && (
             <motion.span
-              className="inline-block w-0.5 h-4 bg-[#C98A1C] dark:bg-amber-400 ml-0.5 align-middle rounded-full"
+              className="inline-block w-0.5 h-4 bg-[#38BDF8] dark:bg-amber-400 ml-0.5 align-middle rounded-full"
               animate={{ opacity: [1, 0] }}
               transition={{ duration: 0.5, repeat: Infinity, repeatType: 'reverse' }}
             />
@@ -662,9 +662,9 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                   animate={{ opacity: 1, x: 0, scale: 1 }}
                   exit={{ opacity: 0, x: 10, scale: 0.9 }}
                   transition={{ duration: 0.3 }}
-                  className="hidden sm:flex items-center gap-2 dark:bg-[#06140E] bg-white px-4 py-2.5 rounded-2xl shadow-xl border dark:border-[#C98A1C]/30 border-[#C98A1C]/20 max-w-[240px] relative"
+                  className="hidden sm:flex items-center gap-2 dark:bg-[#060D1F] bg-white px-4 py-2.5 rounded-2xl shadow-xl border dark:border-[#38BDF8]/30 border-[#38BDF8]/20 max-w-[240px] relative"
                 >
-                  <Sparkles className="w-4 h-4 text-[#C98A1C] shrink-0" />
+                  <Sparkles className="w-4 h-4 text-[#38BDF8] shrink-0" />
                   <p className="text-xs font-medium dark:text-white/90 text-slate-700 leading-snug">
                     Chat with InsureGPT — AI Insurance Advisor
                   </p>
@@ -675,7 +675,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                   >
                     <X className="w-3 h-3" />
                   </button>
-                  <div className="absolute right-[-6px] top-1/2 -translate-y-1/2 w-3 h-3 dark:bg-[#06140E] bg-white border-r border-t dark:border-[#C98A1C]/30 border-[#C98A1C]/20 rotate-45" />
+                  <div className="absolute right-[-6px] top-1/2 -translate-y-1/2 w-3 h-3 dark:bg-[#060D1F] bg-white border-r border-t dark:border-[#38BDF8]/30 border-[#38BDF8]/20 rotate-45" />
                 </motion.div>
               )}
             </AnimatePresence>
@@ -688,7 +688,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
               className="hidden md:flex flex-col items-end"
             >
               <span className="text-sm font-bold dark:text-white text-slate-800 leading-none whitespace-nowrap">InsureGPT</span>
-              <span className="text-[10px] font-medium text-[#C98A1C] dark:text-amber-400 leading-none mt-0.5 whitespace-nowrap">AI Insurance Advisor</span>
+              <span className="text-[10px] font-medium text-[#38BDF8] dark:text-amber-400 leading-none mt-0.5 whitespace-nowrap">AI Insurance Advisor</span>
             </motion.div>
 
             {/* Main floating button */}
@@ -697,16 +697,16 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
               whileHover={{ scale: 1.08 }}
               whileTap={{ scale: 0.95 }}
               data-insuregpt-trigger
-              className="group relative w-14 h-14 md:w-16 md:h-16 rounded-full bg-gradient-to-br from-[#06140E] via-[#162D5A] to-[#C98A1C] shadow-xl shadow-[#06140E]/25 hover:shadow-2xl hover:shadow-[#C98A1C]/30 transition-all duration-300 flex items-center justify-center cursor-pointer"
+              className="group relative w-14 h-14 md:w-16 md:h-16 rounded-full bg-gradient-to-br from-[#060D1F] via-[#162D5A] to-[#38BDF8] shadow-xl shadow-[#060D1F]/25 hover:shadow-2xl hover:shadow-[#38BDF8]/30 transition-all duration-300 flex items-center justify-center cursor-pointer"
               aria-label="Chat with InsureGPT"
             >
-              <span className="absolute inset-0 rounded-full bg-[#C98A1C]/15 animate-pulse" />
+              <span className="absolute inset-0 rounded-full bg-[#38BDF8]/15 animate-pulse" />
               <span className="absolute inset-0 rounded-full overflow-hidden">
                 <span className="absolute inset-[-100%] animate-[shimmer_3s_infinite] bg-gradient-to-r from-transparent via-white/20 to-transparent" />
               </span>
               <Bot className="w-6 h-6 md:w-7 md:h-7 text-white relative z-10" />
               <Sparkles className="w-3.5 h-3.5 text-amber-400 absolute -top-1 -right-1 animate-pulse z-10" />
-              <span className="absolute bottom-0.5 right-0.5 w-3.5 h-3.5 bg-green-400 rounded-full border-2 border-[#06140E] z-10" />
+              <span className="absolute bottom-0.5 right-0.5 w-3.5 h-3.5 bg-green-400 rounded-full border-2 border-[#060D1F] z-10" />
               <span className="sr-only">Chat with InsureGPT</span>
             </motion.button>
           </motion.div>
@@ -720,7 +720,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
             initial={{ opacity: 0, y: 20, scale: 0.9 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.9 }}
-            className="fixed bottom-24 md:bottom-8 left-4 md:left-8 z-[70] flex items-center gap-2 bg-gradient-to-r from-[#06140E] via-[#162D5A] to-[#C98A1C] text-white px-4 py-2.5 rounded-full shadow-xl cursor-pointer"
+            className="fixed bottom-24 md:bottom-8 left-4 md:left-8 z-[70] flex items-center gap-2 bg-gradient-to-r from-[#060D1F] via-[#162D5A] to-[#38BDF8] text-white px-4 py-2.5 rounded-full shadow-xl cursor-pointer"
             onClick={() => setIsMinimized(false)}
           >
             <div className="w-7 h-7 rounded-full bg-white/20 flex items-center justify-center">
@@ -745,13 +745,13 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                        h-[calc(100dvh-7rem)] md:h-[640px]
                        flex flex-col overflow-hidden rounded-2xl
                        border dark:border-white/10 border-slate-200/60
-                       dark:bg-[#06140E]/95 bg-white/95
+                       dark:bg-[#060D1F]/95 bg-white/95
                        backdrop-blur-xl
                        shadow-2xl shadow-black/20
                        ${className}`}
           >
             {/* ── Header ── */}
-            <div className="relative shrink-0 overflow-hidden bg-gradient-to-r from-[#06140E] via-[#162D5A] to-[#C98A1C] text-white">
+            <div className="relative shrink-0 overflow-hidden bg-gradient-to-r from-[#060D1F] via-[#162D5A] to-[#38BDF8] text-white">
               <div className="absolute -top-8 -right-8 w-24 h-24 bg-white/5 rounded-full" />
               <div className="absolute -bottom-6 -left-6 w-20 h-20 bg-white/5 rounded-full" />
 
@@ -761,7 +761,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                     <div className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center shadow-inner">
                       <Bot className="w-5 h-5" />
                     </div>
-                    <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-green-400 rounded-full border-2 border-[#06140E]" />
+                    <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-green-400 rounded-full border-2 border-[#060D1F]" />
                   </div>
                   <div className="min-w-0">
                     <h3 className="font-bold text-base leading-tight whitespace-nowrap">InsureGPT</h3>
@@ -800,7 +800,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                     whileTap={{ scale: 0.95 }}
                     onClick={() => handleQuickReply(reply)}
                     disabled={isLoading || !!streamingMsgId}
-                    className="text-xs px-3 py-1.5 rounded-full dark:bg-white/10 bg-slate-100 dark:text-white text-slate-600 border dark:border-white/20 border-slate-200 dark:hover:bg-[#C98A1C]/20 dark:hover:border-[#C98A1C]/50 hover:bg-[#C98A1C]/10 hover:border-[#C98A1C]/30 dark:hover:text-amber-300 hover:text-[#C98A1C] transition-all shrink-0 disabled:opacity-40 disabled:cursor-not-allowed whitespace-nowrap"
+                    className="text-xs px-3 py-1.5 rounded-full dark:bg-white/10 bg-slate-100 dark:text-white text-slate-600 border dark:border-white/20 border-slate-200 dark:hover:bg-[#38BDF8]/20 dark:hover:border-[#38BDF8]/50 hover:bg-[#38BDF8]/10 hover:border-[#38BDF8]/30 dark:hover:text-amber-300 hover:text-[#38BDF8] transition-all shrink-0 disabled:opacity-40 disabled:cursor-not-allowed whitespace-nowrap"
                   >
                     {reply.label}
                   </motion.button>
@@ -812,7 +812,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
             <div
               ref={scrollContainerRef}
               className="flex-1 overflow-y-auto px-4 py-4 scroll-smooth"
-              style={{ scrollbarWidth: 'thin', scrollbarColor: 'rgba(201, 138, 28, 0.2) transparent' }}
+              style={{ scrollbarWidth: 'thin', scrollbarColor: 'rgba(56, 189, 248, 0.2) transparent' }}
             >
               <div className="space-y-1">
                 {messages.map((msg) => {
@@ -827,11 +827,11 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                       className={`flex items-start gap-2.5 mb-3 ${msg.role === 'user' ? 'flex-row-reverse' : 'flex-row'}`}
                     >
                       {msg.role === 'bot' ? (
-                        <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0 mt-0.5 shadow-md shadow-[#C98A1C]/15">
+                        <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center shrink-0 mt-0.5 shadow-md shadow-[#38BDF8]/15">
                           <Bot className="w-4 h-4 text-[#060B1E]" />
                         </div>
                       ) : (
-                        <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#06140E] to-[#162D5A] flex items-center justify-center shrink-0 mt-0.5 shadow-md shadow-[#06140E]/15">
+                        <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#060D1F] to-[#162D5A] flex items-center justify-center shrink-0 mt-0.5 shadow-md shadow-[#060D1F]/15">
                           <User className="w-4 h-4 text-white" />
                         </div>
                       )}
@@ -839,10 +839,10 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                       <div
                         className={`max-w-[80%] relative break-words ${
                           msg.role === 'user'
-                            ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#060B1E] rounded-2xl rounded-tr-sm px-4 py-2.5 shadow-md shadow-[#C98A1C]/15'
+                            ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060B1E] rounded-2xl rounded-tr-sm px-4 py-2.5 shadow-md shadow-[#38BDF8]/15'
                             : msg.isError
                               ? 'dark:bg-red-950/30 bg-red-50 border border-red-300/30 dark:text-red-300 text-red-700 rounded-2xl rounded-tl-sm px-4 py-2.5'
-                              : 'dark:bg-[#060B1E] bg-sky-50 text-slate-600 dark:text-slate-300 border dark:border-[#C98A1C]/15 border-sky-200/50 rounded-2xl rounded-tl-sm px-4 py-2.5 shadow-sm'
+                              : 'dark:bg-[#060B1E] bg-sky-50 text-slate-600 dark:text-slate-300 border dark:border-[#38BDF8]/15 border-sky-200/50 rounded-2xl rounded-tl-sm px-4 py-2.5 shadow-sm'
                         }`}
                       >
                         {msg.role === 'bot' && !msg.isError ? (
@@ -870,15 +870,15 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                 {/* Typing indicator */}
                 {isLoading && !streamingMsgId && (
                   <div className="flex items-start gap-2.5 mb-2">
-                    <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0 shadow-md shadow-[#C98A1C]/15">
+                    <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center shrink-0 shadow-md shadow-[#38BDF8]/15">
                       <Bot className="w-4 h-4 text-[#060B1E]" />
                     </div>
-                    <div className="dark:bg-[#060B1E] bg-sky-50 border dark:border-[#C98A1C]/15 border-sky-200/50 rounded-2xl rounded-tl-sm px-4 py-3">
+                    <div className="dark:bg-[#060B1E] bg-sky-50 border dark:border-[#38BDF8]/15 border-sky-200/50 rounded-2xl rounded-tl-sm px-4 py-3">
                       <div className="flex items-center gap-1.5">
                         {[0, 1, 2].map((i) => (
                           <motion.span
                             key={i}
-                            className="w-2 h-2 rounded-full bg-[#C98A1C]"
+                            className="w-2 h-2 rounded-full bg-[#38BDF8]"
                             animate={{ opacity: [0.3, 1, 0.3], scale: [0.8, 1.2, 0.8] }}
                             transition={{ duration: 1.2, repeat: Infinity, delay: i * 0.2 }}
                           />
@@ -902,7 +902,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
             </div>
 
             {/* ── Input Area ── */}
-            <div className="px-3 py-3 border-t dark:border-white/5 border-slate-100 dark:bg-[#06140E]/80 bg-white/80 shrink-0">
+            <div className="px-3 py-3 border-t dark:border-white/5 border-slate-100 dark:bg-[#060D1F]/80 bg-white/80 shrink-0">
               <form onSubmit={handleSubmit} className="flex items-center gap-2">
                 {/* File upload button */}
                 <Button
@@ -910,7 +910,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                   size="icon"
                   onClick={() => fileInputRef.current?.click()}
                   disabled={isLoading || !!streamingMsgId}
-                  className="h-10 w-10 rounded-full shrink-0 dark:bg-[#0F1C40] bg-slate-100 dark:text-[#8A96A8] text-slate-500 dark:hover:bg-[#162D5A] hover:bg-slate-200 hover:text-[#C98A1C] transition-all duration-200"
+                  className="h-10 w-10 rounded-full shrink-0 dark:bg-[#0F1C40] bg-slate-100 dark:text-[#8A96A8] text-slate-500 dark:hover:bg-[#162D5A] hover:bg-slate-200 hover:text-[#38BDF8] transition-all duration-200"
                   aria-label="Upload policy document"
                   title="Upload policy PDF"
                 >
@@ -923,7 +923,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                   onChange={(e) => setInputValue(e.target.value)}
                   placeholder={langConfig.placeholder}
                   disabled={isLoading || !!streamingMsgId}
-                  className="flex-1 h-10 rounded-full text-sm dark:border-white/10 border-slate-200 dark:bg-[#060B1E] bg-slate-100 dark:text-white text-slate-900 dark:placeholder:text-[#8A96A8]/50 placeholder:text-slate-400 focus-visible:ring-[#C98A1C]/30 focus-visible:border-[#C98A1C]/40 px-4"
+                  className="flex-1 h-10 rounded-full text-sm dark:border-white/10 border-slate-200 dark:bg-[#060B1E] bg-slate-100 dark:text-white text-slate-900 dark:placeholder:text-[#8A96A8]/50 placeholder:text-slate-400 focus-visible:ring-[#38BDF8]/30 focus-visible:border-[#38BDF8]/40 px-4"
                 />
 
                 {/* Microphone button */}
@@ -935,7 +935,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                   className={`h-10 w-10 rounded-full shrink-0 transition-all duration-200 ${
                     isRecording
                       ? 'bg-red-500 hover:bg-red-600 text-white shadow-lg shadow-red-500/30 animate-pulse'
-                      : 'dark:bg-[#0F1C40] bg-slate-100 dark:text-[#8A96A8] text-slate-500 dark:hover:bg-[#162D5A] hover:bg-slate-200 hover:text-[#C98A1C]'
+                      : 'dark:bg-[#0F1C40] bg-slate-100 dark:text-[#8A96A8] text-slate-500 dark:hover:bg-[#162D5A] hover:bg-slate-200 hover:text-[#38BDF8]'
                   }`}
                   aria-label={isRecording ? 'Stop recording' : 'Start voice input'}
                 >
@@ -959,7 +959,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                     type="submit"
                     size="icon"
                     disabled={!inputValue.trim()}
-                    className="h-10 w-10 rounded-full bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#060B1E] shadow-lg shadow-[#C98A1C]/20 disabled:opacity-40 shrink-0 transition-all duration-200 hover:shadow-[#C98A1C]/40"
+                    className="h-10 w-10 rounded-full bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060B1E] shadow-lg shadow-[#38BDF8]/20 disabled:opacity-40 shrink-0 transition-all duration-200 hover:shadow-[#38BDF8]/40"
                     aria-label="Send message"
                   >
                     <Send className="w-4 h-4" />
@@ -978,7 +978,7 @@ const InsureGPTChatInterface: React.FC<InsureGPTChatInterfaceProps> = ({
                   href="https://wa.me/919257877312"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[9px] text-[#C98A1C] dark:text-amber-400 hover:underline flex items-center gap-1"
+                  className="text-[9px] text-[#38BDF8] dark:text-amber-400 hover:underline flex items-center gap-1"
                 >
                   <MessageCircle className="w-2.5 h-2.5" />
                   WhatsApp Expert

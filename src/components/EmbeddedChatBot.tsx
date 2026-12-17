@@ -1097,7 +1097,7 @@ export default function EmbeddedChatBot({ profile, onOnboardingTrigger, isFloati
       <div
         ref={scrollContainerRef}
         className={`${isFloating ? 'flex-1' : 'h-[400px] sm:h-[450px] lg:h-[500px]'} overflow-y-auto px-4 sm:px-6 py-4 scroll-smooth`}
-        style={{ scrollbarWidth: 'thin', scrollbarColor: '#5eead4 transparent' }}
+        style={{ scrollbarWidth: 'thin', scrollbarColor: '#5E83EA transparent' }}
       >
         <div className="space-y-1">
           {messages.map((msg) => {

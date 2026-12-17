@@ -47,7 +47,7 @@ export default function TrustBadges() {
       {/* Section glow background */}
       <div className="absolute inset-0 section-glow" />
       {/* Subtle gradient overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[rgba(201,138,28,0.03)] to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[rgba(56, 189, 248,0.03)] to-transparent" />
 
       <div ref={ref} className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -67,8 +67,8 @@ export default function TrustBadges() {
                 className="group glass-card p-5 sm:p-6 flex flex-col items-center text-center gap-3"
               >
                 {/* Gold icon circle */}
-                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0 group-hover:shadow-[0_0_20px_rgba(201,138,28,0.4)] transition-shadow duration-300">
-                  <IconComp className="w-5 h-5 sm:w-6 sm:h-6 text-[#06140E]" />
+                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center shrink-0 group-hover:shadow-[0_0_20px_rgba(56, 189, 248,0.4)] transition-shadow duration-300">
+                  <IconComp className="w-5 h-5 sm:w-6 sm:h-6 text-[#060D1F]" />
                 </div>
 
                 {/* Label */}

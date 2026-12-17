@@ -56,14 +56,14 @@ interface TrendArticleProps {
 }
 
 const CATEGORY_COLORS: Record<string, string> = {
-  health: 'from-[#C98A1C] to-[#E0A830]',
+  health: 'from-[#38BDF8] to-[#45B8F0]',
   life: 'from-emerald-500 to-green-400',
-  motor: 'from-[#C98A1C] to-[#E0A830]',
-  travel: 'from-[#C98A1C] to-emerald-400',
+  motor: 'from-[#38BDF8] to-[#45B8F0]',
+  travel: 'from-[#38BDF8] to-emerald-400',
   home: 'from-amber-500 to-orange-400',
   irdai: 'from-rose-500 to-pink-400',
   ev: 'from-green-500 to-lime-400',
-  default: 'from-[#C98A1C] to-[#E0A830]',
+  default: 'from-[#38BDF8] to-[#45B8F0]',
 };
 
 export function TrendArticle({
@@ -218,7 +218,7 @@ export function TrendArticle({
               <ChevronRight className="w-3.5 h-3.5" />
             </li>
             <li>
-              <span className="text-[#C98A1C] dark:text-[#C98A1C] font-semibold line-clamp-1">
+              <span className="text-[#38BDF8] dark:text-[#38BDF8] font-semibold line-clamp-1">
                 {title}
               </span>
             </li>
@@ -377,7 +377,7 @@ export function TrendArticle({
           <Card className="bg-muted/30 mb-8">
             <CardContent className="p-4 sm:p-6">
               <div className="flex items-center gap-2 mb-3">
-                <Link2 className="h-4 w-4 text-[#C98A1C] dark:text-[#C98A1C]" />
+                <Link2 className="h-4 w-4 text-[#38BDF8] dark:text-[#38BDF8]" />
                 <h3 className="text-sm font-bold text-foreground">
                   Related Articles
                 </h3>
@@ -389,7 +389,7 @@ export function TrendArticle({
                     href={link.href}
                     className="flex items-center gap-2 px-3 py-2 rounded-lg bg-background/60 hover:bg-background border border-border/30 transition-colors text-sm text-foreground/80 hover:text-foreground"
                   >
-                    <ChevronRight className="h-3.5 w-3.5 text-[#C98A1C] dark:text-[#C98A1C] flex-shrink-0" />
+                    <ChevronRight className="h-3.5 w-3.5 text-[#38BDF8] dark:text-[#38BDF8] flex-shrink-0" />
                     <span className="line-clamp-1">{link.label}</span>
                   </a>
                 ))}
@@ -442,7 +442,7 @@ export function TrendArticle({
           <CardContent className="p-4 sm:p-6">
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0">
-                <div className="h-14 w-14 rounded-2xl bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center text-white text-xl font-bold shadow-lg">
+                <div className="h-14 w-14 rounded-2xl bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center text-white text-xl font-bold shadow-lg">
                   HP
                 </div>
               </div>

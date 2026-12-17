@@ -25,7 +25,7 @@ const overviewStats = [
     value: '32.6 Million',
     label: 'Claims Settled',
     source: 'IRDAI Annual Report FY25',
-    accent: 'text-teal-700 dark:text-[#00A9A6]',
+    accent: 'text-teal-700 dark:text-[#0EA5E9]',
     bgAccent: 'bg-teal-50 dark:bg-teal-900/20',
   },
   {
@@ -113,7 +113,7 @@ export default function ClaimsDashboardSection() {
       >
         {/* ---- Section Header ---- */}
         <motion.div variants={itemVariants} className="text-center space-y-3">
-          <div className="inline-flex items-center gap-2 rounded-full bg-teal-50 dark:bg-teal-900/20 px-4 py-1.5 text-sm font-medium text-teal-700 dark:text-[#00A9A6]">
+          <div className="inline-flex items-center gap-2 rounded-full bg-teal-50 dark:bg-teal-900/20 px-4 py-1.5 text-sm font-medium text-teal-700 dark:text-[#0EA5E9]">
             <AlertCircle className="h-4 w-4" />
             IRDAI FY25 Data
           </div>
@@ -258,7 +258,7 @@ export default function ClaimsDashboardSection() {
           <Card className="bg-white/90 dark:bg-white/10 border border-slate-200 dark:border-white/10 backdrop-blur-sm">
             <CardHeader>
               <CardTitle className="text-lg text-slate-800 dark:text-white flex items-center gap-2">
-                <AlertCircle className="h-5 w-5 text-teal-700 dark:text-[#00A9A6]" />
+                <AlertCircle className="h-5 w-5 text-teal-700 dark:text-[#0EA5E9]" />
                 Grievance Volume by Insurer
               </CardTitle>
               <p className="text-sm text-slate-500 dark:text-slate-400">

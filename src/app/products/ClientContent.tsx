@@ -28,11 +28,11 @@ import {
 import { ShinyButton } from '@/components/ui/shiny-button';
 
 const WA = 'https://wa.me/919257877312';
-const SIENNA = '#0C6B4F';
-const MAROON = '#094A36';
-const GOLD = '#C98A1C';
-const GOLD_L = '#E8C97E';
-const INK = '#0C1712';
+const SIENNA = '#1D5CFF';
+const MAROON = '#0A2E8C';
+const GOLD = '#38BDF8';
+const GOLD_L = '#A5D8FF';
+const INK = '#0A1128';
 
 /* ── Insurance categories ─────────────────────────────────────────────── */
 const CATEGORIES = [
@@ -126,7 +126,7 @@ export default function ClientContent() {
       {/* ═══════════ HERO ═══════════ */}
       <section
         className="nl-dark-hero relative overflow-hidden py-14 md:py-20"
-        style={{ background: `linear-gradient(135deg, #06140E 0%, ${MAROON} 55%, ${INK} 100%)` }}
+        style={{ background: `linear-gradient(135deg, #060D1F 0%, ${MAROON} 55%, ${INK} 100%)` }}
       >
         <div className="orb orb-1" />
         <div className="orb orb-2" />
@@ -143,7 +143,7 @@ export default function ClientContent() {
 
           <div
             className="nl-eyebrow nl-eyebrow-center mb-6 nl-rise nl-rise-1"
-            style={{ background: 'rgba(232,201,126,0.12)', color: GOLD_L, border: '1px solid rgba(232,201,126,0.3)' }}
+            style={{ background: 'rgba(165, 216, 255,0.12)', color: GOLD_L, border: '1px solid rgba(165, 216, 255,0.3)' }}
           >
             <Sparkles className="w-3.5 h-3.5 shrink-0" />
             <span>EVERYTHING IN ONE PLACE</span>
@@ -184,7 +184,7 @@ export default function ClientContent() {
 
       {/* ═══════════ INSURANCE CATEGORIES ═══════════ */}
       <section id="categories" className="max-w-6xl mx-auto px-4 sm:px-6 py-14 md:py-16 scroll-mt-24">
-        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(12,107,79,0.1)', color: SIENNA, border: '1px solid rgba(12,107,79,0.25)' }}>
+        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(29, 92, 255,0.1)', color: SIENNA, border: '1px solid rgba(29, 92, 255,0.25)' }}>
           <Shield className="w-3.5 h-3.5 shrink-0" />
           <span>INSURANCE CATEGORIES</span>
         </div>
@@ -224,9 +224,9 @@ export default function ClientContent() {
       </section>
 
       {/* ═══════════ FREE TOOLS ═══════════ */}
-      <section className="py-14 md:py-16" style={{ background: 'rgba(201,138,28,0.06)' }}>
+      <section className="py-14 md:py-16" style={{ background: 'rgba(56, 189, 248,0.06)' }}>
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(201,138,28,0.12)', color: GOLD, border: '1px solid rgba(201,138,28,0.3)' }}>
+          <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(56, 189, 248,0.12)', color: GOLD, border: '1px solid rgba(56, 189, 248,0.3)' }}>
             <Calculator className="w-3.5 h-3.5 shrink-0" />
             <span>FREE TOOLS — NO SIGNUP</span>
           </div>
@@ -257,7 +257,7 @@ export default function ClientContent() {
 
       {/* ═══════════ BANKING PARTNERSHIP ═══════════ */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-14 md:py-16">
-        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(9,74,54,0.1)', color: MAROON, border: '1px solid rgba(9,74,54,0.25)' }}>
+        <div className="nl-eyebrow nl-eyebrow-center mb-4" style={{ background: 'rgba(10, 46, 140,0.1)', color: MAROON, border: '1px solid rgba(10, 46, 140,0.25)' }}>
           <Landmark className="w-3.5 h-3.5 shrink-0" />
           <span>BANKING PARTNERSHIP</span>
         </div>

@@ -17,9 +17,9 @@ import {
 } from '@/components/ui/select';
 
 /* ── Design Tokens ──────────────────────────────────────────────────────── */
-const NAVY = '#06140E';
-const GOLD = '#C98A1C';
-const GOLD_400 = '#C98A1C';
+const NAVY = '#060D1F';
+const GOLD = '#38BDF8';
+const GOLD_400 = '#38BDF8';
 const MUTED = '#8A96A8';
 const MUTED_LIGHT = '#64748B';
 
@@ -186,9 +186,9 @@ function ReviewCard({ review, index }: { review: Review; index: number }) {
         <span
           className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider"
           style={{
-            background: 'rgba(201,138,28,0.12)',
+            background: 'rgba(56, 189, 248,0.12)',
             color: GOLD_400,
-            border: '1px solid rgba(201,138,28,0.2)',
+            border: '1px solid rgba(56, 189, 248,0.2)',
           }}
         >
           {insuranceLabel[review.insuranceType] || review.insuranceType}
@@ -237,7 +237,7 @@ function ReviewCard({ review, index }: { review: Review; index: number }) {
       {/* Divider */}
       <div
         className="w-full h-px mb-3"
-        style={{ background: 'linear-gradient(to right, transparent, rgba(201,138,28,0.2), transparent)' }}
+        style={{ background: 'linear-gradient(to right, transparent, rgba(56, 189, 248,0.2), transparent)' }}
       />
 
       {/* Author info */}
@@ -374,7 +374,7 @@ export default function ReviewsSection() {
     <section
       id="reviews"
       dir="ltr"
-      className="relative py-16 sm:py-20 lg:py-24 overflow-hidden dark:bg-gradient-to-b dark:from-[#060B1E] dark:via-[#06140E] dark:to-[#060B1E] bg-gradient-to-b from-amber-50/50 via-cream to-amber-50/50"
+      className="relative py-16 sm:py-20 lg:py-24 overflow-hidden dark:bg-gradient-to-b dark:from-[#060B1E] dark:via-[#060D1F] dark:to-[#060B1E] bg-gradient-to-b from-amber-50/50 via-cream to-amber-50/50"
       aria-label="Customer reviews"
     >
       {/* Decorative orbs */}
@@ -398,15 +398,15 @@ export default function ReviewsSection() {
         >
           {/* Badge */}
           <div
-            className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6"
-            style={{ background: 'rgba(201,138,28,0.12)', color: GOLD, border: '1px solid rgba(201,138,28,0.25)' }}
+            className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6"
+            style={{ background: 'rgba(56, 189, 248,0.12)', color: GOLD, border: '1px solid rgba(56, 189, 248,0.25)' }}
           >
             ⭐ {t('reviews.badge')}
           </div>
 
           {/* Heading with gold italic on "Kehte Hain" */}
           <h2
-            className="nl-h2 dark:text-[#F5F4ED]! mb-6"
+            className="nl-h2 dark:text-[#F5F8FF]! mb-6"
             style={{ fontFamily: 'var(--font-heading)' }}
           >
             {t('testimonials.v2.heading').split(' ').map((word, i, arr) => {
@@ -524,7 +524,7 @@ export default function ReviewsSection() {
                           {form.rating > 0 && (
                             <span
                               className="text-[10px] px-2 py-0.5 rounded-full font-bold"
-                              style={{ background: 'rgba(201,138,28,0.15)', color: GOLD_400 }}
+                              style={{ background: 'rgba(56, 189, 248,0.15)', color: GOLD_400 }}
                             >
                               {form.rating}/5
                             </span>
@@ -533,7 +533,7 @@ export default function ReviewsSection() {
                         <div
                           className="flex items-center gap-2 p-3 rounded-xl dark:bg-white/[0.04] bg-amber-50/50"
                           style={{
-                            border: formErrors.rating ? '1px solid #EF4444' : '1px solid rgba(201,138,28,0.15)',
+                            border: formErrors.rating ? '1px solid #EF4444' : '1px solid rgba(56, 189, 248,0.15)',
                           }}
                         >
                           <InteractiveStarRating
@@ -701,7 +701,7 @@ export default function ReviewsSection() {
                         style={{
                           background: `linear-gradient(135deg, ${GOLD}, ${GOLD_400})`,
                           color: NAVY,
-                          boxShadow: `0 4px 20px rgba(201,138,28,0.35)`,
+                          boxShadow: `0 4px 20px rgba(56, 189, 248,0.35)`,
                         }}
                       >
                         {submitting ? (
@@ -746,7 +746,7 @@ export default function ReviewsSection() {
             </h3>
             <div
               className="h-px flex-1"
-              style={{ background: 'linear-gradient(to right, rgba(201,138,28,0.2), transparent)' }}
+              style={{ background: 'linear-gradient(to right, rgba(56, 189, 248,0.2), transparent)' }}
             />
           </motion.div>
 

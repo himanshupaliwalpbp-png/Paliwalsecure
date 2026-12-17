@@ -317,15 +317,15 @@ export default function FamilyHealthInsuranceClientContent() {
         <div className="orb orb-3" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 py-8">
           <div className="text-center mb-8">
-            <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+            <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
               <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
               <span>{pt(pageText.hero.badge, language)}</span>
             </div>
-            <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+            <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
               {pt(pageText.hero.title1, language)}{' '}
-              <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(pageText.hero.title2, language)}</span>
+              <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">{pt(pageText.hero.title2, language)}</span>
             </h1>
-            <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+            <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
               {pt(pageText.hero.desc, language)}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4 nl-rise nl-rise-4">
@@ -347,7 +347,7 @@ export default function FamilyHealthInsuranceClientContent() {
                 { text: pageText.hero.trustBadge2 },
                 { text: pageText.hero.trustBadge3 },
               ].map((b, i) => (
-                <div key={i} className="nl-chip dark:bg-[#12201A]! dark:text-[#9DB4A8]! dark:border-[rgba(232,200,114,0.18)]!">
+                <div key={i} className="nl-chip dark:bg-[#101B33]! dark:text-[#9FB3D1]! dark:border-[rgba(159, 213, 255,0.18)]!">
                   <svg className="w-4 h-4 nl-chip-ico" fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" /></svg>
                   <span>{pt(b.text, language)}</span>
                 </div>

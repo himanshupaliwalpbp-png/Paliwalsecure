@@ -74,7 +74,7 @@ const ROPvsPureTermCalculator = dynamic(
 function CalculatorLoading() {
   return (
     <div className="flex items-center justify-center py-20">
-      <div className="animate-spin w-8 h-8 border-4 border-[#0C6B4F]/20 border-t-[#0C6B4F] rounded-full" />
+      <div className="animate-spin w-8 h-8 border-4 border-[#1D5CFF]/20 border-t-[#1D5CFF] rounded-full" />
     </div>
   );
 }
@@ -225,19 +225,19 @@ const TABS: TabConfig[] = [
 // ── Color helpers per tab ────────────────────────────────────────────────────
 const colorClasses: Record<string, { active: string; icon: string; tint: string }> = {
   emerald: {
-    active: 'bg-[#2D6A4F] text-white shadow-lg shadow-[#2D6A4F]/30',
-    icon: 'text-[#2D6A4F] dark:text-[#6EE7B7]',
-    tint: 'bg-[#E6F4EF] dark:bg-[rgba(45,106,79,0.18)] text-[#2D6A4F] dark:text-[#6EE7B7] border-[rgba(45,106,79,0.20)]',
+    active: 'bg-[#2451B8] text-white shadow-lg shadow-[#2451B8]/30',
+    icon: 'text-[#2451B8] dark:text-[#67E8F9]',
+    tint: 'bg-[#E6F2FF] dark:bg-[rgba(36, 81, 184,0.18)] text-[#2451B8] dark:text-[#67E8F9] border-[rgba(36, 81, 184,0.20)]',
   },
   sienna: {
-    active: 'bg-[#0C6B4F] text-white shadow-lg shadow-[#0C6B4F]/30',
-    icon: 'text-[#0C6B4F] dark:text-[#6FEFC9]',
-    tint: 'bg-[#E0F1E8] dark:bg-[rgba(12,107,79,0.18)] text-[#0C6B4F] dark:text-[#6FEFC9] border-[rgba(12,107,79,0.20)]',
+    active: 'bg-[#1D5CFF] text-white shadow-lg shadow-[#1D5CFF]/30',
+    icon: 'text-[#1D5CFF] dark:text-[#7DD3FC]',
+    tint: 'bg-[#E3F0FF] dark:bg-[rgba(29, 92, 255,0.18)] text-[#1D5CFF] dark:text-[#7DD3FC] border-[rgba(29, 92, 255,0.20)]',
   },
   gold: {
-    active: 'bg-[#B8860B] text-white shadow-lg shadow-[#B8860B]/30',
-    icon: 'text-[#B8860B] dark:text-[#E8C872]',
-    tint: 'bg-[#FBF3DD] dark:bg-[rgba(184,134,11,0.18)] text-[#8B6508] dark:text-[#E8C872] border-[rgba(184,134,11,0.22)]',
+    active: 'bg-[#2E9BD6] text-white shadow-lg shadow-[#2E9BD6]/30',
+    icon: 'text-[#2E9BD6] dark:text-[#9FD5FF]',
+    tint: 'bg-[#FBF3DD] dark:bg-[rgba(46, 155, 214,0.18)] text-[#0B5888] dark:text-[#9FD5FF] border-[rgba(46, 155, 214,0.22)]',
   },
 };
 
@@ -254,7 +254,7 @@ export default function CalculatorHubClient() {
   const activeConfig = TABS.find((t) => t.id === activeTab)!;
 
   return (
-    <main className="min-h-screen bg-[#F5F4ED] dark:bg-[#0C1712]">
+    <main className="min-h-screen bg-[#F5F8FF] dark:bg-[#0A1128]">
       {/* ════════════════════════════════════════════════════════════════════
           HERO SECTION
          ════════════════════════════════════════════════════════════════════ */}
@@ -265,7 +265,7 @@ export default function CalculatorHubClient() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6"
+            className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6"
           >
             <Sparkles className="w-3.5 h-3.5" />
             {isHindi ? 'मुफ़्त • IRDAI-सत्यापित • रियल-टाइम' : isEnglish ? 'Free • IRDAI-Verified • Real-Time' : 'Free • IRDAI-Verified • Real-Time'}
@@ -275,10 +275,10 @@ export default function CalculatorHubClient() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="nl-h2 dark:text-[#F5F4ED]! mb-6"
+            className="nl-h2 dark:text-[#F5F8FF]! mb-6"
           >
             {isHindi ? 'बीमा कैलकुलेटर' : isEnglish ? 'Insurance Calculators' : 'Insurance Calculators'}
-            <span className="block mt-2 italic bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872] text-[0.62em]">
+            <span className="block mt-2 italic bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF] text-[0.62em]">
               {isHindi ? 'भारत 2026 के लिए' : isEnglish ? 'For India 2026' : 'India 2026 Ke Liye'}
             </span>
           </motion.h1>
@@ -287,7 +287,7 @@ export default function CalculatorHubClient() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8"
+            className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8"
           >
             {isHindi
               ? 'वास्तविक IRDAI दरों के साथ सटीक प्रीमियम गणना। स्वास्थ्य, मोटर, जीवन, कर बचत, और क्लेम भविष्यवाणी — सब एक जगह।'
@@ -301,17 +301,17 @@ export default function CalculatorHubClient() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm text-[#3A463F] dark:text-[#9DB4A8]"
+            className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm text-[#2A3A5C] dark:text-[#9FB3D1]"
           >
-            <span className="nl-chip dark:bg-[#12201A]! dark:text-[#9DB4A8]! dark:border-[rgba(232,200,114,0.18)]!">
+            <span className="nl-chip dark:bg-[#101B33]! dark:text-[#9FB3D1]! dark:border-[rgba(159, 213, 255,0.18)]!">
               <CheckCircle2 className="w-4 h-4 nl-chip-ico" />
               {isHindi ? 'IRDAI POSP IP429834' : isEnglish ? 'IRDAI POSP IP429834' : 'IRDAI POSP IP429834'}
             </span>
-            <span className="nl-chip dark:bg-[#12201A]! dark:text-[#9DB4A8]! dark:border-[rgba(232,200,114,0.18)]!">
+            <span className="nl-chip dark:bg-[#101B33]! dark:text-[#9FB3D1]! dark:border-[rgba(159, 213, 255,0.18)]!">
               <CheckCircle2 className="w-4 h-4 nl-chip-ico" />
               {isHindi ? '500+ परिवार सेवा' : isEnglish ? '500+ Families Served' : '500+ Parivaar Seva'}
             </span>
-            <span className="nl-chip dark:bg-[#12201A]! dark:text-[#9DB4A8]! dark:border-[rgba(232,200,114,0.18)]!">
+            <span className="nl-chip dark:bg-[#101B33]! dark:text-[#9FB3D1]! dark:border-[rgba(159, 213, 255,0.18)]!">
               <CheckCircle2 className="w-4 h-4 nl-chip-ico" />
               {isHindi ? '100% मुफ़्त' : isEnglish ? '100% Free' : '100% Free'}
             </span>
@@ -324,7 +324,7 @@ export default function CalculatorHubClient() {
          ════════════════════════════════════════════════════════════════════ */}
       <section className="px-4 sm:px-6 lg:px-8">
         <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2 sm:gap-2 p-2 bg-white dark:bg-[#161A24] rounded-2xl border border-[rgba(6,20,15,0.08)] dark:border-[rgba(232,200,114,0.15)] shadow-sm">
+          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2 sm:gap-2 p-2 bg-white dark:bg-[#161A24] rounded-2xl border border-[rgba(6, 10, 20,0.08)] dark:border-[rgba(159, 213, 255,0.15)] shadow-sm">
             {TABS.map((tab) => {
               const Icon = tab.icon;
               const isActive = activeTab === tab.id;
@@ -340,7 +340,7 @@ export default function CalculatorHubClient() {
                     transition-all duration-300
                     ${isActive
                       ? colors.active
-                      : 'text-[#3A463F] dark:text-[#9DB4A8] hover:bg-[#F5F4ED] dark:hover:bg-[#12201A]'
+                      : 'text-[#2A3A5C] dark:text-[#9FB3D1] hover:bg-[#F5F8FF] dark:hover:bg-[#101B33]'
                     }
                   `}
                   aria-pressed={isActive}
@@ -367,13 +367,13 @@ export default function CalculatorHubClient() {
             transition={{ duration: 0.4 }}
             className="mb-6 text-center"
           >
-            <h2 className="nl-h2 dark:text-[#F5F4ED]! mb-2 flex items-center justify-center gap-2">
+            <h2 className="nl-h2 dark:text-[#F5F8FF]! mb-2 flex items-center justify-center gap-2">
               <activeConfig.icon className={`w-6 h-6 ${colorClasses[activeConfig.color].icon}`} />
               {tr(TABS.find((t) => t.id === activeTab)!.label)}
               {' '}
               {isHindi ? 'कैलकुलेटर' : isEnglish ? 'Calculator' : 'Calculator'}
             </h2>
-            <p className="text-sm sm:text-base text-[#3A463F] dark:text-[#9DB4A8] max-w-2xl mx-auto">
+            <p className="text-sm sm:text-base text-[#2A3A5C] dark:text-[#9FB3D1] max-w-2xl mx-auto">
               {tr(activeConfig.description)}
             </p>
           </motion.div>
@@ -422,9 +422,9 @@ export default function CalculatorHubClient() {
       {/* ════════════════════════════════════════════════════════════════════
           WHY USE OUR CALCULATORS
          ════════════════════════════════════════════════════════════════════ */}
-      <section className="px-4 sm:px-6 lg:px-8 py-12 bg-white dark:bg-[#161A24] border-y border-[rgba(6,20,15,0.06)] dark:border-[rgba(232,200,114,0.10)]">
+      <section className="px-4 sm:px-6 lg:px-8 py-12 bg-white dark:bg-[#161A24] border-y border-[rgba(6, 10, 20,0.06)] dark:border-[rgba(159, 213, 255,0.10)]">
         <div className="max-w-6xl mx-auto">
-          <h2 className="nl-h2 dark:text-[#F5F4ED]! text-center mb-10">
+          <h2 className="nl-h2 dark:text-[#F5F8FF]! text-center mb-10">
             {isHindi ? 'हमारे कैलकुलेटर का उपयोग क्यों करें?' : isEnglish ? 'Why Use Our Calculators?' : 'Humare Calculators Kyu Use Karein?'}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -484,10 +484,10 @@ export default function CalculatorHubClient() {
                   <div className={`inline-flex items-center justify-center w-14 h-14 rounded-2xl mb-4 ${colors.tint} border`}>
                     <Icon className={`w-6 h-6 ${colors.icon}`} strokeWidth={2} />
                   </div>
-                  <h3 className="text-base font-bold text-[#0C1712] dark:text-[#F5F4ED] mb-2">
+                  <h3 className="text-base font-bold text-[#0A1128] dark:text-[#F5F8FF] mb-2">
                     {tr(item.title)}
                   </h3>
-                  <p className="text-sm text-[#3A463F] dark:text-[#9DB4A8] leading-relaxed">
+                  <p className="text-sm text-[#2A3A5C] dark:text-[#9FB3D1] leading-relaxed">
                     {tr(item.desc)}
                   </p>
                 </motion.div>
@@ -509,10 +509,10 @@ export default function CalculatorHubClient() {
             transition={{ duration: 0.6 }}
             className="nl-glass p-8 sm:p-12"
           >
-            <h2 className="nl-h2 dark:text-[#F5F4ED]! mb-4">
+            <h2 className="nl-h2 dark:text-[#F5F8FF]! mb-4">
               {isHindi ? 'अभी अपना बीमा सुरक्षित करें' : isEnglish ? 'Secure Your Insurance Now' : 'Abhi Apna Insurance Secure Karein'}
             </h2>
-            <p className="text-sm sm:text-base text-[#3A463F] dark:text-[#9DB4A8] mb-6 max-w-2xl mx-auto">
+            <p className="text-sm sm:text-base text-[#2A3A5C] dark:text-[#9FB3D1] mb-6 max-w-2xl mx-auto">
               {isHindi
                 ? 'अपनी गणना प्राप्त करें? IRDAI-प्रमाणित सलाहकार से निःशुल्क परामर्श प्राप्त करें। WhatsApp या कॉल द्वारा।'
                 : isEnglish
@@ -525,7 +525,7 @@ export default function CalculatorHubClient() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <Button className="bg-[#2D6A4F] hover:bg-[#235541] text-white">
+                <Button className="bg-[#2451B8] hover:bg-[#233055] text-white">
                   <span className="flex items-center gap-2">
                     {isHindi ? 'WhatsApp पर बात करें' : isEnglish ? 'Chat on WhatsApp' : 'WhatsApp pe Baat Karein'}
                     <ArrowRight className="w-4 h-4" />
@@ -533,7 +533,7 @@ export default function CalculatorHubClient() {
                 </Button>
               </a>
               <Link href="/insuregpt">
-                <Button variant="outline" className="border-[#0C6B4F] text-[#0C6B4F] hover:bg-[#E0F1E8] dark:hover:bg-[rgba(12,107,79,0.10)]">
+                <Button variant="outline" className="border-[#1D5CFF] text-[#1D5CFF] hover:bg-[#E3F0FF] dark:hover:bg-[rgba(29, 92, 255,0.10)]">
                   <span className="flex items-center gap-2">
                     <Sparkles className="w-4 h-4" />
                     {isHindi ? 'InsureGPT पूछें' : isEnglish ? 'Ask InsureGPT' : 'InsureGPT se Puchiye'}
@@ -550,14 +550,14 @@ export default function CalculatorHubClient() {
          ════════════════════════════════════════════════════════════════════ */}
       <section className="px-4 sm:px-6 lg:px-8 pb-12">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-xs text-[#68756D] dark:text-[#68756D] leading-relaxed">
+          <p className="text-xs text-[#5A6B85] dark:text-[#5A6B85] leading-relaxed">
             ⚠️ {isHindi
               ? 'ये कैलकुलेटर केवल अनुमानित गणना के लिए हैं। वास्तविक प्रीमियम आपी आयु, चिकित्सा इतिहास, शहर, और बीमाकर्ता अंडरराइटिंग के आधार पर भिन्न होंगे। कृपया नीति शब्दों को ध्यान से पढ़ें। बीमा आग्रह का विषय है।'
               : isEnglish
                 ? 'These calculators are for estimation only. Actual premiums will vary based on exact age, medical history, city, and insurer underwriting. Please read policy wording carefully. Insurance is the subject matter of solicitation.'
                 : 'Yeh calculators sirf estimation ke liye hain. Actual premium aapki exact age, medical history, city, aur insurer underwriting pe depend karega. Policy wording dhyan se padhein. Insurance subject matter of solicitation hai.'}
             <br />
-            <span className="inline-block mt-2 font-semibold text-[#0C6B4F] dark:text-[#E8C872]">
+            <span className="inline-block mt-2 font-semibold text-[#1D5CFF] dark:text-[#9FD5FF]">
               Paliwal Secure • IRDAI Registered POSP • Code: IP429834
             </span>
           </p>

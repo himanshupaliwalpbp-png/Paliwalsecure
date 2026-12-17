@@ -344,14 +344,14 @@ export default function ClientContent() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 py-8">
           <div className="text-center mb-8">
-            <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+            <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
               <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
               <span>{t(pageText.hero.badge)}</span>
             </div>
-            <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
-              {t(pageText.hero.title)} – <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{t(pageText.hero.titleHighlight)}</span>
+            <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
+              {t(pageText.hero.title)} – <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">{t(pageText.hero.titleHighlight)}</span>
             </h1>
-            <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+            <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
               {t(pageText.hero.description)}
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4 nl-rise nl-rise-4">

@@ -285,19 +285,19 @@ export default function HealthCompareClient() {
       {/* Hero Section (when not showing results) */}
       {!showResults && (
         <section className="nl-dark-hero relative overflow-hidden pt-8 sm:pt-12 pb-12 sm:pb-16">
-          <div className="absolute inset-0 bg-gradient-to-br from-[#06140E] via-[#094A36]/60 to-[#0C1712]" />
-          <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(201,138,28,0.08)_50%,transparent_70%)] bg-[length:200%_100%]" />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#060D1F] via-[#0A2E8C]/60 to-[#0A1128]" />
+          <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(56, 189, 248,0.08)_50%,transparent_70%)] bg-[length:200%_100%]" />
           <div className="orb orb-1" />
           <div className="orb orb-2" />
           <div className="orb orb-3" />
 
           <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#E8C97E]/15 border border-[#E8C97E]/45 mb-4">
-              <span className="h-2 w-2 rounded-full bg-[#E8C97E] animate-pulse" />
-              <span className="text-xs font-semibold text-[#F7E8B8]">{tr(pageText.hero.badge)}</span>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#A5D8FF]/15 border border-[#A5D8FF]/45 mb-4">
+              <span className="h-2 w-2 rounded-full bg-[#A5D8FF] animate-pulse" />
+              <span className="text-xs font-semibold text-[#D6EBFF]">{tr(pageText.hero.badge)}</span>
             </div>
             <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight mb-3 leading-[1.25]">
-              <span className="text-white drop-shadow-[0_2px_14px_rgba(12,23,18,0.4)]">{tr(pageText.hero.title2)}</span>{' '}
+              <span className="text-white drop-shadow-[0_2px_14px_rgba(10, 17, 40,0.4)]">{tr(pageText.hero.title2)}</span>{' '}
               <span className="gradient-text-amber">{tr(pageText.hero.title1)}</span>
             </h1>
             <p className="text-sm text-white/80 max-w-2xl mx-auto mb-6 leading-relaxed">
@@ -311,7 +311,7 @@ export default function HealthCompareClient() {
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
                   <div className="text-lg sm:text-xl font-bold gradient-text">{stat.value}</div>
-                  <div className="text-[10px] sm:text-xs text-[#E8C97E]/75 leading-snug">{stat.label}</div>
+                  <div className="text-[10px] sm:text-xs text-[#A5D8FF]/75 leading-snug">{stat.label}</div>
                 </div>
               ))}
             </div>

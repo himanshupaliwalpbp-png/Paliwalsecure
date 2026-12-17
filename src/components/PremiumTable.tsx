@@ -105,7 +105,7 @@ function PremiumRow({ plan, index }: { plan: PremiumTablePlan; index: number }) 
         index % 2 === 1 && 'bg-muted/5',
         'hover:bg-amber-50/40 dark:hover:bg-amber-950/15',
         isRecommended &&
-          'bg-amber-50/50 dark:bg-amber-950/15 border-l-[3px] border-l-[#C98A1C]'
+          'bg-amber-50/50 dark:bg-amber-950/15 border-l-[3px] border-l-[#38BDF8]'
       )}
     >
       {/* Plan Name & Insurer */}
@@ -116,7 +116,7 @@ function PremiumRow({ plan, index }: { plan: PremiumTablePlan; index: number }) 
               {plan.name}
             </span>
             {isRecommended && (
-              <Badge className="text-[9px] px-1.5 py-0 bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white border-0 animate-shimmer">
+              <Badge className="text-[9px] px-1.5 py-0 bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white border-0 animate-shimmer">
                 <Star className="w-2.5 h-2.5 mr-0.5" />
                 Best Value
               </Badge>
@@ -216,7 +216,7 @@ function PremiumRow({ plan, index }: { plan: PremiumTablePlan; index: number }) 
             href={plan.link}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white hover:shadow-lg hover:shadow-[#C98A1C]/25 transition-all"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white hover:shadow-lg hover:shadow-[#38BDF8]/25 transition-all"
           >
             Get Quote
             <ArrowRight className="w-3 h-3" />
@@ -249,7 +249,7 @@ function PremiumCard({ plan, index }: { plan: PremiumTablePlan; index: number })
       transition={{ delay: index * 0.08, duration: 0.35 }}
       className={cn(
         'glass-card p-5 rounded-2xl',
-        isRecommended && 'ring-2 ring-[#C98A1C]/50'
+        isRecommended && 'ring-2 ring-[#38BDF8]/50'
       )}
     >
       {/* Plan Header */}
@@ -258,7 +258,7 @@ function PremiumCard({ plan, index }: { plan: PremiumTablePlan; index: number })
           <div className="flex items-center gap-2 mb-0.5">
             <h4 className="font-bold text-foreground text-base">{plan.name}</h4>
             {isRecommended && (
-              <Badge className="text-[9px] px-1.5 py-0 bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white border-0">
+              <Badge className="text-[9px] px-1.5 py-0 bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white border-0">
                 <Sparkles className="w-2.5 h-2.5 mr-0.5" />
                 Best Value
               </Badge>
@@ -340,7 +340,7 @@ function PremiumCard({ plan, index }: { plan: PremiumTablePlan; index: number })
         className={cn(
           'flex items-center justify-center gap-2 w-full py-2.5 rounded-full text-sm font-semibold transition-all',
           isRecommended
-            ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white hover:shadow-lg hover:shadow-[#C98A1C]/25'
+            ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white hover:shadow-lg hover:shadow-[#38BDF8]/25'
             : 'border border-border bg-card text-foreground hover:bg-accent'
         )}
       >
@@ -392,7 +392,7 @@ export function PremiumTable({
       <div className="glass-card p-4 sm:p-6 rounded-2xl overflow-hidden">
         {/* Header */}
         <div className="flex items-center gap-2 mb-5">
-          <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-[#C98A1C]/10 to-[#E0A830]/10 dark:from-[#C98A1C]/20 dark:to-[#E0A830]/20 text-[#C98A1C] dark:text-[#C98A1C]">
+          <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-[#38BDF8]/10 to-[#45B8F0]/10 dark:from-[#38BDF8]/20 dark:to-[#45B8F0]/20 text-[#38BDF8] dark:text-[#38BDF8]">
             <IndianRupee className="h-4 w-4" />
           </div>
           <h3 className="text-base sm:text-lg font-bold text-foreground">
@@ -419,7 +419,7 @@ export function PremiumTable({
         <div className="hidden lg:block overflow-x-auto">
           <table className="w-full text-sm border-collapse" role="table" aria-label={displayTitle}>
             <thead>
-              <tr className="border-b-2 border-[#C98A1C]/20">
+              <tr className="border-b-2 border-[#38BDF8]/20">
                 <th className="px-4 py-3 text-left text-xs font-bold uppercase tracking-wider text-muted-foreground whitespace-nowrap">
                   Plan
                 </th>
@@ -428,7 +428,7 @@ export function PremiumTable({
                 </th>
                 <th className="px-4 py-3 text-left text-xs font-bold uppercase tracking-wider whitespace-nowrap bg-amber-50/80 dark:bg-amber-950/30 text-amber-700 dark:text-amber-300">
                   Premium
-                  <Badge className="ml-1.5 text-[8px] px-1 py-0 bg-[#C98A1C] text-white">
+                  <Badge className="ml-1.5 text-[8px] px-1 py-0 bg-[#38BDF8] text-white">
                     Key
                   </Badge>
                 </th>

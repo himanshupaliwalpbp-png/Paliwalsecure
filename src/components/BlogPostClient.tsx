@@ -438,24 +438,24 @@ export default function BlogPostClient({
     <>
       {/* E-E-A-T: Author byline + date + disclaimer */}
       {author && (
-        <div className="px-4 sm:px-6 lg:px-8 py-4 border-b border-[rgba(12,23,18,0.08)] dark:border-[rgba(245,244,237,0.10)]">
+        <div className="px-4 sm:px-6 lg:px-8 py-4 border-b border-[rgba(10, 17, 40,0.08)] dark:border-[rgba(245, 248, 255,0.10)]">
           <div className="max-w-4xl mx-auto flex flex-wrap items-center gap-4 text-sm">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-[#0C6B4F] flex items-center justify-center text-white text-xs font-bold">HP</div>
+              <div className="w-8 h-8 rounded-full bg-[#1D5CFF] flex items-center justify-center text-white text-xs font-bold">HP</div>
               <div>
-                <p className="font-medium text-[#0C1712] dark:text-white">{author}</p>
-                <p className="text-xs text-[#68756D]">IRDAI Certified POSP · IP429834</p>
+                <p className="font-medium text-[#0A1128] dark:text-white">{author}</p>
+                <p className="text-xs text-[#5A6B85]">IRDAI Certified POSP · IP429834</p>
               </div>
             </div>
-            {date && <span className="text-[#68756D] text-xs">Last updated: {formatDate(date)}</span>}
-            {readTime && <span className="text-[#68756D] text-xs">· {readTime}</span>}
-            {category && <span className="px-2 py-0.5 rounded-full bg-[#E0F1E8] dark:bg-[#0E2A20] text-[#094A36] dark:text-[#E8C872] text-xs font-medium">{category}</span>}
+            {date && <span className="text-[#5A6B85] text-xs">Last updated: {formatDate(date)}</span>}
+            {readTime && <span className="text-[#5A6B85] text-xs">· {readTime}</span>}
+            {category && <span className="px-2 py-0.5 rounded-full bg-[#E3F0FF] dark:bg-[#0E152A] text-[#0A2E8C] dark:text-[#9FD5FF] text-xs font-medium">{category}</span>}
           </div>
         </div>
       )}
       {/* IRDAI Disclaimer */}
-      <div className="px-4 sm:px-6 lg:px-8 py-2 bg-[#F5F4ED] dark:bg-[#0C1712] border-b border-[rgba(12,23,18,0.04)] dark:border-[rgba(245,244,237,0.06)]">
-        <p className="max-w-4xl mx-auto text-xs text-[#68756D] text-center">Insurance is the subject matter of solicitation. IRDAI Registered POSP — Code: IP429834</p>
+      <div className="px-4 sm:px-6 lg:px-8 py-2 bg-[#F5F8FF] dark:bg-[#0A1128] border-b border-[rgba(10, 17, 40,0.04)] dark:border-[rgba(245, 248, 255,0.06)]">
+        <p className="max-w-4xl mx-auto text-xs text-[#5A6B85] text-center">Insurance is the subject matter of solicitation. IRDAI Registered POSP — Code: IP429834</p>
       </div>
       {/* Language Toggle Bar */}
       <div className="sticky top-0 z-20 -mx-4 sm:-mx-6 px-4 sm:px-6 py-3 bg-background/95 backdrop-blur-md border-b border-border/30 mb-6">

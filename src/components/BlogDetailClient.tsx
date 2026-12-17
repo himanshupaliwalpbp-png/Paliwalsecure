@@ -68,7 +68,7 @@ export function BlogLanguageHeader({
               onClick={() => setLanguage(lang)}
               className={`px-4 py-1.5 rounded-full text-sm font-semibold transition-all duration-200 min-h-[32px] min-w-[44px] ${
                 language === lang
-                  ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white shadow-sm'
+                  ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white shadow-sm'
                   : 'text-muted-foreground hover:text-foreground hover:bg-accent'
               }`}
               aria-label={`Switch to ${lang === 'en' ? 'English' : lang === 'hi' ? 'Hindi' : 'Hinglish'}`}
@@ -128,7 +128,7 @@ export function BlogLanguageHeader({
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mt-6 pt-6 border-t border-border/50">
           <div className="flex items-center gap-3">
             <div
-              className="w-10 h-10 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center text-sm font-bold text-white"
+              className="w-10 h-10 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center text-sm font-bold text-white"
               aria-hidden="true"
             >
               HP
@@ -166,7 +166,7 @@ export function BlogDetailFooter({ slug }: { slug: string }) {
   return (
     <>
       {/* Inline CTA after content */}
-      <div className="mt-10 p-6 rounded-xl bg-gradient-to-r from-[#C98A1C]/5 to-[#E0A830]/5 border border-primary/20">
+      <div className="mt-10 p-6 rounded-xl bg-gradient-to-r from-[#38BDF8]/5 to-[#45B8F0]/5 border border-primary/20">
         <div className="flex items-start gap-3">
           <ShieldCheck className="w-6 h-6 text-primary shrink-0 mt-0.5" />
           <div>
@@ -179,7 +179,7 @@ export function BlogDetailFooter({ slug }: { slug: string }) {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/insuregpt"
-                className="inline-block bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white px-6 py-2.5 rounded-full font-semibold hover:shadow-lg transition text-sm"
+                className="inline-block bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white px-6 py-2.5 rounded-full font-semibold hover:shadow-lg transition text-sm"
               >
                 {t('blog.askInsureGPT')}
               </Link>
@@ -201,7 +201,7 @@ export function BlogDetailFooter({ slug }: { slug: string }) {
       <div className="mt-10 p-6 rounded-xl bg-card border border-border">
         <div className="flex items-start gap-4">
           <div
-            className="w-14 h-14 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center text-lg font-bold text-white shrink-0"
+            className="w-14 h-14 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center text-lg font-bold text-white shrink-0"
             aria-hidden="true"
           >
             HP
@@ -336,7 +336,7 @@ export function BlogFinalCTA() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             href="/free-audit"
-            className="inline-block bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition"
+            className="inline-block bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition"
           >
             {t('blog.startAudit')}
           </Link>

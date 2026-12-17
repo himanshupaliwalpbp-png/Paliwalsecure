@@ -11,7 +11,7 @@ export default function GlobalError({
 
   return (
     <html lang="en">
-      <body style={{ margin: 0, background: '#06140E' }}>
+      <body style={{ margin: 0, background: '#060D1F' }}>
         <div style={{
           minHeight: '100vh',
           display: 'flex',
@@ -24,7 +24,7 @@ export default function GlobalError({
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.75rem', marginBottom: '1.5rem' }}>
               <div style={{
                 width: '3rem', height: '3rem', borderRadius: '0.75rem',
-                background: 'linear-gradient(135deg, #C98A1C, #E0A830)',
+                background: 'linear-gradient(135deg, #38BDF8, #45B8F0)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
               }}>
                 <span style={{ fontWeight: 'bold', color: '#060B1E', fontSize: '1.5rem' }}>P</span>
@@ -43,8 +43,8 @@ export default function GlobalError({
               onClick={reset}
               style={{
                 padding: '0.75rem 2rem', borderRadius: '0.75rem',
-                background: 'linear-gradient(135deg, #C98A1C, #E0A830)',
-                color: '#06140E', fontWeight: '600', border: 'none',
+                background: 'linear-gradient(135deg, #38BDF8, #45B8F0)',
+                color: '#060D1F', fontWeight: '600', border: 'none',
                 cursor: 'pointer', fontSize: '0.875rem',
               }}
             >

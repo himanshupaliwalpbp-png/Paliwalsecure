@@ -320,10 +320,10 @@ export default function FamilyFloaterOptimizer() {
           {members.map((member) => (
             <div
               key={member.id}
-              className="rounded-xl bg-[#F5F4ED] dark:bg-[#12201A] p-3 space-y-3"
+              className="rounded-xl bg-[#F5F8FF] dark:bg-[#101B33] p-3 space-y-3"
             >
               <div className="flex items-center justify-between">
-                <Badge variant="outline" className="bg-white dark:bg-[#0C1712]">
+                <Badge variant="outline" className="bg-white dark:bg-[#0A1128]">
                   {ROLE_LABELS[member.role].emoji} {ROLE_LABELS[member.role].label}
                 </Badge>
                 {members.length > 1 && (
@@ -340,7 +340,7 @@ export default function FamilyFloaterOptimizer() {
 
               <div className="grid grid-cols-2 gap-3">
                 <div className="space-y-1.5">
-                  <Label className="text-xs text-[#3A463F] dark:text-[#9DB4A8]">Age</Label>
+                  <Label className="text-xs text-[#2A3A5C] dark:text-[#9FB3D1]">Age</Label>
                   <Slider
                     value={[member.age]}
                     onValueChange={(v) => updateMember(member.id, { age: v[0] })}
@@ -352,7 +352,7 @@ export default function FamilyFloaterOptimizer() {
                 </div>
 
                 <div className="space-y-1.5">
-                  <Label className="text-xs text-[#3A463F] dark:text-[#9DB4A8]">Pre-Existing Disease</Label>
+                  <Label className="text-xs text-[#2A3A5C] dark:text-[#9FB3D1]">Pre-Existing Disease</Label>
                   <Select
                     value={member.hasPed ? member.pedType || 'none' : 'none'}
                     onValueChange={(v) => updateMember(member.id, { hasPed: v !== 'none', pedType: v === 'none' ? undefined : v as FamilyMember['pedType'] })}
@@ -409,7 +409,7 @@ export default function FamilyFloaterOptimizer() {
         </div>
 
         {/* Calculate */}
-        <Button onClick={() => setShowResult(true)} className="w-full bg-[#2D6A4F] hover:bg-[#235541] text-white" size="lg">
+        <Button onClick={() => setShowResult(true)} className="w-full bg-[#2451B8] hover:bg-[#233055] text-white" size="lg">
           <Calculator className="w-4 h-4 mr-2" />
           Optimize My Family Plan
         </Button>
@@ -426,58 +426,58 @@ export default function FamilyFloaterOptimizer() {
               <Separator />
 
               {/* Main Result */}
-              <div className="rounded-xl bg-gradient-to-br from-[#E6F4EF] to-[#D5EDE3] dark:from-[rgba(45,106,79,0.18)] dark:to-[rgba(45,106,79,0.05)] p-5 border border-[rgba(45,106,79,0.25)]">
+              <div className="rounded-xl bg-gradient-to-br from-[#E6F2FF] to-[#D5DBED] dark:from-[rgba(36, 81, 184,0.18)] dark:to-[rgba(36, 81, 184,0.05)] p-5 border border-[rgba(36, 81, 184,0.25)]">
                 <div className="flex items-center gap-2 mb-3">
-                  <Sparkles className="w-4 h-4 text-[#2D6A4F] dark:text-[#6EE7B7]" />
-                  <span className="text-sm font-semibold text-[#2D6A4F] dark:text-[#6EE7B7]">
+                  <Sparkles className="w-4 h-4 text-[#2451B8] dark:text-[#67E8F9]" />
+                  <span className="text-sm font-semibold text-[#2451B8] dark:text-[#67E8F9]">
                     Optimal Family Plan
                   </span>
                 </div>
                 <div className="space-y-2">
                   <div className="flex items-baseline gap-2">
-                    <span className="text-3xl sm:text-4xl font-bold text-[#0C1712] dark:text-[#F5F4ED]">
+                    <span className="text-3xl sm:text-4xl font-bold text-[#0A1128] dark:text-[#F5F8FF]">
                       {formatCurrencyFull(Math.round(result.totalMonthly))}
                     </span>
-                    <span className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">/month total</span>
+                    <span className="text-sm text-[#2A3A5C] dark:text-[#9FB3D1]">/month total</span>
                   </div>
-                  <div className="text-sm text-[#3A463F] dark:text-[#9DB4A8]">
+                  <div className="text-sm text-[#2A3A5C] dark:text-[#9FB3D1]">
                     = {formatCurrencyFull(Math.round(result.perMemberCost))}/member/month · Annual: {formatCurrencyFull(Math.round(result.totalAnnual))}
                   </div>
-                  <div className="text-xs text-[#2D6A4F] dark:text-[#6EE7B7] font-medium">
+                  <div className="text-xs text-[#2451B8] dark:text-[#67E8F9] font-medium">
                     💰 Tax saved (80D): {formatCurrencyFull(Math.round(result.taxSaved))}/yr · Effective: {formatCurrencyFull(Math.round(result.effectiveMonthly))}/mo
                   </div>
                 </div>
               </div>
 
               {/* Recommended SI */}
-              <div className="rounded-xl bg-[#F5F4ED] dark:bg-[#12201A] p-4">
-                <h4 className="text-sm font-semibold mb-3 text-[#0C1712] dark:text-[#F5F4ED] flex items-center gap-2">
-                  <Info className="w-4 h-4 text-[#0C6B4F]" />
+              <div className="rounded-xl bg-[#F5F8FF] dark:bg-[#101B33] p-4">
+                <h4 className="text-sm font-semibold mb-3 text-[#0A1128] dark:text-[#F5F8FF] flex items-center gap-2">
+                  <Info className="w-4 h-4 text-[#1D5CFF]" />
                   Recommended Coverage Structure
                 </h4>
                 <div className="space-y-3">
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <div className="text-sm font-medium text-[#0C1712] dark:text-[#F5F4ED]">
-                        Base Cover: <span className="text-[#2D6A4F]">{formatCurrency(result.recommendedBaseSI)}</span>
+                      <div className="text-sm font-medium text-[#0A1128] dark:text-[#F5F8FF]">
+                        Base Cover: <span className="text-[#2451B8]">{formatCurrency(result.recommendedBaseSI)}</span>
                       </div>
-                      <div className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mt-0.5">{result.recommendationReason}</div>
+                      <div className="text-xs text-[#2A3A5C] dark:text-[#9FB3D1] mt-0.5">{result.recommendationReason}</div>
                     </div>
-                    <Badge variant="outline" className="bg-white dark:bg-[#0C1712] text-xs">
+                    <Badge variant="outline" className="bg-white dark:bg-[#0A1128] text-xs">
                       {formatCurrencyFull(Math.round(result.basePremiumMonthly))}/mo
                     </Badge>
                   </div>
                   <Separator />
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <div className="text-sm font-medium text-[#0C1712] dark:text-[#F5F4ED]">
-                        Super Top-Up: <span className="text-[#B8860B]">{formatCurrency(result.recommendedTopUpSI)}</span>
+                      <div className="text-sm font-medium text-[#0A1128] dark:text-[#F5F8FF]">
+                        Super Top-Up: <span className="text-[#2E9BD6]">{formatCurrency(result.recommendedTopUpSI)}</span>
                       </div>
-                      <div className="text-xs text-[#3A463F] dark:text-[#9DB4A8] mt-0.5">
+                      <div className="text-xs text-[#2A3A5C] dark:text-[#9FB3D1] mt-0.5">
                         Deductible = Base SI · Covers major illnesses, cancer, cardiac surgery
                       </div>
                     </div>
-                    <Badge variant="outline" className="bg-white dark:bg-[#0C1712] text-xs">
+                    <Badge variant="outline" className="bg-white dark:bg-[#0A1128] text-xs">
                       {formatCurrencyFull(Math.round(result.topUpPremiumMonthly))}/mo
                     </Badge>
                   </div>
@@ -505,28 +505,28 @@ export default function FamilyFloaterOptimizer() {
                   rel="noopener noreferrer"
                   className="flex-1"
                 >
-                  <Button className="w-full bg-[#2D6A4F] hover:bg-[#235541] text-white" size="sm">
+                  <Button className="w-full bg-[#2451B8] hover:bg-[#233055] text-white" size="sm">
                     <TrendingUp className="w-4 h-4 mr-2" />
                     Get Family Plan Quote
                   </Button>
                 </a>
                 <a href="/compare/health" className="flex-1">
-                  <Button variant="outline" className="w-full border-[#0C6B4F] text-[#0C6B4F] hover:bg-[#E0F1E8]" size="sm">
+                  <Button variant="outline" className="w-full border-[#1D5CFF] text-[#1D5CFF] hover:bg-[#E3F0FF]" size="sm">
                     Compare Family Plans
                   </Button>
                 </a>
               </div>
 
-              <p className="text-[10px] text-center text-[#68756D] dark:text-[#9DB4A8] mt-2">
+              <p className="text-[10px] text-center text-[#5A6B85] dark:text-[#9FB3D1] mt-2">
                 * Family floater premium based on eldest member age (IRDAI norm). Estimates from IRDAI Annual Report 2025-26.
               </p>
 
               {/* AI-Powered Recommendation */}
-              <div className="mt-4 pt-4 border-t border-[rgba(12,23,18,0.08)] dark:border-[rgba(245,244,237,0.10)]">
+              <div className="mt-4 pt-4 border-t border-[rgba(10, 17, 40,0.08)] dark:border-[rgba(245, 248, 255,0.10)]">
                 <button
                   onClick={handleAIRecommendation}
                   disabled={aiLoading}
-                  className="w-full py-3 rounded-xl bg-gradient-to-r from-[#0C6B4F] to-[#094A36] text-white font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-opacity disabled:opacity-50"
+                  className="w-full py-3 rounded-xl bg-gradient-to-r from-[#1D5CFF] to-[#0A2E8C] text-white font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-opacity disabled:opacity-50"
                 >
                   {aiLoading ? (
                     <>
@@ -542,14 +542,14 @@ export default function FamilyFloaterOptimizer() {
                 </button>
                 
                 {aiAdvice && (
-                  <div className="mt-4 p-4 rounded-xl bg-[#F5F4ED] dark:bg-[#0C1712] border border-[rgba(12,23,18,0.08)] dark:border-[rgba(245,244,237,0.10)] max-h-96 overflow-y-auto">
-                    <div className="flex items-center gap-2 mb-3 pb-2 border-b border-[rgba(12,23,18,0.06)] dark:border-[rgba(245,244,237,0.08)]">
-                      <div className="w-6 h-6 rounded-full bg-gradient-to-r from-[#0C6B4F] to-[#FFD700] flex items-center justify-center">
+                  <div className="mt-4 p-4 rounded-xl bg-[#F5F8FF] dark:bg-[#0A1128] border border-[rgba(10, 17, 40,0.08)] dark:border-[rgba(245, 248, 255,0.10)] max-h-96 overflow-y-auto">
+                    <div className="flex items-center gap-2 mb-3 pb-2 border-b border-[rgba(10, 17, 40,0.06)] dark:border-[rgba(245, 248, 255,0.08)]">
+                      <div className="w-6 h-6 rounded-full bg-gradient-to-r from-[#1D5CFF] to-[#FFD700] flex items-center justify-center">
                         <Sparkles className="w-3 h-3 text-white" />
                       </div>
-                      <span className="text-sm font-semibold text-[#0C1712] dark:text-white">InsureGPT AI Recommendation</span>
+                      <span className="text-sm font-semibold text-[#0A1128] dark:text-white">InsureGPT AI Recommendation</span>
                     </div>
-                    <div className="text-sm text-[#3A463F] dark:text-[#9DB4A8] leading-relaxed whitespace-pre-wrap">
+                    <div className="text-sm text-[#2A3A5C] dark:text-[#9FB3D1] leading-relaxed whitespace-pre-wrap">
                       {aiAdvice}
                     </div>
                   </div>

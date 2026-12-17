@@ -145,7 +145,7 @@ function AnimatedQuoteMark({
 }) {
   return (
     <motion.span
-      className="text-teal-700 dark:text-[#00A9A6] font-serif leading-none select-none inline-block"
+      className="text-teal-700 dark:text-[#0EA5E9] font-serif leading-none select-none inline-block"
       initial={{ opacity: 0, scale: 0.5 }}
       animate={
         isActive
@@ -188,7 +188,7 @@ function CarouselDots({
           aria-label={`Go to testimonial ${i + 1}`}
           className={`rounded-full transition-all duration-300 ${
             i === activeIndex
-              ? 'w-8 h-2.5 bg-[#00A9A6]'
+              ? 'w-8 h-2.5 bg-[#0EA5E9]'
               : 'w-2.5 h-2.5 bg-slate-300 dark:bg-white/20 hover:bg-slate-400 dark:hover:bg-white/40'
           }`}
         />
@@ -322,13 +322,13 @@ function MobileCardStack() {
             transition={{ type: 'spring' as const, stiffness: 260, damping: 25 }}
             style={{ zIndex: 3 }}
           >
-            <div className="bg-white/80 dark:bg-white/10 backdrop-blur-xl border border-[#00A9A6]/30 shadow-sm dark:shadow-none rounded-2xl p-6 shadow-xl shadow-[#00A9A6]/10 dark:shadow-[#00A9A6]/10">
+            <div className="bg-white/80 dark:bg-white/10 backdrop-blur-xl border border-[#0EA5E9]/30 shadow-sm dark:shadow-none rounded-2xl p-6 shadow-xl shadow-[#0EA5E9]/10 dark:shadow-[#0EA5E9]/10">
               <AnimatedQuoteMark isOpen={true} isActive={true} />
               <p className="text-foreground text-sm leading-relaxed mb-4 mt-2">
                 {current.quote}
               </p>
               <AnimatedQuoteMark isOpen={false} isActive={true} />
-              <div className="w-10 h-0.5 bg-[#00A9A6]/40 rounded-full my-4" />
+              <div className="w-10 h-0.5 bg-[#0EA5E9]/40 rounded-full my-4" />
               <TestimonialStars rating={current.rating} isActive={true} />
               <div className="flex items-center gap-3 mt-3">
                 <div
@@ -492,10 +492,10 @@ export default function TestimonialCarousel3D() {
   // ── Shadow classes by position ────────────────────────────────────────
   function getShadowClass(shadowIntensity: number, isFront: boolean): string {
     if (isFront) {
-      return 'shadow-[0_8px_40px_rgba(16,185,129,0.18),0_2px_12px_rgba(0,0,0,0.4),0_0_80px_rgba(16,185,129,0.08)]';
+      return 'shadow-[0_8px_40px_rgba(16, 61, 185,0.18),0_2px_12px_rgba(0,0,0,0.4),0_0_80px_rgba(16, 61, 185,0.08)]';
     }
     if (shadowIntensity < 0.5) {
-      return 'shadow-[0_4px_20px_rgba(0,0,0,0.3),0_0_30px_rgba(16,185,129,0.06)]';
+      return 'shadow-[0_4px_20px_rgba(0,0,0,0.3),0_0_30px_rgba(16, 61, 185,0.06)]';
     }
     return 'shadow-[0_2px_10px_rgba(0,0,0,0.2)]';
   }
@@ -523,8 +523,8 @@ export default function TestimonialCarousel3D() {
       </div>
 
       {/* Floating glow orbs */}
-      <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-[#00A9A6]/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-[#00A9A6]/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-[#0EA5E9]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-[#0EA5E9]/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* ── Section Header ──────────────────────────────────────────── */}
@@ -535,12 +535,12 @@ export default function TestimonialCarousel3D() {
           transition={{ duration: 0.6 }}
           className="text-center max-w-2xl mx-auto mb-12 sm:mb-16"
         >
-          <Badge className="mb-4 bg-teal-50 text-teal-700 border-teal-200 dark:bg-[#00A9A6]/15 dark:text-[#00A9A6] dark:border-[#00A9A6]/30 px-4 py-1.5 text-xs sm:text-sm font-medium rounded-full">
+          <Badge className="mb-4 bg-teal-50 text-teal-700 border-teal-200 dark:bg-[#0EA5E9]/15 dark:text-[#0EA5E9] dark:border-[#0EA5E9]/30 px-4 py-1.5 text-xs sm:text-sm font-medium rounded-full">
             💬 Trusted Reviews
           </Badge>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-foreground dark:text-white">
             Customer{' '}
-            <span className="text-teal-700 dark:text-[#00A9A6]">Stories</span>
+            <span className="text-teal-700 dark:text-[#0EA5E9]">Stories</span>
           </h2>
           <p className="mt-3 text-sm sm:text-lg text-muted-foreground">
             Real people, real savings
@@ -560,7 +560,7 @@ export default function TestimonialCarousel3D() {
               onClick={goToPrev}
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
-              className="absolute left-2 sm:left-4 lg:left-8 z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-slate-100 dark:bg-white/10 backdrop-blur-xl border border-slate-200 dark:border-white/20 flex items-center justify-center text-slate-600 dark:text-white/70 hover:text-[#00A9A6] hover:border-[#00A9A6]/50 transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00A9A6]/50"
+              className="absolute left-2 sm:left-4 lg:left-8 z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-slate-100 dark:bg-white/10 backdrop-blur-xl border border-slate-200 dark:border-white/20 flex items-center justify-center text-slate-600 dark:text-white/70 hover:text-[#0EA5E9] hover:border-[#0EA5E9]/50 transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0EA5E9]/50"
               aria-label="Previous testimonial"
             >
               <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
@@ -571,7 +571,7 @@ export default function TestimonialCarousel3D() {
               onClick={goToNext}
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
-              className="absolute right-2 sm:right-4 lg:right-8 z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-slate-100 dark:bg-white/10 backdrop-blur-xl border border-slate-200 dark:border-white/20 flex items-center justify-center text-slate-600 dark:text-white/70 hover:text-[#00A9A6] hover:border-[#00A9A6]/50 transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00A9A6]/50"
+              className="absolute right-2 sm:right-4 lg:right-8 z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-slate-100 dark:bg-white/10 backdrop-blur-xl border border-slate-200 dark:border-white/20 flex items-center justify-center text-slate-600 dark:text-white/70 hover:text-[#0EA5E9] hover:border-[#0EA5E9]/50 transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0EA5E9]/50"
               aria-label="Next testimonial"
             >
               <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
@@ -626,11 +626,11 @@ export default function TestimonialCarousel3D() {
                             isFront
                               ? {
                                   boxShadow: [
-                                    '0 0 0px rgba(16,185,129,0)',
-                                    '0 0 20px rgba(16,185,129,0.25)',
+                                    '0 0 0px rgba(16, 61, 185,0)',
+                                    '0 0 20px rgba(16, 61, 185,0.25)',
                                   ],
                                 }
-                              : { boxShadow: '0 0 0px rgba(16,185,129,0)' }
+                              : { boxShadow: '0 0 0px rgba(16, 61, 185,0)' }
                           }
                           transition={
                             isFront
@@ -650,7 +650,7 @@ export default function TestimonialCarousel3D() {
                               bg-white/80 dark:bg-white/10 backdrop-blur-xl
                               border rounded-2xl p-6 sm:p-8
                               transition-colors duration-500
-                              ${isFront ? 'border-[#00A9A6]/40 bg-white/90 dark:bg-white/[0.12]' : 'border-slate-200/60 dark:border-white/15'}
+                              ${isFront ? 'border-[#0EA5E9]/40 bg-white/90 dark:bg-white/[0.12]' : 'border-slate-200/60 dark:border-white/15'}
                               shadow-sm dark:shadow-none
                               ${getShadowClass(transform.shadowIntensity, isFront)}
                               ${Math.abs(offset) === 1 ? 'cursor-pointer' : ''}
@@ -680,7 +680,7 @@ export default function TestimonialCarousel3D() {
                             </div>
 
                             {/* Divider */}
-                            <div className="w-12 h-0.5 bg-[#00A9A6]/40 rounded-full mb-4" />
+                            <div className="w-12 h-0.5 bg-[#0EA5E9]/40 rounded-full mb-4" />
 
                             {/* Animated rating */}
                             <TestimonialStars

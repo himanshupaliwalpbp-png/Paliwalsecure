@@ -115,17 +115,17 @@ export function PWAInstallPrompt() {
           className="fixed bottom-24 md:bottom-8 right-4 md:right-8 z-[55] max-w-[320px]"
         >
           <div
-            className="relative rounded-2xl border border-[#C98A1C]/25 p-4 shadow-2xl backdrop-blur-xl"
+            className="relative rounded-2xl border border-[#38BDF8]/25 p-4 shadow-2xl backdrop-blur-xl"
             style={{
-              background: 'linear-gradient(135deg, #06140E 0%, #1A2D50 100%)',
-              boxShadow: '0 12px 40px rgba(0,0,0,0.5), 0 0 20px rgba(201,138,28,0.1)',
+              background: 'linear-gradient(135deg, #060D1F 0%, #1A2D50 100%)',
+              boxShadow: '0 12px 40px rgba(0,0,0,0.5), 0 0 20px rgba(56, 189, 248,0.1)',
             }}
           >
             {/* Gold accent line */}
             <div
               className="absolute top-0 left-4 right-4 h-px rounded-full"
               style={{
-                background: 'linear-gradient(90deg, transparent, rgba(201,138,28,0.5), transparent)',
+                background: 'linear-gradient(90deg, transparent, rgba(56, 189, 248,0.5), transparent)',
               }}
             />
 
@@ -140,8 +140,8 @@ export function PWAInstallPrompt() {
 
             {/* Content */}
             <div className="flex items-start gap-3 pr-6">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shrink-0 shadow-md shadow-[#C98A1C]/20">
-                <Smartphone className="w-5 h-5 text-[#06140E]" />
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center shrink-0 shadow-md shadow-[#38BDF8]/20">
+                <Smartphone className="w-5 h-5 text-[#060D1F]" />
               </div>
               <div className="flex-1 min-w-0">
                 <h3 className="text-sm font-bold text-white mb-1">Install Paliwal Secure</h3>
@@ -154,7 +154,7 @@ export function PWAInstallPrompt() {
             {/* Install Button */}
             <Button
               onClick={handleInstall}
-              className="w-full mt-3 h-9 bg-gradient-to-r from-[#C98A1C] to-[#E0A830] hover:from-[#E0A830] hover:to-[#C98A1C] text-[#06140E] text-xs font-bold rounded-xl shadow-md shadow-[#C98A1C]/20"
+              className="w-full mt-3 h-9 bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] hover:from-[#45B8F0] hover:to-[#38BDF8] text-[#060D1F] text-xs font-bold rounded-xl shadow-md shadow-[#38BDF8]/20"
             >
               <Download className="w-3.5 h-3.5 mr-1.5" />
               Install App

@@ -78,10 +78,10 @@ function CellRenderer({ cell, isPaliwal }: { cell: CellValue; isPaliwal: boolean
       return (
         <span className={`inline-flex items-center justify-center w-7 h-7 rounded-full transition-colors duration-200 ${
           isPaliwal
-            ? 'bg-[#E3F2EC] dark:bg-[#0F2A28] border border-[#0F5A44]/25 dark:border-[#12967E]/30'
-            : 'bg-white dark:bg-white/[0.04] border border-[rgba(12,23,18,0.08)] dark:border-white/[0.08]'
+            ? 'bg-[#E3F0FC] dark:bg-[#0F162A] border border-[#1245C7]/25 dark:border-[#2293E0]/30'
+            : 'bg-white dark:bg-white/[0.04] border border-[rgba(10, 17, 40,0.08)] dark:border-white/[0.08]'
         }`}>
-          <Check className="w-3.5 h-3.5 text-[#0F5A44] dark:text-[#12967E]" strokeWidth={2.5} />
+          <Check className="w-3.5 h-3.5 text-[#1245C7] dark:text-[#2293E0]" strokeWidth={2.5} />
         </span>
       );
     case 'cross':
@@ -92,16 +92,16 @@ function CellRenderer({ cell, isPaliwal }: { cell: CellValue; isPaliwal: boolean
       );
     case 'dash':
       return (
-        <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-white dark:bg-white/[0.04] border border-[rgba(12,23,18,0.08)] dark:border-white/[0.08]">
-          <Minus className="w-3.5 h-3.5 text-[#68756D] dark:text-[#68756D]" strokeWidth={2} />
+        <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-white dark:bg-white/[0.04] border border-[rgba(10, 17, 40,0.08)] dark:border-white/[0.08]">
+          <Minus className="w-3.5 h-3.5 text-[#5A6B85] dark:text-[#5A6B85]" strokeWidth={2} />
         </span>
       );
     case 'text':
       return (
         <span className={`text-xs font-medium capitalize font-body tabular-nums ${
           isPaliwal
-            ? 'text-[#0C1712] dark:text-[#F5F4ED]'
-            : 'text-[#3A463F] dark:text-[#A9B5AD]'
+            ? 'text-[#0A1128] dark:text-[#F5F8FF]'
+            : 'text-[#2A3A5C] dark:text-[#A9AEB5]'
         }`}>
           {cell.value}
         </span>
@@ -134,7 +134,7 @@ export default function ComparisonMatrix() {
       : col.label.hg;
 
   return (
-    <section className="section-premium bg-[#F5F4ED] dark:bg-[#0C1712]">
+    <section className="section-premium bg-[#F5F8FF] dark:bg-[#0A1128]">
       <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -146,15 +146,15 @@ export default function ComparisonMatrix() {
         >
           {/* SAFFRON DAWN v19 eyebrow + display heading */}
           <div className="flex justify-center mb-5">
-            <span className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C872]!">
+            <span className="nl-eyebrow nl-eyebrow-center dark:text-[#9FD5FF]!">
               <Sparkles className="w-3.5 h-3.5" aria-hidden="true" />
               <span className="font-body">Comparison</span>
             </span>
           </div>
-          <h2 className="nl-h2 dark:text-[#F5F4ED]! mb-4">
+          <h2 className="nl-h2 dark:text-[#F5F8FF]! mb-4">
             {heading}
           </h2>
-          <p className="text-lead-premium text-[#3A463F] dark:text-[#A9B5AD] max-w-lg mx-auto">
+          <p className="text-lead-premium text-[#2A3A5C] dark:text-[#A9AEB5] max-w-lg mx-auto">
             {isHindi ? 'देखें कि Paliwal Secure कैसे अलग है' : isEnglish ? 'See how Paliwal Secure stands out from the competition' : 'Dekhein Paliwal Secure kaisa alag hai'}
           </p>
         </motion.div>
@@ -180,19 +180,19 @@ export default function ComparisonMatrix() {
                     <th
                       key={col.key}
                       className={`px-6 py-5 text-center font-body ${
-                        col.highlight ? 'bg-[#E0F1E8] dark:bg-[rgba(18,168,120,0.12)]' : ''
+                        col.highlight ? 'bg-[#E3F0FF] dark:bg-[rgba(61, 123, 255,0.12)]' : ''
                       }`}
                     >
                       <div className="flex flex-col items-center gap-1.5">
                         <span className={`text-caption-premium ${
                           col.highlight
-                            ? 'text-[#094A36] dark:text-[#E8C872]'
-                            : 'text-vault-body dark:text-[#9DB4A8]'
+                            ? 'text-[#0A2E8C] dark:text-[#9FD5FF]'
+                            : 'text-vault-body dark:text-[#9FB3D1]'
                         }`}>
                           {getColumnLabel(col)}
                         </span>
                         {col.highlight && (
-                          <span className="text-caption-premium bg-[#0C6B4F] text-[#F5F4ED] !text-[9px] !gap-1 !px-2 !py-0.5 normal-case !tracking-normal !font-semibold rounded-full inline-flex items-center">
+                          <span className="text-caption-premium bg-[#1D5CFF] text-[#F5F8FF] !text-[9px] !gap-1 !px-2 !py-0.5 normal-case !tracking-normal !font-semibold rounded-full inline-flex items-center">
                             <Sparkles className="w-2.5 h-2.5" />
                             {isHindi ? 'अनुशंसित' : isEnglish ? 'Recommended' : 'Recommended'}
                           </span>
@@ -206,10 +206,10 @@ export default function ComparisonMatrix() {
                 {features.map((row, rowIndex) => (
                   <tr
                     key={row.key}
-                    className={rowIndex % 2 === 1 ? 'bg-[rgba(6,20,15,0.015)] dark:bg-[rgba(255,255,255,0.02)]' : ''}
+                    className={rowIndex % 2 === 1 ? 'bg-[rgba(6, 10, 20,0.015)] dark:bg-[rgba(255,255,255,0.02)]' : ''}
                   >
                     {/* Feature name */}
-                    <td className="px-6 py-4 text-vault-heading dark:text-[#F5F4ED] font-medium text-base font-body">
+                    <td className="px-6 py-4 text-vault-heading dark:text-[#F5F8FF] font-medium text-base font-body">
                       {getFeatureLabel(row.key)}
                     </td>
                     {/* Column cells */}
@@ -222,7 +222,7 @@ export default function ComparisonMatrix() {
                           key={col.key}
                           className={`px-6 py-4 text-center transition-colors duration-200 ${
                             isPaliwal
-                              ? 'bg-[#E0F1E8]/40 dark:bg-[rgba(18,168,120,0.08)] border-x border-[#0C6B4F]/20 dark:border-[#12A878]/30'
+                              ? 'bg-[#E3F0FF]/40 dark:bg-[rgba(61, 123, 255,0.08)] border-x border-[#1D5CFF]/20 dark:border-[#3D7BFF]/30'
                               : ''
                           }`}
                         >
@@ -237,9 +237,9 @@ export default function ComparisonMatrix() {
           </div>
 
           {/* Bottom summary bar for Paliwal column */}
-          <div className="border-t border-[rgba(6,20,15,0.08)] dark:border-[rgba(201,138,28,0.18)] bg-[#EFE8DC] dark:bg-[#0A1E16] px-6 py-4">
+          <div className="border-t border-[rgba(6, 10, 20,0.08)] dark:border-[rgba(56, 189, 248,0.18)] bg-[#DCE3EF] dark:bg-[#0A0F1E] px-6 py-4">
             <div className="flex items-center justify-center gap-2">
-              <span className="btn-pill-dot bg-[#E0F1E8] text-[#094A36] !gap-1.5">
+              <span className="btn-pill-dot bg-[#E3F0FF] text-[#0A2E8C] !gap-1.5">
                 <Sparkles className="w-3 h-3" />
                 {isHindi ? 'सबसे अच्छा विकल्प' : isEnglish ? 'Best choice' : 'Best choice'}
               </span>

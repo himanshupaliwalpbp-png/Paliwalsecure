@@ -62,7 +62,7 @@ const storyHighlights: StoryHighlight[] = [
     id: 4,
     label: 'Sochenge',
     image: '/instagram/story-4-baad-mein-sochenge.jpg',
-    gradient: 'from-amber-500 to-orange-500',
+    gradient: 'from-[#1D5CFF] to-[#38BDF8]',
     caption: '"Baad mein sochenge" = risk lena! Accident ke baad sochne ka time nahi milta 😰',
   },
   {
@@ -392,8 +392,8 @@ export default function InstagramFeedSection() {
       className="relative py-12 sm:py-16 lg:py-24 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #06140E 0%, #0F1D30 50%, #06140E 100%)'
-          : 'linear-gradient(180deg, #FAFAF8 0%, #EFF6F1 50%, #FAFAF8 100%)',
+          ? 'linear-gradient(180deg, #060D1F 0%, #0F1D30 50%, #060D1F 100%)'
+          : 'linear-gradient(180deg, #FAFBFE 0%, #EFF1F6 50%, #FAFBFE 100%)',
       }}
     >
       {/* Background decorations */}
@@ -412,7 +412,7 @@ export default function InstagramFeedSection() {
             <Instagram className="w-3.5 h-3.5 mr-1.5" />
             {t('igFeed.badge')}
           </Badge>
-          <h2 className={`text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-extrabold tracking-tight ${isDark ? 'text-white' : 'text-[#06140E]'} leading-tight`}>
+          <h2 className={`text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-extrabold tracking-tight ${isDark ? 'text-white' : 'text-[#060D1F]'} leading-tight`}>
             {t('igFeed.title')}{' '}
             <span
               className="bg-clip-text text-transparent"
@@ -421,7 +421,7 @@ export default function InstagramFeedSection() {
               @paliwalinsure
             </span>
           </h2>
-          <p className={`mt-3 text-sm sm:text-base lg:text-lg ${isDark ? 'text-white/70' : 'text-[#1A1A2E]/70'} max-w-2xl mx-auto leading-relaxed`}>
+          <p className={`mt-3 text-sm sm:text-base lg:text-lg ${isDark ? 'text-white/70' : 'text-[#101B38]/70'} max-w-2xl mx-auto leading-relaxed`}>
             {t('igFeed.subtitle')}
           </p>
         </motion.div>
@@ -433,7 +433,7 @@ export default function InstagramFeedSection() {
           viewport={{ once: true }}
           className="mb-10 sm:mb-14"
         >
-          <div className="relative rounded-2xl overflow-hidden border-2 border-[#C98A1C]/40 hover:border-[#C98A1C]/70 transition-all duration-500"
+          <div className="relative rounded-2xl overflow-hidden border-2 border-[#38BDF8]/40 hover:border-[#38BDF8]/70 transition-all duration-500"
             style={{
               background: 'linear-gradient(135deg, rgba(220,38,38,0.15) 0%, rgba(225,29,108,0.12) 40%, rgba(159,18,57,0.10) 100%)',
               backdropFilter: 'blur(16px)',
@@ -451,19 +451,19 @@ export default function InstagramFeedSection() {
                     className="w-10 h-10 sm:w-12 sm:h-12 rounded-full p-[2px]"
                     style={{ background: INSTAGRAM_GRADIENT }}
                   >
-                    <div className="w-full h-full rounded-full bg-[#06140E] flex items-center justify-center">
-                      <span className="text-sm sm:text-base font-bold text-[#C98A1C]">P</span>
+                    <div className="w-full h-full rounded-full bg-[#060D1F] flex items-center justify-center">
+                      <span className="text-sm sm:text-base font-bold text-[#38BDF8]">P</span>
                     </div>
                   </div>
                   <div>
                     <div className="flex items-center gap-1.5">
                       <span className="text-sm sm:text-base font-bold text-white">paliwalinsure</span>
-                      <CheckCircle className="w-4 h-4 text-[#C98A1C] fill-[#C98A1C]" />
+                      <CheckCircle className="w-4 h-4 text-[#38BDF8] fill-[#38BDF8]" />
                     </div>
                     <span className="text-[10px] sm:text-xs text-white/50">{t('igFeed.originalAudio')}</span>
                   </div>
                 </div>
-                <Badge className="bg-[#C98A1C]/20 text-[#C98A1C] border border-[#C98A1C]/40 px-3 py-1 text-xs font-bold rounded-full">
+                <Badge className="bg-[#38BDF8]/20 text-[#38BDF8] border border-[#38BDF8]/40 px-3 py-1 text-xs font-bold rounded-full">
                   {t('igFeed.latestReel')}
                 </Badge>
               </div>
@@ -506,7 +506,7 @@ export default function InstagramFeedSection() {
                     <p className="text-white/80">✔ Diagnosis par lump sum payout</p>
                     <p className="text-white/80">✔ Income loss ko cover karta hai</p>
                     <p className="text-white/80">✔ Family ko financial stress se bachata hai</p>
-                    <p className="mt-2 text-[#C98A1C] font-bold">💡 Smart move: Health Insurance + Critical Illness = Complete protection</p>
+                    <p className="mt-2 text-[#38BDF8] font-bold">💡 Smart move: Health Insurance + Critical Illness = Complete protection</p>
                   </div>
 
                   <div className="flex flex-wrap gap-3 pt-2">
@@ -531,7 +531,7 @@ export default function InstagramFeedSection() {
                       <Button
                         size="sm"
                         variant="outline"
-                        className="border-[#C98A1C]/40 text-[#C98A1C] hover:bg-[#C98A1C]/10 hover:border-[#C98A1C]/60 rounded-full text-xs sm:text-sm font-semibold px-5 py-2.5 transition-all duration-300 backdrop-blur-sm bg-transparent min-h-[44px]"
+                        className="border-[#38BDF8]/40 text-[#38BDF8] hover:bg-[#38BDF8]/10 hover:border-[#38BDF8]/60 rounded-full text-xs sm:text-sm font-semibold px-5 py-2.5 transition-all duration-300 backdrop-blur-sm bg-transparent min-h-[44px]"
                       >
                         <MessageCircle className="w-4 h-4 mr-2" />
                         {t('igFeed.whatsappBtn')}
@@ -543,7 +543,7 @@ export default function InstagramFeedSection() {
             </div>
 
             {/* Golden accent border glow */}
-            <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#C98A1C]/60 to-transparent" />
+            <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#38BDF8]/60 to-transparent" />
           </div>
         </motion.div>
 
@@ -619,7 +619,7 @@ export default function InstagramFeedSection() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.06 }}
-                  className="group relative rounded-2xl overflow-hidden transition-all duration-300 border border-[#C98A1C]/30 hover:border-[#C98A1C]/60"
+                  className="group relative rounded-2xl overflow-hidden transition-all duration-300 border border-[#38BDF8]/30 hover:border-[#38BDF8]/60"
                   style={{
                     background: 'rgba(220,38,38,0.06)',
                     backdropFilter: 'blur(12px)',
@@ -649,7 +649,7 @@ export default function InstagramFeedSection() {
                         <MessageCircle className="w-5 h-5 text-white/70 hover:text-white transition-colors cursor-pointer" />
                         <Send className="w-5 h-5 text-white/70 hover:text-white transition-colors cursor-pointer" />
                       </div>
-                      <Bookmark className="w-5 h-5 text-white/70 hover:text-[#C98A1C] transition-colors cursor-pointer" />
+                      <Bookmark className="w-5 h-5 text-white/70 hover:text-[#38BDF8] transition-colors cursor-pointer" />
                     </div>
 
                     {/* Like count */}
@@ -662,8 +662,8 @@ export default function InstagramFeedSection() {
                     </div>
 
                     {/* Caption */}
-                    <p className={`text-xs sm:text-sm ${isDark ? 'text-white/85' : 'text-[#1A1A2E]/75'} leading-relaxed line-clamp-3`}>
-                      <span className={`font-semibold ${isDark ? 'text-white' : 'text-[#06140E]'}`}>paliwalinsure</span>{' '}
+                    <p className={`text-xs sm:text-sm ${isDark ? 'text-white/85' : 'text-[#101B38]/75'} leading-relaxed line-clamp-3`}>
+                      <span className={`font-semibold ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>paliwalinsure</span>{' '}
                       {post.caption}
                     </p>
 
@@ -678,9 +678,9 @@ export default function InstagramFeedSection() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-[10px] sm:text-xs font-medium transition-colors"
-                      style={{ color: '#C98A1C' }}
+                      style={{ color: '#38BDF8' }}
                       onMouseEnter={(e) => { (e.target as HTMLElement).style.color = '#E1306C'; }}
-                      onMouseLeave={(e) => { (e.target as HTMLElement).style.color = '#C98A1C'; }}
+                      onMouseLeave={(e) => { (e.target as HTMLElement).style.color = '#38BDF8'; }}
                     >
                       <Play className="w-3 h-3" />
                       {t('igFeed.watchReel')} →
@@ -750,7 +750,7 @@ export default function InstagramFeedSection() {
                         style={{ background: INSTAGRAM_GRADIENT }}
                       >
                         <div className="w-5 h-5 rounded-full bg-[#0F1D30] flex items-center justify-center">
-                          <span className="text-[8px] font-bold text-[#C98A1C]">P</span>
+                          <span className="text-[8px] font-bold text-[#38BDF8]">P</span>
                         </div>
                       </div>
                       <span className="text-[11px] font-semibold text-white drop-shadow-md">
@@ -772,7 +772,7 @@ export default function InstagramFeedSection() {
                       <MessageCircle className="w-5 h-5 text-white/70 hover:text-white transition-colors cursor-pointer" />
                       <Send className="w-5 h-5 text-white/70 hover:text-white transition-colors cursor-pointer" />
                     </div>
-                    <Bookmark className="w-5 h-5 text-white/70 hover:text-[#C98A1C] transition-colors cursor-pointer" />
+                    <Bookmark className="w-5 h-5 text-white/70 hover:text-[#38BDF8] transition-colors cursor-pointer" />
                   </div>
 
                   {/* Like count */}
@@ -785,8 +785,8 @@ export default function InstagramFeedSection() {
                   </div>
 
                   {/* Caption */}
-                  <p className={`text-xs sm:text-sm ${isDark ? 'text-white/85' : 'text-[#1A1A2E]/75'} leading-relaxed line-clamp-3`}>
-                    <span className={`font-semibold ${isDark ? 'text-white' : 'text-[#06140E]'}`}>paliwalinsure</span>{' '}
+                  <p className={`text-xs sm:text-sm ${isDark ? 'text-white/85' : 'text-[#101B38]/75'} leading-relaxed line-clamp-3`}>
+                    <span className={`font-semibold ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>paliwalinsure</span>{' '}
                     {post.caption}
                   </p>
 
@@ -801,9 +801,9 @@ export default function InstagramFeedSection() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-[10px] sm:text-xs font-medium transition-colors"
-                    style={{ color: '#C98A1C' }}
+                    style={{ color: '#38BDF8' }}
                     onMouseEnter={(e) => { (e.target as HTMLElement).style.color = '#E1306C'; }}
-                    onMouseLeave={(e) => { (e.target as HTMLElement).style.color = '#C98A1C'; }}
+                    onMouseLeave={(e) => { (e.target as HTMLElement).style.color = '#38BDF8'; }}
                   >
                     <Instagram className="w-3 h-3" />
                     {t('igFeed.post.openInstagram')}
@@ -842,7 +842,7 @@ export default function InstagramFeedSection() {
             <Button
               size="lg"
               variant="outline"
-              className="border-[#C98A1C]/30 text-[#C98A1C] hover:bg-[#C98A1C]/10 hover:border-[#C98A1C]/50 font-semibold px-6 py-5 rounded-full transition-all duration-300 backdrop-blur-sm bg-transparent min-h-[48px]"
+              className="border-[#38BDF8]/30 text-[#38BDF8] hover:bg-[#38BDF8]/10 hover:border-[#38BDF8]/50 font-semibold px-6 py-5 rounded-full transition-all duration-300 backdrop-blur-sm bg-transparent min-h-[48px]"
             >
               <MessageCircle className="w-5 h-5 mr-2" />
               {t('igFeed.whatsappBtn')}
@@ -902,8 +902,8 @@ export default function InstagramFeedSection() {
                     className="w-8 h-8 rounded-full p-[2px]"
                     style={{ background: INSTAGRAM_GRADIENT }}
                   >
-                    <div className="w-full h-full rounded-full bg-[#06140E] flex items-center justify-center">
-                      <span className="text-[9px] font-bold text-[#C98A1C]">P</span>
+                    <div className="w-full h-full rounded-full bg-[#060D1F] flex items-center justify-center">
+                      <span className="text-[9px] font-bold text-[#38BDF8]">P</span>
                     </div>
                   </div>
                   <span className="text-xs font-semibold text-white">paliwalinsure</span>
@@ -928,7 +928,7 @@ export default function InstagramFeedSection() {
                     const target = e.target as HTMLImageElement;
                     target.style.display = 'none';
                     if (target.parentElement) {
-                      target.parentElement.style.background = `linear-gradient(135deg, #1a1a2e, #16213e, #0f3460)`;
+                      target.parentElement.style.background = `linear-gradient(135deg, #101B38, #16213e, #0f3460)`;
                     }
                   }}
                 />
@@ -969,7 +969,7 @@ export default function InstagramFeedSection() {
                     >
                       <Button
                         size="sm"
-                        className="bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#060B1E] rounded-full text-xs font-bold px-4"
+                        className="bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060B1E] rounded-full text-xs font-bold px-4"
                       >
                         <MessageCircle className="w-3.5 h-3.5 mr-1.5" />
                         {t('igFeed.story.whatsappBtn')}

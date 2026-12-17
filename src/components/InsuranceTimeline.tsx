@@ -91,10 +91,10 @@ function Particle({ delay, xOffset }: { delay: number; xOffset: number }) {
     <motion.div
       className="absolute w-1.5 h-1.5 rounded-full pointer-events-none"
       style={{
-        background: 'radial-gradient(circle, #00D4D0, transparent)',
+        background: 'radial-gradient(circle, #0039D4, transparent)',
         left: `calc(50% + ${xOffset}px)`,
         top: '50%',
-        boxShadow: '0 0 6px rgba(16,185,129,0.7)',
+        boxShadow: '0 0 6px rgba(16, 61, 185,0.7)',
       }}
       animate={{ y: [0, -45], opacity: [1, 0], scale: [1, 0.15] }}
       transition={{ duration: 2, repeat: Infinity, delay, ease: 'easeOut' as const }}
@@ -108,9 +108,9 @@ function TravelingDot() {
     <motion.div
       className="absolute top-1/2 -translate-y-1/2 w-2 h-2 rounded-full z-10"
       style={{
-        background: '#00D4D0',
+        background: '#0039D4',
         boxShadow:
-          '0 0 8px rgba(0,212,208,0.9), 0 0 20px rgba(16,185,129,0.5), 0 0 40px rgba(16,185,129,0.2)',
+          '0 0 8px rgba(0, 57, 212,0.9), 0 0 20px rgba(16, 61, 185,0.5), 0 0 40px rgba(16, 61, 185,0.2)',
       }}
       animate={{ left: ['0%', '100%'] }}
       transition={{ duration: 2.5, repeat: Infinity, ease: 'easeInOut' as const }}
@@ -188,7 +188,7 @@ function StepCard({
             className="h-full w-full origin-left rounded-full"
             style={{
               background:
-                'linear-gradient(90deg, rgba(16,185,129,0.45), rgba(16,185,129,0.06))',
+                'linear-gradient(90deg, rgba(16, 61, 185,0.45), rgba(16, 61, 185,0.06))',
             }}
             initial={{ scaleX: 0 }}
             whileInView={{ scaleX: 1 }}
@@ -206,7 +206,7 @@ function StepCard({
             className="h-full w-full rounded-full"
             style={{
               background:
-                'linear-gradient(90deg, rgba(16,185,129,0.35), rgba(16,185,129,0.06))',
+                'linear-gradient(90deg, rgba(16, 61, 185,0.35), rgba(16, 61, 185,0.06))',
             }}
           />
         </div>
@@ -244,11 +244,11 @@ function StepCard({
             className="relative z-10 w-12 h-12 rounded-full flex items-center justify-center mb-5 text-white font-bold text-base"
             style={{
               background: isActive
-                ? 'linear-gradient(135deg, #00E0DC, #00A9A6, #008C89)'
-                : 'linear-gradient(135deg, #00A9A6, #008C89)',
+                ? 'linear-gradient(135deg, #003CE0, #0EA5E9, #00258C)'
+                : 'linear-gradient(135deg, #0EA5E9, #00258C)',
               boxShadow: isActive
-                ? '0 4px 30px rgba(16,185,129,0.65), 0 0 60px rgba(16,185,129,0.2)'
-                : '0 4px 20px rgba(16,185,129,0.4)',
+                ? '0 4px 30px rgba(16, 61, 185,0.65), 0 0 60px rgba(16, 61, 185,0.2)'
+                : '0 4px 20px rgba(16, 61, 185,0.4)',
               transformStyle: 'preserve-3d',
             }}
             variants={reducedMotion ? undefined : numberBounceVariants}
@@ -281,10 +281,10 @@ function StepCard({
               WebkitBackdropFilter: 'blur(40px) saturate(200%)',
               transformStyle: 'preserve-3d',
               boxShadow: isActive
-                ? `0 16px 48px rgba(16,185,129,0.12),
+                ? `0 16px 48px rgba(16, 61, 185,0.12),
                    inset 0 1px 0 rgba(255,255,255,0.14),
-                   0 0 0 1px rgba(16,185,129,0.06),
-                   0 0 80px -20px rgba(16,185,129,0.15)`
+                   0 0 0 1px rgba(16, 61, 185,0.06),
+                   0 0 80px -20px rgba(16, 61, 185,0.15)`
                 : isDark
                   ? `0 16px 48px rgba(0,0,0,0.3),
                      inset 0 1px 0 rgba(255,255,255,0.06)`
@@ -302,7 +302,7 @@ function StepCard({
               className="absolute top-0 left-[8%] right-[8%] h-px rounded-full"
               style={{
                 background: isActive
-                  ? 'linear-gradient(90deg, transparent, rgba(0,212,208,0.7), transparent)'
+                  ? 'linear-gradient(90deg, transparent, rgba(0, 57, 212,0.7), transparent)'
                   : isDark
                     ? 'linear-gradient(90deg, transparent, rgba(255,255,255,0.12), transparent)'
                     : 'linear-gradient(90deg, transparent, rgba(148,163,184,0.15), transparent)',
@@ -315,7 +315,7 @@ function StepCard({
                 className="absolute bottom-0 left-[15%] right-[15%] h-px rounded-full"
                 style={{
                   background:
-                    'linear-gradient(90deg, transparent, rgba(16,185,129,0.35), transparent)',
+                    'linear-gradient(90deg, transparent, rgba(16, 61, 185,0.35), transparent)',
                 }}
               />
             )}
@@ -327,14 +327,14 @@ function StepCard({
                   className="absolute top-[20%] bottom-[20%] left-0 w-px"
                   style={{
                     background:
-                      'linear-gradient(180deg, transparent, rgba(16,185,129,0.25), transparent)',
+                      'linear-gradient(180deg, transparent, rgba(16, 61, 185,0.25), transparent)',
                   }}
                 />
                 <div
                   className="absolute top-[20%] bottom-[20%] right-0 w-px"
                   style={{
                     background:
-                      'linear-gradient(180deg, transparent, rgba(16,185,129,0.25), transparent)',
+                      'linear-gradient(180deg, transparent, rgba(16, 61, 185,0.25), transparent)',
                   }}
                 />
               </>
@@ -344,7 +344,7 @@ function StepCard({
             <motion.div
               className="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-4 relative"
               style={{
-                background: 'linear-gradient(135deg, #00D4D0, #00A9A6, #008C89)',
+                background: 'linear-gradient(135deg, #0039D4, #0EA5E9, #00258C)',
                 transformStyle: 'preserve-3d',
                 transform: 'translateZ(24px)',
               }}
@@ -352,8 +352,8 @@ function StepCard({
                 !reducedMotion
                   ? {
                       boxShadow: [
-                        '0 6px 24px rgba(16,185,129,0.3), 0 0 0 0 rgba(16,185,129,0)',
-                        '0 8px 36px rgba(16,185,129,0.6), 0 0 24px 6px rgba(16,185,129,0.12)',
+                        '0 6px 24px rgba(16, 61, 185,0.3), 0 0 0 0 rgba(16, 61, 185,0)',
+                        '0 8px 36px rgba(16, 61, 185,0.6), 0 0 24px 6px rgba(16, 61, 185,0.12)',
                       ],
                     }
                   : undefined
@@ -387,8 +387,8 @@ function StepCard({
                 className="absolute -bottom-0.5 left-1/2 -translate-x-1/2 h-1 rounded-full"
                 style={{
                   width: '40px',
-                  background: 'linear-gradient(90deg, #00D4D0, #00A9A6)',
-                  boxShadow: '0 0 12px rgba(16,185,129,0.5)',
+                  background: 'linear-gradient(90deg, #0039D4, #0EA5E9)',
+                  boxShadow: '0 0 12px rgba(16, 61, 185,0.5)',
                 }}
                 initial={{ scaleX: 0 }}
                 animate={{ scaleX: 1 }}
@@ -463,19 +463,19 @@ export default function InsuranceTimeline() {
       {/* ── Background decorative orbs ── */}
       <div
         className="absolute top-0 left-1/4 w-[500px] h-[500px] rounded-full opacity-[0.06] dark:opacity-[0.04] pointer-events-none"
-        style={{ background: 'radial-gradient(circle, #00A9A6, transparent 70%)' }}
+        style={{ background: 'radial-gradient(circle, #0EA5E9, transparent 70%)' }}
       />
       <div
         className="absolute bottom-0 right-1/4 w-[400px] h-[400px] rounded-full opacity-[0.05] dark:opacity-[0.03] pointer-events-none"
-        style={{ background: 'radial-gradient(circle, #00A9A6, transparent 70%)' }}
+        style={{ background: 'radial-gradient(circle, #0EA5E9, transparent 70%)' }}
       />
 
       {/* ── Animated grid overlay ── */}
       <div
         className="absolute inset-0 opacity-[0.04] dark:opacity-[0.015] pointer-events-none"
         style={{
-          backgroundImage: `linear-gradient(rgba(16,185,129,0.4) 1px, transparent 1px),
-                           linear-gradient(90deg, rgba(16,185,129,0.4) 1px, transparent 1px)`,
+          backgroundImage: `linear-gradient(rgba(16, 61, 185,0.4) 1px, transparent 1px),
+                           linear-gradient(90deg, rgba(16, 61, 185,0.4) 1px, transparent 1px)`,
           backgroundSize: '60px 60px',
         }}
       />
@@ -489,7 +489,7 @@ export default function InsuranceTimeline() {
               top: '10%',
               right: '-5%',
               background:
-                'radial-gradient(circle, rgba(16,185,129,0.06), transparent 70%)',
+                'radial-gradient(circle, rgba(16, 61, 185,0.06), transparent 70%)',
             }}
             animate={{ y: [0, -30, 0], x: [0, 15, 0] }}
             transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' as const }}
@@ -500,7 +500,7 @@ export default function InsuranceTimeline() {
               bottom: '15%',
               left: '-3%',
               background:
-                'radial-gradient(circle, rgba(16,185,129,0.04), transparent 70%)',
+                'radial-gradient(circle, rgba(16, 61, 185,0.04), transparent 70%)',
             }}
             animate={{ y: [0, 25, 0], x: [0, -10, 0] }}
             transition={{
@@ -522,7 +522,7 @@ export default function InsuranceTimeline() {
           whileInView="visible"
           viewport={{ once: true }}
         >
-          <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-medium text-[#00A9A6] bg-[#00A9A6]/10 border border-[#00A9A6]/25 shadow-[0_0_24px_rgba(16,185,129,0.08)]">
+          <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-medium text-[#0EA5E9] bg-[#0EA5E9]/10 border border-[#0EA5E9]/25 shadow-[0_0_24px_rgba(16, 61, 185,0.08)]">
             ✨ Simple Process
           </span>
         </motion.div>
@@ -536,7 +536,7 @@ export default function InsuranceTimeline() {
           viewport={{ once: true }}
         >
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 dark:text-white mb-4">
-            How It <span className="text-[#00A9A6]">Works</span>
+            How It <span className="text-[#0EA5E9]">Works</span>
           </h2>
           <p className="text-slate-500 dark:text-slate-400 text-base sm:text-lg max-w-md mx-auto">
             4 simple steps to secure your future
@@ -549,7 +549,7 @@ export default function InsuranceTimeline() {
             <span className="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">
               Progress
             </span>
-            <span className="text-[#00A9A6] text-xs font-bold">
+            <span className="text-[#0EA5E9] text-xs font-bold">
               Step {activeStep + 1} of {steps.length}
             </span>
           </div>
@@ -557,8 +557,8 @@ export default function InsuranceTimeline() {
             <motion.div
               className="h-full rounded-full"
               style={{
-                background: 'linear-gradient(90deg, #00D4D0, #00A9A6, #008C89)',
-                boxShadow: '0 0 14px rgba(16,185,129,0.4)',
+                background: 'linear-gradient(90deg, #0039D4, #0EA5E9, #00258C)',
+                boxShadow: '0 0 14px rgba(16, 61, 185,0.4)',
               }}
               animate={{
                 width: `${((activeStep + 1) / steps.length) * 100}%`,
@@ -577,11 +577,11 @@ export default function InsuranceTimeline() {
                 <motion.div
                   className="rounded-full"
                   animate={{
-                    background: i <= activeStep ? '#00A9A6' : isDark ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.12)',
+                    background: i <= activeStep ? '#0EA5E9' : isDark ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.12)',
                     boxShadow:
                       i <= activeStep
-                        ? '0 0 10px rgba(16,185,129,0.5)'
-                        : '0 0 0px rgba(16,185,129,0)',
+                        ? '0 0 10px rgba(16, 61, 185,0.5)'
+                        : '0 0 0px rgba(16, 61, 185,0)',
                     scale: i === activeStep ? 1.4 : 1,
                   }}
                   transition={{ duration: 0.3, ease: 'easeOut' as const }}
@@ -627,7 +627,7 @@ export default function InsuranceTimeline() {
               key={i}
               className={`rounded-full transition-all duration-300 h-2 ${
                 i === scrollSnapIndex
-                  ? 'w-7 bg-[#00A9A6] shadow-[0_0_12px_rgba(16,185,129,0.5)]'
+                  ? 'w-7 bg-[#0EA5E9] shadow-[0_0_12px_rgba(16, 61, 185,0.5)]'
                   : 'w-2 bg-slate-300 dark:bg-white/15'
               }`}
               onClick={() => scrollToStep(i)}
@@ -639,7 +639,7 @@ export default function InsuranceTimeline() {
         {/* ── Step labels below (mobile) ── */}
         <div className="mt-3 sm:hidden text-center">
           <motion.span
-            className="text-[#00A9A6] text-sm font-semibold"
+            className="text-[#0EA5E9] text-sm font-semibold"
             key={scrollSnapIndex}
             initial={{ opacity: 0, y: 6 }}
             animate={{ opacity: 1, y: 0 }}

@@ -14,15 +14,15 @@
 // ────────────────────────────────────────────────────────────────
 
 export const colors = {
-  /** Primary gold — Golden Honey Amber #C98A1C, trust, authority, warmth */
+  /** Primary gold — Golden Honey Amber #38BDF8, trust, authority, warmth */
   primary: {
-    50:  '#FDF8ED',
-    100: '#FAECC8',
-    200: '#F5D88F',
-    300: '#EFC95C',
-    400: '#E0A830',  // Light Honey Gold — gradient highlight
-    500: '#C98A1C',  // Golden Honey Amber — brand gold (CMYK: 0,32,86,21)
-    600: '#A87516',  // Deep Honey — gradient shadow
+    50:  '#F5F8FF',
+    100: '#D8E8FF',
+    200: '#B8DBFF',
+    300: '#5CB7EF',
+    400: '#45B8F0',  // Light Honey Gold — gradient highlight
+    500: '#38BDF8',  // Golden Honey Amber — brand gold (CMYK: 0,32,86,21)
+    600: '#1670A8',  // Deep Honey — gradient shadow
     700: '#0F1C40',  // hover state
     800: '#162D5A',  // dark navy-blue
     900: '#1E3A8A',
@@ -38,25 +38,25 @@ export const colors = {
     400: '#FBBF24',
     500: '#F59E0B',  // primary CTA
     600: '#D97706',  // hover / pressed CTA
-    700: '#B45309',
-    800: '#92400E',
-    900: '#78350F',
-    950: '#451A03',
+    700: '#0E71AF',
+    800: '#0E5F92',
+    900: '#0F5078',
+    950: '#052B43',
   },
 
   /** Teal — Arctic Glacier Cyan, brand accent, secondary actions, trust badges */
   teal: {
-    50:  '#F0FDFA',
-    100: '#CCFBF1',
+    50:  '#F0F3FD',
+    100: '#CCD9FB',
     200: '#E8F7FB',
     300: '#9DDFEE',
-    400: '#7ED3E6',  // Arctic Glacier Cyan — brand accent
+    400: '#7DD3FC',  // Arctic Glacier Cyan — brand accent
     500: '#5CC1D8',  // deeper cyan
-    600: '#0D9488',
-    700: '#0F766E',
-    800: '#115E59',
-    900: '#134E4A',
-    950: '#042F2E',
+    600: '#0891B2',
+    700: '#0F2A76',
+    800: '#11265E',
+    900: '#13234E',
+    950: '#040F2F',
   },
 
   /** Success — confirmations, positive states */
@@ -64,14 +64,14 @@ export const colors = {
     50:  '#ECFDF5',
     100: '#D1FAE5',
     200: '#A7F3D0',
-    300: '#6EE7B7',
+    300: '#67E8F9',
     400: '#34D399',
     500: '#059669',  // anchor
     600: '#047857',
     700: '#065F46',
     800: '#064E3B',
-    900: '#022C22',
-    950: '#011E17',
+    900: '#020D2C',
+    950: '#01091E',
   },
 
   /** Danger — errors, destructive actions, alerts */
@@ -98,22 +98,22 @@ export const colors = {
     400: '#FBBF24',
     500: '#EAB308',
     600: '#CA8A04',
-    700: '#A16207',
-    800: '#854D0E',
-    900: '#713F12',
-    950: '#422006',
+    700: '#0D659B',
+    800: '#0E5785',
+    900: '#124D71',
+    950: '#062B42',
   },
 
   /** Info — informational states */
   info: {
-    50:  '#FDF8ED',
-    100: '#FAECC8',
-    200: '#F5D88F',
-    300: '#EFC95C',
-    400: '#E0A830',
-    500: '#C98A1C',
+    50:  '#F5F8FF',
+    100: '#D8E8FF',
+    200: '#B8DBFF',
+    300: '#5CB7EF',
+    400: '#45B8F0',
+    500: '#38BDF8',
     600: '#0F1C40',
-    700: '#06140E',
+    700: '#060D1F',
     800: '#162D5A',
     900: '#1E3A8A',
     950: '#172554',
@@ -140,11 +140,11 @@ export const colors = {
     100: '#C8C9D8',
     200: '#8A8CA8',
     300: '#5C5E78',
-    400: '#1C3A2C',  // subtle highlight
-    500: '#163024',  // mid graphite
-    600: '#10241B',  // primary graphite
-    700: '#0D1D15',  // deep graphite
-    800: '#0A1610',  // darkest graphite
+    400: '#1C243A',  // subtle highlight
+    500: '#161D30',  // mid graphite
+    600: '#101524',  // primary graphite
+    700: '#0D111D',  // deep graphite
+    800: '#0A0D16',  // darkest graphite
     900: '#080912',
     950: '#040508',
   },
@@ -167,26 +167,26 @@ export const colors = {
     disabled:   '#CBD5E1',
     inverted:   '#FFFFFF',
     'inverted-muted': '#94A3B8',
-    link:       '#C98A1C',
+    link:       '#38BDF8',
     'link-hover': '#0F1C40',
   },
 
   /** Gradient definitions */
   gradient: {
     /** Hero / hero section background */
-    hero: 'linear-gradient(135deg, #06140E 0%, #C98A1C 50%, #00A9A6 100%)',
+    hero: 'linear-gradient(135deg, #060D1F 0%, #38BDF8 50%, #0EA5E9 100%)',
     /** CTA button gradient */
     cta: 'linear-gradient(135deg, #F59E0B 0%, #D97706 100%)',
     /** CTA button hover gradient */
-    ctaHover: 'linear-gradient(135deg, #D97706 0%, #B45309 100%)',
+    ctaHover: 'linear-gradient(135deg, #D97706 0%, #0E71AF 100%)',
     /** Accent teal gradient */
-    teal: 'linear-gradient(135deg, #00A9A6 0%, #0D9488 100%)',
+    teal: 'linear-gradient(135deg, #0EA5E9 0%, #0891B2 100%)',
     /** Trust badge / subtle bg */
-    trust: 'linear-gradient(135deg, #EFF6FF 0%, #F0FDFA 100%)',
+    trust: 'linear-gradient(135deg, #EFF6FF 0%, #F0F3FD 100%)',
     /** Dark mode hero */
-    heroDark: 'linear-gradient(135deg, #06140E 0%, #162D5A 50%, #042F2E 100%)',
+    heroDark: 'linear-gradient(135deg, #060D1F 0%, #162D5A 50%, #040F2F 100%)',
     /** Warm glow for feature cards */
-    warm: 'linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 50%, #F0FDFA 100%)',
+    warm: 'linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 50%, #F0F3FD 100%)',
   },
 } as const;
 
@@ -453,13 +453,13 @@ export const shadows = {
   inner: 'inset 0 2px 4px 0 rgba(0, 0, 0, 0.06)',
 
   /** Colored shadow — primary */
-  primary: '0 8px 24px -4px rgba(201, 138, 28, 0.24)',
+  primary: '0 8px 24px -4px rgba(56, 189, 248, 0.24)',
 
   /** Colored shadow — accent/CTA */
   accent: '0 8px 24px -4px rgba(245, 158, 11, 0.32)',
 
   /** Colored shadow — teal */
-  teal: '0 8px 24px -4px rgba(0, 169, 166, 0.24)',
+  teal: '0 8px 24px -4px rgba(14, 165, 233, 0.24)',
 } as const;
 
 export type Shadows = typeof shadows;
@@ -608,24 +608,24 @@ export const components = {
   button: {
     /** Primary — gold CTA */
     primary: {
-      bg:             '#C98A1C',
+      bg:             '#38BDF8',
       bgHover:        '#0F1C40',
-      bgActive:       '#06140E',
+      bgActive:       '#060D1F',
       text:           '#FFFFFF',
       borderRadius:   '12px',
       paddingX:       '24px',
       paddingY:       '12px',
       fontSize:       '0.9375rem',  // 15px — slightly larger than sm
       fontWeight:     600,
-      shadow:         '0 2px 4px -1px rgba(201, 138, 28, 0.2)',
-      shadowHover:    '0 8px 24px -4px rgba(201, 138, 28, 0.24)',
+      shadow:         '0 2px 4px -1px rgba(56, 189, 248, 0.2)',
+      shadowHover:    '0 8px 24px -4px rgba(56, 189, 248, 0.24)',
       transition:     '250ms cubic-bezier(0.25, 0.1, 0.25, 1)',
     },
     /** Accent — amber/orange CTA (highest energy) */
     accent: {
       bg:             '#F59E0B',
       bgHover:        '#D97706',
-      bgActive:       '#B45309',
+      bgActive:       '#0E71AF',
       text:           '#FFFFFF',
       borderRadius:   '12px',
       paddingX:       '24px',
@@ -641,8 +641,8 @@ export const components = {
       bg:             'transparent',
       bgHover:        '#F8FAFC',
       bgActive:       '#F1F5F9',
-      text:           '#C98A1C',
-      border:         '1.5px solid #C98A1C',
+      text:           '#38BDF8',
+      border:         '1.5px solid #38BDF8',
       borderRadius:   '12px',
       paddingX:       '24px',
       paddingY:       '12px',
@@ -653,9 +653,9 @@ export const components = {
     /** Ghost — minimal */
     ghost: {
       bg:             'transparent',
-      bgHover:        '#FDF8ED',
-      bgActive:       '#FAECC8',
-      text:           '#C98A1C',
+      bgHover:        '#F5F8FF',
+      bgActive:       '#D8E8FF',
+      text:           '#38BDF8',
       borderRadius:   '12px',
       paddingX:       '16px',
       paddingY:       '8px',
@@ -698,7 +698,7 @@ export const components = {
     bgDark:         '#1E293B',
     border:         '1.5px solid #E2E8F0',
     borderDark:     '1.5px solid #475569',
-    borderFocus:    '1.5px solid #C98A1C',
+    borderFocus:    '1.5px solid #38BDF8',
     borderError:    '1.5px solid #DC2626',
     borderRadius:   '12px',
     paddingX:       '16px',
@@ -708,7 +708,7 @@ export const components = {
     text:           '#0F172A',
     textDark:       '#F8FAFC',
     shadow:         'none',
-    shadowFocus:    '0 0 0 3px rgba(201, 138, 28, 0.12)',
+    shadowFocus:    '0 0 0 3px rgba(56, 189, 248, 0.12)',
     transition:     '200ms cubic-bezier(0.25, 0.1, 0.25, 1)',
   },
 
@@ -722,12 +722,12 @@ export const components = {
     letterSpacing:  '0.025em',
     variants: {
       default:  { bg: '#F1F5F9', text: '#475569' },
-      primary:  { bg: '#FDF8ED', text: '#C98A1C' },
-      accent:   { bg: '#FFFBEB', text: '#B45309' },
-      teal:     { bg: '#F0FDFA', text: '#0F766E' },
+      primary:  { bg: '#F5F8FF', text: '#38BDF8' },
+      accent:   { bg: '#FFFBEB', text: '#0E71AF' },
+      teal:     { bg: '#F0F3FD', text: '#0F2A76' },
       success:  { bg: '#ECFDF5', text: '#065F46' },
       danger:   { bg: '#FEF2F2', text: '#991B1B' },
-      warning:  { bg: '#FFFBEB', text: '#854D0E' },
+      warning:  { bg: '#FFFBEB', text: '#0E5785' },
     },
   },
 
@@ -735,8 +735,8 @@ export const components = {
   trustBadge: {
     borderRadius:   '16px',
     padding:        '16px',
-    bg:             'linear-gradient(135deg, #EFF6FF 0%, #F0FDFA 100%)',
-    border:         '1px solid rgba(201, 138, 28, 0.08)',
+    bg:             'linear-gradient(135deg, #EFF6FF 0%, #F0F3FD 100%)',
+    border:         '1px solid rgba(56, 189, 248, 0.08)',
     iconSize:       '32px',
     fontSize:       '0.8125rem',
   },
@@ -747,11 +747,11 @@ export const components = {
     padding:        '24px',
     paddingMobile:  '16px',
     border:         '1px solid #E2E8F0',
-    borderHover:    '1px solid #C98A1C',
+    borderHover:    '1px solid #38BDF8',
     bg:             '#FFFFFF',
     shadow:         '0 1px 3px 0 rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.06)',
     shadowHover:    '0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.08)',
-    iconBg:         '#FDF8ED',
+    iconBg:         '#F5F8FF',
     iconSize:       '48px',
     transition:     '350ms cubic-bezier(0.25, 0.1, 0.25, 1)',
   },
@@ -799,7 +799,7 @@ export const components = {
     bg:             '#0F172A',
     text:           '#94A3B8',
     textHeading:    '#F8FAFC',
-    linkHover:      '#C98A1C',
+    linkHover:      '#38BDF8',
     paddingY:       '64px',
     paddingYMobile: '48px',
     divider:        '1px solid #1E293B',
@@ -837,8 +837,8 @@ export const components = {
     variants: {
       success: { bg: '#ECFDF5', border: '#059669', text: '#065F46', icon: '#059669' },
       error:   { bg: '#FEF2F2', border: '#DC2626', text: '#991B1B', icon: '#DC2626' },
-      warning: { bg: '#FFFBEB', border: '#EAB308', text: '#854D0E', icon: '#EAB308' },
-      info:    { bg: '#FDF8ED', border: '#C98A1C', text: '#C98A1C', icon: '#C98A1C' },
+      warning: { bg: '#FFFBEB', border: '#EAB308', text: '#0E5785', icon: '#EAB308' },
+      info:    { bg: '#F5F8FF', border: '#38BDF8', text: '#38BDF8', icon: '#38BDF8' },
     },
   },
 
@@ -847,8 +847,8 @@ export const components = {
     size:           '20px',
     borderRadius:   '6px',
     border:         '2px solid #CBD5E1',
-    borderChecked:  '2px solid #C98A1C',
-    bgChecked:      '#C98A1C',
+    borderChecked:  '2px solid #38BDF8',
+    bgChecked:      '#38BDF8',
     checkColor:     '#FFFFFF',
     transition:     '200ms cubic-bezier(0.25, 0.1, 0.25, 1)',
   },
@@ -859,7 +859,7 @@ export const components = {
     height:         '24px',
     borderRadius:   '9999px',
     bgOff:          '#CBD5E1',
-    bgOn:           '#C98A1C',
+    bgOn:           '#38BDF8',
     thumbSize:      '18px',
     thumbOffset:    '3px',
     transition:     '250ms cubic-bezier(0.25, 0.1, 0.25, 1)',
@@ -902,7 +902,7 @@ export type DesignTokens = typeof designTokens;
 
 /**
  * Get a color value by palette and shade.
- * Usage: `getColor('primary', 500)` → '#C98A1C'
+ * Usage: `getColor('primary', 500)` → '#38BDF8'
  */
 export function getColor(
   palette: 'primary' | 'accent' | 'teal' | 'success' | 'danger' | 'warning' | 'info' | 'neutral',

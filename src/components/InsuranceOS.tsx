@@ -109,7 +109,7 @@ interface AuditReport {
 }
 
 // ─── Constants ───────────────────────────────────────────────────────────────
-const CHART_COLORS = ['#f0b429', '#1E40AF', '#0D9488', '#dc2626', '#C98A1C', '#16a34a'];
+const CHART_COLORS = ['#2BA3EE', '#1E40AF', '#0891B2', '#dc2626', '#38BDF8', '#16a34a'];
 
 const INSURERS = [
   'HDFC ERGO', 'ICICI Lombard', 'Bajaj Allianz', 'Acko',
@@ -145,7 +145,7 @@ const getExpiryStatus = (days: number) => days < 0 ? 'EXPIRED' : days <= 7 ? 'CR
 
 function getScoreColor(score: number): string {
   if (score <= 40) return '#dc2626';
-  if (score <= 60) return '#ea580c';
+  if (score <= 60) return '#1293E4';
   if (score <= 80) return '#1E40AF';
   return '#16a34a';
 }
@@ -796,12 +796,12 @@ export default function InsuranceOS() {
         {/* KPI Cards */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
           {[
-            { label: 'Total Clients', value: dashboard.totalClients, icon: Users, color: '#f0b429' },
+            { label: 'Total Clients', value: dashboard.totalClients, icon: Users, color: '#2BA3EE' },
             { label: 'Active Policies', value: dashboard.activePolicies, icon: FileText, color: '#1E40AF' },
-            { label: 'Renewals This Month', value: `${dashboard.renewalsThisMonth}`, sub: formatCurrency(dashboard.renewalPremiumValue), icon: Calendar, color: '#0D9488' },
+            { label: 'Renewals This Month', value: `${dashboard.renewalsThisMonth}`, sub: formatCurrency(dashboard.renewalPremiumValue), icon: Calendar, color: '#0891B2' },
             { label: 'Total Commission', value: formatCurrency(dashboard.totalCommission), icon: IndianRupee, color: '#16a34a' },
             { label: 'Expiring 7 Days', value: dashboard.expiring7Days, icon: AlertTriangle, color: '#dc2626' },
-            { label: 'Expiring 30 Days', value: dashboard.expiring30Days, icon: Clock, color: '#ea580c' },
+            { label: 'Expiring 30 Days', value: dashboard.expiring30Days, icon: Clock, color: '#1293E4' },
           ].map((kpi, i) => (
             <motion.div key={kpi.label} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.05 }}>
               <Card className="bg-[#131929] border-slate-700/50 hover:border-slate-600/50 transition-colors">
@@ -837,7 +837,7 @@ export default function InsuranceOS() {
                   <XAxis dataKey="month" tick={{ fill: '#94a3b8', fontSize: 11 }} />
                   <YAxis tick={{ fill: '#94a3b8', fontSize: 11 }} tickFormatter={(v: number) => `₹${(v / 1000).toFixed(0)}K`} />
                   <Tooltip formatter={(v: number) => formatCurrency(v)} contentStyle={{ background: '#131929', border: '1px solid #334155', borderRadius: 8, color: '#e2e8f0' }} />
-                  <Line type="monotone" dataKey="premium" stroke="#f0b429" strokeWidth={2.5} dot={false} />
+                  <Line type="monotone" dataKey="premium" stroke="#2BA3EE" strokeWidth={2.5} dot={false} />
                 </LineChart>
               </ResponsiveContainer>
             </CardContent>

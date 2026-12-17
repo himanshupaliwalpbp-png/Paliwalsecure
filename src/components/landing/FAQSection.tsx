@@ -7,7 +7,7 @@ import { useThemeAware } from '@/lib/use-theme-aware';
 
 /* ═══════════════════════════════════════════════════════════════════════════
    FAQSection — Accordion FAQ with Animated Expand/Collapse
-   Design: Dark Premium #06140E × Gold #C98A1C, glass-card style
+   Design: Dark Premium #060D1F × Gold #38BDF8, glass-card style
    ═══════════════════════════════════════════════════════════════════════════ */
 
 const faqKeys = [
@@ -43,7 +43,7 @@ function FAQItem({
 
   return (
     <motion.div
-      className={`overflow-hidden ${isDark ? 'bg-white/[0.04] border border-white/[0.06]' : 'bg-white border border-[#E5E2DB] shadow-sm'}`}
+      className={`overflow-hidden ${isDark ? 'bg-white/[0.04] border border-white/[0.06]' : 'bg-white border border-[#D4DDEC] shadow-sm'}`}
       style={{ borderRadius: '16px' }}
       initial={{ opacity: 0, y: 20 }}
       animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
@@ -56,10 +56,10 @@ function FAQItem({
       {/* ─── Question Row ─── */}
       <button
         onClick={onToggle}
-        className={`w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left group transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50 rounded-2xl ${isDark ? 'hover:bg-white/[0.02]' : 'hover:bg-[#F5F4F0]'}`}
+        className={`w-full flex items-center justify-between gap-4 p-5 sm:p-6 text-left group transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50 rounded-2xl ${isDark ? 'hover:bg-white/[0.02]' : 'hover:bg-[#EEF1F7]'}`}
         aria-expanded={isOpen}
       >
-        <span className={`${isDark ? 'text-[#C98A1C]' : 'text-[#A67C1A]'} lg:text-lg font-semibold text-sm sm:text-base leading-relaxed font-[family-name:var(--font-sans)]`}>
+        <span className={`${isDark ? 'text-[#38BDF8]' : 'text-[#1A70A6]'} lg:text-lg font-semibold text-sm sm:text-base leading-relaxed font-[family-name:var(--font-sans)]`}>
           {t(questionKey)}
         </span>
         <motion.div
@@ -68,7 +68,7 @@ function FAQItem({
           className="flex-shrink-0"
         >
           <Plus
-            className="w-5 h-5 text-[#C98A1C]"
+            className="w-5 h-5 text-[#38BDF8]"
             strokeWidth={2.5}
             aria-hidden="true"
           />
@@ -86,8 +86,8 @@ function FAQItem({
             className="overflow-hidden"
           >
             <div className="px-5 sm:px-6 pb-5 sm:pb-6 pt-0">
-              <div className={`border-t pt-4 ${isDark ? 'border-white/[0.06]' : 'border-[#E5E2DB]'}`}>
-                <p className={`lg:text-base text-sm sm:text-base leading-relaxed font-[family-name:var(--font-sans)] ${isDark ? 'text-white/95' : 'text-[#1A1A2E]/85'}`}>
+              <div className={`border-t pt-4 ${isDark ? 'border-white/[0.06]' : 'border-[#D4DDEC]'}`}>
+                <p className={`lg:text-base text-sm sm:text-base leading-relaxed font-[family-name:var(--font-sans)] ${isDark ? 'text-white/95' : 'text-[#101B38]/85'}`}>
                   {t(answerKey)}
                 </p>
               </div>
@@ -117,7 +117,7 @@ export default function FAQSection() {
     <section
       ref={sectionRef}
       className="relative py-16 sm:py-20 lg:py-24"
-      style={{ background: isDark ? '#050B18' : '#FAFAF8' }}
+      style={{ background: isDark ? '#050B18' : '#FAFBFE' }}
       dir="ltr"
     >
       {/* ─── Section Glow ─── */}
@@ -126,7 +126,7 @@ export default function FAQSection() {
         aria-hidden="true"
         style={{
           background:
-            'radial-gradient(ellipse at 50% 0%, rgba(201,138,28,0.06) 0%, transparent 60%)',
+            'radial-gradient(ellipse at 50% 0%, rgba(56, 189, 248,0.06) 0%, transparent 60%)',
         }}
       />
 
@@ -138,7 +138,7 @@ export default function FAQSection() {
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
           transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
-          <h2 className={`text-3xl sm:text-4xl lg:text-4xl font-bold tracking-tight mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
+          <h2 className={`text-3xl sm:text-4xl lg:text-4xl font-bold tracking-tight mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>
             <span className="gradient-text-universal">{t('landing.faq.heading')}</span>
           </h2>
           <p className={`text-base sm:text-lg font-[family-name:var(--font-sans)] ${isDark ? 'text-[#D0D8E0]' : 'text-[#6B7280]'}`}>

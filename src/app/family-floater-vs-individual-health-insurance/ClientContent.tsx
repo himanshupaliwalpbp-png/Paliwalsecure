@@ -49,15 +49,15 @@ export default function FamilyFloaterVsIndividualClientContent() {
       <section className="relative overflow-hidden py-16 md:py-24">
         <div className="orb orb-1" /><div className="orb orb-2" /><div className="orb orb-3" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
-          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <BookOpen className="w-3.5 h-3.5 shrink-0" />
             <span>Health Insurance Guide 2026</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
-            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">Family Floater vs Individual</span>{' '}
+          <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
+            <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">Family Floater vs Individual</span>{' '}
             <span>Health Insurance</span>
           </h1>
-          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {lang === 'hi' ? 'क्या आपको फैमिली फ्लोटर खरीदना चाहिए या इंडिविजुअल? फायदे, नुकसान, प्रीमियम और क्लेम परिदृश्यों की तुलना करें।' : 'Should you buy family floater or individual? Compare pros, cons, premiums, and claim scenarios.'}
           </p>
         </div>
@@ -66,10 +66,10 @@ export default function FamilyFloaterVsIndividualClientContent() {
       {/* Comparison Cards */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
         <div className="grid md:grid-cols-2 gap-6 mb-10">
-          <Card className="rounded-2xl border-2 border-[#E8C97E]/30">
+          <Card className="rounded-2xl border-2 border-[#A5D8FF]/30">
             <CardContent className="p-6">
               <div className="flex items-center gap-3 mb-4">
-                <Users className="w-8 h-8 text-[#E8C97E]" />
+                <Users className="w-8 h-8 text-[#A5D8FF]" />
                 <h2 className="text-xl font-bold text-foreground">Family Floater</h2>
               </div>
               <p className="text-sm text-muted-foreground mb-4">{lang === 'hi' ? 'एक पॉलिसी, साझा बीमित राशि पूल' : 'One policy, shared sum insured pool'}</p>
@@ -80,10 +80,10 @@ export default function FamilyFloaterVsIndividualClientContent() {
               </div>
             </CardContent>
           </Card>
-          <Card className="rounded-2xl border-2 border-[#C98A1C]/30">
+          <Card className="rounded-2xl border-2 border-[#38BDF8]/30">
             <CardContent className="p-6">
               <div className="flex items-center gap-3 mb-4">
-                <User className="w-8 h-8 text-[#C98A1C]" />
+                <User className="w-8 h-8 text-[#38BDF8]" />
                 <h2 className="text-xl font-bold text-foreground">Individual</h2>
               </div>
               <p className="text-sm text-muted-foreground mb-4">{lang === 'hi' ? 'प्रति व्यक्ति अलग पॉलिसी, समर्पित SI' : 'Separate policy per person, dedicated SI'}</p>
@@ -102,8 +102,8 @@ export default function FamilyFloaterVsIndividualClientContent() {
             <thead className="bg-muted/50">
               <tr>
                 <th className="text-left p-3 font-semibold">Feature</th>
-                <th className="text-left p-3 font-semibold text-[#E8C97E]">Family Floater</th>
-                <th className="text-left p-3 font-semibold text-[#C98A1C]">Individual</th>
+                <th className="text-left p-3 font-semibold text-[#A5D8FF]">Family Floater</th>
+                <th className="text-left p-3 font-semibold text-[#38BDF8]">Individual</th>
               </tr>
             </thead>
             <tbody>
@@ -139,7 +139,7 @@ export default function FamilyFloaterVsIndividualClientContent() {
       </section>
       <AuthorBio />
 
-      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">{lang === 'hi' ? 'सही प्लान चुनें' : 'Choose the Right Plan'}</h2>
           <p className="text-white/70 mb-8 max-w-2xl mx-auto">{lang === 'hi' ? 'WhatsApp पर मुफ़्त सलाह प्राप्त करें।' : 'Get free advice on WhatsApp — we\'ll help you decide.'}</p>

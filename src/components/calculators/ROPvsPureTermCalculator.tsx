@@ -310,7 +310,7 @@ export default function ROPvsPureTermCalculator() {
         </div>
 
         {/* Calculate */}
-        <Button onClick={() => setShowResult(true)} className="w-full bg-[#B8860B] hover:bg-[#8B6508] text-white" size="lg">
+        <Button onClick={() => setShowResult(true)} className="w-full bg-[#2E9BD6] hover:bg-[#0B5888] text-white" size="lg">
           <Calculator className="w-4 h-4 mr-2" />
           Compare ROP vs Pure Term
         </Button>
@@ -327,14 +327,14 @@ export default function ROPvsPureTermCalculator() {
               <Separator />
 
               {/* Recommendation Banner */}
-              <div className="rounded-xl bg-gradient-to-br from-[#FBF3DD] to-[#F8EAC4] dark:from-[rgba(184,134,11,0.18)] dark:to-[rgba(184,134,11,0.05)] p-5 border border-[rgba(184,134,11,0.25)]">
+              <div className="rounded-xl bg-gradient-to-br from-[#FBF3DD] to-[#D8E8FF] dark:from-[rgba(46, 155, 214,0.18)] dark:to-[rgba(46, 155, 214,0.05)] p-5 border border-[rgba(46, 155, 214,0.25)]">
                 <div className="flex items-center gap-2 mb-2">
                   <span className="text-2xl">{result.winnerEmoji}</span>
-                  <span className="text-sm font-semibold text-[#8B6508] dark:text-[#E8C872]">
+                  <span className="text-sm font-semibold text-[#0B5888] dark:text-[#9FD5FF]">
                     Recommended: {result.winnerLabel}
                   </span>
                 </div>
-                <p className="text-xs text-[#0C1712] dark:text-[#F5F4ED] leading-relaxed">
+                <p className="text-xs text-[#0A1128] dark:text-[#F5F8FF] leading-relaxed">
                   {result.recommendationReason}
                 </p>
               </div>
@@ -342,121 +342,121 @@ export default function ROPvsPureTermCalculator() {
               {/* Side-by-side comparison */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {/* Pure Term */}
-                <div className="rounded-xl bg-[#E6F4EF] dark:bg-[rgba(45,106,79,0.12)] p-4 border border-[rgba(45,106,79,0.20)]">
-                  <h4 className="text-sm font-bold mb-3 text-[#2D6A4F] dark:text-[#6EE7B7] flex items-center gap-2">
+                <div className="rounded-xl bg-[#E6F2FF] dark:bg-[rgba(36, 81, 184,0.12)] p-4 border border-[rgba(36, 81, 184,0.20)]">
+                  <h4 className="text-sm font-bold mb-3 text-[#2451B8] dark:text-[#67E8F9] flex items-center gap-2">
                     <CheckCircle2 className="w-4 h-4" />
                     Pure Term
                   </h4>
                   <div className="space-y-2 text-xs">
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Monthly</span>
-                      <span className="font-semibold text-[#0C1712] dark:text-[#F5F4ED]">{formatCurrencyFull(Math.round(result.pureTermMonthly))}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Monthly</span>
+                      <span className="font-semibold text-[#0A1128] dark:text-[#F5F8FF]">{formatCurrencyFull(Math.round(result.pureTermMonthly))}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Annual</span>
-                      <span className="font-semibold text-[#0C1712] dark:text-[#F5F4ED]">{formatCurrencyFull(Math.round(result.pureTermAnnual))}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Annual</span>
+                      <span className="font-semibold text-[#0A1128] dark:text-[#F5F8FF]">{formatCurrencyFull(Math.round(result.pureTermAnnual))}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Total paid ({policyTerm}y)</span>
-                      <span className="font-semibold text-[#0C1712] dark:text-[#F5F4ED]">{formatCurrencyFull(Math.round(result.pureTermTotalPremium))}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Total paid ({policyTerm}y)</span>
+                      <span className="font-semibold text-[#0A1128] dark:text-[#F5F8FF]">{formatCurrencyFull(Math.round(result.pureTermTotalPremium))}</span>
                     </div>
                     <Separator className="my-2" />
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Maturity value</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Maturity value</span>
                       <span className="font-semibold text-red-600 dark:text-red-400">₹0 (no return)</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Tax saved (80C)</span>
-                      <span className="font-semibold text-[#2D6A4F]">{formatCurrencyFull(Math.round(result.pureTermTaxSaved * policyTerm))}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Tax saved (80C)</span>
+                      <span className="font-semibold text-[#2451B8]">{formatCurrencyFull(Math.round(result.pureTermTaxSaved * policyTerm))}</span>
                     </div>
                   </div>
                 </div>
 
                 {/* ROP */}
-                <div className="rounded-xl bg-[#E0F1E8] dark:bg-[rgba(12,107,79,0.12)] p-4 border border-[rgba(12,107,79,0.20)]">
-                  <h4 className="text-sm font-bold mb-3 text-[#0C6B4F] dark:text-[#6FEFC9] flex items-center gap-2">
+                <div className="rounded-xl bg-[#E3F0FF] dark:bg-[rgba(29, 92, 255,0.12)] p-4 border border-[rgba(29, 92, 255,0.20)]">
+                  <h4 className="text-sm font-bold mb-3 text-[#1D5CFF] dark:text-[#7DD3FC] flex items-center gap-2">
                     <PiggyBank className="w-4 h-4" />
                     ROP (Return of Premium)
                   </h4>
                   <div className="space-y-2 text-xs">
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Monthly</span>
-                      <span className="font-semibold text-[#0C1712] dark:text-[#F5F4ED]">{formatCurrencyFull(Math.round(result.ropMonthly))}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Monthly</span>
+                      <span className="font-semibold text-[#0A1128] dark:text-[#F5F8FF]">{formatCurrencyFull(Math.round(result.ropMonthly))}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Annual</span>
-                      <span className="font-semibold text-[#0C1712] dark:text-[#F5F4ED]">{formatCurrencyFull(Math.round(result.ropAnnual))}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Annual</span>
+                      <span className="font-semibold text-[#0A1128] dark:text-[#F5F8FF]">{formatCurrencyFull(Math.round(result.ropAnnual))}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Total paid ({policyTerm}y)</span>
-                      <span className="font-semibold text-[#0C1712] dark:text-[#F5F4ED]">{formatCurrencyFull(Math.round(result.ropTotalPremium))}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Total paid ({policyTerm}y)</span>
+                      <span className="font-semibold text-[#0A1128] dark:text-[#F5F8FF]">{formatCurrencyFull(Math.round(result.ropTotalPremium))}</span>
                     </div>
                     <Separator className="my-2" />
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Maturity value</span>
-                      <span className="font-semibold text-[#2D6A4F]">{formatCurrencyFull(Math.round(result.ropMaturityValue))}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Maturity value</span>
+                      <span className="font-semibold text-[#2451B8]">{formatCurrencyFull(Math.round(result.ropMaturityValue))}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">Tax saved (80C)</span>
-                      <span className="font-semibold text-[#2D6A4F]">{formatCurrencyFull(Math.round(result.ropTaxSaved * policyTerm))}</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Tax saved (80C)</span>
+                      <span className="font-semibold text-[#2451B8]">{formatCurrencyFull(Math.round(result.ropTaxSaved * policyTerm))}</span>
                     </div>
                   </div>
                 </div>
               </div>
 
               {/* MF SIP Strategy */}
-              <div className="rounded-xl bg-[#F5F4ED] dark:bg-[#12201A] p-4">
-                <h4 className="text-sm font-bold mb-3 text-[#0C1712] dark:text-[#F5F4ED] flex items-center gap-2">
-                  <TrendingUp className="w-4 h-4 text-[#B8860B]" />
+              <div className="rounded-xl bg-[#F5F8FF] dark:bg-[#101B33] p-4">
+                <h4 className="text-sm font-bold mb-3 text-[#0A1128] dark:text-[#F5F8FF] flex items-center gap-2">
+                  <TrendingUp className="w-4 h-4 text-[#2E9BD6]" />
                   Strategy: Pure Term + Invest Difference in MF SIP
                 </h4>
                 <div className="space-y-2 text-xs">
                   <div className="flex justify-between">
-                    <span className="text-[#3A463F] dark:text-[#9DB4A8]">Extra paid for ROP (monthly)</span>
-                    <span className="font-semibold text-[#0C1712] dark:text-[#F5F4ED]">{formatCurrencyFull(Math.round(result.differenceMonthly))}</span>
+                    <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Extra paid for ROP (monthly)</span>
+                    <span className="font-semibold text-[#0A1128] dark:text-[#F5F8FF]">{formatCurrencyFull(Math.round(result.differenceMonthly))}</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-[#3A463F] dark:text-[#9DB4A8]">Total invested in SIP ({policyTerm}y)</span>
-                    <span className="font-semibold text-[#0C1712] dark:text-[#F5F4ED]">{formatCurrencyFull(Math.round(result.mfSipTotalInvested))}</span>
+                    <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Total invested in SIP ({policyTerm}y)</span>
+                    <span className="font-semibold text-[#0A1128] dark:text-[#F5F8FF]">{formatCurrencyFull(Math.round(result.mfSipTotalInvested))}</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-[#3A463F] dark:text-[#9DB4A8]">MF gains (@12% CAGR)</span>
-                    <span className="font-semibold text-[#2D6A4F]">+{formatCurrencyFull(Math.round(result.mfSipGains))}</span>
+                    <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">MF gains (@12% CAGR)</span>
+                    <span className="font-semibold text-[#2451B8]">+{formatCurrencyFull(Math.round(result.mfSipGains))}</span>
                   </div>
                   <Separator className="my-2" />
                   <div className="flex justify-between">
-                    <span className="text-[#3A463F] dark:text-[#9DB4A8] font-medium">MF future value at maturity</span>
-                    <span className="font-bold text-[#B8860B] text-base">{formatCurrencyFull(Math.round(result.mfSipFutureValue))}</span>
+                    <span className="text-[#2A3A5C] dark:text-[#9FB3D1] font-medium">MF future value at maturity</span>
+                    <span className="font-bold text-[#2E9BD6] text-base">{formatCurrencyFull(Math.round(result.mfSipFutureValue))}</span>
                   </div>
                   {result.breakEvenYears > 0 && (
                     <div className="flex justify-between text-xs">
-                      <span className="text-[#3A463F] dark:text-[#9DB4A8]">SIP beats ROP in</span>
-                      <span className="font-semibold text-[#2D6A4F]">{result.breakEvenYears} years</span>
+                      <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">SIP beats ROP in</span>
+                      <span className="font-semibold text-[#2451B8]">{result.breakEvenYears} years</span>
                     </div>
                   )}
                 </div>
               </div>
 
               {/* Final Verdict */}
-              <div className="rounded-xl bg-gradient-to-r from-[#E6F4EF] to-[#FBF3DD] dark:from-[rgba(45,106,79,0.12)] dark:to-[rgba(184,134,11,0.12)] p-4 border border-[rgba(184,134,11,0.20)]">
-                <h4 className="text-sm font-bold mb-2 text-[#0C1712] dark:text-[#F5F4ED] flex items-center gap-2">
-                  <ArrowRight className="w-4 h-4 text-[#B8860B]" />
+              <div className="rounded-xl bg-gradient-to-r from-[#E6F2FF] to-[#FBF3DD] dark:from-[rgba(36, 81, 184,0.12)] dark:to-[rgba(46, 155, 214,0.12)] p-4 border border-[rgba(46, 155, 214,0.20)]">
+                <h4 className="text-sm font-bold mb-2 text-[#0A1128] dark:text-[#F5F8FF] flex items-center gap-2">
+                  <ArrowRight className="w-4 h-4 text-[#2E9BD6]" />
                   Final Wealth Comparison at Maturity ({policyTerm} years)
                 </h4>
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div>
-                    <div className="text-[#3A463F] dark:text-[#9DB4A8]">Pure Term + SIP</div>
-                    <div className="text-lg font-bold text-[#2D6A4F]">{formatCurrency(result.mfSipFutureValue)}</div>
+                    <div className="text-[#2A3A5C] dark:text-[#9FB3D1]">Pure Term + SIP</div>
+                    <div className="text-lg font-bold text-[#2451B8]">{formatCurrency(result.mfSipFutureValue)}</div>
                   </div>
                   <div>
-                    <div className="text-[#3A463F] dark:text-[#9DB4A8]">ROP return</div>
-                    <div className="text-lg font-bold text-[#0C6B4F]">{formatCurrency(result.ropMaturityValue)}</div>
+                    <div className="text-[#2A3A5C] dark:text-[#9FB3D1]">ROP return</div>
+                    <div className="text-lg font-bold text-[#1D5CFF]">{formatCurrency(result.ropMaturityValue)}</div>
                   </div>
                 </div>
-                <div className="mt-2 pt-2 border-t border-[rgba(6,20,15,0.10)] dark:border-[rgba(232,200,114,0.15)]">
+                <div className="mt-2 pt-2 border-t border-[rgba(6, 10, 20,0.10)] dark:border-[rgba(159, 213, 255,0.15)]">
                   <div className="text-xs text-center">
-                    <span className="text-[#3A463F] dark:text-[#9DB4A8]">Difference: </span>
-                    <span className={`font-bold ${result.mfSipFutureValue > result.ropMaturityValue ? 'text-[#2D6A4F]' : 'text-[#0C6B4F]'}`}>
+                    <span className="text-[#2A3A5C] dark:text-[#9FB3D1]">Difference: </span>
+                    <span className={`font-bold ${result.mfSipFutureValue > result.ropMaturityValue ? 'text-[#2451B8]' : 'text-[#1D5CFF]'}`}>
                       {result.mfSipFutureValue > result.ropMaturityValue ? '+' : ''}
                       {formatCurrency(result.mfSipFutureValue - result.ropMaturityValue)}
                     </span>
@@ -472,19 +472,19 @@ export default function ROPvsPureTermCalculator() {
                   rel="noopener noreferrer"
                   className="flex-1"
                 >
-                  <Button className="w-full bg-[#B8860B] hover:bg-[#8B6508] text-white" size="sm">
+                  <Button className="w-full bg-[#2E9BD6] hover:bg-[#0B5888] text-white" size="sm">
                     <TrendingUp className="w-4 h-4 mr-2" />
                     Get Term Plan Quote
                   </Button>
                 </a>
                 <a href="/compare/life" className="flex-1">
-                  <Button variant="outline" className="w-full border-[#0C6B4F] text-[#0C6B4F] hover:bg-[#E0F1E8]" size="sm">
+                  <Button variant="outline" className="w-full border-[#1D5CFF] text-[#1D5CFF] hover:bg-[#E3F0FF]" size="sm">
                     Compare Term Plans
                   </Button>
                 </a>
               </div>
 
-              <p className="text-[10px] text-center text-[#68756D] dark:text-[#9DB4A8] mt-2">
+              <p className="text-[10px] text-center text-[#5A6B85] dark:text-[#9FB3D1] mt-2">
                 * MF SIP returns projected at 12% CAGR (long-term equity average). Actual returns may vary. Term insurance rates from IRDAI Annual Report 2025-26.
               </p>
             </motion.div>

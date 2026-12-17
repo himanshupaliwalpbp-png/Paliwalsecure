@@ -24,7 +24,7 @@ export interface TypewriterTextProps {
   className?: string;
   /** Color for the typed text (default: white) */
   textColor?: string;
-  /** Color for the blinking cursor (default: gold #C98A1C) */
+  /** Color for the blinking cursor (default: gold #38BDF8) */
   cursorColor?: string;
 }
 
@@ -38,7 +38,7 @@ export default function TypewriterText({
   pauseDuration = 2000,
   className = '',
   textColor = '#FFFFFF',
-  cursorColor = '#C98A1C',
+  cursorColor = '#38BDF8',
 }: TypewriterTextProps) {
   const [wordIndex, setWordIndex] = useState(0);
   const [displayText, setDisplayText] = useState('');

@@ -223,7 +223,7 @@ function FloatingPolicyCard() {
           <div
             className="absolute top-0 left-6 right-6 h-px"
             style={{
-              background: 'linear-gradient(90deg, transparent, rgba(201,138,28,0.6), rgba(126,211,230,0.3), transparent)',
+              background: 'linear-gradient(90deg, transparent, rgba(56, 189, 248,0.6), rgba(126,211,230,0.3), transparent)',
             }}
           />
 
@@ -288,7 +288,7 @@ function FloatingPolicyCard() {
         <div
           className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-[80%] h-8 rounded-full opacity-30"
           style={{
-            background: 'radial-gradient(ellipse, rgba(201,138,28,0.30), rgba(126,211,230,0.10), transparent)',
+            background: 'radial-gradient(ellipse, rgba(56, 189, 248,0.30), rgba(126,211,230,0.10), transparent)',
             filter: 'blur(12px)',
           }}
         />
@@ -299,7 +299,7 @@ function FloatingPolicyCard() {
 
 /* ═══════════════════════════════════════════════════════════════════════════
    Main HeroSection Component — Design Bible v2.0
-   Navy #06140E × Gold #C98A1C Premium Fintech Design
+   Navy #060D1F × Gold #38BDF8 Premium Fintech Design
    ═══════════════════════════════════════════════════════════════════════════ */
 export default function HeroSection() {
   const { t } = useLanguage();
@@ -330,11 +330,11 @@ export default function HeroSection() {
 
       {/* ─── Animated Floating Orbs — Golden Honey Amber + Arctic Glacier Cyan ─── */}
       <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
-        <FloatingOrb color="rgba(201,138,28,0.10)" size={480} x="0%" y="2%" delay={0} duration={14} />
+        <FloatingOrb color="rgba(56, 189, 248,0.10)" size={480} x="0%" y="2%" delay={0} duration={14} />
         <FloatingOrb color="rgba(126,211,230,0.08)" size={400} x="65%" y="0%" delay={2} duration={16} />
-        <FloatingOrb color="rgba(201,138,28,0.06)" size={320} x="75%" y="50%" delay={4} duration={12} />
+        <FloatingOrb color="rgba(56, 189, 248,0.06)" size={320} x="75%" y="50%" delay={4} duration={12} />
         <FloatingOrb color="rgba(126,211,230,0.06)" size={360} x="5%" y="55%" delay={2.5} duration={18} />
-        <FloatingOrb color="rgba(201,138,28,0.04)" size={220} x="40%" y="70%" delay={5.5} duration={11} />
+        <FloatingOrb color="rgba(56, 189, 248,0.04)" size={220} x="40%" y="70%" delay={5.5} duration={11} />
         <FloatingOrb color="rgba(126,211,230,0.05)" size={280} x="85%" y="25%" delay={3} duration={13} />
       </div>
 
@@ -343,7 +343,7 @@ export default function HeroSection() {
         <div
           className="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[700px] opacity-20"
           style={{
-            background: 'radial-gradient(ellipse at center, rgba(201,138,28,0.18) 0%, rgba(126,211,230,0.06) 40%, transparent 70%)',
+            background: 'radial-gradient(ellipse at center, rgba(56, 189, 248,0.18) 0%, rgba(126,211,230,0.06) 40%, transparent 70%)',
           }}
         />
         <div

@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 
 export default function SaverPage() {
   return (
-    <div className="saver-canvas relative -mt-px text-[#F5F4ED]">
+    <div className="saver-canvas relative -mt-px text-[#F5F8FF]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

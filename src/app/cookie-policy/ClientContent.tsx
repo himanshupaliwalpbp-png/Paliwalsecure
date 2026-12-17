@@ -9,9 +9,9 @@ import { useLanguage } from '@/lib/i18n';
 import { ShinyButton } from '@/components/ui/shiny-button';
 
 /* ── Design tokens ─────────────────────────────────────────────────────── */
-const NAVY_800 = '#06140E';
+const NAVY_800 = '#060D1F';
 const NAVY_600 = '#162D5A';
-const GOLD = '#C98A1C';
+const GOLD = '#38BDF8';
 
 /* ── Translation type ──────────────────────────────────────────────────── */
 type Tr = { en: string; hi: string; hinglish: string };
@@ -138,7 +138,7 @@ export default function CookiePolicyClientContent() {
           {/* Sticky Table of Contents */}
           <aside className="lg:w-72 shrink-0">
             <div className="lg:sticky lg:top-24">
-              <div className="glass-card p-5" style={{ border: '1px solid rgba(201,138,28,0.12)' }}>
+              <div className="glass-card p-5" style={{ border: '1px solid rgba(56, 189, 248,0.12)' }}>
                 <h3 className="font-bold text-white text-sm mb-3 flex items-center gap-2">
                   <Cookie className="w-4 h-4" style={{ color: GOLD }} /> {pt(pageText.toc)}
                 </h3>
@@ -148,7 +148,7 @@ export default function CookiePolicyClientContent() {
                       className="flex items-center gap-2 px-3 py-2 rounded-lg text-sm text-white/50 hover:text-white hover:bg-white/5 transition-colors group">
                       <span
                         className="w-5 h-5 rounded-md flex items-center justify-center text-[10px] font-bold shrink-0 group-hover:text-white transition-colors"
-                        style={{ background: 'rgba(201,138,28,0.1)', color: GOLD }}
+                        style={{ background: 'rgba(56, 189, 248,0.1)', color: GOLD }}
                       >
                         {i + 1}
                       </span>
@@ -165,7 +165,7 @@ export default function CookiePolicyClientContent() {
             {pageText.sections.map((section, sIdx) => {
               const SIcon = sectionIcons[sIdx];
               return (
-                <div key={sIdx} id={`section-${sIdx}`} className="glass-card p-6 sm:p-8 scroll-mt-24 hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(201,138,28,0.12)' }}>
+                <div key={sIdx} id={`section-${sIdx}`} className="glass-card p-6 sm:p-8 scroll-mt-24 hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300" style={{ border: '1px solid rgba(56, 189, 248,0.12)' }}>
                   <div className="flex items-center gap-3 mb-5">
                     <div className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
                       style={{ background: `linear-gradient(135deg, ${NAVY_800}, ${NAVY_600})` }}>
@@ -181,7 +181,7 @@ export default function CookiePolicyClientContent() {
                         <p className="text-sm text-white/60 mb-4">{pt(section.intro as Tr)}</p>
                       )}
                       {section.items.map((item: Record<string, Tr>, i: number) => (
-                        <div key={i} className="rounded-xl p-4" style={{ background: 'rgba(201,138,28,0.04)' }}>
+                        <div key={i} className="rounded-xl p-4" style={{ background: 'rgba(56, 189, 248,0.04)' }}>
                           {'title' in item && <h3 className="text-sm font-semibold text-white mb-1">{pt(item.title)}</h3>}
                           {'desc' in item && <p className="text-sm text-white/60">{pt(item.desc)}</p>}
                         </div>
@@ -191,7 +191,7 @@ export default function CookiePolicyClientContent() {
 
                   {/* Important notice */}
                   {'important' in section && (
-                    <div className="mt-5 rounded-xl p-4" style={{ background: 'rgba(201,138,28,0.08)', border: '1px solid rgba(201,138,28,0.2)' }}>
+                    <div className="mt-5 rounded-xl p-4" style={{ background: 'rgba(56, 189, 248,0.08)', border: '1px solid rgba(56, 189, 248,0.2)' }}>
                       <p className="text-sm font-semibold flex items-center gap-2 text-white">
                         <AlertTriangle className="w-4 h-4" style={{ color: GOLD }} /> {pt(section.important as Tr)}
                       </p>
@@ -212,13 +212,13 @@ export default function CookiePolicyClientContent() {
                         </a>
                         <a href="mailto:himanshupaliwalpbp@gmail.com"
                           className="rounded-xl p-4 text-center cursor-pointer transition-all hover:shadow-md"
-                          style={{ background: 'rgba(201,138,28,0.06)', border: '1px solid rgba(201,138,28,0.15)' }}>
+                          style={{ background: 'rgba(56, 189, 248,0.06)', border: '1px solid rgba(56, 189, 248,0.15)' }}>
                           <Mail className="w-6 h-6 mx-auto mb-2" style={{ color: GOLD }} />
                           <h3 className="text-sm font-bold text-white">Email</h3>
                           <p className="text-xs" style={{ color: GOLD }}>himanshupaliwalpbp@gmail.com</p>
                         </a>
                         <div className="rounded-xl p-4 text-center"
-                          style={{ background: 'rgba(201,138,28,0.06)', border: '1px solid rgba(201,138,28,0.15)' }}>
+                          style={{ background: 'rgba(56, 189, 248,0.06)', border: '1px solid rgba(56, 189, 248,0.15)' }}>
                           <MapPin className="w-6 h-6 mx-auto mb-2" style={{ color: GOLD }} />
                           <h3 className="text-sm font-bold text-white">Location</h3>
                           <p className="text-xs" style={{ color: GOLD }}>Kota, Rajasthan</p>

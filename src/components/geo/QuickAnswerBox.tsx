@@ -36,14 +36,14 @@ export function QuickAnswerBox({ title, answer, summary, bestOption, costRange, 
       ].filter(Boolean) as MetricItem[];
 
   return (
-    <Card className={cn('border-l-4 border-l-[#C98A1C] bg-gradient-to-br from-[#C98A1C]/5 to-[#E0A830]/10 dark:from-[#C98A1C]/10 dark:to-[#E0A830]/5', className)}>
+    <Card className={cn('border-l-4 border-l-[#38BDF8] bg-gradient-to-br from-[#38BDF8]/5 to-[#45B8F0]/10 dark:from-[#38BDF8]/10 dark:to-[#45B8F0]/5', className)}>
       <CardContent className="p-4 sm:p-6">
         <div className="flex items-center gap-2 mb-3">
-          <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-[#C98A1C]/10">
-            <Zap className="h-4 w-4 text-[#C98A1C]" />
+          <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-[#38BDF8]/10">
+            <Zap className="h-4 w-4 text-[#38BDF8]" />
           </div>
-          <h2 className="text-base sm:text-lg font-bold text-[#C98A1C]">{title}</h2>
-          <Badge variant="secondary" className="ml-auto text-[10px] bg-[#C98A1C]/15 text-[#C98A1C] border-[#C98A1C]/30">⚡ Key Takeaway</Badge>
+          <h2 className="text-base sm:text-lg font-bold text-[#38BDF8]">{title}</h2>
+          <Badge variant="secondary" className="ml-auto text-[10px] bg-[#38BDF8]/15 text-[#38BDF8] border-[#38BDF8]/30">⚡ Key Takeaway</Badge>
         </div>
         
         {vehicle && (

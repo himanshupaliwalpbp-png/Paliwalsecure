@@ -49,9 +49,9 @@ export default function SaverFaq() {
               <AccordionItem
                 key={i}
                 value={`faq-${i}`}
-                className="saver-glass rounded-2xl border-white/[0.08] px-5 transition-colors data-[state=open]:border-[#D4A853]/35"
+                className="saver-glass rounded-2xl border-white/[0.08] px-5 transition-colors data-[state=open]:border-[#56CCF2]/35"
               >
-                <AccordionTrigger className="py-4 text-left text-[15px] font-semibold text-[#F5F4ED] hover:text-[#E8C97E] hover:no-underline [&[data-state=open]>svg]:text-[#D4A853]">
+                <AccordionTrigger className="py-4 text-left text-[15px] font-semibold text-[#F5F8FF] hover:text-[#A5D8FF] hover:no-underline [&[data-state=open]>svg]:text-[#56CCF2]">
                   {f.q}
                 </AccordionTrigger>
                 <AccordionContent className="pb-5 pt-0 text-[13px] leading-relaxed text-[#9BA3AE]">
@@ -64,16 +64,16 @@ export default function SaverFaq() {
 
         <Reveal delay={0.15}>
           <div className="mt-8 grid gap-3 sm:grid-cols-2">
-            <div className="flex items-center gap-3 rounded-xl border border-[#2DD4A8]/25 bg-[#2DD4A8]/8 px-4 py-3">
-              <BadgeCheck className="h-5 w-5 shrink-0 text-[#2DD4A8]" aria-hidden />
+            <div className="flex items-center gap-3 rounded-xl border border-[#2AC8E8]/25 bg-[#2AC8E8]/8 px-4 py-3">
+              <BadgeCheck className="h-5 w-5 shrink-0 text-[#2AC8E8]" aria-hidden />
               <p className="text-[12px] leading-relaxed text-[#9BA3AE]">
-                <span className="font-semibold text-[#6FDDB9]">We do:</span> rule-matched legal savings with sources.
+                <span className="font-semibold text-[#6FD3F2]">We do:</span> rule-matched legal savings with sources.
               </p>
             </div>
-            <div className="flex items-center gap-3 rounded-xl border border-[#12A878]/25 bg-[#12A878]/8 px-4 py-3">
-              <Ban className="h-5 w-5 shrink-0 text-[#12A878]" aria-hidden />
+            <div className="flex items-center gap-3 rounded-xl border border-[#3D7BFF]/25 bg-[#3D7BFF]/8 px-4 py-3">
+              <Ban className="h-5 w-5 shrink-0 text-[#3D7BFF]" aria-hidden />
               <p className="text-[12px] leading-relaxed text-[#9BA3AE]">
-                <span className="font-semibold text-[#6FDDB9]">We never:</span> splitting, suppression, off-books — refused on the spot.
+                <span className="font-semibold text-[#6FD3F2]">We never:</span> splitting, suppression, off-books — refused on the spot.
               </p>
             </div>
           </div>

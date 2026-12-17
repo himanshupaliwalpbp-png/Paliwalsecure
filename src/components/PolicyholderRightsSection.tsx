@@ -47,17 +47,17 @@ export default function PolicyholderRightsSection() {
     {
       icon: Clock,
       title: t('rights.cashless.title'),
-      color: 'text-teal-700 dark:text-[#00A9A6]',
+      color: 'text-teal-700 dark:text-[#0EA5E9]',
       iconBg: 'bg-teal-100 dark:bg-teal-900/40',
       borderColor: 'border-teal-200 dark:border-teal-800/40',
       content: (
         <ul className="space-y-2">
           <li className="flex items-start gap-2 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
-            <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700 dark:bg-[#00A9A6]" />
+            <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700 dark:bg-[#0EA5E9]" />
             {t('rights.cashless.preAuth')} <strong className="text-slate-800 dark:text-white">{t('rights.cashless.preAuthTime')}</strong> {t('rights.cashless.preAuthSuffix')}
           </li>
           <li className="flex items-start gap-2 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
-            <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700 dark:bg-[#00A9A6]" />
+            <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-700 dark:bg-[#0EA5E9]" />
             {t('rights.cashless.discharge')} <strong className="text-slate-800 dark:text-white">{t('rights.cashless.dischargeTime')}</strong> {t('rights.cashless.dischargeSuffix')}
           </li>
           <li className="text-xs text-slate-400 dark:text-slate-500 mt-2">
@@ -125,7 +125,7 @@ export default function PolicyholderRightsSection() {
       className="space-y-6"
     >
       <div className="flex items-center gap-2">
-        <Shield className="h-5 w-5 text-teal-700 dark:text-[#00A9A6]" />
+        <Shield className="h-5 w-5 text-teal-700 dark:text-[#0EA5E9]" />
         <h2 className="text-lg font-semibold text-slate-800 dark:text-white">
           {t('rights.heading')}
         </h2>

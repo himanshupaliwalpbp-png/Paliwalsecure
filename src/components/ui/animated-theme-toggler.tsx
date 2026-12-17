@@ -7,7 +7,7 @@ import { useSyncExternalStore, useState, useCallback } from 'react';
 
 /* ────────────────────────────────────────────────────────────────────────────
    AnimatedThemeToggler — MagicUI-inspired theme toggle
-   Paliwal Secure brand colors: Gold (#C98A1C) & Navy (#06140E)
+   Paliwal Secure brand colors: Gold (#38BDF8) & Navy (#060D1F)
 
    - variant="rectangle": pill-shaped toggle with sliding indicator
    - variant="circle": circular toggle with 3D flip animation
@@ -50,17 +50,17 @@ function CircleVariant({ className = '' }: { className?: string }) {
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       whileTap={{ scale: 0.9 }}
-      className={`relative h-10 w-10 rounded-full overflow-hidden cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background transition-shadow duration-300 ${className}`}
+      className={`relative h-10 w-10 rounded-full overflow-hidden cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background transition-shadow duration-300 ${className}`}
       style={{
         background: isDark
           ? 'linear-gradient(135deg, #0F1C40, #162D5A)'
-          : 'linear-gradient(135deg, #F5F1E6, #FDF0D5)',
+          : 'linear-gradient(135deg, #E7ECF4, #FDF0D5)',
         border: isDark
-          ? '1px solid rgba(201, 138, 28, 0.3)'
-          : '1px solid rgba(201, 138, 28, 0.2)',
+          ? '1px solid rgba(56, 189, 248, 0.3)'
+          : '1px solid rgba(56, 189, 248, 0.2)',
         boxShadow: isDark
           ? '0 4px 16px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.05)'
-          : '0 4px 16px rgba(201,138,28,0.1), inset 0 1px 0 rgba(255,255,255,0.6)',
+          : '0 4px 16px rgba(56, 189, 248,0.1), inset 0 1px 0 rgba(255,255,255,0.6)',
         perspective: '200px',
       }}
       aria-label={`Switch to ${isDark ? 'light' : 'dark'} mode`}
@@ -70,7 +70,7 @@ function CircleVariant({ className = '' }: { className?: string }) {
         className="absolute inset-[2px] rounded-full pointer-events-none"
         style={{
           background: isDark
-            ? 'radial-gradient(ellipse at 30% 30%, rgba(201,138,28,0.1) 0%, transparent 60%)'
+            ? 'radial-gradient(ellipse at 30% 30%, rgba(56, 189, 248,0.1) 0%, transparent 60%)'
             : 'radial-gradient(ellipse at 30% 30%, rgba(255,255,255,0.6) 0%, transparent 60%)',
         }}
       />
@@ -87,7 +87,7 @@ function CircleVariant({ className = '' }: { className?: string }) {
             ].map((star, i) => (
               <motion.div
                 key={i}
-                className="absolute rounded-full bg-[#C98A1C] pointer-events-none"
+                className="absolute rounded-full bg-[#38BDF8] pointer-events-none"
                 style={{
                   top: star.top,
                   left: star.left,
@@ -125,8 +125,8 @@ function CircleVariant({ className = '' }: { className?: string }) {
               style={{ transformStyle: 'preserve-3d' }}
             >
               <Sun
-                className="w-5 h-5 text-[#C98A1C]"
-                style={{ filter: 'drop-shadow(0 0 6px rgba(201,138,28,0.6))' }}
+                className="w-5 h-5 text-[#38BDF8]"
+                style={{ filter: 'drop-shadow(0 0 6px rgba(56, 189, 248,0.6))' }}
                 strokeWidth={2}
               />
             </motion.div>
@@ -140,7 +140,7 @@ function CircleVariant({ className = '' }: { className?: string }) {
               style={{ transformStyle: 'preserve-3d' }}
             >
               <Moon
-                className="w-5 h-5 text-[#06140E]"
+                className="w-5 h-5 text-[#060D1F]"
                 style={{ filter: 'drop-shadow(0 0 4px rgba(10,19,48,0.2))' }}
                 strokeWidth={2}
               />
@@ -159,7 +159,7 @@ function CircleVariant({ className = '' }: { className?: string }) {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
             style={{
-              boxShadow: '0 0 18px rgba(201,138,28,0.35), inset 0 0 10px rgba(201,138,28,0.1)',
+              boxShadow: '0 0 18px rgba(56, 189, 248,0.35), inset 0 0 10px rgba(56, 189, 248,0.1)',
             }}
           />
         )}
@@ -171,7 +171,7 @@ function CircleVariant({ className = '' }: { className?: string }) {
         style={{
           background: isDark
             ? 'linear-gradient(to top, rgba(0,0,0,0.2), transparent)'
-            : 'linear-gradient(to top, rgba(201,138,28,0.06), transparent)',
+            : 'linear-gradient(to top, rgba(56, 189, 248,0.06), transparent)',
         }}
       />
     </motion.button>
@@ -201,17 +201,17 @@ function RectangleVariant({ className = '' }: { className?: string }) {
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       whileTap={{ scale: 0.95 }}
-      className={`relative h-9 w-[76px] rounded-full overflow-hidden cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background transition-shadow duration-300 ${className}`}
+      className={`relative h-9 w-[76px] rounded-full overflow-hidden cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background transition-shadow duration-300 ${className}`}
       style={{
         background: isDark
           ? 'linear-gradient(135deg, #0F1C40, #162D5A)'
-          : 'linear-gradient(135deg, #F5F1E6, #FDF0D5)',
+          : 'linear-gradient(135deg, #E7ECF4, #FDF0D5)',
         border: isDark
-          ? '1px solid rgba(201, 138, 28, 0.3)'
-          : '1px solid rgba(201, 138, 28, 0.2)',
+          ? '1px solid rgba(56, 189, 248, 0.3)'
+          : '1px solid rgba(56, 189, 248, 0.2)',
         boxShadow: isDark
           ? '0 2px 12px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.05)'
-          : '0 2px 12px rgba(201,138,28,0.08), inset 0 1px 0 rgba(255,255,255,0.5)',
+          : '0 2px 12px rgba(56, 189, 248,0.08), inset 0 1px 0 rgba(255,255,255,0.5)',
       }}
       aria-label={`Switch to ${isDark ? 'light' : 'dark'} mode`}
     >
@@ -219,10 +219,10 @@ function RectangleVariant({ className = '' }: { className?: string }) {
       <motion.div
         className="absolute top-[3px] bottom-[3px] w-[32px] rounded-full"
         style={{
-          background: 'linear-gradient(135deg, #C98A1C, #C98A1C)',
+          background: 'linear-gradient(135deg, #38BDF8, #38BDF8)',
           boxShadow: isDark
-            ? '0 2px 8px rgba(201, 138, 28, 0.4), inset 0 1px 0 rgba(255,255,255,0.2)'
-            : '0 2px 8px rgba(201, 138, 28, 0.25), inset 0 1px 0 rgba(255,255,255,0.3)',
+            ? '0 2px 8px rgba(56, 189, 248, 0.4), inset 0 1px 0 rgba(255,255,255,0.2)'
+            : '0 2px 8px rgba(56, 189, 248, 0.25), inset 0 1px 0 rgba(255,255,255,0.3)',
           zIndex: 5,
         }}
         animate={{
@@ -236,7 +236,7 @@ function RectangleVariant({ className = '' }: { className?: string }) {
         <Sun
           className={`w-3.5 h-3.5 transition-colors duration-300 ${
             isDark
-              ? 'text-[#06140E]'
+              ? 'text-[#060D1F]'
               : 'text-[#9CA3AF]/40'
           }`}
           style={isDark ? { filter: 'drop-shadow(0 0 2px rgba(10,19,48,0.3))' } : undefined}
@@ -250,7 +250,7 @@ function RectangleVariant({ className = '' }: { className?: string }) {
           className={`w-3.5 h-3.5 transition-colors duration-300 ${
             isDark
               ? 'text-[#9CA3AF]/40'
-              : 'text-[#06140E]'
+              : 'text-[#060D1F]'
           }`}
           style={!isDark ? { filter: 'drop-shadow(0 0 2px rgba(10,19,48,0.2))' } : undefined}
           strokeWidth={2.5}
@@ -267,7 +267,7 @@ function RectangleVariant({ className = '' }: { className?: string }) {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
             style={{
-              boxShadow: '0 0 14px rgba(201,138,28,0.3), inset 0 0 8px rgba(201,138,28,0.08)',
+              boxShadow: '0 0 14px rgba(56, 189, 248,0.3), inset 0 0 8px rgba(56, 189, 248,0.08)',
             }}
           />
         )}

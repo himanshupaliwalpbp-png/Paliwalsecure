@@ -111,7 +111,7 @@ const sampleConversations = [
 function AnimatedHeadline() {
   const words = ['Meet', 'InsureGPT'];
   return (
-    <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-6 text-[#0C1712] text-display-h1">
+    <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-6 text-[#0A1128] text-display-h1">
       {words.map((word, i) => (
         <motion.span
           key={word}
@@ -160,20 +160,20 @@ function AutoTypeDemo() {
   return (
     <div className="card-aurum overflow-hidden text-left">
       {/* Chat header — LUMEN v17 light ivory band, ink text */}
-      <div className="igpt-header px-4 sm:px-6 py-3 flex items-center justify-between border-b border-[#0C6B4F]/12">
+      <div className="igpt-header px-4 sm:px-6 py-3 flex items-center justify-between border-b border-[#1D5CFF]/12">
         <div className="flex items-center gap-2.5">
           <div className="igpt-avatar w-9 h-9">
-            <Bot className="w-5 h-5 text-[#F2F7F0]" />
+            <Bot className="w-5 h-5 text-[#F2F7FD]" />
           </div>
           <div>
-            <span className="text-sm font-bold text-[#0C1712]">InsureGPT</span>
+            <span className="text-sm font-bold text-[#0A1128]">InsureGPT</span>
             <div className="flex items-center gap-1.5 mt-0.5">
               <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse" />
-              <span className="text-[10px] text-[#12967E] font-medium">Live demo</span>
+              <span className="text-[10px] text-[#2293E0] font-medium">Live demo</span>
             </div>
           </div>
         </div>
-        <Badge variant="outline" className="text-[10px] px-2 py-0.5 border-[#D4A853]/50 text-[#7A611C] bg-[#D4A853]/15">
+        <Badge variant="outline" className="text-[10px] px-2 py-0.5 border-[#56CCF2]/50 text-[#1C567A] bg-[#56CCF2]/15">
           <ShieldCheck className="w-3 h-3 mr-1" />IRDAI Compliant
         </Badge>
       </div>
@@ -182,7 +182,7 @@ function AutoTypeDemo() {
       <div className="px-4 sm:px-6 py-5 space-y-4 min-h-[230px] bg-white/60 dark:bg-[#140508]/40">
         {/* User bubble (typing) */}
         <div className="flex justify-end">
-          <div className="max-w-[85%] rounded-2xl rounded-br-md px-4 py-2.5 text-sm text-[#F2F7F0] shadow-lg bg-gradient-to-br from-[#0D7A58] to-[#07301F]">
+          <div className="max-w-[85%] rounded-2xl rounded-br-md px-4 py-2.5 text-sm text-[#F2F7FD] shadow-lg bg-gradient-to-br from-[#0D2A7A] to-[#081428]">
             {phase === 'typing' ? (
               <span className="type-caret">{typed}</span>
             ) : (
@@ -199,7 +199,7 @@ function AutoTypeDemo() {
             transition={{ duration: 0.35 }}
             className="flex justify-start"
           >
-            <div className="max-w-[85%] rounded-2xl rounded-bl-md px-4 py-2.5 text-sm bg-[#F4EED3]/80 dark:bg-[#231009]/80 text-[#2A1608] dark:text-[#F5E7B8] border border-[#D4A853]/30">
+            <div className="max-w-[85%] rounded-2xl rounded-bl-md px-4 py-2.5 text-sm bg-[#F4EED3]/80 dark:bg-[#231009]/80 text-[#081D2A] dark:text-[#F5E7B8] border border-[#56CCF2]/30">
               {conv.answer}
             </div>
           </motion.div>
@@ -208,7 +208,7 @@ function AutoTypeDemo() {
         {/* Thinking dots while typing question is being composed */}
         {phase === 'typing' && typed.length >= conv.question.length && (
           <div className="flex justify-start">
-            <div className="rounded-2xl rounded-bl-md px-4 py-3 bg-[#F4EED3]/80 dark:bg-[#231009]/80 border border-[#D4A853]/30 flex items-center gap-2">
+            <div className="rounded-2xl rounded-bl-md px-4 py-3 bg-[#F4EED3]/80 dark:bg-[#231009]/80 border border-[#56CCF2]/30 flex items-center gap-2">
               <span className="igpt-dot" />
               <span className="igpt-dot" />
               <span className="igpt-dot" />
@@ -223,7 +223,7 @@ function AutoTypeDemo() {
               key={idx}
               onClick={() => { setConvIdx(idx); setTyped(''); setPhase('typing'); }}
               className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${
-                idx === convIdx ? 'bg-[#D4A853] scale-125' : 'bg-[#0C6B4F]/25 dark:bg-[#D4A853]/25 hover:bg-[#0C6B4F]/50'
+                idx === convIdx ? 'bg-[#56CCF2] scale-125' : 'bg-[#1D5CFF]/25 dark:bg-[#56CCF2]/25 hover:bg-[#1D5CFF]/50'
               }`}
               aria-label={`View demo ${idx + 1}`}
             />
@@ -264,7 +264,7 @@ export default function InsureGPTPage() {
           >
             {/* Badge — LUMEN v17: ivory glass with terracotta icon */}
             <div className="badge-aurum mb-6">
-              <Brain className="w-3.5 h-3.5 text-[#0C6B4F]" />
+              <Brain className="w-3.5 h-3.5 text-[#1D5CFF]" />
               India&apos;s First AI Insurance Advisor
             </div>
 
@@ -275,7 +275,7 @@ export default function InsureGPTPage() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.55, duration: 0.6 }}
-              className="text-lg md:text-xl text-[#3A463F] max-w-3xl mx-auto mb-3"
+              className="text-lg md:text-xl text-[#2A3A5C] max-w-3xl mx-auto mb-3"
             >
               Your AI-powered insurance advisor — trained on IRDAI rules, 1000+ plans &amp; live market data.
             </motion.p>
@@ -283,7 +283,7 @@ export default function InsureGPTPage() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.75, duration: 0.6 }}
-              className="text-sm text-[#7A4A12] max-w-xl mx-auto mb-10"
+              className="text-sm text-[#12527A] max-w-xl mx-auto mb-10"
             >
               आपका AI इंश्योरेंस सलाहकार — अंग्रेज़ी, हिंदी या हिंगलिश में कोई भी सवाल पूछें। 🙏
             </motion.p>
@@ -304,9 +304,9 @@ export default function InsureGPTPage() {
                 href="https://wa.me/919257877312?text=Hi%20Himanshu%2C%20I%20need%20help%20with%20insurance"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-aurum-ghost text-[#07301F]"
+                className="btn-aurum-ghost text-[#081428]"
               >
-                <Phone className="w-5 h-5 text-[#12967E]" />
+                <Phone className="w-5 h-5 text-[#2293E0]" />
                 Talk to Expert
               </a>
             </motion.div>
@@ -316,7 +316,7 @@ export default function InsureGPTPage() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 1, duration: 0.6 }}
-              className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-sm text-[#3A463F]/85"
+              className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-sm text-[#2A3A5C]/85"
             >
               {[
                 { icon: ShieldCheck, text: 'IRDAI Certified' },
@@ -328,7 +328,7 @@ export default function InsureGPTPage() {
                 const Icon = item.icon;
                 return (
                   <div key={idx} className="flex items-center gap-1.5">
-                    <Icon className="w-4 h-4 text-[#0C6B4F]" />
+                    <Icon className="w-4 h-4 text-[#1D5CFF]" />
                     <span>{item.text}</span>
                   </div>
                 );
@@ -343,7 +343,7 @@ export default function InsureGPTPage() {
               className="mt-8 flex justify-center"
             >
               <div className="posP-strip">
-                <ShieldCheck className="w-3 h-3 text-[#7A611C]" />
+                <ShieldCheck className="w-3 h-3 text-[#1C567A]" />
                 By Himanshu Paliwal — IRDAI Registered POSP (IP429834)
               </div>
             </motion.div>
@@ -355,11 +355,11 @@ export default function InsureGPTPage() {
       </section>
 
       {/* ===================== CAPABILITY MARQUEE ===================== */}
-      <section className="py-5 border-y border-[#D4A853]/20 bg-[#FDF9F0]/60 dark:bg-[#170608]/60" aria-label="InsureGPT capabilities">
+      <section className="py-5 border-y border-[#56CCF2]/20 bg-[#FDF9F0]/60 dark:bg-[#170608]/60" aria-label="InsureGPT capabilities">
         <div className="marquee-aurum max-w-6xl mx-auto">
           <div className="marquee-aurum-track">
             {[...capabilities, ...capabilities].map((cap, idx) => (
-              <span key={idx} className="text-sm font-medium text-[#6E4A12] dark:text-[#E8C872]/80 whitespace-nowrap flex items-center gap-3">
+              <span key={idx} className="text-sm font-medium text-[#124B6E] dark:text-[#9FD5FF]/80 whitespace-nowrap flex items-center gap-3">
                 {cap}
               </span>
             ))}
@@ -374,7 +374,7 @@ export default function InsureGPTPage() {
             <h2 className="text-2xl sm:text-3xl font-bold mb-4 text-display-h2">
               How <span className="aurum-text">InsureGPT</span> Works
             </h2>
-            <p className="text-sm text-[#6E4A12] dark:text-[#D4A853]">InsureGPT कैसे काम करता है</p>
+            <p className="text-sm text-[#124B6E] dark:text-[#56CCF2]">InsureGPT कैसे काम करता है</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 max-w-4xl mx-auto items-start">
             {[
@@ -420,9 +420,9 @@ export default function InsureGPTPage() {
                       </div>
                     </div>
                   </div>
-                  <div className="text-xs font-bold tracking-[0.2em] text-[#0C6B4F] dark:text-[#D4A853] mb-2">STEP {item.step}</div>
+                  <div className="text-xs font-bold tracking-[0.2em] text-[#1D5CFF] dark:text-[#56CCF2] mb-2">STEP {item.step}</div>
                   <h3 className="text-lg font-semibold mb-1">{item.title}</h3>
-                  <p className="text-xs text-[#6E4A12] dark:text-[#D4A853] mb-2">{item.titleHi}</p>
+                  <p className="text-xs text-[#124B6E] dark:text-[#56CCF2] mb-2">{item.titleHi}</p>
                   <p className="text-sm text-muted-foreground max-w-[240px] mx-auto">{item.desc}</p>
                 </motion.div>
               );
@@ -441,7 +441,7 @@ export default function InsureGPTPage() {
             <p className="text-muted-foreground max-w-2xl mx-auto">
               India&apos;s first AI-powered insurance advisor built on IRDAI regulations, 1000+ insurance plans, and real-time market data.
             </p>
-            <p className="text-sm text-[#6E4A12] dark:text-[#D4A853] mt-1">
+            <p className="text-sm text-[#124B6E] dark:text-[#56CCF2] mt-1">
               InsureGPT भारत का पहला AI-संचालित इंश्योरेंस चैटबॉट है।
             </p>
           </div>
@@ -459,11 +459,11 @@ export default function InsureGPTPage() {
                   className="card-aurum p-6 tilt-card"
                 >
                   <div className="tilt-inner">
-                    <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-4 bg-gradient-to-br from-[#0C6B4F]/15 to-[#D4A853]/20 border border-[#D4A853]/30">
-                      <Icon className="w-6 h-6 text-[#0C6B4F] dark:text-[#E8C872]" />
+                    <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-4 bg-gradient-to-br from-[#1D5CFF]/15 to-[#56CCF2]/20 border border-[#56CCF2]/30">
+                      <Icon className="w-6 h-6 text-[#1D5CFF] dark:text-[#9FD5FF]" />
                     </div>
                     <h3 className="text-lg font-semibold mb-1">{feature.title}</h3>
-                    <p className="text-xs text-[#6E4A12] dark:text-[#D4A853] mb-2">{feature.titleHi}</p>
+                    <p className="text-xs text-[#124B6E] dark:text-[#56CCF2] mb-2">{feature.titleHi}</p>
                     <p className="text-sm text-muted-foreground leading-relaxed">{feature.desc}</p>
                   </div>
                 </motion.div>
@@ -483,7 +483,7 @@ export default function InsureGPTPage() {
             <p className="text-muted-foreground max-w-2xl mx-auto">
               From plan comparisons to claim guidance, InsureGPT handles it all. Click any question to try it!
             </p>
-            <p className="text-sm text-[#6E4A12] dark:text-[#D4A853] mt-1">
+            <p className="text-sm text-[#124B6E] dark:text-[#56CCF2] mt-1">
               प्लान तुलना से लेकर क्लेम मार्गदर्शन तक — InsureGPT सब संभालता है।
             </p>
           </div>
@@ -502,15 +502,15 @@ export default function InsureGPTPage() {
                   className="card-aurum p-5 text-left group cursor-pointer"
                 >
                   <div className="flex items-start gap-3">
-                    <div className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0 bg-gradient-to-br from-[#0C6B4F]/12 to-[#D4A853]/18 border border-[#D4A853]/25 group-hover:border-[#0C6B4F]/50 transition-colors">
-                      <Icon className="w-5 h-5 text-[#0C6B4F] dark:text-[#E8C872]" />
+                    <div className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0 bg-gradient-to-br from-[#1D5CFF]/12 to-[#56CCF2]/18 border border-[#56CCF2]/25 group-hover:border-[#1D5CFF]/50 transition-colors">
+                      <Icon className="w-5 h-5 text-[#1D5CFF] dark:text-[#9FD5FF]" />
                     </div>
                     <div className="flex-1">
                       <span className="text-xs text-muted-foreground font-medium uppercase tracking-wide">{q.category}</span>
-                      <p className="text-sm font-medium mt-0.5 group-hover:text-[#0C6B4F] dark:group-hover:text-[#E8C872] transition-colors">{q.question}</p>
-                      <p className="text-[11px] text-[#6E4A12] dark:text-[#D4A853]/70 mt-0.5">{q.questionHi}</p>
+                      <p className="text-sm font-medium mt-0.5 group-hover:text-[#1D5CFF] dark:group-hover:text-[#9FD5FF] transition-colors">{q.question}</p>
+                      <p className="text-[11px] text-[#124B6E] dark:text-[#56CCF2]/70 mt-0.5">{q.questionHi}</p>
                     </div>
-                    <ArrowRight className="w-4 h-4 text-muted-foreground group-hover:text-[#D4A853] group-hover:translate-x-1 transition-all shrink-0 mt-1" />
+                    <ArrowRight className="w-4 h-4 text-muted-foreground group-hover:text-[#56CCF2] group-hover:translate-x-1 transition-all shrink-0 mt-1" />
                   </div>
                 </motion.button>
               );
@@ -561,14 +561,14 @@ export default function InsureGPTPage() {
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-2xl sm:text-3xl font-bold mb-4 text-[#0C1712] text-display-h2"
+            className="text-2xl sm:text-3xl font-bold mb-4 text-[#0A1128] text-display-h2"
           >
             Ready to Chat with <span className="grail-text">InsureGPT</span>?
           </motion.h2>
-          <p className="text-lg text-[#3A463F] mb-3 max-w-2xl mx-auto">
+          <p className="text-lg text-[#2A3A5C] mb-3 max-w-2xl mx-auto">
             Get instant, personalized insurance guidance. It&apos;s free, it&apos;s smart, and it&apos;s available 24/7.
           </p>
-          <p className="text-sm text-[#7A4A12] italic mb-8">
+          <p className="text-sm text-[#12527A] italic mb-8">
             तत्काल, व्यक्तिगत इंश्योरेंस मार्गदर्शन प्राप्त करें। यह मुफ़्त है, समझदार है, और 24/7 उपलब्ध है।
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -581,13 +581,13 @@ export default function InsureGPTPage() {
               href="https://wa.me/919257877312?text=Hi%20Himanshu%2C%20I%20need%20help%20with%20insurance"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-aurum-ghost text-[#07301F]"
+              className="btn-aurum-ghost text-[#081428]"
             >
-              <Phone className="w-5 h-5 text-[#12967E]" />
+              <Phone className="w-5 h-5 text-[#2293E0]" />
               Chat on WhatsApp
             </a>
           </div>
-          <p className="mt-8 text-xs text-[#0C1712]/60">
+          <p className="mt-8 text-xs text-[#0A1128]/60">
             By Himanshu Paliwal — IRDAI Certified Insurance Advisor (POSP Code: IP429834)
           </p>
         </div>

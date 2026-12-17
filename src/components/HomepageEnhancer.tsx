@@ -115,7 +115,7 @@ function FeaturedPlansSection() {
               >
                 <div className="flex items-center justify-between mt-2">
                   <span className="text-lg font-bold gradient-text stat-number font-[family-name:var(--font-mono)]">{plan.price}</span>
-                  <span className="dark:text-[#C98A1C] text-amber-700 text-sm font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
+                  <span className="dark:text-[#38BDF8] text-amber-700 text-sm font-semibold flex items-center gap-1 group-hover:gap-2 transition-all">
                     Explore <ArrowRight className="w-3.5 h-3.5" />
                   </span>
                 </div>
@@ -263,7 +263,7 @@ export default function HomepageEnhancer({ children }: { children: React.ReactNo
       {/* Dynamic Mesh Gradient Background behind hero — absolute so it doesn't push content */}
       <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
         <DynamicMeshGradientBackground
-          colors={['#06140E', '#162D5A', '#C98A1C', '#C98A1C']}
+          colors={['#060D1F', '#162D5A', '#38BDF8', '#38BDF8']}
           animationSpeed={8}
           reducedMotion={reducedMotion}
           className="absolute inset-0 min-h-[92vh] sm:min-h-[88vh] lg:min-h-screen"
@@ -294,7 +294,7 @@ export default function HomepageEnhancer({ children }: { children: React.ReactNo
               Is Your Insurance <span className="gradient-text">Wasting Money?</span>
             </h2>
             <p className="dark:text-[#8A96A8] text-slate-600 max-w-2xl mx-auto mb-8 text-lg">
-              Upload your existing policy and our AI will find better plans, hidden savings, and coverage gaps — <strong className="dark:text-[#C98A1C] text-amber-700">100% free</strong>.
+              Upload your existing policy and our AI will find better plans, hidden savings, and coverage gaps — <strong className="dark:text-[#38BDF8] text-amber-700">100% free</strong>.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <LiquidButton variant="primary" size="lg" href="/free-audit">

@@ -95,15 +95,15 @@ export default function WaitingPeriodClientContent() {
       <section className="relative overflow-hidden py-16 md:py-24">
         <div className="orb orb-1" /><div className="orb orb-2" /><div className="orb orb-3" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
-          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <BookOpen className="w-3.5 h-3.5 shrink-0" />
             <span>{pt(pageText.hero.badge, lang)}</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
-            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(pageText.hero.title, lang)}</span>{' '}
+          <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
+            <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">{pt(pageText.hero.title, lang)}</span>{' '}
             <span>{pt(pageText.hero.subtitle, lang)}</span>
           </h1>
-          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {pt(pageText.hero.desc, lang)}
           </p>
           <div className="mt-8 nl-rise nl-rise-4">
@@ -125,7 +125,7 @@ export default function WaitingPeriodClientContent() {
         <div className="grid sm:grid-cols-2 gap-6">
           {waitTypes.map((w, i) => {
             const Icon = w.icon;
-            const colorMap: Record<string, string> = { blue: '#0F8A62', red: '#EF4444', amber: '#F59E0B', green: '#22C55E' };
+            const colorMap: Record<string, string> = { blue: '#1F7AE8', red: '#EF4444', amber: '#F59E0B', green: '#22C55E' };
             return (
               <Card key={i} className="rounded-2xl">
                 <CardContent className="p-5">
@@ -243,9 +243,9 @@ export default function WaitingPeriodClientContent() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {(relatedArticlesMap['health'] || []).map((link) => (
             <Link key={link.slug} href={link.slug} className="group">
-              <Card className="rounded-2xl h-full hover:border-[#C98A1C]/50 transition-colors">
+              <Card className="rounded-2xl h-full hover:border-[#38BDF8]/50 transition-colors">
                 <CardContent className="p-4 flex items-center gap-3">
-                  <ArrowRight className="w-4 h-4 text-[#C98A1C] group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="w-4 h-4 text-[#38BDF8] group-hover:translate-x-1 transition-transform" />
                   <span className="text-sm font-medium text-foreground">{pt(link.title, lang)}</span>
                 </CardContent>
               </Card>
@@ -255,7 +255,7 @@ export default function WaitingPeriodClientContent() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
             {pt(pageText.cta.heading, lang)}

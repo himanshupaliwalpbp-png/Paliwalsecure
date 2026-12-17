@@ -32,10 +32,10 @@ interface QuizBadge {
 
 const quizBadges: QuizBadge[] = [
   { nameKey: 'quiz.badge.newbie', nameEmojiKey: 'quiz.badge.newbieEmoji', icon: Lightbulb, minScore: 0, color: 'text-slate-500', bgColor: 'bg-slate-100 dark:bg-slate-800' },
-  { nameKey: 'quiz.badge.beginner', nameEmojiKey: 'quiz.badge.beginnerEmoji', icon: BookOpen, minScore: 50, color: 'text-[#C98A1C] dark:text-[#C98A1C]', bgColor: 'bg-[#C98A1C]/10 dark:bg-[#C98A1C]/20' },
+  { nameKey: 'quiz.badge.beginner', nameEmojiKey: 'quiz.badge.beginnerEmoji', icon: BookOpen, minScore: 50, color: 'text-[#38BDF8] dark:text-[#38BDF8]', bgColor: 'bg-[#38BDF8]/10 dark:bg-[#38BDF8]/20' },
   { nameKey: 'quiz.badge.pro', nameEmojiKey: 'quiz.badge.proEmoji', icon: Shield, minScore: 120, color: 'text-teal-600 dark:text-teal-400', bgColor: 'bg-teal-100 dark:bg-teal-900/30' },
   { nameKey: 'quiz.badge.beast', nameEmojiKey: 'quiz.badge.beastEmoji', icon: Crown, minScore: 200, color: 'text-amber-600 dark:text-amber-400', bgColor: 'bg-amber-100 dark:bg-amber-900/30' },
-  { nameKey: 'quiz.badge.god', nameEmojiKey: 'quiz.badge.godEmoji', icon: Trophy, minScore: 280, color: 'text-[#C98A1C] dark:text-[#C98A1C]', bgColor: 'bg-[#C98A1C]/10 dark:bg-[#C98A1C]/20' },
+  { nameKey: 'quiz.badge.god', nameEmojiKey: 'quiz.badge.godEmoji', icon: Trophy, minScore: 280, color: 'text-[#38BDF8] dark:text-[#38BDF8]', bgColor: 'bg-[#38BDF8]/10 dark:bg-[#38BDF8]/20' },
 ];
 
 const categoryIcons = {
@@ -48,7 +48,7 @@ const categoryIcons = {
 
 const categoryColors = {
   health: { bg: 'bg-rose-100 dark:bg-rose-900/30', text: 'text-rose-600 dark:text-rose-400', border: 'border-rose-300 dark:border-rose-700' },
-  life: { bg: 'bg-[#C98A1C]/10 dark:bg-[#C98A1C]/20', text: 'text-[#C98A1C] dark:text-[#C98A1C]', border: 'border-[#C98A1C]/30 dark:border-[#C98A1C]/40' },
+  life: { bg: 'bg-[#38BDF8]/10 dark:bg-[#38BDF8]/20', text: 'text-[#38BDF8] dark:text-[#38BDF8]', border: 'border-[#38BDF8]/30 dark:border-[#38BDF8]/40' },
   motor: { bg: 'bg-amber-100 dark:bg-amber-900/30', text: 'text-amber-600 dark:text-amber-400', border: 'border-amber-300 dark:border-amber-700' },
   general: { bg: 'bg-teal-100 dark:bg-teal-900/30', text: 'text-teal-600 dark:text-teal-400', border: 'border-teal-300 dark:border-teal-700' },
   claim: { bg: 'bg-emerald-100 dark:bg-emerald-900/30', text: 'text-emerald-600 dark:text-emerald-400', border: 'border-emerald-300 dark:border-emerald-700' },
@@ -101,10 +101,10 @@ const categoryOptions: CategoryOption[] = [
     emoji: '🛡️',
     labelKey: 'quiz.cat.life',
     descKey: 'quiz.cat.lifeDesc',
-    color: 'text-[#C98A1C] dark:text-[#C98A1C]',
-    bgColor: 'bg-[#C98A1C]/5 dark:bg-[#C98A1C]/20',
-    borderColor: 'border-[#C98A1C]/30 dark:border-[#C98A1C]/40',
-    hoverBg: 'hover:bg-[#C98A1C]/10 dark:hover:bg-[#C98A1C]/30',
+    color: 'text-[#38BDF8] dark:text-[#38BDF8]',
+    bgColor: 'bg-[#38BDF8]/5 dark:bg-[#38BDF8]/20',
+    borderColor: 'border-[#38BDF8]/30 dark:border-[#38BDF8]/40',
+    hoverBg: 'hover:bg-[#38BDF8]/10 dark:hover:bg-[#38BDF8]/30',
     count: _categoryCounts.life,
   },
   {
@@ -469,12 +469,12 @@ export default function GamifiedQuizSection() {
                   transition={{ delay: 0.1 }}
                   className="text-center"
                 >
-                  <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-[#C98A1C] to-[#E0A830] mb-4 shadow-lg shadow-[#C98A1C]/25">
+                  <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] mb-4 shadow-lg shadow-[#38BDF8]/25">
                     <Trophy className="w-8 h-8 text-white" />
                   </div>
                   <h3 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-foreground">
                     {t('quiz.badge')} 🧠
-                    <Badge className="ml-2 bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white border-0 text-[10px] font-bold px-2 py-0.5 align-middle">
+                    <Badge className="ml-2 bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white border-0 text-[10px] font-bold px-2 py-0.5 align-middle">
                       {t('quiz.offersBadge')}
                     </Badge>
                   </h3>
@@ -493,17 +493,17 @@ export default function GamifiedQuizSection() {
                     whileHover={{ scale: 1.03, y: -4 }}
                     whileTap={{ scale: 0.97 }}
                     onClick={() => startQuizWithMode('mix')}
-                    className="group text-left p-6 rounded-3xl border-2 border-[#C98A1C]/20 dark:border-[#C98A1C]/30 bg-gradient-to-br from-[#C98A1C]/5 to-white/50 dark:from-[#C98A1C]/10 dark:to-white/5 hover:from-[#C98A1C]/10 hover:to-[#C98A1C]/5 dark:hover:from-[#C98A1C]/20 dark:hover:to-[#C98A1C]/10 transition-all duration-300 shadow-sm hover:shadow-lg hover:shadow-[#C98A1C]/20 dark:hover:shadow-[#C98A1C]/20"
+                    className="group text-left p-6 rounded-3xl border-2 border-[#38BDF8]/20 dark:border-[#38BDF8]/30 bg-gradient-to-br from-[#38BDF8]/5 to-white/50 dark:from-[#38BDF8]/10 dark:to-white/5 hover:from-[#38BDF8]/10 hover:to-[#38BDF8]/5 dark:hover:from-[#38BDF8]/20 dark:hover:to-[#38BDF8]/10 transition-all duration-300 shadow-sm hover:shadow-lg hover:shadow-[#38BDF8]/20 dark:hover:shadow-[#38BDF8]/20"
                   >
                     <div className="flex items-center gap-3 mb-3">
-                      <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center shadow-lg shadow-[#C98A1C]/25 group-hover:shadow-[#C98A1C]/40 transition-shadow">
+                      <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center shadow-lg shadow-[#38BDF8]/25 group-hover:shadow-[#38BDF8]/40 transition-shadow">
                         <Dices className="w-6 h-6 text-white" />
                       </div>
                       <div>
                         <h4 className="text-lg font-bold text-foreground">
                           {t('quiz.mixTitle')}
                         </h4>
-                        <p className="text-xs text-[#C98A1C] dark:text-[#C98A1C] font-medium">
+                        <p className="text-xs text-[#38BDF8] dark:text-[#38BDF8] font-medium">
                           {t('quiz.mixDesc')}
                         </p>
                       </div>
@@ -512,7 +512,7 @@ export default function GamifiedQuizSection() {
                       {QUESTIONS_PER_ROUND} {t('quiz.mixDetail')}
                     </p>
                     <div className="mt-3 flex items-center gap-2">
-                      <Badge className="bg-[#C98A1C]/10 dark:bg-[#C98A1C]/20 text-[#C98A1C] dark:text-[#C98A1C] border-[#C98A1C]/30 dark:border-[#C98A1C]/40 border text-[10px] font-semibold px-2 py-0.5">
+                      <Badge className="bg-[#38BDF8]/10 dark:bg-[#38BDF8]/20 text-[#38BDF8] dark:text-[#38BDF8] border-[#38BDF8]/30 dark:border-[#38BDF8]/40 border text-[10px] font-semibold px-2 py-0.5">
                         {QUESTIONS_PER_ROUND} {t('quiz.questionsCount')}
                       </Badge>
                       <Badge className="bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-700 border text-[10px] font-semibold px-2 py-0.5">
@@ -707,7 +707,7 @@ export default function GamifiedQuizSection() {
         </div>
         <div className="h-2.5 bg-slate-200 dark:bg-white/10 rounded-full overflow-hidden">
           <motion.div
-            className="h-full bg-gradient-to-r from-[#06140E] via-[#C98A1C] to-[#162D5A] rounded-full"
+            className="h-full bg-gradient-to-r from-[#060D1F] via-[#38BDF8] to-[#162D5A] rounded-full"
             initial={{ width: 0 }}
             animate={{ width: `${progress}%` }}
             transition={{ duration: 0.5 }}
@@ -720,7 +720,7 @@ export default function GamifiedQuizSection() {
               key={i}
               className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${
                 i === currentQ && !showResult
-                  ? 'bg-[#C98A1C] dark:bg-[#C98A1C] scale-125 ring-2 ring-[#C98A1C]/30'
+                  ? 'bg-[#38BDF8] dark:bg-[#38BDF8] scale-125 ring-2 ring-[#38BDF8]/30'
                   : answeredQuestions[i] === true
                   ? 'bg-emerald-500'
                   : answeredQuestions[i] === false
@@ -781,7 +781,7 @@ export default function GamifiedQuizSection() {
 
                 {/* Question */}
                 <div className="flex items-start gap-3">
-                  <span className="w-8 h-8 rounded-full bg-gradient-to-br from-[#06140E] to-[#162D5A] text-white flex items-center justify-center text-sm font-bold shrink-0 shadow-lg">
+                  <span className="w-8 h-8 rounded-full bg-gradient-to-br from-[#060D1F] to-[#162D5A] text-white flex items-center justify-center text-sm font-bold shrink-0 shadow-lg">
                     {currentQ + 1}
                   </span>
                   <div>
@@ -796,7 +796,7 @@ export default function GamifiedQuizSection() {
                   {currentQuestion.options.map((option, idx) => {
                     const isCorrect = option.value === currentQuestion.correctAnswer;
                     const isSelected = selectedAnswer === option.value;
-                    let optionStyle = 'border-slate-200 bg-slate-50 text-foreground dark:border-white/10 dark:bg-white/5 dark:text-slate-200 hover:border-[#C98A1C]/40 hover:bg-[#C98A1C]/5 dark:hover:bg-white/10';
+                    let optionStyle = 'border-slate-200 bg-slate-50 text-foreground dark:border-white/10 dark:bg-white/5 dark:text-slate-200 hover:border-[#38BDF8]/40 hover:bg-[#38BDF8]/5 dark:hover:bg-white/10';
 
                     if (isAnswered) {
                       if (isCorrect) {
@@ -876,7 +876,7 @@ export default function GamifiedQuizSection() {
                   >
                     <Button
                       onClick={nextQuestion}
-                      className="bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#06140E] rounded-full gap-2 shadow-lg shadow-[#C98A1C]/25 hover:from-[#E0A830] hover:to-[#C98A1C]"
+                      className="bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060D1F] rounded-full gap-2 shadow-lg shadow-[#38BDF8]/25 hover:from-[#45B8F0] hover:to-[#38BDF8]"
                     >
                       {currentQ < quizQuestions.length - 1 ? t('quiz.nextQuestion') : t('quiz.viewResult')}
                     </Button>
@@ -960,8 +960,8 @@ export default function GamifiedQuizSection() {
                     <p className="text-base sm:text-lg font-bold text-foreground">{maxStreak}</p>
                     <p className="text-[10px] text-muted-foreground">{t('quiz.maxStreak')}</p>
                   </div>
-                  <div className="p-3 rounded-2xl bg-[#C98A1C]/5 dark:bg-[#C98A1C]/10 text-center overflow-hidden">
-                    <Star className="w-5 h-5 text-[#C98A1C] mx-auto mb-1" />
+                  <div className="p-3 rounded-2xl bg-[#38BDF8]/5 dark:bg-[#38BDF8]/10 text-center overflow-hidden">
+                    <Star className="w-5 h-5 text-[#38BDF8] mx-auto mb-1" />
                     <p className="text-base sm:text-lg font-bold text-foreground">{score}</p>
                     <p className="text-[10px] text-muted-foreground">{t('quiz.pointsLabel')}</p>
                   </div>
@@ -981,7 +981,7 @@ export default function GamifiedQuizSection() {
                     </div>
                     <div className="h-2 bg-slate-200 dark:bg-white/10 rounded-full overflow-hidden">
                       <div
-                        className="h-full bg-gradient-to-r from-[#06140E] to-[#C98A1C] rounded-full transition-all duration-500"
+                        className="h-full bg-gradient-to-r from-[#060D1F] to-[#38BDF8] rounded-full transition-all duration-500"
                         style={{ width: `${Math.min((score / nextBadge.minScore) * 100, 100)}%` }}
                       />
                     </div>
@@ -1059,20 +1059,20 @@ export default function GamifiedQuizSection() {
                       href="https://wa.me/919257877312?text=Hi!%20I%20want%20to%20know%20about%20Term%20Insurance%20%E2%82%B91Cr%20from%20%E2%82%B9489%2Fmo"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group block p-3 rounded-2xl bg-gradient-to-br from-[#C98A1C]/5 to-[#C98A1C]/10 dark:from-[#C98A1C]/10 dark:to-[#C98A1C]/5 border border-[#C98A1C]/20 dark:border-[#C98A1C]/30 hover:shadow-md hover:shadow-[#C98A1C]/10 dark:hover:shadow-[#C98A1C]/20 transition-all"
+                      className="group block p-3 rounded-2xl bg-gradient-to-br from-[#38BDF8]/5 to-[#38BDF8]/10 dark:from-[#38BDF8]/10 dark:to-[#38BDF8]/5 border border-[#38BDF8]/20 dark:border-[#38BDF8]/30 hover:shadow-md hover:shadow-[#38BDF8]/10 dark:hover:shadow-[#38BDF8]/20 transition-all"
                     >
                       <div className="flex items-center gap-2 mb-1.5">
-                        <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#06140E] to-[#162D5A] flex items-center justify-center shrink-0">
+                        <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-[#060D1F] to-[#162D5A] flex items-center justify-center shrink-0">
                           <Shield className="w-3.5 h-3.5 text-white" />
                         </div>
                         <div className="min-w-0">
                           <p className="text-xs font-bold text-foreground truncate">{t('quiz.cat.life')}</p>
-                          <p className="text-[10px] font-semibold text-[#C98A1C] dark:text-[#C98A1C]">{t('quiz.termFrom')}</p>
+                          <p className="text-[10px] font-semibold text-[#38BDF8] dark:text-[#38BDF8]">{t('quiz.termFrom')}</p>
                         </div>
                       </div>
                       <div className="flex items-center justify-between">
                         <span className="text-[10px] text-muted-foreground">{t('quiz.termBenefit')}</span>
-                        <span className="text-[10px] font-bold text-[#C98A1C] dark:text-[#C98A1C] group-hover:translate-x-0.5 transition-transform inline-flex items-center gap-0.5">
+                        <span className="text-[10px] font-bold text-[#38BDF8] dark:text-[#38BDF8] group-hover:translate-x-0.5 transition-transform inline-flex items-center gap-0.5">
                           {t('quiz.getQuote')} <ExternalLink className="w-2.5 h-2.5" />
                         </span>
                       </div>
@@ -1110,7 +1110,7 @@ export default function GamifiedQuizSection() {
                     rel="noopener noreferrer"
                     className="block"
                   >
-                    <Button className="w-full bg-gradient-to-r from-[#C98A1C] via-[#E0A830] to-[#C98A1C] hover:from-[#E0A830] hover:via-[#E0A830] hover:to-[#E0A830] text-[#06140E] rounded-2xl gap-2 shadow-lg shadow-[#C98A1C]/25 h-11 text-sm font-bold">
+                    <Button className="w-full bg-gradient-to-r from-[#38BDF8] via-[#45B8F0] to-[#38BDF8] hover:from-[#45B8F0] hover:via-[#45B8F0] hover:to-[#45B8F0] text-[#060D1F] rounded-2xl gap-2 shadow-lg shadow-[#38BDF8]/25 h-11 text-sm font-bold">
                       <MessageCircle className="w-4 h-4" />
                       {t('quiz.freeConsultation')}
                       <ArrowRight className="w-4 h-4" />
@@ -1127,7 +1127,7 @@ export default function GamifiedQuizSection() {
                 >
                   <Button
                     onClick={shuffleAndReplay}
-                    className="bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#06140E] rounded-full gap-2 w-full sm:w-auto shadow-lg shadow-[#C98A1C]/25 hover:from-[#E0A830] hover:to-[#C98A1C]"
+                    className="bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060D1F] rounded-full gap-2 w-full sm:w-auto shadow-lg shadow-[#38BDF8]/25 hover:from-[#45B8F0] hover:to-[#38BDF8]"
                   >
                     <Dices className="w-4 h-4" />
                     {t('quiz.shufflePlay')}

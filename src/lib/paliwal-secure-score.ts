@@ -131,15 +131,15 @@ export function calculatePaliwalSecureScore(
   if (overall >= 90) {
     tier = 'elite';
     tierLabel = 'Paliwal Secure Elite™';
-    tierColor = '#C98A1C'; // Gold
+    tierColor = '#38BDF8'; // Gold
   } else if (overall >= 75) {
     tier = 'choice';
     tierLabel = 'Paliwal Secure Choice™';
-    tierColor = '#7ED3E6'; // Cyan
+    tierColor = '#7DD3FC'; // Cyan
   } else if (overall >= 60) {
     tier = 'standard';
     tierLabel = 'Paliwal Secure Standard™';
-    tierColor = '#CD7F32'; // Bronze
+    tierColor = '#3292CD'; // Bronze
   } else {
     tier = 'needs_improvement';
     tierLabel = 'Needs Improvement';

@@ -152,19 +152,19 @@ export default function RoomRentLimitClientContent() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero Section */}
-      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#06140E] to-background overflow-hidden">
+      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#060D1F] to-background overflow-hidden">
         <div className="absolute inset-0 bg-[url('/grid.svg')] opacity-5" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
-          <div className="nl-eyebrow nl-eyebrow-center text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <BookOpen className="w-3.5 h-3.5 shrink-0" />
             {pt(pageText.hero.badge, lang)}
           </div>
-          <h1 className="nl-h2 text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+          <h1 className="nl-h2 text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
             {pt(pageText.hero.title1, lang)}{' '}
-            <span className="bg-gradient-to-r from-[#6FEFC9] via-[#4FD8A8] to-[#E8C872] bg-clip-text text-transparent">{pt(pageText.hero.title2, lang)}</span>{' '}
+            <span className="bg-gradient-to-r from-[#7DD3FC] via-[#4FC3E8] to-[#9FD5FF] bg-clip-text text-transparent">{pt(pageText.hero.title2, lang)}</span>{' '}
             <span>{pt(pageText.hero.subtitle, lang)}</span>
           </h1>
-          <p className="nl-sub text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {pt(pageText.hero.desc, lang)}
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4 nl-rise nl-rise-4">
@@ -175,7 +175,7 @@ export default function RoomRentLimitClientContent() {
               </ShinyButton>
             </a>
             <Link href="/best-health-insurance-india">
-              <ShinyButton className="bg-[#C98A1C] hover:bg-[#B07A18] text-white">
+              <ShinyButton className="bg-[#38BDF8] hover:bg-[#1876B0] text-white">
                 {pt(pageText.comparison.heading2, lang)} <ArrowRight className="w-4 h-4 ml-2" />
               </ShinyButton>
             </Link>
@@ -185,10 +185,10 @@ export default function RoomRentLimitClientContent() {
 
       {/* Table of Contents */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-8">
-        <Card className="rounded-2xl border-[#C98A1C]/20">
+        <Card className="rounded-2xl border-[#38BDF8]/20">
           <CardContent className="p-5">
             <h3 className="font-bold text-sm text-foreground mb-3 flex items-center gap-2">
-              <BookOpen className="w-4 h-4 text-[#C98A1C]" />
+              <BookOpen className="w-4 h-4 text-[#38BDF8]" />
               Table of Contents
             </h3>
             <nav className="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -203,7 +203,7 @@ export default function RoomRentLimitClientContent() {
                 <a
                   key={item.href}
                   href={item.href}
-                  className="flex items-center gap-2 text-sm text-muted-foreground hover:text-[#C98A1C] transition-colors"
+                  className="flex items-center gap-2 text-sm text-muted-foreground hover:text-[#38BDF8] transition-colors"
                 >
                   <ChevronRight className="w-3 h-3" />
                   {item.label}
@@ -221,7 +221,7 @@ export default function RoomRentLimitClientContent() {
         </h2>
         <div className="grid gap-4">
           {pageText.keyTakeaways.items.map((item, i) => (
-            <Card key={i} className="rounded-2xl border-l-4 border-l-[#C98A1C]">
+            <Card key={i} className="rounded-2xl border-l-4 border-l-[#38BDF8]">
               <CardContent className="p-4 flex items-start gap-3">
                 <span className="text-2xl">{item.icon}</span>
                 <p className="text-sm text-foreground leading-relaxed">{pt(item.text, lang)}</p>
@@ -377,13 +377,13 @@ export default function RoomRentLimitClientContent() {
         </h2>
         <p className="text-muted-foreground mb-6">{pt(pageText.impactCalc.desc, lang)}</p>
 
-        <Card className="rounded-2xl border-[#C98A1C]/20">
+        <Card className="rounded-2xl border-[#38BDF8]/20">
           <CardContent className="p-6">
             <div className="grid sm:grid-cols-2 gap-6">
               {/* Scenario */}
               <div className="space-y-4">
                 <h3 className="font-bold text-foreground flex items-center gap-2">
-                  <BedDouble className="w-5 h-5 text-[#C98A1C]" />
+                  <BedDouble className="w-5 h-5 text-[#38BDF8]" />
                   {lang === 'hi' ? 'परिदृश्य' : 'Scenario'}
                 </h3>
                 <div className="space-y-2 text-sm">
@@ -406,7 +406,7 @@ export default function RoomRentLimitClientContent() {
                 </div>
                 <button
                   onClick={() => setShowImpact(!showImpact)}
-                  className="w-full py-2 px-4 rounded-xl bg-[#C98A1C] text-white font-medium text-sm hover:bg-[#B07A18] transition-colors"
+                  className="w-full py-2 px-4 rounded-xl bg-[#38BDF8] text-white font-medium text-sm hover:bg-[#1876B0] transition-colors"
                 >
                   {showImpact
                     ? (lang === 'hi' ? 'छिपाएँ' : 'Hide Impact')
@@ -490,9 +490,9 @@ export default function RoomRentLimitClientContent() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {relatedLinks.map((link) => (
             <Link key={link.slug} href={link.slug} className="group">
-              <Card className="rounded-2xl h-full hover:border-[#C98A1C]/50 transition-colors">
+              <Card className="rounded-2xl h-full hover:border-[#38BDF8]/50 transition-colors">
                 <CardContent className="p-4 flex items-center gap-3">
-                  <ArrowRight className="w-4 h-4 text-[#C98A1C] group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="w-4 h-4 text-[#38BDF8] group-hover:translate-x-1 transition-transform" />
                   <span className="text-sm font-medium text-foreground">{pt(link.title, lang)}</span>
                 </CardContent>
               </Card>
@@ -502,11 +502,11 @@ export default function RoomRentLimitClientContent() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
             {pt(pageText.cta.heading1, lang)}{' '}
-            <span className="text-[#7ED3E6]">{pt(pageText.cta.heading2, lang)}</span>
+            <span className="text-[#7DD3FC]">{pt(pageText.cta.heading2, lang)}</span>
           </h2>
           <p className="text-white/70 mb-8 max-w-2xl mx-auto">{pt(pageText.cta.desc, lang)}</p>
           <a href={getWhatsAppCTA('Hi! I need help with room rent limits in health insurance.')}>

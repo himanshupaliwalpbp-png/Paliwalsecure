@@ -27,10 +27,10 @@ export default function CompareHubClient() {
       {/* ================================================================ */}
       <section className="relative overflow-hidden pt-12 sm:pt-16 pb-16 sm:pb-24">
         {/* Dark gradient background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#06140E] via-[#094A36]/70 to-[#0C1712]" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#060D1F] via-[#0A2E8C]/70 to-[#0A1128]" />
 
         {/* Animated gradient overlay */}
-        <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(12,107,79,0.1)_50%,transparent_70%)] bg-[length:200%_100%]" />
+        <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(29, 92, 255,0.1)_50%,transparent_70%)] bg-[length:200%_100%]" />
 
         {/* Floating orbs */}
         <div className="orb orb-1" />
@@ -39,17 +39,17 @@ export default function CompareHubClient() {
 
         {/* Floating decorative shapes */}
         <motion.div
-          className="hidden lg:block absolute top-24 left-[10%] w-14 h-14 bg-amber-400/10 rounded-2xl rotate-12"
+          className="hidden lg:block absolute top-24 left-[10%] w-14 h-14 bg-sky-400/10 rounded-2xl rotate-12"
           animate={{ y: [-8, 8, -8], rotate: [12, 20, 12] }}
           transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' as const }}
         />
         <motion.div
-          className="hidden lg:block absolute bottom-20 right-[12%] w-18 h-18 bg-amber-400/10 rounded-full"
+          className="hidden lg:block absolute bottom-20 right-[12%] w-18 h-18 bg-sky-400/10 rounded-full"
           animate={{ y: [6, -6, 6] }}
           transition={{ duration: 7, repeat: Infinity, ease: 'easeInOut' as const }}
         />
         <motion.div
-          className="hidden lg:block absolute top-32 right-[30%] w-10 h-10 bg-teal-400/10 rounded-xl rotate-45"
+          className="hidden lg:block absolute top-32 right-[30%] w-10 h-10 bg-cyan-400/10 rounded-xl rotate-45"
           animate={{ y: [5, -5, 5], rotate: [45, 55, 45] }}
           transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' as const }}
         />
@@ -135,7 +135,7 @@ export default function CompareHubClient() {
                   <p className="text-xl sm:text-3xl font-bold text-white counter-glow">
                     {stat.value}
                   </p>
-                  <p className="text-[10px] sm:text-sm text-[#E8C97E]/75 mt-0.5">{stat.label}</p>
+                  <p className="text-[10px] sm:text-sm text-[#A5D8FF]/75 mt-0.5">{stat.label}</p>
                 </div>
               ))}
             </motion.div>
@@ -190,7 +190,7 @@ export default function CompareHubClient() {
             className="text-center max-w-3xl mx-auto"
           >
             <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0C6B4F] to-[#094A36] flex items-center justify-center shadow-lg shadow-[#094A36]/25">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#1D5CFF] to-[#0A2E8C] flex items-center justify-center shadow-lg shadow-[#0A2E8C]/25">
                 <Shield className="w-5 h-5 text-white" />
               </div>
             </div>
@@ -240,7 +240,7 @@ export default function CompareHubClient() {
             className="max-w-2xl mx-auto"
           >
             <div className="glass-card p-6 sm:p-8 rounded-2xl sm:rounded-3xl text-center">
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-500 flex items-center justify-center mx-auto mb-4 shadow-lg shadow-amber-500/20">
+              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#1D5CFF] to-[#38BDF8] flex items-center justify-center mx-auto mb-4 shadow-lg shadow-[#1D5CFF]/25">
                 <Shield className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-lg font-bold text-foreground mb-2">

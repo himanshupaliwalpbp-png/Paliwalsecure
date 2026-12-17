@@ -86,10 +86,10 @@ export default function Home() {
       <SafeRender name="HeroAdvisor" fallback={
         <section className="min-h-[90vh] flex items-center justify-center">
           <div className="text-center space-y-4 px-4">
-            <h1 className="nl-h2 dark:text-[#F5F4ED]!">
-              Insurance <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">Intelligence</span> for Modern India
+            <h1 className="nl-h2 dark:text-[#F5F8FF]!">
+              Insurance <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">Intelligence</span> for Modern India
             </h1>
-            <p className="nl-sub dark:text-[#9DB4A8]! max-w-xl mx-auto">
+            <p className="nl-sub dark:text-[#9FB3D1]! max-w-xl mx-auto">
               Get a personalised plan from 51+ insurers in 30 seconds — no spam, no pushy agents, IRDAI-registered.
             </p>
           </div>

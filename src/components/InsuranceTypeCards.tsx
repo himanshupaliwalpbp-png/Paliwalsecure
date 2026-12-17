@@ -56,34 +56,34 @@ const cards: CardData[] = [
 // 3-tone color map — each family has its own icon tint, badge bg, accent text
 const colorConfig = {
   emerald: {
-    iconBg: 'bg-[#E6F4EF] dark:bg-[rgba(45,106,79,0.18)]',
-    iconBorder: 'border-[rgba(45,106,79,0.20)] dark:border-[rgba(45,106,79,0.30)]',
-    iconColor: 'text-[#2D6A4F] dark:text-[#6EE7B7]',
-    iconHoverBg: 'group-hover:bg-[#D5EDE3] dark:group-hover:bg-[rgba(45,106,79,0.28)]',
-    accent: 'text-[#2D6A4F] dark:text-[#6EE7B7]',
-    badgeBg: 'bg-[#E6F4EF] dark:bg-[rgba(45,106,79,0.18)]',
-    badgeText: 'text-[#2D6A4F] dark:text-[#6EE7B7]',
-    glow: 'rgba(45,106,79,0.18)',
+    iconBg: 'bg-[#E6F2FF] dark:bg-[rgba(36, 81, 184,0.18)]',
+    iconBorder: 'border-[rgba(36, 81, 184,0.20)] dark:border-[rgba(36, 81, 184,0.30)]',
+    iconColor: 'text-[#2451B8] dark:text-[#67E8F9]',
+    iconHoverBg: 'group-hover:bg-[#D5DBED] dark:group-hover:bg-[rgba(36, 81, 184,0.28)]',
+    accent: 'text-[#2451B8] dark:text-[#67E8F9]',
+    badgeBg: 'bg-[#E6F2FF] dark:bg-[rgba(36, 81, 184,0.18)]',
+    badgeText: 'text-[#2451B8] dark:text-[#67E8F9]',
+    glow: 'rgba(36, 81, 184,0.18)',
   },
   sienna: {
-    iconBg: 'bg-[#E0F1E8] dark:bg-[rgba(12,107,79,0.18)]',
-    iconBorder: 'border-[rgba(12,107,79,0.20)] dark:border-[rgba(12,107,79,0.32)]',
-    iconColor: 'text-[#0C6B4F] dark:text-[#6FEFC9]',
-    iconHoverBg: 'group-hover:bg-[#F8DDD2] dark:group-hover:bg-[rgba(12,107,79,0.28)]',
-    accent: 'text-[#0C6B4F] dark:text-[#6FEFC9]',
-    badgeBg: 'bg-[#E0F1E8] dark:bg-[rgba(12,107,79,0.18)]',
-    badgeText: 'text-[#0C6B4F] dark:text-[#6FEFC9]',
-    glow: 'rgba(12,107,79,0.18)',
+    iconBg: 'bg-[#E3F0FF] dark:bg-[rgba(29, 92, 255,0.18)]',
+    iconBorder: 'border-[rgba(29, 92, 255,0.20)] dark:border-[rgba(29, 92, 255,0.32)]',
+    iconColor: 'text-[#1D5CFF] dark:text-[#7DD3FC]',
+    iconHoverBg: 'group-hover:bg-[#F8DDD2] dark:group-hover:bg-[rgba(29, 92, 255,0.28)]',
+    accent: 'text-[#1D5CFF] dark:text-[#7DD3FC]',
+    badgeBg: 'bg-[#E3F0FF] dark:bg-[rgba(29, 92, 255,0.18)]',
+    badgeText: 'text-[#1D5CFF] dark:text-[#7DD3FC]',
+    glow: 'rgba(29, 92, 255,0.18)',
   },
   gold: {
-    iconBg: 'bg-[#FBF3DD] dark:bg-[rgba(184,134,11,0.18)]',
-    iconBorder: 'border-[rgba(184,134,11,0.22)] dark:border-[rgba(232,200,114,0.32)]',
-    iconColor: 'text-[#B8860B] dark:text-[#E8C872]',
-    iconHoverBg: 'group-hover:bg-[#F8EAC4] dark:group-hover:bg-[rgba(184,134,11,0.28)]',
-    accent: 'text-[#B8860B] dark:text-[#E8C872]',
-    badgeBg: 'bg-[#FBF3DD] dark:bg-[rgba(184,134,11,0.18)]',
-    badgeText: 'text-[#8B6508] dark:text-[#E8C872]',
-    glow: 'rgba(184,134,11,0.20)',
+    iconBg: 'bg-[#FBF3DD] dark:bg-[rgba(46, 155, 214,0.18)]',
+    iconBorder: 'border-[rgba(46, 155, 214,0.22)] dark:border-[rgba(159, 213, 255,0.32)]',
+    iconColor: 'text-[#2E9BD6] dark:text-[#9FD5FF]',
+    iconHoverBg: 'group-hover:bg-[#D8E8FF] dark:group-hover:bg-[rgba(46, 155, 214,0.28)]',
+    accent: 'text-[#2E9BD6] dark:text-[#9FD5FF]',
+    badgeBg: 'bg-[#FBF3DD] dark:bg-[rgba(46, 155, 214,0.18)]',
+    badgeText: 'text-[#0B5888] dark:text-[#9FD5FF]',
+    glow: 'rgba(46, 155, 214,0.20)',
   },
 } as const;
 
@@ -156,12 +156,12 @@ export default function InsuranceTypeCards() {
                 </div>
 
                 {/* Title */}
-                <h3 className="text-lg sm:text-xl lg:text-3xl font-bold text-[#0C1712] dark:text-[#F5F4ED] font-heading leading-tight">
+                <h3 className="text-lg sm:text-xl lg:text-3xl font-bold text-[#0A1128] dark:text-[#F5F8FF] font-heading leading-tight">
                   {t(card.titleKey)}
                 </h3>
 
                 {/* Description */}
-                <p className="text-sm lg:text-lg text-[#3A463F] dark:text-[#9DB4A8] leading-relaxed flex-1">
+                <p className="text-sm lg:text-lg text-[#2A3A5C] dark:text-[#9FB3D1] leading-relaxed flex-1">
                   {t(card.descKey)}
                 </p>
 

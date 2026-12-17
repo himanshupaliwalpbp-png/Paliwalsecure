@@ -1,0 +1,416 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   AZURE PULSE v22 — "THE NEW BLUE WEBSITE" — Paliwal Secure AI
+   ═══════════════════════════════════════════════════════════════════════════
+   Owner directive: "Naya modern blue website — top UI/UX, best animations,
+   world-class professional. Pura data aur saare tools safe rehne chahiye."
+
+   Design language — electric trust, cinematic motion:
+   • Canvas: ice #F5F8FF · navy-ink #0A1128 (Space Grotesk display retained)
+   • Authority: THE COMMAND DECK — deep navy glass panels with a living
+     drafting grid, cyan scan-line sweep and sky numerals
+   • Accent: royal #1D5CFF → sky #38BDF8 → cyan #22D3EE gradient thread
+   • Motion: aurora mesh pan · orb drift · shine sweeps · hover lift+glow ·
+     ticker ping · marquee · conic border light · gradient text shimmer
+   • CTAs: navy→royal gradient + cyan hairline + glow pulse on hover
+   Imported LAST — wins the cascade over v19/v20/v21. Additive-only; zero data
+   or tooling touched.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ═══ 0. AZURE TOKENS ══════════════════════════════════════════════════════ */
+:root {
+  --az-void: #060D1F;
+  --az-abyss: #0A1735;
+  --az-panel: #0D2254;
+  --az-royal: #1D5CFF;
+  --az-bright: #3D7BFF;
+  --az-sky: #38BDF8;
+  --az-cyan: #22D3EE;
+  --az-ice: #F5F8FF;
+  --az-ink: #0A1128;
+}
+
+/* ═══ 1. HERO CANVAS — the living aurora mesh ══════════════════════════════ */
+.nl-hero .nl-aurora {
+  background-image:
+    radial-gradient(135% 115% at 50% 0%, rgba(245, 248, 255, 0.94), rgba(238, 244, 255, 0.84) 48%, rgba(230, 240, 255, 0.72) 100%),
+    linear-gradient(rgba(29, 92, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(29, 92, 255, 0.07) 1px, transparent 1px),
+    radial-gradient(60% 45% at 18% 30%, rgba(56, 189, 248, 0.12), transparent 70%),
+    radial-gradient(50% 40% at 82% 22%, rgba(29, 92, 255, 0.10), transparent 72%);
+  background-size: 100% 100%, 46px 46px, 46px 46px, 100% 100%, 100% 100%;
+  animation: az-mesh-pan 22s ease-in-out infinite alternate;
+}
+.dark .nl-hero .nl-aurora,
+.nl-dark .nl-aurora {
+  background-image:
+    radial-gradient(135% 115% at 50% 0%, rgba(6, 13, 31, 0.93), rgba(10, 23, 53, 0.80) 52%, rgba(13, 34, 84, 0.62) 100%),
+    linear-gradient(rgba(56, 189, 248, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.07) 1px, transparent 1px),
+    radial-gradient(60% 45% at 18% 30%, rgba(34, 211, 238, 0.10), transparent 70%),
+    radial-gradient(50% 40% at 82% 22%, rgba(29, 92, 255, 0.12), transparent 72%);
+  background-size: 100% 100%, 46px 46px, 46px 46px, 100% 100%, 100% 100%;
+  animation: az-mesh-pan 22s ease-in-out infinite alternate;
+}
+@keyframes az-mesh-pan {
+  0%   { background-position: center top, center top, center top, 0% 0%, 0% 0%; }
+  50%  { background-position: center top, center top, center top, 40px 30px, -30px 20px; }
+  100% { background-position: center top, center top, center top, -40px -20px, 30px -30px; }
+}
+
+/* Cinematic video — cool blue cinematic grade */
+.nl-hero video {
+  filter: saturate(1.04) contrast(1.02) brightness(1.0) hue-rotate(-10deg);
+}
+
+/* Orbs — royal + cyan drift */
+.nl-aurora::before {
+  width: 640px; height: 640px;
+  top: -240px; right: -180px;
+  background: radial-gradient(circle at 30% 30%, rgba(29, 92, 255, 0.16), rgba(56, 189, 248, 0.09) 45%, transparent 70%);
+  filter: blur(100px);
+  animation: az-drift-a 24s ease-in-out infinite alternate;
+}
+.nl-aurora::after {
+  width: 560px; height: 560px;
+  bottom: -260px; left: -160px;
+  background: radial-gradient(circle at 70% 60%, rgba(34, 211, 238, 0.13), rgba(29, 92, 255, 0.07) 50%, transparent 72%);
+  filter: blur(100px);
+  animation: az-drift-b 28s ease-in-out infinite alternate;
+}
+.nl-aurora-orb3 {
+  background: radial-gradient(circle, rgba(125, 211, 252, 0.12), transparent 68%);
+  filter: blur(90px);
+  animation: az-drift-c 26s ease-in-out infinite alternate;
+}
+@keyframes az-drift-a {
+  0%   { transform: translate3d(0, 0, 0) scale(1); }
+  50%  { transform: translate3d(-70px, 50px, 0) scale(1.12); }
+  100% { transform: translate3d(50px, -30px, 0) scale(0.96); }
+}
+@keyframes az-drift-b {
+  0%   { transform: translate3d(0, 0, 0) scale(1); }
+  50%  { transform: translate3d(60px, -60px, 0) scale(1.10); }
+  100% { transform: translate3d(-50px, 40px, 0) scale(1.04); }
+}
+@keyframes az-drift-c {
+  0%   { transform: translate3d(0, 0, 0) scale(1); opacity: 0.8; }
+  100% { transform: translate3d(-90px, -50px, 0) scale(1.15); opacity: 1; }
+}
+
+/* ═══ 2. HEADLINE — royal→cyan gradient with slow shimmer ══════════════════ */
+.nl-headline .nl-accent {
+  background: linear-gradient(110deg, #1D5CFF 10%, #38BDF8 45%, #22D3EE 70%, #1D5CFF 95%);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: az-gradient-shimmer 7s ease-in-out infinite;
+}
+.nl-headline .nl-accent::after { display: none; }
+@keyframes az-gradient-shimmer {
+  0%, 100% { background-position: 0% 0%; }
+  50%      { background-position: 100% 0%; }
+}
+
+/* ═══ 3. PRIMARY CTA — navy→royal gradient, cyan hairline, shine sweep ════ */
+.nl-cta {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(150deg, #12266B 0%, #0D2254 48%, #0A1735 100%);
+  color: #F2F7FD;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.14) inset,
+    0 0 0 1px rgba(6, 13, 31, 0.35) inset,
+    0 12px 30px -10px rgba(13, 34, 84, 0.60),
+    0 3px 8px rgba(6, 13, 31, 0.25);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s, border-color 0.35s;
+}
+.nl-cta:hover {
+  transform: translateY(-2px) scale(1.015);
+  border-color: rgba(125, 211, 252, 0.65);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.18) inset,
+    0 0 0 1px rgba(56, 189, 248, 0.40) inset,
+    0 18px 44px -12px rgba(29, 92, 255, 0.55),
+    0 0 34px rgba(56, 189, 248, 0.32);
+}
+.nl-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 30%, rgba(165, 216, 255, 0.35) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: none;
+  animation: az-cta-shine 4.5s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes az-cta-shine {
+  0%, 55%  { transform: translateX(-120%); }
+  75%, 100%{ transform: translateX(120%); }
+}
+
+/* Ghost — ice glass with royal hairline */
+.nl-cta-ghost {
+  color: #1245C7;
+  background: rgba(255, 255, 255, 0.70);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid rgba(29, 92, 255, 0.35);
+  box-shadow: 0 2px 12px -6px rgba(29, 92, 255, 0.20);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s, border-color 0.35s, background 0.35s;
+}
+.nl-cta-ghost:hover {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: rgba(29, 92, 255, 0.65);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -12px rgba(29, 92, 255, 0.42);
+}
+
+/* ═══ 4. THE COMMAND DECK (nl-ledger) — navy glass, scan-line, conic edge ══ */
+.nl-glass.nl-ledger,
+.nl-ledger {
+  position: relative;
+  background:
+    radial-gradient(120% 140% at 85% -10%, rgba(56, 189, 248, 0.16), transparent 55%),
+    linear-gradient(163deg, #0D2254 0%, #0A1735 52%, #060D1F 100%);
+  border: 1px solid rgba(56, 189, 248, 0.36);
+  border-radius: 1.5rem;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.08) inset,
+    0 0 0 1px rgba(56, 189, 248, 0.08) inset,
+    0 30px 70px -30px rgba(6, 13, 31, 0.70),
+    0 10px 26px -12px rgba(6, 13, 31, 0.45);
+  overflow: hidden;
+}
+/* Sky top-edge light */
+.nl-glass.nl-ledger::before,
+.nl-ledger::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 10%; right: 10%;
+  height: 1.5px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, transparent, rgba(165, 216, 255, 0.85), transparent);
+  z-index: 2;
+}
+/* Living drafting grid + cyan scan-line sweep */
+.nl-ledger::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(180deg, transparent 0%, rgba(125, 211, 252, 0.06) 48%, rgba(125, 211, 252, 0.10) 50%, rgba(125, 211, 252, 0.06) 52%, transparent 100%);
+  background-size: 34px 34px, 34px 34px, 100% 260%;
+  background-repeat: repeat, repeat, no-repeat;
+  -webkit-mask-image: radial-gradient(120% 120% at 50% 0%, #000 30%, transparent 78%);
+  mask-image: radial-gradient(120% 120% at 50% 0%, #000 30%, transparent 78%);
+  animation: az-scan 7s linear infinite;
+}
+@keyframes az-scan {
+  0%   { background-position: 0 0, 0 0, 0 -130%; }
+  100% { background-position: 0 0, 0 0, 0 130%; }
+}
+
+/* ═══ 5. STATS — shimmering gradient numerals ══════════════════════════════ */
+.nl-stat-value em,
+.nl-stat-value .nl-stat-em {
+  background: linear-gradient(110deg, #1D5CFF, #38BDF8, #22D3EE, #38BDF8, #1D5CFF);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: az-gradient-shimmer 6s ease-in-out infinite;
+}
+.nl-stat-value em { font-variant-numeric: tabular-nums; }
+
+/* ═══ 6. GLASS SYSTEM — ice cards, hover lift + cyan glow ═══════════════════ */
+.nl-glass {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s, border-color 0.4s;
+}
+.nl-glass:hover {
+  transform: translateY(-4px);
+  border-color: rgba(29, 92, 255, 0.38);
+  box-shadow: 0 22px 44px -18px rgba(29, 92, 255, 0.30), 0 4px 14px -8px rgba(56, 189, 248, 0.22);
+}
+
+/* Bento items — smooth entrance + hover */
+.nl-bento-item {
+  animation: az-rise-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.nl-bento-item:nth-child(1) { animation-delay: 0.05s; }
+.nl-bento-item:nth-child(2) { animation-delay: 0.15s; }
+.nl-bento-item:nth-child(3) { animation-delay: 0.25s; }
+.nl-bento-item:nth-child(4) { animation-delay: 0.35s; }
+.nl-bento-item:nth-child(5) { animation-delay: 0.45s; }
+.nl-bento-item:nth-child(6) { animation-delay: 0.55s; }
+@keyframes az-rise-in {
+  from { opacity: 0; transform: translateY(22px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ═══ 7. FLOAT CARDS — gentle 3D levitation ════════════════════════════════ */
+.nl-float-card {
+  animation: az-levitate 6s ease-in-out infinite;
+}
+.nl-float-card:nth-child(2n) { animation-delay: -2s; }
+.nl-float-card:nth-child(3n) { animation-delay: -4s; animation-duration: 7s; }
+@keyframes az-levitate {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-10px); }
+}
+
+/* ═══ 8. TICKER — live ping ════════════════════════════════════════════════ */
+.nl-ticker-dot {
+  position: relative;
+}
+.nl-ticker-dot::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 99px;
+  border: 2px solid rgba(56, 189, 248, 0.55);
+  animation: az-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+@keyframes az-ping {
+  0%   { transform: scale(0.6); opacity: 1; }
+  80%, 100% { transform: scale(1.8); opacity: 0; }
+}
+
+/* ═══ 9. MARQUEE — silky, pause on hover ════════════════════════════════════ */
+.nl-marquee {
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.nl-marquee-track {
+  animation-duration: 34s;
+}
+.nl-marquee:hover .nl-marquee-track {
+  animation-play-state: paused;
+}
+
+/* ═══ 10. CONIC BORDER LIGHT — rotating edge on premium locks ═══════════════ */
+.nl-premium-lock {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.nl-premium-lock::after {
+  content: '';
+  position: absolute;
+  inset: -60%;
+  background: conic-gradient(from 0deg, transparent 0deg, rgba(56, 189, 248, 0.55) 40deg, transparent 90deg, transparent 360deg);
+  animation: az-spin 5.5s linear infinite;
+  z-index: -1;
+  opacity: 0.9;
+}
+@keyframes az-spin { to { transform: rotate(1turn); } }
+
+/* ═══ 11. SECTION DIVIDER — hairline with centre glow ══════════════════════ */
+.nl-divider, .nl-section-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(29, 92, 255, 0.30) 20%, rgba(56, 189, 248, 0.55) 50%, rgba(29, 92, 255, 0.30) 80%, transparent);
+}
+
+/* ═══ 12. EYEBROW — royal caps, sky tick ═══════════════════════════════════ */
+.nl-eyebrow {
+  color: #1245C7;
+  letter-spacing: 0.18em;
+}
+.nl-eyebrow::before,
+.nl-eyebrow .nl-tick {
+  background: linear-gradient(120deg, #1D5CFF, #22D3EE);
+}
+
+/* ═══ 13. GLOBAL SIGNATURE — selection, focus, scrollbar ══════════════════ */
+::selection {
+  background: rgba(56, 189, 248, 0.32);
+  color: #0A1128;
+}
+:focus-visible {
+  outline: 2px solid #1D5CFF;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(29, 92, 255, 0.45) rgba(56, 189, 248, 0.12);
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: rgba(56, 189, 248, 0.07); }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #1D5CFF, #38BDF8);
+  border-radius: 99px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+/* ═══ 14. SCROLL-LINKED PROGRESSIVE ENHANCEMENT (safe, pure CSS) ═══════════ */
+@supports (animation-timeline: view()) {
+  .nl-glass.nl-ledger,
+  .nl-ledger {
+    animation: az-deck-in linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 45%;
+  }
+  @keyframes az-deck-in {
+    from { opacity: 0.35; transform: translateY(36px) scale(0.985); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+  }
+}
+
+/* ═══ 15. DARK-MODE HARMONY — the navy night ═══════════════════════════════ */
+.dark .nl-cta-ghost {
+  color: #A5D8FF;
+  background: rgba(10, 23, 53, 0.55);
+  border-color: rgba(56, 189, 248, 0.35);
+}
+.dark .nl-cta-ghost:hover {
+  background: rgba(13, 34, 84, 0.72);
+  border-color: rgba(125, 211, 252, 0.55);
+  box-shadow: 0 12px 28px -12px rgba(29, 92, 255, 0.45);
+}
+.dark .nl-glass:hover {
+  border-color: rgba(56, 189, 248, 0.42);
+  box-shadow: 0 22px 44px -18px rgba(6, 13, 31, 0.85), 0 0 24px -6px rgba(56, 189, 248, 0.25);
+}
+
+/* ═══ 17. CONTRAST HARDENING — audit fixes (readability first) ══════════════ */
+/* Small caps labels on dark navy panels — lift from murky gray to readable */
+.nl-ledger .nl-stat-label,
+.nl-ledger .text-\[\#5A6B85\],
+.nl-ledger .text-\[\#64748B\] {
+  color: #A9C4EE !important;
+  letter-spacing: 0.14em;
+}
+/* Muted body text on the ice canvas — deepen for 4.5:1+ */
+.nl-hero .text-\[\#5A6B85\] { color: #3D4F78; }
+.nl-stat-label { color: #46588A; }
+.dark .nl-stat-label { color: #A9C1E8; }
+/* Protection-message blue on navy — brighten to sky */
+.nl-ledger .text-\[\#1245C7\],
+.nl-ledger .text-\[\#3D7BFF\] { color: #8FD4FF !important; }
+/* Photo captions on dark imagery */
+.nl-hero figcaption,
+.nl-hero .text-\[\#9FB3D1\] { color: #C7DBF8; }
+
+/* ═══ 16. MOTION SAFETY + PRINT ════════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+  .nl-hero .nl-aurora,
+  .nl-aurora::before, .nl-aurora::after, .nl-aurora-orb3,
+  .nl-headline .nl-accent,
+  .nl-cta::before,
+  .nl-ledger::after,
+  .nl-bento-item,
+  .nl-float-card,
+  .nl-ticker-dot::after,
+  .nl-premium-lock::after,
+  .nl-stat-value em {
+    animation: none !important;
+  }
+}
+@media print {
+  .nl-aurora, .nl-marquee, .nl-ticker-dot::after { display: none !important; }
+}

@@ -7,8 +7,10 @@ import "./prestige-v16.css";
 import "./newlook-v19.css";
 /* HERITAGE LEDGER v20 */
 import "./newlook-v20.css";
-/* MALACHITE VAULT v21 — current design layer (imported last, wins cascade) */
+/* MALACHITE VAULT v21 */
 import "./newlook-v21.css";
+/* AZURE PULSE v22 — "THE NEW BLUE WEBSITE" (imported last, wins cascade) */
+import "./newlook-v22.css";
 import { Toaster } from "@/components/ui/toaster";
 import { SafeThemeProvider } from "@/lib/safe-theme-provider";
 import { ScrollProgress } from "@/components/ScrollProgress";
@@ -325,13 +327,13 @@ export async function generateMetadata(): Promise<Metadata> {
     "apple-mobile-web-app-capable": "yes",
     "apple-mobile-web-app-status-bar-style": "black-translucent",
     "mobile-web-app-capable": "yes",
-    "theme-color": "#06140E",
+    "theme-color": "#060D1F",
     "format-detection": "telephone=yes",
     "application-name": "Paliwal Secure AI — Insurance Advisor",
     "apple-mobile-web-app-title": "Paliwal Secure AI",
     "referrer": "origin-when-cross-origin",
-    "msapplication-TileColor": "#06140E",
-    "msapplication-navbutton-color": "#06140E",
+    "msapplication-TileColor": "#060D1F",
+    "msapplication-navbutton-color": "#060D1F",
     "geo.region": "IN-RJ",
     "geo.placename": "Kota, Rajasthan, India",
     "geo.position": "25.18;75.8648",

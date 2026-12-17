@@ -100,7 +100,7 @@ const prefersReducedMotion =
 function renderMarkdown(text: string, isDark: boolean): string {
   const preBg = isDark ? 'bg-white/[0.06]' : 'bg-gray-100';
   const preBorder = isDark ? 'border-white/10' : 'border-gray-200';
-  const strongColor = isDark ? 'text-[#12A878]' : 'text-[#0C6B4F]';
+  const strongColor = isDark ? 'text-[#3D7BFF]' : 'text-[#1D5CFF]';
 
   let html = text
     .replace(/```(\w*)\n([\s\S]*?)```/g, `<pre class="${preBg} rounded-lg p-3 my-2 overflow-x-auto text-xs border ${preBorder}"><code>$2</code></pre>`)
@@ -149,7 +149,7 @@ function SparkleIcon() {
         ease: 'easeInOut',
       }}
     >
-      <Sparkles className="w-3.5 h-3.5 text-[#12A878]" />
+      <Sparkles className="w-3.5 h-3.5 text-[#3D7BFF]" />
     </motion.div>
   );
 }
@@ -671,20 +671,20 @@ export default function InsureGPTSection() {
   return (
     <section
       id="insuregpt"
-      className="relative section-premium overflow-hidden scroll-mt-16 bg-[#F5F4ED] dark:bg-[#0C1712]"
+      className="relative section-premium overflow-hidden scroll-mt-16 bg-[#F5F8FF] dark:bg-[#0A1128]"
     >
       {/* Subtle background glow */}
       <div
         className="absolute inset-0 pointer-events-none"
         aria-hidden="true"
         style={{
-          background: 'radial-gradient(ellipse at 50% 0%, rgba(12, 107, 79, 0.05) 0%, transparent 60%)',
+          background: 'radial-gradient(ellipse at 50% 0%, rgba(29, 92, 255, 0.05) 0%, transparent 60%)',
         }}
       />
 
       {/* Decorative orbs */}
-      <div className="absolute top-20 -left-20 w-72 h-72 bg-[#E0F1E8]/60 rounded-full blur-3xl pointer-events-none dark:bg-[#12A878]/[0.06]" />
-      <div className="absolute bottom-20 -right-20 w-72 h-72 bg-[#F4EED3]/70 rounded-full blur-3xl pointer-events-none dark:bg-[#12A878]/[0.06]" />
+      <div className="absolute top-20 -left-20 w-72 h-72 bg-[#E3F0FF]/60 rounded-full blur-3xl pointer-events-none dark:bg-[#3D7BFF]/[0.06]" />
+      <div className="absolute bottom-20 -right-20 w-72 h-72 bg-[#F4EED3]/70 rounded-full blur-3xl pointer-events-none dark:bg-[#3D7BFF]/[0.06]" />
 
       <div className="container-premium relative z-10">
         {/* ── Section Header ──────────────────────────────────────────────── */}
@@ -695,11 +695,11 @@ export default function InsureGPTSection() {
           transition={{ duration: 0.5, ease: 'easeOut' }}
           className="text-center max-w-2xl mx-auto mb-10 lg:mb-14"
         >
-          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6">
+          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6">
             <Brain className="w-3.5 h-3.5 shrink-0" />
             <span>{t('insureGPT.badge')}</span>
           </div>
-          <h2 className="nl-h2 dark:text-[#F5F4ED]! mb-6">
+          <h2 className="nl-h2 dark:text-[#F5F8FF]! mb-6">
             {t('insureGPT.chatWith')}
             <span className="relative inline-block">
               <span className="text-accent-gradient">
@@ -708,7 +708,7 @@ export default function InsureGPTSection() {
               {/* Gold underline flourish */}
               <motion.span
                 aria-hidden="true"
-                className="absolute left-0 -bottom-1.5 h-[3px] w-full rounded-full bg-[linear-gradient(90deg,#D4A853_0%,#E8C872_45%,#0C6B4F_100%)] origin-left"
+                className="absolute left-0 -bottom-1.5 h-[3px] w-full rounded-full bg-[linear-gradient(90deg,#56CCF2_0%,#9FD5FF_45%,#1D5CFF_100%)] origin-left"
                 initial={{ scaleX: 0 }}
                 whileInView={{ scaleX: 1 }}
                 viewport={{ once: true }}
@@ -716,11 +716,11 @@ export default function InsureGPTSection() {
               />
             </span>
           </h2>
-          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto">
+          <p className="nl-sub dark:text-[#9FB3D1]! mx-auto">
             {t('insureGPT.subtitle')}
           </p>
           {/* Powered by Paliwal Secure — full brand name */}
-          <div className="mt-4 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#E3F2EC] dark:bg-[rgba(18,150,126,0.12)] text-[#0F5A44] dark:text-[#12967E] text-caption-premium">
+          <div className="mt-4 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#E3F0FC] dark:bg-[rgba(34, 147, 224,0.12)] text-[#1245C7] dark:text-[#2293E0] text-caption-premium">
             <Zap className="w-3 h-3" />
             <span>{t('insureGPT.poweredBy')}</span>
           </div>
@@ -752,25 +752,25 @@ export default function InsureGPTSection() {
                   <Brain className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="font-display font-semibold text-lg text-[#0C1712] dark:text-[#F5F4ED] tracking-tight">InsureGPT</h3>
-                  <p className="text-xs text-[#0C6B4F] dark:text-[#12A878] font-semibold">{t('insureGPT.byBrand')}</p>
+                  <h3 className="font-display font-semibold text-lg text-[#0A1128] dark:text-[#F5F8FF] tracking-tight">InsureGPT</h3>
+                  <p className="text-xs text-[#1D5CFF] dark:text-[#3D7BFF] font-semibold">{t('insureGPT.byBrand')}</p>
                 </div>
               </div>
-              <p className="text-sm text-[#3A463F] dark:text-[#A9B5AD] leading-relaxed mb-4">
+              <p className="text-sm text-[#2A3A5C] dark:text-[#A9AEB5] leading-relaxed mb-4">
                 {t('insureGPT.brandDesc')}
               </p>
 
               {/* Trust Indicators — Compact Grid */}
               <div className="grid grid-cols-2 gap-2">
                 {[
-                  { icon: ShieldCheck, labelKey: 'insureGPT.trust.irdaiCertified', color: 'text-[#0F5A44] dark:text-[#12967E]' },
-                  { icon: Globe, labelKey: 'insureGPT.trust.insurers', color: 'text-[#0F5A44] dark:text-[#12967E]' },
-                  { icon: Zap, labelKey: 'insureGPT.trust.free', color: 'text-[#0C6B4F] dark:text-[#12A878]' },
-                  { icon: Brain, labelKey: 'insureGPT.trust.aiPowered', color: 'text-[#0F5A44] dark:text-[#12967E]' },
+                  { icon: ShieldCheck, labelKey: 'insureGPT.trust.irdaiCertified', color: 'text-[#1245C7] dark:text-[#2293E0]' },
+                  { icon: Globe, labelKey: 'insureGPT.trust.insurers', color: 'text-[#1245C7] dark:text-[#2293E0]' },
+                  { icon: Zap, labelKey: 'insureGPT.trust.free', color: 'text-[#1D5CFF] dark:text-[#3D7BFF]' },
+                  { icon: Brain, labelKey: 'insureGPT.trust.aiPowered', color: 'text-[#1245C7] dark:text-[#2293E0]' },
                 ].map((item) => {
                   const Icon = item.icon;
                   return (
-                    <div key={item.labelKey} className="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-[#F5F4ED]/90 dark:bg-white/[0.04] text-[#3A463F] dark:text-[#A9B5AD] border border-[#D4A853]/25 dark:border-[rgba(245,244,237,0.08)] text-caption-premium text-[0.6rem]">
+                    <div key={item.labelKey} className="inline-flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-[#F5F8FF]/90 dark:bg-white/[0.04] text-[#2A3A5C] dark:text-[#A9AEB5] border border-[#56CCF2]/25 dark:border-[rgba(245, 248, 255,0.08)] text-caption-premium text-[0.6rem]">
                       <Icon className={`w-3 h-3 shrink-0 ${item.color}`} />
                       <span>{t(item.labelKey)}</span>
                     </div>
@@ -785,32 +785,32 @@ export default function InsureGPTSection() {
               className="card-aurum p-4"
             >
               <div className="flex items-center gap-2 mb-2.5">
-                <Languages className="w-3.5 h-3.5 text-[#0C6B4F] dark:text-[#12A878]" />
-                <span className="text-caption-premium text-[#0C1712] dark:text-[#F5F4ED]">{t('insureGPT.language')}</span>
+                <Languages className="w-3.5 h-3.5 text-[#1D5CFF] dark:text-[#3D7BFF]" />
+                <span className="text-caption-premium text-[#0A1128] dark:text-[#F5F8FF]">{t('insureGPT.language')}</span>
               </div>
-              <div className="relative flex gap-1 bg-[#EFE9D8] dark:bg-white/[0.05] rounded-full p-1 border border-[#D4A853]/30 dark:border-[rgba(212,168,83,0.25)]">
+              <div className="relative flex gap-1 bg-[#EDF1FB] dark:bg-white/[0.05] rounded-full p-1 border border-[#56CCF2]/30 dark:border-[rgba(86, 204, 242,0.25)]">
                 {languageOptions.map((opt) => {
                   const active = language === opt.code;
                   return (
                     <button
                       key={opt.code}
                       onClick={() => handleLanguageChange(opt.code)}
-                      className="relative flex-1 min-h-[40px] rounded-full text-xs font-bold tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853]/70 transition-colors duration-200"
+                      className="relative flex-1 min-h-[40px] rounded-full text-xs font-bold tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2]/70 transition-colors duration-200"
                       aria-pressed={active}
                       aria-label={`Switch to ${opt.code}`}
                     >
                       {active && (
                         <motion.span
                           layoutId="insuregpt-lang-thumb"
-                          className="absolute inset-0 rounded-full bg-[linear-gradient(135deg,#0C6B4F_0%,#07301F_100%)] border border-[#E8C872]/40 shadow-[0_3px_10px_-2px_rgba(7,48,31,0.55)]"
+                          className="absolute inset-0 rounded-full bg-[linear-gradient(135deg,#1D5CFF_0%,#081428_100%)] border border-[#9FD5FF]/40 shadow-[0_3px_10px_-2px_rgba(7, 18, 48,0.55)]"
                           transition={{ type: 'spring', stiffness: 400, damping: 32 }}
                         />
                       )}
                       <span
                         className={`relative z-10 transition-colors duration-200 ${
                           active
-                            ? 'text-[#F2F7F0]'
-                            : 'text-[#5A4632] dark:text-[#A9B5AD] hover:text-[#0C6B4F] dark:hover:text-[#12A878]'
+                            ? 'text-[#F2F7FD]'
+                            : 'text-[#5A4632] dark:text-[#A9AEB5] hover:text-[#1D5CFF] dark:hover:text-[#3D7BFF]'
                         }`}
                       >
                         {t(opt.labelKey)}
@@ -826,7 +826,7 @@ export default function InsureGPTSection() {
               variants={panelItem}
               className="card-aurum p-4"
             >
-              <h4 className="text-caption-premium text-[#0C1712] dark:text-[#F5F4ED] mb-3">{t('insureGPT.howItWorks')}</h4>
+              <h4 className="text-caption-premium text-[#0A1128] dark:text-[#F5F8FF] mb-3">{t('insureGPT.howItWorks')}</h4>
               <div className="relative">
                 {[
                   { step: '1', textKey: 'insureGPT.step1' },
@@ -837,13 +837,13 @@ export default function InsureGPTSection() {
                     {i < 2 && (
                       <span
                         aria-hidden="true"
-                        className="absolute left-[15px] top-[34px] w-[2px] h-[16px] bg-[linear-gradient(180deg,rgba(212,168,83,0.55),rgba(212,168,83,0.15))]"
+                        className="absolute left-[15px] top-[34px] w-[2px] h-[16px] bg-[linear-gradient(180deg,rgba(86, 204, 242,0.55),rgba(86, 204, 242,0.15))]"
                       />
                     )}
-                    <div className="w-8 h-8 rounded-full bg-[linear-gradient(135deg,#0C6B4F_0%,#07301F_100%)] text-[#F5E7B8] flex items-center justify-center text-xs font-bold shrink-0 border border-[#E8C872]/40 shadow-[0_3px_10px_-3px_rgba(7,48,31,0.5)]">
+                    <div className="w-8 h-8 rounded-full bg-[linear-gradient(135deg,#1D5CFF_0%,#081428_100%)] text-[#F5E7B8] flex items-center justify-center text-xs font-bold shrink-0 border border-[#9FD5FF]/40 shadow-[0_3px_10px_-3px_rgba(7, 18, 48,0.5)]">
                       {item.step}
                     </div>
-                    <span className="text-xs text-[#3A463F] dark:text-[#A9B5AD] leading-relaxed">{t(item.textKey)}</span>
+                    <span className="text-xs text-[#2A3A5C] dark:text-[#A9AEB5] leading-relaxed">{t(item.textKey)}</span>
                   </div>
                 ))}
               </div>
@@ -884,7 +884,7 @@ export default function InsureGPTSection() {
 
             {/* Paliwal Secure Brand Badge */}
             <motion.div variants={panelItem} className="flex items-center justify-center gap-2 pt-1">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F5F4ED] dark:bg-white/[0.04] text-[#3A463F] dark:text-[#A9B5AD] border border-[rgba(12,23,18,0.08)] dark:border-[rgba(245,244,237,0.08)] text-caption-premium text-[0.65rem]">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F5F8FF] dark:bg-white/[0.04] text-[#2A3A5C] dark:text-[#A9AEB5] border border-[rgba(10, 17, 40,0.08)] dark:border-[rgba(245, 248, 255,0.08)] text-caption-premium text-[0.65rem]">
                 <Zap className="w-3 h-3" />
                 <span>{t('insureGPT.poweredBy')}</span>
               </div>
@@ -901,47 +901,47 @@ export default function InsureGPTSection() {
             >
               <div className="bg-white dark:bg-[#161A21] rounded-[1.625rem] shadow-premium-xl overflow-hidden flex flex-col h-[480px] sm:h-[560px] lg:h-[640px]">
                 {/* Chat Header — light premium */}
-                <div className="relative flex items-center justify-between gap-2 px-3.5 sm:px-5 py-3 border-b border-[#D4A853]/25 dark:border-[rgba(212,168,83,0.22)] bg-[linear-gradient(135deg,#FBF4E4_0%,#F6EDDC_55%,#EFE9D8_100%)] dark:bg-[linear-gradient(135deg,#231318_0%,#1A0F13_100%)]">
+                <div className="relative flex items-center justify-between gap-2 px-3.5 sm:px-5 py-3 border-b border-[#56CCF2]/25 dark:border-[rgba(86, 204, 242,0.22)] bg-[linear-gradient(135deg,#FBF4E4_0%,#E1E7F1_55%,#EDF1FB_100%)] dark:bg-[linear-gradient(135deg,#231318_0%,#1A0F13_100%)]">
                   <div className="flex items-center gap-2.5 min-w-0">
                     <div className="igpt-avatar w-9 h-9 shrink-0">
                       <Brain className="w-[18px] h-[18px]" />
                     </div>
                     <div className="min-w-0">
-                      <span className="block text-sm font-bold text-[#0C1712] dark:text-[#F5F4ED] font-display tracking-tight truncate">InsureGPT</span>
+                      <span className="block text-sm font-bold text-[#0A1128] dark:text-[#F5F8FF] font-display tracking-tight truncate">InsureGPT</span>
                       <div className="flex items-center gap-1.5">
                         <span className="relative flex h-2 w-2" aria-hidden="true">
                           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60" />
                           <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
                         </span>
-                        <span className="text-[11px] text-[#0F5A44] dark:text-emerald-400 font-semibold whitespace-nowrap">{t('insureGPT.online')}</span>
+                        <span className="text-[11px] text-[#1245C7] dark:text-emerald-400 font-semibold whitespace-nowrap">{t('insureGPT.online')}</span>
                         <SparkleIcon />
-                        <span className="hidden md:inline text-[10px] text-[#68756D] dark:text-[#68756D] whitespace-nowrap">· {t('insureGPT.byBrand')}</span>
+                        <span className="hidden md:inline text-[10px] text-[#5A6B85] dark:text-[#5A6B85] whitespace-nowrap">· {t('insureGPT.byBrand')}</span>
                       </div>
                     </div>
                   </div>
                   <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
                     {/* Live demo badge (shows the attract mode is running) */}
                     {demoActive && (
-                      <span className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#F4EED3] dark:bg-[rgba(212,168,83,0.12)] border border-[#D4A853]/40 dark:border-[rgba(212,168,83,0.35)] text-[#7A611C] dark:text-[#E8C872] text-caption-premium text-[0.58rem]">
-                        <span className={`w-1.5 h-1.5 rounded-full ${demoPaused ? 'bg-[#0C6B4F]' : 'bg-[#D4A853] animate-pulse'}`} />
+                      <span className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#F4EED3] dark:bg-[rgba(86, 204, 242,0.12)] border border-[#56CCF2]/40 dark:border-[rgba(86, 204, 242,0.35)] text-[#1C567A] dark:text-[#9FD5FF] text-caption-premium text-[0.58rem]">
+                        <span className={`w-1.5 h-1.5 rounded-full ${demoPaused ? 'bg-[#1D5CFF]' : 'bg-[#56CCF2] animate-pulse'}`} />
                         {t('insureGPT.demo.live')}
                       </span>
                     )}
                     {/* IRDAI-compliant mini badge */}
-                    <span className="hidden md:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#E3F2EC] dark:bg-[rgba(18,150,126,0.12)] border border-[#12967E]/25 dark:border-[rgba(18,150,126,0.35)] text-[#0F5A44] dark:text-[#12967E] text-caption-premium text-[0.58rem]">
+                    <span className="hidden md:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#E3F0FC] dark:bg-[rgba(34, 147, 224,0.12)] border border-[#2293E0]/25 dark:border-[rgba(34, 147, 224,0.35)] text-[#1245C7] dark:text-[#2293E0] text-caption-premium text-[0.58rem]">
                       <ShieldCheck className="w-3 h-3" />
                       {t('insureGPT.demo.irdaiBadge')}
                     </span>
                     {/* Language Toggle — visible on mobile too */}
-                    <div className="flex gap-0.5 bg-[#EFE9D8] dark:bg-white/[0.06] rounded-full p-0.5 border border-[#D4A853]/30 dark:border-[rgba(212,168,83,0.25)]">
+                    <div className="flex gap-0.5 bg-[#EDF1FB] dark:bg-white/[0.06] rounded-full p-0.5 border border-[#56CCF2]/30 dark:border-[rgba(86, 204, 242,0.25)]">
                       {languageOptions.map((opt) => (
                         <button
                           key={opt.code}
                           onClick={() => handleLanguageChange(opt.code)}
-                          className={`px-2.5 min-h-[30px] rounded-full text-[10px] font-bold tracking-wide transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853]/70 ${
+                          className={`px-2.5 min-h-[30px] rounded-full text-[10px] font-bold tracking-wide transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2]/70 ${
                             language === opt.code
-                              ? 'bg-[linear-gradient(135deg,#0C6B4F,#07301F)] text-[#F2F7F0] shadow-[0_2px_8px_-2px_rgba(7,48,31,0.5)]'
-                              : 'text-[#5A4632] dark:text-[#A9B5AD] hover:text-[#0C6B4F] dark:hover:text-[#12A878]'
+                              ? 'bg-[linear-gradient(135deg,#1D5CFF,#081428)] text-[#F2F7FD] shadow-[0_2px_8px_-2px_rgba(7, 18, 48,0.5)]'
+                              : 'text-[#5A4632] dark:text-[#A9AEB5] hover:text-[#1D5CFF] dark:hover:text-[#3D7BFF]'
                           }`}
                           aria-label={`Switch to ${opt.code}`}
                           aria-pressed={language === opt.code}
@@ -954,7 +954,7 @@ export default function InsureGPTSection() {
                       variant="ghost"
                       size="icon"
                       onClick={handleReset}
-                      className="h-8 w-8 rounded-full text-[#68756D] hover:text-[#0C6B4F] hover:bg-[#E0F1E8] dark:text-[#68756D] dark:hover:text-[#12A878] dark:hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-[#D4A853]/70"
+                      className="h-8 w-8 rounded-full text-[#5A6B85] hover:text-[#1D5CFF] hover:bg-[#E3F0FF] dark:text-[#5A6B85] dark:hover:text-[#3D7BFF] dark:hover:bg-white/10 focus-visible:ring-2 focus-visible:ring-[#56CCF2]/70"
                       aria-label="Reset chat"
                     >
                       <RotateCcw className="w-3.5 h-3.5" />
@@ -963,13 +963,13 @@ export default function InsureGPTSection() {
                 </div>
 
                 {/* Quick Action Buttons — aurum chips */}
-                <div className="px-4 py-2.5 border-b border-[#D4A853]/20 dark:border-[rgba(212,168,83,0.18)] bg-[linear-gradient(180deg,#FDFAF2_0%,#FAF4E6_100%)] dark:bg-[#0C1712]/50">
+                <div className="px-4 py-2.5 border-b border-[#56CCF2]/20 dark:border-[rgba(86, 204, 242,0.18)] bg-[linear-gradient(180deg,#FDFAF2_0%,#F6F9FF_100%)] dark:bg-[#0A1128]/50">
                   <div className="flex gap-2 overflow-x-auto pb-1 scrollbar-none" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
                     {allQuickActionKeys.map((action) => (
                       <button
                         key={action.key}
                         onClick={() => handleQuickAction(t(action.key))}
-                        className="chip-aurum min-h-[36px] px-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853]/70 shrink-0"
+                        className="chip-aurum min-h-[36px] px-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2]/70 shrink-0"
                       >
                         <span>{action.emoji}</span>
                         {t(action.key)}
@@ -981,7 +981,7 @@ export default function InsureGPTSection() {
                 {/* Messages Area */}
                 <div
                   ref={scrollContainerRef}
-                  className="flex-1 min-h-0 overflow-y-auto px-3.5 sm:px-5 py-4 sm:py-5 space-y-4 premium-scrollbar bg-[linear-gradient(180deg,#FFFDF8_0%,#FAF5E9_100%)] dark:bg-[#0C1712]"
+                  className="flex-1 min-h-0 overflow-y-auto px-3.5 sm:px-5 py-4 sm:py-5 space-y-4 premium-scrollbar bg-[linear-gradient(180deg,#FFFDF8_0%,#FAF5E9_100%)] dark:bg-[#0A1128]"
                 >
                   {demoActive ? (
                     <>
@@ -997,7 +997,7 @@ export default function InsureGPTSection() {
                             className={`flex ${entry.role === 'user' ? 'justify-end' : 'justify-start'}`}
                           >
                             {entry.role === 'user' ? (
-                              <div className="bg-[linear-gradient(135deg,#12A878_0%,#0C6B4F_50%,#07301F_100%)] dark:bg-[#12A878] text-[#F5F4ED] rounded-2xl rounded-br-md px-4 py-3 text-sm leading-relaxed max-w-[85%] shadow-[0_6px_18px_-6px_rgba(7,48,31,0.45)] font-medium">
+                              <div className="bg-[linear-gradient(135deg,#3D7BFF_0%,#1D5CFF_50%,#081428_100%)] dark:bg-[#3D7BFF] text-[#F5F8FF] rounded-2xl rounded-br-md px-4 py-3 text-sm leading-relaxed max-w-[85%] shadow-[0_6px_18px_-6px_rgba(7, 18, 48,0.45)] font-medium">
                                 <span>{t(entry.key)}</span>
                               </div>
                             ) : (
@@ -1005,7 +1005,7 @@ export default function InsureGPTSection() {
                                 <div className="igpt-avatar w-7 h-7 shrink-0 mt-0.5">
                                   <Brain className="w-3.5 h-3.5" />
                                 </div>
-                                <div className="bg-[#F4EED3] dark:bg-[#12201A] text-[#0C1712] dark:text-[#F5F4ED] rounded-2xl rounded-bl-md px-4 py-3 text-sm leading-relaxed border border-[#D4A853]/30 dark:border-[rgba(212,168,83,0.22)]">
+                                <div className="bg-[#F4EED3] dark:bg-[#101B33] text-[#0A1128] dark:text-[#F5F8FF] rounded-2xl rounded-bl-md px-4 py-3 text-sm leading-relaxed border border-[#56CCF2]/30 dark:border-[rgba(86, 204, 242,0.22)]">
                                   <div
                                     className="prose-sm [&_strong]:text-primary [&_em]:italic [&_li]:ml-4 [&_li]:list-disc [&_pre]:bg-muted [&_pre]:rounded-lg [&_pre]:p-2 [&_pre]:my-1 [&_pre]:overflow-x-auto [&_pre]:text-xs [&_pre]:border [&_pre]:border-border [&_code]:bg-muted [&_code]:px-1 [&_code]:rounded [&_code]:text-xs [&_code]:border [&_code]:border-border [&_hr]:border-border [&_hr]:my-2"
                                     dangerouslySetInnerHTML={{ __html: renderMarkdown(t(entry.key), isDark) }}
@@ -1025,7 +1025,7 @@ export default function InsureGPTSection() {
                         transition={{ duration: 0.35, ease: 'easeOut' }}
                         className="flex justify-end"
                       >
-                        <div className="bg-[linear-gradient(135deg,#12A878_0%,#0C6B4F_50%,#07301F_100%)] dark:bg-[#12A878] text-[#F5F4ED] rounded-2xl rounded-br-md px-4 py-3 text-sm leading-relaxed max-w-[85%] shadow-[0_6px_18px_-6px_rgba(7,48,31,0.45)] font-medium">
+                        <div className="bg-[linear-gradient(135deg,#3D7BFF_0%,#1D5CFF_50%,#081428_100%)] dark:bg-[#3D7BFF] text-[#F5F8FF] rounded-2xl rounded-br-md px-4 py-3 text-sm leading-relaxed max-w-[85%] shadow-[0_6px_18px_-6px_rgba(7, 18, 48,0.45)] font-medium">
                           {demoStage === 'typing' ? (
                             <span className="type-caret">{demoTyped}</span>
                           ) : (
@@ -1049,9 +1049,9 @@ export default function InsureGPTSection() {
                               <div className="igpt-avatar is-thinking w-7 h-7 shrink-0 mt-0.5">
                                 <Brain className="w-3.5 h-3.5" />
                               </div>
-                              <div className="bg-[#F4EED3] dark:bg-[#12201A] rounded-2xl rounded-bl-md border border-[#D4A853]/30 dark:border-[rgba(212,168,83,0.22)] px-4 py-3 flex items-center gap-2.5">
+                              <div className="bg-[#F4EED3] dark:bg-[#101B33] rounded-2xl rounded-bl-md border border-[#56CCF2]/30 dark:border-[rgba(86, 204, 242,0.22)] px-4 py-3 flex items-center gap-2.5">
                                 <TypingDots />
-                                <span className="text-xs text-[#7A611C] dark:text-[#D4A853] font-semibold">{t('insureGPT.demo.thinking')}</span>
+                                <span className="text-xs text-[#1C567A] dark:text-[#56CCF2] font-semibold">{t('insureGPT.demo.thinking')}</span>
                               </div>
                             </div>
                           </motion.div>
@@ -1069,7 +1069,7 @@ export default function InsureGPTSection() {
                               <div className="igpt-avatar w-7 h-7 shrink-0 mt-0.5">
                                 <Brain className="w-3.5 h-3.5" />
                               </div>
-                              <div className="bg-[#F4EED3] dark:bg-[#12201A] text-[#0C1712] dark:text-[#F5F4ED] rounded-2xl rounded-bl-md px-4 py-3 text-sm leading-relaxed border border-[#D4A853]/30 dark:border-[rgba(212,168,83,0.22)]">
+                              <div className="bg-[#F4EED3] dark:bg-[#101B33] text-[#0A1128] dark:text-[#F5F8FF] rounded-2xl rounded-bl-md px-4 py-3 text-sm leading-relaxed border border-[#56CCF2]/30 dark:border-[rgba(86, 204, 242,0.22)]">
                                 <div
                                   className="prose-sm [&_strong]:text-primary [&_em]:italic [&_li]:ml-4 [&_li]:list-disc [&_pre]:bg-muted [&_pre]:rounded-lg [&_pre]:p-2 [&_pre]:my-1 [&_pre]:overflow-x-auto [&_pre]:text-xs [&_pre]:border [&_pre]:border-border [&_code]:bg-muted [&_code]:px-1 [&_code]:rounded [&_code]:text-xs [&_code]:border [&_code]:border-border [&_hr]:border-border [&_hr]:my-2"
                                   dangerouslySetInnerHTML={{
@@ -1106,7 +1106,7 @@ export default function InsureGPTSection() {
                                   <Brain className="w-3.5 h-3.5" />
                                 </div>
                                 {/* Bot Message Bubble */}
-                                <div className="bg-[#F4EED3] dark:bg-[#12201A] text-[#0C1712] dark:text-[#F5F4ED] rounded-2xl rounded-bl-md px-4 py-3 text-sm leading-relaxed border border-[#D4A853]/30 dark:border-[rgba(245,244,237,0.10)]">
+                                <div className="bg-[#F4EED3] dark:bg-[#101B33] text-[#0A1128] dark:text-[#F5F8FF] rounded-2xl rounded-bl-md px-4 py-3 text-sm leading-relaxed border border-[#56CCF2]/30 dark:border-[rgba(245, 248, 255,0.10)]">
                                   <div
                                     className="prose-sm [&_strong]:text-primary [&_em]:italic [&_li]:ml-4 [&_li]:list-disc [&_pre]:bg-muted [&_pre]:rounded-lg [&_pre]:p-2 [&_pre]:my-1 [&_pre]:overflow-x-auto [&_pre]:text-xs [&_pre]:border [&_pre]:border-border [&_code]:bg-muted [&_code]:px-1 [&_code]:rounded [&_code]:text-xs [&_code]:border [&_code]:border-border [&_hr]:border-border [&_hr]:my-2"
                                     dangerouslySetInnerHTML={{ __html: renderMarkdown(msg.content, isDark) }}
@@ -1140,7 +1140,7 @@ export default function InsureGPTSection() {
                               </div>
                             ) : (
                               /* User Message Bubble — terracotta→maroon gradient */
-                              <div className="bg-[linear-gradient(135deg,#12A878_0%,#0C6B4F_50%,#07301F_100%)] dark:bg-[#12A878] text-[#F5F4ED] rounded-2xl rounded-br-md px-4 py-3 text-sm leading-relaxed max-w-[85%] shadow-[0_6px_18px_-6px_rgba(7,48,31,0.45)] font-medium border border-[rgba(7,48,31,0.35)] dark:border-[rgba(18,168,120,0.30)]">
+                              <div className="bg-[linear-gradient(135deg,#3D7BFF_0%,#1D5CFF_50%,#081428_100%)] dark:bg-[#3D7BFF] text-[#F5F8FF] rounded-2xl rounded-br-md px-4 py-3 text-sm leading-relaxed max-w-[85%] shadow-[0_6px_18px_-6px_rgba(7, 18, 48,0.45)] font-medium border border-[rgba(7, 18, 48,0.35)] dark:border-[rgba(61, 123, 255,0.30)]">
                                 <span>{msg.content}</span>
                               </div>
                             )}
@@ -1165,8 +1165,8 @@ export default function InsureGPTSection() {
                               <Brain className="w-3.5 h-3.5" />
                             </motion.div>
                             {/* Typing Bubble */}
-                            <div className="bg-[#F4EED3] dark:bg-[#12201A] rounded-2xl rounded-bl-md px-4 py-3 border border-[#D4A853]/30 dark:border-[rgba(212,168,83,0.22)] flex items-center gap-2">
-                              <span className="text-xs text-[#7A611C] dark:text-[#D4A853] font-semibold font-body">InsureGPT</span>
+                            <div className="bg-[#F4EED3] dark:bg-[#101B33] rounded-2xl rounded-bl-md px-4 py-3 border border-[#56CCF2]/30 dark:border-[rgba(86, 204, 242,0.22)] flex items-center gap-2">
+                              <span className="text-xs text-[#1C567A] dark:text-[#56CCF2] font-semibold font-body">InsureGPT</span>
                               <TypingDots />
                             </div>
                           </div>
@@ -1180,13 +1180,13 @@ export default function InsureGPTSection() {
 
                 {/* Suggestion Chips — Premium */}
                 {suggestions.length > 0 && !isLoading && messages.length > 0 && (
-                  <div className="px-5 py-2.5 border-t border-[#D4A853]/20 dark:border-[rgba(212,168,83,0.18)] bg-[linear-gradient(180deg,#FAF4E6,#F4EED3)] dark:bg-[#0C1712]/50">
+                  <div className="px-5 py-2.5 border-t border-[#56CCF2]/20 dark:border-[rgba(86, 204, 242,0.18)] bg-[linear-gradient(180deg,#F6F9FF,#F4EED3)] dark:bg-[#0A1128]/50">
                     <div className="flex gap-2 overflow-x-auto pb-0.5" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
                       {suggestions.map((suggestion) => (
                         <button
                           key={suggestion}
                           onClick={() => { exitDemo(); sendMessage(suggestion); }}
-                          className="inline-flex items-center gap-1.5 min-h-[34px] px-3.5 rounded-full bg-[#E3F2EC] dark:bg-[rgba(18,150,126,0.12)] text-[#0F5A44] dark:text-[#12967E] text-xs font-medium cursor-pointer whitespace-nowrap shrink-0 transition-all duration-200 hover:bg-[#0F5A44] hover:text-[#F5F4ED] dark:hover:bg-[#12967E] dark:hover:text-[#0C1712] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853]/70"
+                          className="inline-flex items-center gap-1.5 min-h-[34px] px-3.5 rounded-full bg-[#E3F0FC] dark:bg-[rgba(34, 147, 224,0.12)] text-[#1245C7] dark:text-[#2293E0] text-xs font-medium cursor-pointer whitespace-nowrap shrink-0 transition-all duration-200 hover:bg-[#1245C7] hover:text-[#F5F8FF] dark:hover:bg-[#2293E0] dark:hover:text-[#0A1128] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2]/70"
                         >
                           {suggestion}
                         </button>
@@ -1204,7 +1204,7 @@ export default function InsureGPTSection() {
                       exit={{ height: 0, opacity: 0 }}
                       className="overflow-hidden"
                     >
-                      <div className="px-5 py-2 bg-[#E0F1E8] dark:bg-[rgba(18,168,120,0.08)] border-t border-[rgba(12,23,18,0.08)] dark:border-[rgba(245,244,237,0.10)] flex items-center justify-between">
+                      <div className="px-5 py-2 bg-[#E3F0FF] dark:bg-[rgba(61, 123, 255,0.08)] border-t border-[rgba(10, 17, 40,0.08)] dark:border-[rgba(245, 248, 255,0.10)] flex items-center justify-between">
                         <div className="flex items-center gap-2">
                           {isTranscribing ? (
                             <>
@@ -1221,7 +1221,7 @@ export default function InsureGPTSection() {
                         <div className="flex items-center gap-2">
                           {isRecording && (
                             <>
-                              <span className={`text-xs ${isDark ? 'text-white/50' : 'text-[#68756D]'} font-mono`}>{recordingDuration}s / 10s</span>
+                              <span className={`text-xs ${isDark ? 'text-white/50' : 'text-[#5A6B85]'} font-mono`}>{recordingDuration}s / 10s</span>
                               <Button onClick={stopRecording} className="h-6 px-2 rounded-full bg-red-500/20 border border-red-500/30 text-red-400 text-[10px] font-medium hover:bg-red-500/30">
                                 <Square className="w-2 h-2 mr-1 fill-current" />{t('insureGPT.stop')}
                               </Button>
@@ -1234,7 +1234,7 @@ export default function InsureGPTSection() {
                 </AnimatePresence>
 
                 {/* Input Area — Premium */}
-                <div className="px-4 sm:px-5 py-3 border-t border-[#D4A853]/25 dark:border-[rgba(212,168,83,0.22)] bg-white dark:bg-[#0C1712]">
+                <div className="px-4 sm:px-5 py-3 border-t border-[#56CCF2]/25 dark:border-[rgba(86, 204, 242,0.22)] bg-white dark:bg-[#0A1128]">
                   <form onSubmit={handleSubmit} className="flex gap-2">
                     {/* Voice Input Button */}
                     <Button
@@ -1244,14 +1244,14 @@ export default function InsureGPTSection() {
                         isRecording
                           ? 'bg-red-500/20 border border-red-500/40 text-red-400 hover:bg-red-500/30'
                           : isTranscribing
-                          ? 'bg-[#E0F1E8] dark:bg-[rgba(18,168,120,0.15)] border border-[#0C6B4F]/30 dark:border-[#12A878]/40 text-[#0C6B4F] dark:text-[#12A878]'
-                          : 'bg-[#F5F4ED] dark:bg-[#12201A] border border-[rgba(12,23,18,0.08)] dark:border-[rgba(245,244,237,0.10)] text-[#68756D] dark:text-[#A9B5AD] hover:text-[#0C6B4F] dark:hover:text-[#12A878] hover:bg-[#E0F1E8] dark:hover:bg-[rgba(18,168,120,0.10)] hover:border-[#0C6B4F]/30 dark:hover:border-[#12A878]/40'
+                          ? 'bg-[#E3F0FF] dark:bg-[rgba(61, 123, 255,0.15)] border border-[#1D5CFF]/30 dark:border-[#3D7BFF]/40 text-[#1D5CFF] dark:text-[#3D7BFF]'
+                          : 'bg-[#F5F8FF] dark:bg-[#101B33] border border-[rgba(10, 17, 40,0.08)] dark:border-[rgba(245, 248, 255,0.10)] text-[#5A6B85] dark:text-[#A9AEB5] hover:text-[#1D5CFF] dark:hover:text-[#3D7BFF] hover:bg-[#E3F0FF] dark:hover:bg-[rgba(61, 123, 255,0.10)] hover:border-[#1D5CFF]/30 dark:hover:border-[#3D7BFF]/40'
                       }`}
                       disabled={isLoading || isTranscribing}
                       aria-label={isRecording ? 'Stop recording' : isTranscribing ? 'Transcribing' : 'Start voice input'}
                     >
                       {isRecording ? <MicOff className="w-4 h-4" /> : isTranscribing ? (
-                        <motion.div className="w-4 h-4 border-2 border-[#0C6B4F]/40 border-t-[#0C6B4F] dark:border-[#12A878]/40 dark:border-t-[#12A878] rounded-full" animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: 'linear' }} />
+                        <motion.div className="w-4 h-4 border-2 border-[#1D5CFF]/40 border-t-[#1D5CFF] dark:border-[#3D7BFF]/40 dark:border-t-[#3D7BFF] rounded-full" animate={{ rotate: 360 }} transition={{ duration: 1, repeat: Infinity, ease: 'linear' }} />
                       ) : <Mic className="w-4 h-4" />}
                     </Button>
                     <input
@@ -1261,7 +1261,7 @@ export default function InsureGPTSection() {
                       onChange={(e) => { if (demoActive) exitDemo(); setInput(e.target.value); }}
                       placeholder={t('insureGPT.placeholder')}
                       disabled={isLoading}
-                      className="flex-1 h-11 px-3.5 text-sm rounded-xl bg-white dark:bg-[#12201A] border border-[#D4A853]/30 dark:border-[rgba(245,244,237,0.10)] text-[#0C1712] dark:text-[#F5F4ED] placeholder:text-[#737B85] dark:placeholder:text-[#68756D] focus:border-[#0C6B4F] dark:focus:border-[#12A878] focus:ring-2 focus:ring-[#D4A853]/40 focus:outline-none transition-colors duration-200 disabled:opacity-50"
+                      className="flex-1 h-11 px-3.5 text-sm rounded-xl bg-white dark:bg-[#101B33] border border-[#56CCF2]/30 dark:border-[rgba(245, 248, 255,0.10)] text-[#0A1128] dark:text-[#F5F8FF] placeholder:text-[#737B85] dark:placeholder:text-[#5A6B85] focus:border-[#1D5CFF] dark:focus:border-[#3D7BFF] focus:ring-2 focus:ring-[#56CCF2]/40 focus:outline-none transition-colors duration-200 disabled:opacity-50"
                     />
                     <SendStopButton
                       isLoading={isLoading}
@@ -1272,7 +1272,7 @@ export default function InsureGPTSection() {
                       {t('insureGPT.send')}
                     </SendStopButton>
                   </form>
-                  <p className="text-[10px] text-[#68756D] dark:text-[#68756D] mt-2 text-center">
+                  <p className="text-[10px] text-[#5A6B85] dark:text-[#5A6B85] mt-2 text-center">
                     {t('insureGPT.irdaiDisclaimer')}
                   </p>
                 </div>
@@ -1287,15 +1287,15 @@ export default function InsureGPTSection() {
               transition={{ duration: 0.4, delay: 0.15, ease: 'easeOut' }}
               className="mt-4 lg:mt-5 flex flex-wrap items-center justify-center gap-2"
             >
-              <span className="inline-flex items-center gap-1.5 mr-0.5 text-caption-premium text-[#68756D] dark:text-[#68756D]">
-                <Sparkles className="w-3 h-3 text-[#D4A853]" />
+              <span className="inline-flex items-center gap-1.5 mr-0.5 text-caption-premium text-[#5A6B85] dark:text-[#5A6B85]">
+                <Sparkles className="w-3 h-3 text-[#56CCF2]" />
                 {t('insureGPT.demo.tryAsking')}
               </span>
               {demoChipKeys.map((key) => (
                 <motion.button
                   key={key}
                   onClick={handleOpenInsureGPT}
-                  className="chip-aurum min-h-[44px] px-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853]/70"
+                  className="chip-aurum min-h-[44px] px-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2]/70"
                   whileHover={{ y: -2 }}
                   whileTap={{ scale: 0.96 }}
                   transition={{ duration: 0.18 }}
@@ -1310,7 +1310,7 @@ export default function InsureGPTSection() {
       </div>
 
       {/* Section divider */}
-      <div className="h-px w-full bg-[rgba(12,23,18,0.08)] dark:bg-[rgba(245,244,237,0.10)]" />
+      <div className="h-px w-full bg-[rgba(10, 17, 40,0.08)] dark:bg-[rgba(245, 248, 255,0.10)]" />
     </section>
   );
 }

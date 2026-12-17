@@ -42,7 +42,7 @@ const contextConfig: Record<DisclaimerContext, {
       {
         icon: Scale,
         title: 'IRDAI Compliance & Prohibited Terms',
-        color: 'text-teal-700 dark:text-[#00A9A6]',
+        color: 'text-teal-700 dark:text-[#0EA5E9]',
         iconBg: 'bg-teal-100 dark:bg-teal-900/40',
         content: 'This platform complies with IRDAI (Insurance Web Aggregators) Regulations. We do not use prohibited terms like "best", "cheapest", or "guaranteed".',
       },
@@ -111,7 +111,7 @@ const contextConfig: Record<DisclaimerContext, {
       {
         icon: Scale,
         title: 'Lock-In Periods Apply',
-        color: 'text-teal-700 dark:text-[#00A9A6]',
+        color: 'text-teal-700 dark:text-[#0EA5E9]',
         iconBg: 'bg-teal-100 dark:bg-teal-900/40',
         content: 'Most investment-linked insurance plans have a 5-year lock-in. Early surrender results in significant loss. Read policy terms carefully before committing.',
       },
@@ -142,7 +142,7 @@ const contextConfig: Record<DisclaimerContext, {
       {
         icon: Scale,
         title: 'No "Best" or "Guaranteed" Claims',
-        color: 'text-teal-700 dark:text-[#00A9A6]',
+        color: 'text-teal-700 dark:text-[#0EA5E9]',
         iconBg: 'bg-teal-100 dark:bg-teal-900/40',
         content: 'Per IRDAI regulations, we do not use terms like "best plan", "cheapest", or "guaranteed returns". All recommendations are relative and based on stated criteria.',
       },
@@ -258,7 +258,7 @@ const disclaimerItems = [
   {
     icon: Scale,
     title: 'IRDAI Compliance & Prohibited Terms',
-    color: 'text-teal-700 dark:text-[#00A9A6]',
+    color: 'text-teal-700 dark:text-[#0EA5E9]',
     iconBg: 'bg-teal-100 dark:bg-teal-900/40',
     content:
       'This platform complies with IRDAI (Insurance Web Aggregators) Regulations. We do not use prohibited terms like "best", "cheapest", or "guaranteed". All claim settlement ratios and insurer data are sourced from IRDAI Annual Reports.',

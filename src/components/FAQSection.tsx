@@ -83,13 +83,13 @@ export default function FAQSection() {
         <div
           className="absolute -top-40 left-1/2 -translate-x-1/2 w-[600px] h-[600px] opacity-[0.06] dark:opacity-[0.08]"
           style={{
-            background: 'radial-gradient(ellipse at center, #F4B400 0%, transparent 70%)',
+            background: 'radial-gradient(ellipse at center, #38BDF8 0%, transparent 70%)',
           }}
         />
         <div
           className="absolute bottom-0 right-0 w-80 h-80 opacity-[0.04] dark:opacity-[0.06]"
           style={{
-            background: 'radial-gradient(ellipse at center, #0C6B4F 0%, transparent 70%)',
+            background: 'radial-gradient(ellipse at center, #1D5CFF 0%, transparent 70%)',
           }}
         />
       </div>
@@ -105,7 +105,7 @@ export default function FAQSection() {
         >
           <Badge
             variant="outline"
-            className="inline-flex items-center gap-2 bg-white/70 dark:bg-[#07231A]/60 backdrop-blur-sm border border-[#F4B400]/20 dark:border-[#F4B400]/30 text-[#07231A] dark:text-[#F4B400] px-4 py-1.5 text-sm font-medium rounded-full shadow-sm"
+            className="inline-flex items-center gap-2 bg-white/70 dark:bg-[#071426]/60 backdrop-blur-sm border border-[#38BDF8]/20 dark:border-[#38BDF8]/30 text-[#071426] dark:text-[#38BDF8] px-4 py-1.5 text-sm font-medium rounded-full shadow-sm"
           >
             <HelpCircle className="w-3.5 h-3.5" />
             {t('faqSection.badge')}
@@ -121,12 +121,12 @@ export default function FAQSection() {
           transition={{ duration: 0.5, delay: 0.08, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
           <h2
-            className="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight text-[#07231A] dark:text-white"
+            className="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight text-[#071426] dark:text-white"
             style={{ fontFamily: 'Sora, system-ui, sans-serif' }}
           >
             {t('faqSection.heading')}
           </h2>
-          <p className="mt-3 text-base sm:text-lg text-[#07231A]/60 dark:text-white/50 font-medium max-w-xl mx-auto">
+          <p className="mt-3 text-base sm:text-lg text-[#071426]/60 dark:text-white/50 font-medium max-w-xl mx-auto">
             {t('faqSection.subheading')}
           </p>
         </motion.div>
@@ -143,20 +143,20 @@ export default function FAQSection() {
               <motion.div key={faq.id} variants={itemVariants}>
                 <AccordionItem
                   value={faq.id}
-                  className="group/card border-0 rounded-2xl overflow-hidden transition-all duration-300 bg-white/70 dark:bg-[#07231A]/60 backdrop-blur-xl border border-white/40 dark:border-[#F4B400]/15 shadow-lg shadow-black/[0.03] dark:shadow-black/20 data-[state=open]:border-[#F4B400]/40 dark:data-[state=open]:border-[#F4B400]/40 data-[state=open]:shadow-[0_0_24px_rgba(244,180,0,0.08)] dark:data-[state=open]:shadow-[0_0_24px_rgba(244,180,0,0.12)]"
+                  className="group/card border-0 rounded-2xl overflow-hidden transition-all duration-300 bg-white/70 dark:bg-[#071426]/60 backdrop-blur-xl border border-white/40 dark:border-[#38BDF8]/15 shadow-lg shadow-black/[0.03] dark:shadow-black/20 data-[state=open]:border-[#38BDF8]/40 dark:data-[state=open]:border-[#38BDF8]/40 data-[state=open]:shadow-[0_0_24px_rgba(56, 189, 248,0.08)] dark:data-[state=open]:shadow-[0_0_24px_rgba(56, 189, 248,0.12)]"
                 >
                   <AccordionTrigger
-                    className="py-5 px-5 sm:px-6 hover:no-underline hover:bg-white/30 dark:hover:bg-white/[0.03] transition-colors duration-200 [&[data-state=open]]:text-[#07231A] dark:[&[data-state=open]]:text-[#F4B400]"
+                    className="py-5 px-5 sm:px-6 hover:no-underline hover:bg-white/30 dark:hover:bg-white/[0.03] transition-colors duration-200 [&[data-state=open]]:text-[#071426] dark:[&[data-state=open]]:text-[#38BDF8]"
                   >
                     <div className="flex items-start gap-3 text-left flex-1">
-                      <span className="flex-shrink-0 w-8 h-8 rounded-xl bg-[#07231A]/[0.06] dark:bg-[#F4B400]/10 flex items-center justify-center text-xs font-bold text-[#07231A] dark:text-[#F4B400] mt-0.5 group-data-[state=open]/card:bg-[#F4B400] group-data-[state=open]/card:text-white transition-colors duration-300">
+                      <span className="flex-shrink-0 w-8 h-8 rounded-xl bg-[#071426]/[0.06] dark:bg-[#38BDF8]/10 flex items-center justify-center text-xs font-bold text-[#071426] dark:text-[#38BDF8] mt-0.5 group-data-[state=open]/card:bg-[#38BDF8] group-data-[state=open]/card:text-white transition-colors duration-300">
                         {index + 1}
                       </span>
                       <span className="block text-sm sm:text-base font-semibold leading-snug pt-0.5">
                         {t(faq.qKey)}
                       </span>
                     </div>
-                    <ChevronDown className="flex-shrink-0 ml-2 w-5 h-5 text-[#07231A]/40 dark:text-white/30 group-data-[state=open]/card:text-[#F4B400] transition-colors duration-300" />
+                    <ChevronDown className="flex-shrink-0 ml-2 w-5 h-5 text-[#071426]/40 dark:text-white/30 group-data-[state=open]/card:text-[#38BDF8] transition-colors duration-300" />
                   </AccordionTrigger>
                   <AccordionContent className="pb-5 sm:pb-6 px-5 sm:px-6">
                     <div className="pl-11 sm:pl-12 space-y-3">
@@ -164,10 +164,10 @@ export default function FAQSection() {
                       <div
                         className="w-12 h-0.5 rounded-full"
                         style={{
-                          background: 'linear-gradient(90deg, #F4B400, #C89E00)',
+                          background: 'linear-gradient(90deg, #38BDF8, #0F78B9)',
                         }}
                       />
-                      <p className="text-sm sm:text-base text-[#07231A]/80 dark:text-white/70 leading-relaxed">
+                      <p className="text-sm sm:text-base text-[#071426]/80 dark:text-white/70 leading-relaxed">
                         {t(faq.aKey)}
                       </p>
                     </div>
@@ -186,14 +186,14 @@ export default function FAQSection() {
           viewport={{ once: true, margin: '-40px' }}
           transition={{ duration: 0.5, delay: 0.25, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
-          <p className="text-base sm:text-lg text-[#07231A]/60 dark:text-white/50 mb-6 font-medium">
+          <p className="text-base sm:text-lg text-[#071426]/60 dark:text-white/50 mb-6 font-medium">
             {t('faqSection.stillQuestions')}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             {/* InsureGPT Button */}
             <button
               onClick={handleInsureGPT}
-              className="group inline-flex items-center gap-2.5 bg-gradient-to-r from-[#07231A] to-[#0C6B4F] hover:from-[#0C6B4F] hover:to-[#1E3A5F] text-white font-semibold py-3 px-7 rounded-full transition-all duration-300 shadow-lg shadow-[#07231A]/15 hover:shadow-[#07231A]/25 hover:scale-[1.03] active:scale-[0.98]"
+              className="group inline-flex items-center gap-2.5 bg-gradient-to-r from-[#071426] to-[#1D5CFF] hover:from-[#1D5CFF] hover:to-[#1E3A5F] text-white font-semibold py-3 px-7 rounded-full transition-all duration-300 shadow-lg shadow-[#071426]/15 hover:shadow-[#071426]/25 hover:scale-[1.03] active:scale-[0.98]"
             >
               <Bot className="w-5 h-5" aria-hidden="true" />
               {t('faqSection.chatWithInsureGPT')}

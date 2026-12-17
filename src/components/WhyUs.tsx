@@ -27,49 +27,49 @@ const trustCards: TrustCard[] = [
     icon: Shield,
     titleKey: 'whyUs.trust.irdai.title',
     descKey: 'whyUs.trust.irdai.desc',
-    iconGradient: 'from-[#07231A] to-[#0C6B4F]',
+    iconGradient: 'from-[#071426] to-[#1D5CFF]',
   },
   {
     icon: Brain,
     titleKey: 'whyUs.trust.ai.title',
     descKey: 'whyUs.trust.ai.desc',
-    iconGradient: 'from-[#0C6B4F] to-[#07231A]',
+    iconGradient: 'from-[#1D5CFF] to-[#071426]',
   },
   {
     icon: ShieldCheck,
     titleKey: 'whyUs.trust.noMisSell.title',
     descKey: 'whyUs.trust.noMisSell.desc',
-    iconGradient: 'from-[#F4B400] to-[#C89E00]',
+    iconGradient: 'from-[#38BDF8] to-[#0F78B9]',
   },
   {
     icon: Headphones,
     titleKey: 'whyUs.trust.claim.title',
     descKey: 'whyUs.trust.claim.desc',
-    iconGradient: 'from-[#07231A] to-[#1E3A5F]',
+    iconGradient: 'from-[#071426] to-[#1E3A5F]',
   },
   {
     icon: Lock,
     titleKey: 'whyUs.trust.privacy.title',
     descKey: 'whyUs.trust.privacy.desc',
-    iconGradient: 'from-[#0C6B4F] to-[#07231A]',
+    iconGradient: 'from-[#1D5CFF] to-[#071426]',
   },
   {
     icon: Languages,
     titleKey: 'whyUs.trust.hinglish.title',
     descKey: 'whyUs.trust.hinglish.desc',
-    iconGradient: 'from-[#F4B400] to-[#0C6B4F]',
+    iconGradient: 'from-[#38BDF8] to-[#1D5CFF]',
   },
   {
     icon: MessageCircle,
     titleKey: 'whyUs.trust.whatsapp.title',
     descKey: 'whyUs.trust.whatsapp.desc',
-    iconGradient: 'from-[#07231A] to-[#F4B400]',
+    iconGradient: 'from-[#071426] to-[#38BDF8]',
   },
   {
     icon: Phone,
     titleKey: 'whyUs.trust.consultation.title',
     descKey: 'whyUs.trust.consultation.desc',
-    iconGradient: 'from-[#0C6B4F] to-[#F4B400]',
+    iconGradient: 'from-[#1D5CFF] to-[#38BDF8]',
   },
 ];
 
@@ -100,8 +100,8 @@ export default function WhyUs() {
       className="py-16 sm:py-24 bg-gradient-to-b from-muted/20 to-background relative overflow-hidden"
     >
       {/* Decorative radial glows */}
-      <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-[#07231A]/[0.03] dark:bg-[#F4B400]/[0.04] rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-[#F4B400]/[0.03] dark:bg-[#07231A]/[0.04] rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-[#071426]/[0.03] dark:bg-[#38BDF8]/[0.04] rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-[#38BDF8]/[0.03] dark:bg-[#071426]/[0.04] rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section heading */}
@@ -114,7 +114,7 @@ export default function WhyUs() {
         >
           <Badge
             variant="outline"
-            className="mb-5 px-4 py-1.5 rounded-full text-sm font-medium border-[#F4B400]/30 bg-[#F4B400]/10 text-[#C89E00] dark:border-[#F4B400]/40 dark:bg-[#F4B400]/10 dark:text-[#F4B400]"
+            className="mb-5 px-4 py-1.5 rounded-full text-sm font-medium border-[#38BDF8]/30 bg-[#38BDF8]/10 text-[#0F78B9] dark:border-[#38BDF8]/40 dark:bg-[#38BDF8]/10 dark:text-[#38BDF8]"
           >
             {t('whyUs.badge')}
           </Badge>
@@ -127,7 +127,7 @@ export default function WhyUs() {
           <p className="mt-4 text-muted-foreground text-base sm:text-lg leading-relaxed">
             {t('whyUs.description')}
           </p>
-          <p className="text-sm text-[#F4B400] mt-2 font-medium">
+          <p className="text-sm text-[#38BDF8] mt-2 font-medium">
             {t('whyUs.hinglishDesc')}
           </p>
         </motion.div>
@@ -147,7 +147,7 @@ export default function WhyUs() {
                 key={card.titleKey}
                 variants={cardVariants}
                 whileHover={{ y: -4, transition: { duration: 0.25 } }}
-                className="group relative bg-white/80 dark:bg-[#07231A]/70 backdrop-blur-xl border border-white/20 dark:border-[#F4B400]/15 rounded-2xl p-4 sm:p-6 flex flex-col items-center text-center hover:border-[#F4B400]/50 dark:hover:border-[#F4B400]/50 hover:shadow-[0_0_20px_rgba(244,180,0,0.12)] transition-shadow duration-300"
+                className="group relative bg-white/80 dark:bg-[#071426]/70 backdrop-blur-xl border border-white/20 dark:border-[#38BDF8]/15 rounded-2xl p-4 sm:p-6 flex flex-col items-center text-center hover:border-[#38BDF8]/50 dark:hover:border-[#38BDF8]/50 hover:shadow-[0_0_20px_rgba(56, 189, 248,0.12)] transition-shadow duration-300"
               >
                 {/* Icon circle */}
                 <div
@@ -157,7 +157,7 @@ export default function WhyUs() {
                 </div>
 
                 {/* Title */}
-                <h3 className="text-sm sm:text-base font-bold text-[#07231A] dark:text-[#F4B400] font-heading mb-1.5 leading-snug">
+                <h3 className="text-sm sm:text-base font-bold text-[#071426] dark:text-[#38BDF8] font-heading mb-1.5 leading-snug">
                   {t(card.titleKey)}
                 </h3>
 

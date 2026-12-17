@@ -94,10 +94,10 @@ export default function ClientContent() {
       {/* ================================================================ */}
       <section className="nl-dark-hero relative overflow-hidden pt-12 sm:pt-16 pb-16 sm:pb-24">
         {/* Dark gradient background */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#06140E] via-[#094A36]/70 to-[#0C1712]" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#060D1F] via-[#0A2E8C]/70 to-[#0A1128]" />
 
         {/* CSS-only animated gradient overlay */}
-        <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(201,138,28,0.1)_50%,transparent_70%)] bg-[length:200%_100%]" />
+        <div className="absolute inset-0 animate-gradient-x bg-[linear-gradient(110deg,transparent_30%,rgba(56, 189, 248,0.1)_50%,transparent_70%)] bg-[length:200%_100%]" />
 
         {/* Floating orbs */}
         <div className="orb orb-1" />
@@ -105,9 +105,9 @@ export default function ClientContent() {
         <div className="orb orb-3" />
 
         {/* Decorative shapes — CSS-only */}
-        <div className="hidden lg:block absolute top-24 left-[10%] w-14 h-14 bg-amber-400/10 rounded-2xl rotate-12 animate-float-slow" />
-        <div className="hidden lg:block absolute bottom-20 right-[12%] w-18 h-18 bg-amber-400/10 rounded-full animate-float-medium" />
-        <div className="hidden lg:block absolute top-32 right-[30%] w-10 h-10 bg-teal-400/10 rounded-xl rotate-45 animate-float-fast" />
+        <div className="hidden lg:block absolute top-24 left-[10%] w-14 h-14 bg-sky-400/10 rounded-2xl rotate-12 animate-float-slow" />
+        <div className="hidden lg:block absolute bottom-20 right-[12%] w-18 h-18 bg-sky-400/10 rounded-full animate-float-medium" />
+        <div className="hidden lg:block absolute top-32 right-[30%] w-10 h-10 bg-cyan-400/10 rounded-xl rotate-45 animate-float-fast" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
@@ -120,7 +120,7 @@ export default function ClientContent() {
             </div>
 
             {/* Headline — white + bright gold (nl-dark-hero tokens) */}
-            <h1 className="text-[1.8rem] sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.15] animate-fade-in-up animation-delay-100 drop-shadow-[0_2px_18px_rgba(12,23,18,0.45)]">
+            <h1 className="text-[1.8rem] sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight leading-[1.15] animate-fade-in-up animation-delay-100 drop-shadow-[0_2px_18px_rgba(10, 17, 40,0.45)]">
               <span className="gradient-text">{tr(pageText.hero.title1a)} {tr(pageText.hero.title1b)}</span>
               <br />
               <span className="gradient-text-amber">{tr(pageText.hero.title2a)} {tr(pageText.hero.title2b)}</span>
@@ -143,9 +143,9 @@ export default function ClientContent() {
                 return (
                   <div
                     key={benefit.text}
-                    className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-[#E8C97E]/25 hover:border-[#E8C97E]/50 transition-colors"
+                    className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-[#A5D8FF]/25 hover:border-[#A5D8FF]/50 transition-colors"
                   >
-                    <BIcon className="w-3.5 h-3.5 text-[#E8C97E] shrink-0" />
+                    <BIcon className="w-3.5 h-3.5 text-[#A5D8FF] shrink-0" />
                     <span className="text-xs sm:text-sm font-semibold text-white">
                       {benefit.text}
                     </span>
@@ -165,7 +165,7 @@ export default function ClientContent() {
                   <p className="text-xl sm:text-3xl font-bold text-white counter-glow">
                     {stat.value}
                   </p>
-                  <p className="text-[10px] sm:text-sm text-[#E8C97E]/75 mt-0.5">{stat.label}</p>
+                  <p className="text-[10px] sm:text-sm text-[#A5D8FF]/75 mt-0.5">{stat.label}</p>
                 </div>
               ))}
             </div>
@@ -184,7 +184,7 @@ export default function ClientContent() {
       <section className="py-12 sm:py-20 bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14 animate-fade-in-up">
-            <Badge className="mb-4 bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/50 dark:text-amber-300 dark:border-amber-800 rounded-full px-4 py-1">
+            <Badge className="mb-4 bg-sky-50 text-[#1245C7] border-sky-200 dark:bg-sky-950/50 dark:text-sky-300 dark:border-sky-800 rounded-full px-4 py-1">
               <Sparkles className="w-3.5 h-3.5 mr-1" />
               {tr(pageText.categories.badge)}
             </Badge>
@@ -211,7 +211,7 @@ export default function ClientContent() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto animate-fade-in-up">
             <div className="flex items-center justify-center gap-2 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0C6B4F] to-[#094A36] flex items-center justify-center shadow-lg shadow-[#094A36]/25">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#1D5CFF] to-[#0A2E8C] flex items-center justify-center shadow-lg shadow-[#0A2E8C]/25">
                 <Shield className="w-5 h-5 text-white" />
               </div>
             </div>
@@ -252,7 +252,7 @@ export default function ClientContent() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mx-auto">
             <div className="glass-card p-6 sm:p-8 rounded-2xl sm:rounded-3xl text-center hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300">
-              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-500 to-orange-500 flex items-center justify-center mx-auto mb-4 shadow-lg shadow-amber-500/20">
+              <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#1D5CFF] to-[#38BDF8] flex items-center justify-center mx-auto mb-4 shadow-lg shadow-[#1D5CFF]/25">
                 <Shield className="w-7 h-7 text-white" />
               </div>
               <h3 className="text-lg font-bold text-foreground mb-2 gradient-text">

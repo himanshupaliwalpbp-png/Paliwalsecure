@@ -123,12 +123,12 @@ export default function InsuranceStorySection() {
       className="relative py-12 sm:py-16 lg:py-24 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #0F1D30 0%, #06140E 50%, #060B1E 100%)'
-          : 'linear-gradient(180deg, #EFF6F1 0%, #FAFAF8 50%, #F5F4F0 100%)',
+          ? 'linear-gradient(180deg, #0F1D30 0%, #060D1F 50%, #060B1E 100%)'
+          : 'linear-gradient(180deg, #EFF1F6 0%, #FAFBFE 50%, #EEF1F7 100%)',
       }}
     >
       {/* Background decorations */}
-      <div className="absolute top-0 -left-40 w-80 h-80 bg-[#C98A1C]/[0.03] rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 -left-40 w-80 h-80 bg-[#38BDF8]/[0.03] rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 -right-40 w-80 h-80 bg-[#162D5A]/[0.05] rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -143,13 +143,13 @@ export default function InsuranceStorySection() {
             <Instagram className="w-3.5 h-3.5 mr-1.5" />
             {t('stories.badge')}
           </Badge>
-          <h2 className={`text-2xl sm:text-3xl lg:text-5xl font-extrabold tracking-tight ${isDark ? 'text-white' : 'text-[#06140E]'} leading-tight`}>
+          <h2 className={`text-2xl sm:text-3xl lg:text-5xl font-extrabold tracking-tight ${isDark ? 'text-white' : 'text-[#060D1F]'} leading-tight`}>
             <span className="gradient-text-universal">
               &quot;{t('stories.heading1')}&quot;
             </span>{' '}
             — {t('stories.heading2')}
           </h2>
-          <p className={`mt-3 text-sm sm:text-base ${isDark ? 'text-white/80' : 'text-[#1A1A2E]/75'} max-w-2xl mx-auto leading-relaxed`}>
+          <p className={`mt-3 text-sm sm:text-base ${isDark ? 'text-white/80' : 'text-[#101B38]/75'} max-w-2xl mx-auto leading-relaxed`}>
             {t('stories.description')}
           </p>
         </motion.div>
@@ -159,16 +159,16 @@ export default function InsuranceStorySection() {
           {/* Scroll buttons */}
           <button
             onClick={scrollLeft}
-            className="hidden sm:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 items-center justify-center rounded-full border border-[#C98A1C]/30 text-[#C98A1C] hover:bg-[#C98A1C]/10 transition-all -translate-x-2"
-            style={{ background: isDark ? 'rgba(8,26,19,0.9)' : 'rgba(255,255,255,0.9)' }}
+            className="hidden sm:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 items-center justify-center rounded-full border border-[#38BDF8]/30 text-[#38BDF8] hover:bg-[#38BDF8]/10 transition-all -translate-x-2"
+            style={{ background: isDark ? 'rgba(8, 13, 26,0.9)' : 'rgba(255,255,255,0.9)' }}
             aria-label="Scroll left"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
           <button
             onClick={scrollRight}
-            className="hidden sm:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 items-center justify-center rounded-full border border-[#C98A1C]/30 text-[#C98A1C] hover:bg-[#C98A1C]/10 transition-all translate-x-2"
-            style={{ background: isDark ? 'rgba(8,26,19,0.9)' : 'rgba(255,255,255,0.9)' }}
+            className="hidden sm:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 items-center justify-center rounded-full border border-[#38BDF8]/30 text-[#38BDF8] hover:bg-[#38BDF8]/10 transition-all translate-x-2"
+            style={{ background: isDark ? 'rgba(8, 13, 26,0.9)' : 'rgba(255,255,255,0.9)' }}
             aria-label="Scroll right"
           >
             <ChevronRight className="w-5 h-5" />
@@ -190,7 +190,7 @@ export default function InsuranceStorySection() {
                 onClick={() => openStory(story.id)}
               >
                 <div
-                  className={`relative rounded-2xl overflow-hidden border border-[rgba(201,138,28,0.2)] hover:border-[#C98A1C]/50 transition-all duration-300 group-hover:shadow-xl group-hover:shadow-[#C98A1C]/10 ${isDark ? 'bg-white/[0.04]' : 'bg-white'} backdrop-blur-sm lg:backdrop-blur-[12px]`}
+                  className={`relative rounded-2xl overflow-hidden border border-[rgba(56, 189, 248,0.2)] hover:border-[#38BDF8]/50 transition-all duration-300 group-hover:shadow-xl group-hover:shadow-[#38BDF8]/10 ${isDark ? 'bg-white/[0.04]' : 'bg-white'} backdrop-blur-sm lg:backdrop-blur-[12px]`}
                 >
                   {/* Story Image */}
                   <div className="relative h-[300px] sm:h-[340px] overflow-hidden">
@@ -203,7 +203,7 @@ export default function InsuranceStorySection() {
                     <div className="absolute inset-0 bg-gradient-to-t from-[#060B1E] via-[#060B1E]/40 to-transparent opacity-90" />
 
                     {/* Story number badge */}
-                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-[#060B1E]/80 border border-[#C98A1C]/30 text-[10px] font-bold text-[#C98A1C]">
+                    <div className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-[#060B1E]/80 border border-[#38BDF8]/30 text-[10px] font-bold text-[#38BDF8]">
                       {story.id}/{stories.length}
                     </div>
 
@@ -225,12 +225,12 @@ export default function InsuranceStorySection() {
                   </div>
 
                   {/* Bottom action bar */}
-                  <div className="flex items-center justify-between px-3 py-2 border-t border-[#C98A1C]/10">
+                  <div className="flex items-center justify-between px-3 py-2 border-t border-[#38BDF8]/10">
                     <div className="flex items-center gap-2">
                       <span className="text-[10px] text-white/50 font-medium">{t('stories.tapToRead')}</span>
                     </div>
                     <div className="flex items-center gap-1.5">
-                      <ExternalLink className="w-3 h-3 text-[#C98A1C]/60" />
+                      <ExternalLink className="w-3 h-3 text-[#38BDF8]/60" />
                     </div>
                   </div>
                 </div>
@@ -248,15 +248,15 @@ export default function InsuranceStorySection() {
         >
           {[
             { icon: AlertTriangle, label: t('stories.stat.mistakes'), value: t('stories.stat.realStories'), color: 'text-red-400' },
-            { icon: Banknote, label: t('stories.stat.loss'), value: t('stories.stat.lossAmount'), color: 'text-[#C98A1C]' },
+            { icon: Banknote, label: t('stories.stat.loss'), value: t('stories.stat.lossAmount'), color: 'text-[#38BDF8]' },
             { icon: ShieldCheck, label: t('stories.stat.saved'), value: t('stories.stat.coveragePercent'), color: 'text-emerald-400' },
-            { icon: Heart, label: t('stories.stat.trusted'), value: t('stories.stat.familiesCount'), color: 'text-[#C98A1C]' },
+            { icon: Heart, label: t('stories.stat.trusted'), value: t('stories.stat.familiesCount'), color: 'text-[#38BDF8]' },
           ].map((stat) => {
             const StatIcon = stat.icon;
             return (
               <div
                 key={stat.label}
-                className="rounded-xl p-3 sm:p-4 text-center border border-[rgba(201,138,28,0.12)]"
+                className="rounded-xl p-3 sm:p-4 text-center border border-[rgba(56, 189, 248,0.12)]"
                 style={{
                   background: isDark ? 'rgba(255,255,255,0.03)' : 'rgba(255,255,255,0.7)',
                 }}
@@ -326,9 +326,9 @@ export default function InsuranceStorySection() {
               animate={{ scale: 1, y: 0, opacity: 1 }}
               exit={{ scale: 0.9, y: 20, opacity: 0 }}
               transition={{ type: 'spring', stiffness: 300, damping: 25 }}
-              className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl border border-[#C98A1C]/25 shadow-2xl"
+              className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl border border-[#38BDF8]/25 shadow-2xl"
               style={{
-                background: 'linear-gradient(180deg, #0F1D30 0%, #06140E 100%)',
+                background: 'linear-gradient(180deg, #0F1D30 0%, #060D1F 100%)',
                 scrollbarWidth: 'thin',
               }}
               onClick={(e) => e.stopPropagation()}
@@ -336,7 +336,7 @@ export default function InsuranceStorySection() {
               {/* Close button */}
               <button
                 onClick={closeStory}
-                className="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-[#060B1E]/80 border border-[#C98A1C]/30 flex items-center justify-center text-white/70 hover:text-white transition-colors"
+                className="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-[#060B1E]/80 border border-[#38BDF8]/30 flex items-center justify-center text-white/70 hover:text-white transition-colors"
                 aria-label="Close story"
               >
                 <X className="w-4 h-4" />
@@ -349,10 +349,10 @@ export default function InsuranceStorySection() {
                   alt={st(currentStory.id, 'tagline')}
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#06140E] via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#060D1F] via-transparent to-transparent" />
 
                 {/* Story number */}
-                <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#060B1E]/80 border border-[#C98A1C]/30 text-xs font-bold text-[#C98A1C]">
+                <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#060B1E]/80 border border-[#38BDF8]/30 text-xs font-bold text-[#38BDF8]">
                   {currentStory.id}/{stories.length}
                 </div>
 
@@ -363,9 +363,9 @@ export default function InsuranceStorySection() {
                       key={s.id}
                       className={`h-[2px] rounded-full transition-all duration-300 ${
                         s.id === currentStory.id
-                          ? 'w-8 bg-[#C98A1C]'
+                          ? 'w-8 bg-[#38BDF8]'
                           : s.id < currentStory.id
-                            ? 'w-6 bg-[#C98A1C]/60'
+                            ? 'w-6 bg-[#38BDF8]/60'
                             : 'w-6 bg-white/20'
                       }`}
                     />
@@ -380,15 +380,15 @@ export default function InsuranceStorySection() {
                   <h3 className="text-lg sm:text-xl font-bold text-white leading-tight">
                     {st(currentStory.id, 'tagline')}
                   </h3>
-                  <p className="text-sm text-[#C98A1C] mt-1 font-medium">{st(currentStory.id, 'subtitle')}</p>
+                  <p className="text-sm text-[#38BDF8] mt-1 font-medium">{st(currentStory.id, 'subtitle')}</p>
                 </div>
 
                 {/* Story narrative */}
                 <div
-                  className="rounded-xl p-4 border border-[#C98A1C]/15"
+                  className="rounded-xl p-4 border border-[#38BDF8]/15"
                   style={{ background: 'rgba(255,255,255,0.04)' }}
                 >
-                  <h4 className="text-sm font-bold text-[#C98A1C] mb-2 flex items-center gap-2">
+                  <h4 className="text-sm font-bold text-[#38BDF8] mb-2 flex items-center gap-2">
                     <TrendingUp className="w-4 h-4" />
                     {st(currentStory.id, 'title')}
                   </h4>
@@ -402,7 +402,7 @@ export default function InsuranceStorySection() {
                   {/* Why Buy */}
                   <div
                     className="rounded-xl p-3 sm:p-4 border border-emerald-500/20"
-                    style={{ background: 'rgba(16,185,129,0.06)' }}
+                    style={{ background: 'rgba(16, 61, 185,0.06)' }}
                   >
                     <div className="flex items-center gap-2 mb-1.5">
                       <ShieldCheck className="w-4 h-4 text-emerald-400" />
@@ -425,19 +425,19 @@ export default function InsuranceStorySection() {
 
                   {/* Where Used */}
                   <div
-                    className="rounded-xl p-3 sm:p-4 border border-[#C98A1C]/20"
-                    style={{ background: 'rgba(201,138,28,0.06)' }}
+                    className="rounded-xl p-3 sm:p-4 border border-[#38BDF8]/20"
+                    style={{ background: 'rgba(56, 189, 248,0.06)' }}
                   >
                     <div className="flex items-center gap-2 mb-1.5">
-                      <Car className="w-4 h-4 text-[#C98A1C]" />
-                      <h5 className="text-xs font-bold text-[#C98A1C] uppercase tracking-wider">{t('stories.modal.whereUsed')}</h5>
+                      <Car className="w-4 h-4 text-[#38BDF8]" />
+                      <h5 className="text-xs font-bold text-[#38BDF8] uppercase tracking-wider">{t('stories.modal.whereUsed')}</h5>
                     </div>
                     <p className="text-sm text-white/85 leading-relaxed">{st(currentStory.id, 'whereUsed')}</p>
                   </div>
                 </div>
 
                 {/* Navigation + CTA */}
-                <div className="flex items-center justify-between pt-2 border-t border-[#C98A1C]/10">
+                <div className="flex items-center justify-between pt-2 border-t border-[#38BDF8]/10">
                   <div className="flex gap-2">
                     <Button
                       variant="ghost"

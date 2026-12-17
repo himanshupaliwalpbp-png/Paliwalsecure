@@ -40,15 +40,15 @@ const TYPE_LABELS: Record<string, string> = {
 const TYPE_COLORS: Record<string, string> = {
   article: '#0891b2',
   blog: '#0891b2',
-  compare: '#0d9488',
+  compare: '#0891B2',
   city: '#0284c7',
   vehicle: '#059669',
   product: '#7c3aed',
   calculator: '#db2777',
-  ai: '#0C6B4F',
+  ai: '#1D5CFF',
   knowledge: '#9333ea',
   claim: '#dc2626',
-  news: '#ea580c',
+  news: '#1293E4',
   default: '#0891b2',
 };
 
@@ -126,7 +126,7 @@ export async function GET(request: NextRequest) {
               width: '300px',
               height: '300px',
               borderRadius: '50%',
-              background: '#0d9488',
+              background: '#0891B2',
               opacity: 0.06,
             }}
           />
@@ -139,7 +139,7 @@ export async function GET(request: NextRequest) {
               left: 0,
               right: 0,
               height: '6px',
-              background: `linear-gradient(90deg, ${accentColor}, #0d9488, ${accentColor})`,
+              background: `linear-gradient(90deg, ${accentColor}, #0891B2, ${accentColor})`,
             }}
           />
 
@@ -159,7 +159,7 @@ export async function GET(request: NextRequest) {
                   width: '56px',
                   height: '56px',
                   borderRadius: '12px',
-                  background: `linear-gradient(135deg, ${accentColor}, #0d9488)`,
+                  background: `linear-gradient(135deg, ${accentColor}, #0891B2)`,
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -255,7 +255,7 @@ export async function GET(request: NextRequest) {
                       width: '40px',
                       height: '40px',
                       borderRadius: '50%',
-                      background: `linear-gradient(135deg, ${accentColor}, #0d9488)`,
+                      background: `linear-gradient(135deg, ${accentColor}, #0891B2)`,
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',

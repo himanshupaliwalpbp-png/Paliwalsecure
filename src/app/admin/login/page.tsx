@@ -129,43 +129,43 @@ export default function AdminLoginPage() {
 
   // ── Shared warm-glass input classes (SAFFRON DAWN) ──────────────────────────
   const inputCls =
-    "bg-white/5 border-[#E8C97E]/25 text-white placeholder:text-[#E8C97E]/40 focus-visible:border-[#E8C97E]/60 focus-visible:ring-[#E8C97E]/25 h-11";
+    "bg-white/5 border-[#A5D8FF]/25 text-white placeholder:text-[#A5D8FF]/40 focus-visible:border-[#A5D8FF]/60 focus-visible:ring-[#A5D8FF]/25 h-11";
 
   // ── MFA Verification Step ───────────────────────────────────────────────────
   if (mfaRequired) {
     return (
-      <div className="min-h-screen relative overflow-hidden bg-[#06140E] flex items-center justify-center px-4 py-8">
+      <div className="min-h-screen relative overflow-hidden bg-[#060D1F] flex items-center justify-center px-4 py-8">
         {/* Warm background composition */}
         <div aria-hidden className="absolute inset-0 pointer-events-none">
-          <div className="absolute inset-0 bg-[linear-gradient(135deg,#06140E_0%,#094A36_55%,#0C1712_100%)] opacity-80" />
-          <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#0C6B4F]/25 blur-3xl" />
-          <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#C98A1C]/20 blur-3xl" />
+          <div className="absolute inset-0 bg-[linear-gradient(135deg,#060D1F_0%,#0A2E8C_55%,#0A1128_100%)] opacity-80" />
+          <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#1D5CFF]/25 blur-3xl" />
+          <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#38BDF8]/20 blur-3xl" />
         </div>
 
         <div className="relative w-full max-w-md">
-          <div className="bg-[#0C1712]/80 backdrop-blur-xl border border-[#E8C97E]/25 rounded-2xl shadow-2xl p-8">
+          <div className="bg-[#0A1128]/80 backdrop-blur-xl border border-[#A5D8FF]/25 rounded-2xl shadow-2xl p-8">
             {/* Logo & Heading */}
             <div className="flex flex-col items-center mb-8">
-              <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#E8C97E] to-[#C98A1C] flex items-center justify-center shadow-lg shadow-[#C98A1C]/30 mb-4">
-                <Key className="w-8 h-8 text-[#06140E]" />
+              <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#A5D8FF] to-[#38BDF8] flex items-center justify-center shadow-lg shadow-[#38BDF8]/30 mb-4">
+                <Key className="w-8 h-8 text-[#060D1F]" />
               </div>
               <h1 className="text-2xl font-bold text-white tracking-tight">
                 Two-Factor Authentication
               </h1>
-              <p className="text-[#E8C97E]/70 text-sm mt-1">
+              <p className="text-[#A5D8FF]/70 text-sm mt-1">
                 Authenticator app se 6-digit code daalein
               </p>
             </div>
 
             {/* User info */}
             {mfaUser && (
-              <div className="mb-6 flex items-center gap-3 bg-white/5 border border-[#E8C97E]/15 rounded-lg p-3">
-                <div className="w-8 h-8 rounded-full bg-[#C98A1C]/25 flex items-center justify-center">
-                  <Shield className="w-4 h-4 text-[#E8C97E]" />
+              <div className="mb-6 flex items-center gap-3 bg-white/5 border border-[#A5D8FF]/15 rounded-lg p-3">
+                <div className="w-8 h-8 rounded-full bg-[#38BDF8]/25 flex items-center justify-center">
+                  <Shield className="w-4 h-4 text-[#A5D8FF]" />
                 </div>
                 <div>
                   <p className="text-sm text-white font-medium">{mfaUser.name}</p>
-                  <p className="text-xs text-[#E8C97E]/50">{mfaUser.email}</p>
+                  <p className="text-xs text-[#A5D8FF]/50">{mfaUser.email}</p>
                 </div>
               </div>
             )}
@@ -181,7 +181,7 @@ export default function AdminLoginPage() {
             {/* MFA Form */}
             <form onSubmit={handleMfaSubmit} className="space-y-5">
               <div className="space-y-2">
-                <Label htmlFor="totpCode" className="text-[#F7E8B8] text-sm font-medium">
+                <Label htmlFor="totpCode" className="text-[#D6EBFF] text-sm font-medium">
                   Verification Code
                 </Label>
                 <Input
@@ -196,7 +196,7 @@ export default function AdminLoginPage() {
                     const val = e.target.value.replace(/\D/g, "").slice(0, 6);
                     setTotpCode(val);
                   }}
-                  className="text-center text-2xl tracking-[0.5em] font-mono bg-white/5 border-[#E8C97E]/25 text-white placeholder:text-[#E8C97E]/40 focus-visible:border-[#E8C97E]/60 focus-visible:ring-[#E8C97E]/25 h-14"
+                  className="text-center text-2xl tracking-[0.5em] font-mono bg-white/5 border-[#A5D8FF]/25 text-white placeholder:text-[#A5D8FF]/40 focus-visible:border-[#A5D8FF]/60 focus-visible:ring-[#A5D8FF]/25 h-14"
                   required
                   autoComplete="one-time-code"
                   disabled={isMfaSubmitting}
@@ -207,7 +207,7 @@ export default function AdminLoginPage() {
               <Button
                 type="submit"
                 disabled={isMfaSubmitting || totpCode.length !== 6}
-                className="w-full h-11 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#0C6B4F] text-[#06140E] font-bold shadow-lg shadow-[#C98A1C]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full h-11 bg-gradient-to-r from-[#A5D8FF] to-[#38BDF8] hover:from-[#8AC9F0] hover:to-[#1D5CFF] text-[#060D1F] font-bold shadow-lg shadow-[#38BDF8]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {isMfaSubmitting ? (
                   <>
@@ -233,20 +233,20 @@ export default function AdminLoginPage() {
                   setTotpCode("");
                   setMfaError("");
                 }}
-                className="text-[#E8C97E]/60 text-xs hover:text-[#E8C97E] transition-colors underline cursor-pointer"
+                className="text-[#A5D8FF]/60 text-xs hover:text-[#A5D8FF] transition-colors underline cursor-pointer"
               >
                 Back to login
               </button>
             </div>
 
             <div className="mt-4 text-center">
-              <p className="text-[#E8C97E]/40 text-xs">
+              <p className="text-[#A5D8FF]/40 text-xs">
                 Open your authenticator app to get the 6-digit code
               </p>
             </div>
           </div>
 
-          <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-3/4 h-8 bg-[#C98A1C]/25 rounded-full blur-2xl" />
+          <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-3/4 h-8 bg-[#38BDF8]/25 rounded-full blur-2xl" />
         </div>
       </div>
     );
@@ -255,31 +255,31 @@ export default function AdminLoginPage() {
   // ── Owner Recovery Mode ─────────────────────────────────────────────────────
   if (recoveryMode) {
     return (
-      <div className="min-h-screen relative overflow-hidden bg-[#06140E] flex items-center justify-center px-4 py-8">
+      <div className="min-h-screen relative overflow-hidden bg-[#060D1F] flex items-center justify-center px-4 py-8">
         <div aria-hidden className="absolute inset-0 pointer-events-none">
-          <div className="absolute inset-0 bg-[linear-gradient(135deg,#06140E_0%,#094A36_55%,#0C1712_100%)] opacity-80" />
-          <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#0C6B4F]/25 blur-3xl" />
-          <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#C98A1C]/20 blur-3xl" />
+          <div className="absolute inset-0 bg-[linear-gradient(135deg,#060D1F_0%,#0A2E8C_55%,#0A1128_100%)] opacity-80" />
+          <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#1D5CFF]/25 blur-3xl" />
+          <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#38BDF8]/20 blur-3xl" />
         </div>
 
         <div className="relative w-full max-w-md">
-          <div className="bg-[#0C1712]/80 backdrop-blur-xl border border-[#E8C97E]/25 rounded-2xl shadow-2xl p-8">
+          <div className="bg-[#0A1128]/80 backdrop-blur-xl border border-[#A5D8FF]/25 rounded-2xl shadow-2xl p-8">
             {/* Gold top edge */}
-            <div className="absolute top-0 left-8 right-8 h-px bg-gradient-to-r from-transparent via-[#C98A1C]/70 to-transparent rounded-full" />
+            <div className="absolute top-0 left-8 right-8 h-px bg-gradient-to-r from-transparent via-[#38BDF8]/70 to-transparent rounded-full" />
 
             <div className="flex flex-col items-center mb-8">
-              <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#E8C97E] to-[#C98A1C] flex items-center justify-center shadow-lg shadow-[#C98A1C]/30 mb-4">
-                <Key className="w-8 h-8 text-[#06140E]" />
+              <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#A5D8FF] to-[#38BDF8] flex items-center justify-center shadow-lg shadow-[#38BDF8]/30 mb-4">
+                <Key className="w-8 h-8 text-[#060D1F]" />
               </div>
               <h1 className="text-2xl font-bold text-white tracking-tight">Owner Recovery</h1>
-              <p className="text-[#E8C97E]/70 text-sm mt-1">
+              <p className="text-[#A5D8FF]/70 text-sm mt-1">
                 Naya admin password set karein — recovery code se
               </p>
             </div>
 
             {recoveryNotice && (
-              <div className="mb-6 bg-[#C98A1C]/15 border border-[#E8C97E]/40 rounded-lg p-3 text-sm text-[#F7E8B8] flex items-center gap-2">
-                <ShieldCheck className="w-4 h-4 shrink-0 text-[#E8C97E]" />
+              <div className="mb-6 bg-[#38BDF8]/15 border border-[#A5D8FF]/40 rounded-lg p-3 text-sm text-[#D6EBFF] flex items-center gap-2">
+                <ShieldCheck className="w-4 h-4 shrink-0 text-[#A5D8FF]" />
                 {recoveryNotice}
               </div>
             )}
@@ -293,11 +293,11 @@ export default function AdminLoginPage() {
 
             <form onSubmit={handleRecoverySubmit} className="space-y-5">
               <div className="space-y-2">
-                <Label htmlFor="recoveryCode" className="text-[#F7E8B8] text-sm font-medium">
+                <Label htmlFor="recoveryCode" className="text-[#D6EBFF] text-sm font-medium">
                   Recovery Code
                 </Label>
                 <div className="relative">
-                  <Key className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#E8C97E]/60" />
+                  <Key className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A5D8FF]/60" />
                   <Input
                     id="recoveryCode"
                     type="text"
@@ -310,17 +310,17 @@ export default function AdminLoginPage() {
                     autoComplete="off"
                   />
                 </div>
-                <p className="text-xs text-[#E8C97E]/50">
-                  Account: <strong className="text-[#F7E8B8]">{OWNER_EMAIL}</strong> (owner)
+                <p className="text-xs text-[#A5D8FF]/50">
+                  Account: <strong className="text-[#D6EBFF]">{OWNER_EMAIL}</strong> (owner)
                 </p>
               </div>
 
               <div className="space-y-2">
-                <Label htmlFor="newPassword" className="text-[#F7E8B8] text-sm font-medium">
+                <Label htmlFor="newPassword" className="text-[#D6EBFF] text-sm font-medium">
                   New Password
                 </Label>
                 <div className="relative">
-                  <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#E8C97E]/60" />
+                  <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A5D8FF]/60" />
                   <Input
                     id="newPassword"
                     type={showNewPassword ? "text" : "password"}
@@ -335,7 +335,7 @@ export default function AdminLoginPage() {
                   <button
                     type="button"
                     onClick={() => setShowNewPassword(!showNewPassword)}
-                    className="absolute right-3 top-1/2 -translate-y-1/2 text-[#E8C97E]/60 hover:text-[#E8C97E] transition-colors"
+                    className="absolute right-3 top-1/2 -translate-y-1/2 text-[#A5D8FF]/60 hover:text-[#A5D8FF] transition-colors"
                     tabIndex={-1}
                   >
                     {showNewPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -346,7 +346,7 @@ export default function AdminLoginPage() {
               <Button
                 type="submit"
                 disabled={recoverySubmitting}
-                className="w-full h-11 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#0C6B4F] text-[#06140E] font-bold shadow-lg shadow-[#C98A1C]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full h-11 bg-gradient-to-r from-[#A5D8FF] to-[#38BDF8] hover:from-[#8AC9F0] hover:to-[#1D5CFF] text-[#060D1F] font-bold shadow-lg shadow-[#38BDF8]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {recoverySubmitting ? (
                   <>
@@ -367,14 +367,14 @@ export default function AdminLoginPage() {
                   setRecoveryError("");
                   setRecoveryNotice("");
                 }}
-                className="text-[#E8C97E]/60 text-xs hover:text-[#E8C97E] transition-colors underline cursor-pointer"
+                className="text-[#A5D8FF]/60 text-xs hover:text-[#A5D8FF] transition-colors underline cursor-pointer"
               >
                 Back to login
               </button>
             </div>
           </div>
 
-          <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-3/4 h-8 bg-[#C98A1C]/25 rounded-full blur-2xl" />
+          <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-3/4 h-8 bg-[#38BDF8]/25 rounded-full blur-2xl" />
         </div>
       </div>
     );
@@ -382,27 +382,27 @@ export default function AdminLoginPage() {
 
   // ── Regular Login Form ──────────────────────────────────────────────────────
   return (
-    <div className="min-h-screen relative overflow-hidden bg-[#06140E] flex items-center justify-center px-4 py-8">
+    <div className="min-h-screen relative overflow-hidden bg-[#060D1F] flex items-center justify-center px-4 py-8">
       {/* Warm background composition — SAFFRON DAWN */}
       <div aria-hidden className="absolute inset-0 pointer-events-none">
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,#06140E_0%,#094A36_55%,#0C1712_100%)] opacity-80" />
-        <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#0C6B4F]/25 blur-3xl" />
-        <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#C98A1C]/20 blur-3xl" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[34rem] h-[34rem] rounded-full bg-[#094A36]/15 blur-3xl" />
+        <div className="absolute inset-0 bg-[linear-gradient(135deg,#060D1F_0%,#0A2E8C_55%,#0A1128_100%)] opacity-80" />
+        <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-[#1D5CFF]/25 blur-3xl" />
+        <div className="absolute -bottom-40 -left-40 w-96 h-96 rounded-full bg-[#38BDF8]/20 blur-3xl" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[34rem] h-[34rem] rounded-full bg-[#0A2E8C]/15 blur-3xl" />
       </div>
 
       <div className="relative w-full max-w-md">
-        <div className="relative bg-[#0C1712]/80 backdrop-blur-xl border border-[#E8C97E]/25 rounded-2xl shadow-2xl p-8 overflow-hidden">
+        <div className="relative bg-[#0A1128]/80 backdrop-blur-xl border border-[#A5D8FF]/25 rounded-2xl shadow-2xl p-8 overflow-hidden">
           {/* Gold top edge — lit from above */}
-          <div className="absolute top-0 left-8 right-8 h-px bg-gradient-to-r from-transparent via-[#C98A1C]/70 to-transparent rounded-full" />
+          <div className="absolute top-0 left-8 right-8 h-px bg-gradient-to-r from-transparent via-[#38BDF8]/70 to-transparent rounded-full" />
 
           {/* Logo & Heading */}
           <div className="flex flex-col items-center mb-8">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#E8C97E] to-[#C98A1C] flex items-center justify-center shadow-lg shadow-[#C98A1C]/30 mb-4">
-              <ShieldCheck className="w-8 h-8 text-[#06140E]" />
+            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#A5D8FF] to-[#38BDF8] flex items-center justify-center shadow-lg shadow-[#38BDF8]/30 mb-4">
+              <ShieldCheck className="w-8 h-8 text-[#060D1F]" />
             </div>
             <h1 className="text-2xl font-bold text-white tracking-tight">Paliwal Secure</h1>
-            <p className="text-[#E8C97E] text-sm mt-1 tracking-[0.14em] uppercase font-semibold">
+            <p className="text-[#A5D8FF] text-sm mt-1 tracking-[0.14em] uppercase font-semibold">
               Admin Console
             </p>
           </div>
@@ -419,11 +419,11 @@ export default function AdminLoginPage() {
           <form onSubmit={handleSubmit} className="space-y-5">
             {/* Email Field */}
             <div className="space-y-2">
-              <Label htmlFor="email" className="text-[#F7E8B8] text-sm font-medium">
+              <Label htmlFor="email" className="text-[#D6EBFF] text-sm font-medium">
                 Email Address
               </Label>
               <div className="relative">
-                <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#E8C97E]/60" />
+                <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A5D8FF]/60" />
                 <Input
                   id="email"
                   type="email"
@@ -440,11 +440,11 @@ export default function AdminLoginPage() {
 
             {/* Password Field */}
             <div className="space-y-2">
-              <Label htmlFor="password" className="text-[#F7E8B8] text-sm font-medium">
+              <Label htmlFor="password" className="text-[#D6EBFF] text-sm font-medium">
                 Password
               </Label>
               <div className="relative">
-                <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#E8C97E]/60" />
+                <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[#A5D8FF]/60" />
                 <Input
                   id="password"
                   type={showPassword ? "text" : "password"}
@@ -459,7 +459,7 @@ export default function AdminLoginPage() {
                 <button
                   type="button"
                   onClick={() => setShowPassword(!showPassword)}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-[#E8C97E]/60 hover:text-[#E8C97E] transition-colors"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-[#A5D8FF]/60 hover:text-[#A5D8FF] transition-colors"
                   tabIndex={-1}
                 >
                   {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -471,7 +471,7 @@ export default function AdminLoginPage() {
             <Button
               type="submit"
               disabled={isSubmitting || isLoading}
-              className="w-full h-11 bg-gradient-to-r from-[#E8C97E] to-[#C98A1C] hover:from-[#F0D48A] hover:to-[#0C6B4F] text-[#06140E] font-bold shadow-lg shadow-[#C98A1C]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full h-11 bg-gradient-to-r from-[#A5D8FF] to-[#38BDF8] hover:from-[#8AC9F0] hover:to-[#1D5CFF] text-[#060D1F] font-bold shadow-lg shadow-[#38BDF8]/25 transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {isSubmitting ? (
                 <>
@@ -489,21 +489,21 @@ export default function AdminLoginPage() {
             <button
               type="button"
               onClick={() => setRecoveryMode(true)}
-              className="text-[#E8C97E]/60 text-xs hover:text-[#E8C97E] transition-colors underline cursor-pointer"
+              className="text-[#A5D8FF]/60 text-xs hover:text-[#A5D8FF] transition-colors underline cursor-pointer"
             >
               Password bhool gaye? Owner Recovery
             </button>
           </div>
 
           {/* Footer */}
-          <div className="mt-6 pt-5 border-t border-[#E8C97E]/10 text-center">
-            <p className="text-[#E8C97E]/40 text-xs">
+          <div className="mt-6 pt-5 border-t border-[#A5D8FF]/10 text-center">
+            <p className="text-[#A5D8FF]/40 text-xs">
               Protected admin area · IRDAI POSP IP429834 · Paliwal Secure
             </p>
           </div>
         </div>
 
-        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-3/4 h-8 bg-[#C98A1C]/25 rounded-full blur-2xl" />
+        <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-3/4 h-8 bg-[#38BDF8]/25 rounded-full blur-2xl" />
       </div>
     </div>
   );

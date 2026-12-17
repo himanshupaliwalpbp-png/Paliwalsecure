@@ -44,7 +44,7 @@ export function ThemeToggle() {
           : 'linear-gradient(135deg, #DBEAFE 0%, #BFDBFE 50%, #93C5FD 100%)',
         boxShadow: isDark
           ? `0 4px 16px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.08), inset 0 1px 0 rgba(255,255,255,0.1), inset 0 -1px 0 rgba(0,0,0,0.2)`
-          : `0 4px 16px rgba(15,138,98,0.15), 0 0 0 1px rgba(15,138,98,0.1), inset 0 1px 0 rgba(255,255,255,0.8), inset 0 -1px 0 rgba(0,0,0,0.05)`,
+          : `0 4px 16px rgba(31, 122, 232,0.15), 0 0 0 1px rgba(31, 122, 232,0.1), inset 0 1px 0 rgba(255,255,255,0.8), inset 0 -1px 0 rgba(0,0,0,0.05)`,
         perspective: '200px',
       }}
       aria-label={`Switch to ${isDark ? 'light' : 'dark'} mode`}
@@ -54,7 +54,7 @@ export function ThemeToggle() {
         className="absolute inset-[2px] rounded-full"
         style={{
           background: isDark
-            ? 'radial-gradient(ellipse at 30% 30%, rgba(12,107,79,0.15) 0%, transparent 60%)'
+            ? 'radial-gradient(ellipse at 30% 30%, rgba(29, 92, 255,0.15) 0%, transparent 60%)'
             : 'radial-gradient(ellipse at 30% 30%, rgba(255,255,255,0.6) 0%, transparent 60%)',
         }}
       />
@@ -148,8 +148,8 @@ export function ThemeToggle() {
             transition={{ duration: 0.2 }}
             style={{
               boxShadow: isDark
-                ? '0 0 16px rgba(16,185,129,0.3), inset 0 0 8px rgba(16,185,129,0.1)'
-                : '0 0 16px rgba(15,138,98,0.2), inset 0 0 8px rgba(15,138,98,0.05)',
+                ? '0 0 16px rgba(16, 61, 185,0.3), inset 0 0 8px rgba(16, 61, 185,0.1)'
+                : '0 0 16px rgba(31, 122, 232,0.2), inset 0 0 8px rgba(31, 122, 232,0.05)',
             }}
           />
         )}
@@ -161,7 +161,7 @@ export function ThemeToggle() {
         style={{
           background: isDark
             ? 'linear-gradient(to top, rgba(0,0,0,0.2), transparent)'
-            : 'linear-gradient(to top, rgba(15,138,98,0.08), transparent)',
+            : 'linear-gradient(to top, rgba(31, 122, 232,0.08), transparent)',
         }}
       />
     </motion.button>

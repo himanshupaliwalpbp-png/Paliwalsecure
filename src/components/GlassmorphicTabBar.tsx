@@ -71,7 +71,7 @@ function TabButton({
       className={`
         relative flex flex-col items-center justify-center
         ${isMobile ? 'min-w-[64px] min-h-[56px] gap-1' : 'px-5 py-2.5 rounded-2xl gap-1.5'}
-        focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00A9A6]/50
+        focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0EA5E9]/50
         transition-all duration-300 group
       `}
       aria-label={item.label}
@@ -104,14 +104,14 @@ function TabButton({
                 className="absolute inset-0 -m-4 rounded-[16px]"
                 style={{
                   background: isDark
-                    ? 'linear-gradient(135deg, rgba(16,185,129,0.12) 0%, rgba(12,107,79,0.08) 50%, rgba(16,185,129,0.12) 100%)'
-                    : 'linear-gradient(135deg, rgba(9,74,54,0.06) 0%, rgba(12,107,79,0.04) 50%, rgba(9,74,54,0.06) 100%)',
+                    ? 'linear-gradient(135deg, rgba(16, 61, 185,0.12) 0%, rgba(29, 92, 255,0.08) 50%, rgba(16, 61, 185,0.12) 100%)'
+                    : 'linear-gradient(135deg, rgba(10, 46, 140,0.06) 0%, rgba(29, 92, 255,0.04) 50%, rgba(10, 46, 140,0.06) 100%)',
                   border: isDark
-                    ? '1px solid rgba(16,185,129,0.2)'
-                    : '1px solid rgba(9,74,54,0.12)',
+                    ? '1px solid rgba(16, 61, 185,0.2)'
+                    : '1px solid rgba(10, 46, 140,0.12)',
                   boxShadow: isDark
-                    ? `0 4px 16px rgba(16,185,129,0.15), 0 0 30px rgba(16,185,129,0.06), inset 0 1px 0 rgba(255,255,255,0.2)`
-                    : `0 2px 8px rgba(9,74,54,0.08), 0 0 0 1px rgba(9,74,54,0.04), inset 0 1px 0 rgba(255,255,255,0.5)`,
+                    ? `0 4px 16px rgba(16, 61, 185,0.15), 0 0 30px rgba(16, 61, 185,0.06), inset 0 1px 0 rgba(255,255,255,0.2)`
+                    : `0 2px 8px rgba(10, 46, 140,0.08), 0 0 0 1px rgba(10, 46, 140,0.04), inset 0 1px 0 rgba(255,255,255,0.5)`,
                   transform: 'translateZ(-10px)',
                   backdropFilter: 'blur(8px)',
                 }}
@@ -130,8 +130,8 @@ function TabButton({
                 className="absolute inset-0 -m-2.5 rounded-full"
                 style={{
                   background: isDark
-                    ? `conic-gradient(from 0deg, rgba(16,185,129,0.35), rgba(12,107,79,0.25), rgba(16,185,129,0.35))`
-                    : `conic-gradient(from 0deg, rgba(9,74,54,0.12), rgba(12,107,79,0.08), rgba(9,74,54,0.12))`,
+                    ? `conic-gradient(from 0deg, rgba(16, 61, 185,0.35), rgba(29, 92, 255,0.25), rgba(16, 61, 185,0.35))`
+                    : `conic-gradient(from 0deg, rgba(10, 46, 140,0.12), rgba(29, 92, 255,0.08), rgba(10, 46, 140,0.12))`,
                   filter: isDark ? 'blur(4px)' : 'blur(6px)',
                   animation: 'tabNeonSpin 3s linear infinite',
                 }}
@@ -158,8 +158,8 @@ function TabButton({
               transform: 'translateZ(5px)',
               boxShadow: isActive
                 ? isDark
-                  ? `0 4px 12px rgba(16,185,129,0.25), 0 0 20px rgba(16,185,129,0.1), inset 0 1px 0 rgba(255,255,255,0.3)`
-                  : `0 2px 8px rgba(9,74,54,0.15), inset 0 1px 0 rgba(255,255,255,0.5)`
+                  ? `0 4px 12px rgba(16, 61, 185,0.25), 0 0 20px rgba(16, 61, 185,0.1), inset 0 1px 0 rgba(255,255,255,0.3)`
+                  : `0 2px 8px rgba(10, 46, 140,0.15), inset 0 1px 0 rgba(255,255,255,0.5)`
                 : 'none',
             }}
           >
@@ -187,8 +187,8 @@ function TabButton({
                   width: isMobile ? '28px' : '20px',
                   height: '4px',
                   background: isDark
-                    ? 'radial-gradient(ellipse, rgba(16,185,129,0.25) 0%, transparent 70%)'
-                    : 'radial-gradient(ellipse, rgba(9,74,54,0.1) 0%, transparent 70%)',
+                    ? 'radial-gradient(ellipse, rgba(16, 61, 185,0.25) 0%, transparent 70%)'
+                    : 'radial-gradient(ellipse, rgba(10, 46, 140,0.1) 0%, transparent 70%)',
                   filter: 'blur(2px)',
                   transform: 'translateZ(-15px)',
                 }}
@@ -210,13 +210,13 @@ function TabButton({
           transition-colors duration-300
           ${isActive
             ? isDark
-              ? 'text-[#00D4D0]'
+              ? 'text-[#0039D4]'
               : 'text-blue-700'
             : 'text-slate-400 dark:text-slate-500 group-hover:text-slate-600 dark:group-hover:text-slate-300'
           }
         `}
         style={{
-          textShadow: isActive && isDark ? '0 0 12px rgba(16,185,129,0.5)' : 'none',
+          textShadow: isActive && isDark ? '0 0 12px rgba(16, 61, 185,0.5)' : 'none',
         }}
         animate={reduced ? {} : { opacity: isActive ? 1 : 0.5 }}
         transition={{ duration: 0.2 }}
@@ -281,8 +281,8 @@ export default function GlassmorphicTabBar({ onNavigate }: GlassmorphicTabBarPro
             `}
             style={{
               boxShadow: isDark
-                ? `0 20px 60px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.2), 0 0 0 1px rgba(16,185,129,0.08), inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -1px 0 rgba(0,0,0,0.05)`
-                : `0 20px 60px rgba(0,0,0,0.08), 0 8px 24px rgba(0,0,0,0.04), 0 0 0 1px rgba(9,74,54,0.06), inset 0 1px 0 rgba(255,255,255,0.8), inset 0 -1px 0 rgba(0,0,0,0.02)`,
+                ? `0 20px 60px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.2), 0 0 0 1px rgba(16, 61, 185,0.08), inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -1px 0 rgba(0,0,0,0.05)`
+                : `0 20px 60px rgba(0,0,0,0.08), 0 8px 24px rgba(0,0,0,0.04), 0 0 0 1px rgba(10, 46, 140,0.06), inset 0 1px 0 rgba(255,255,255,0.8), inset 0 -1px 0 rgba(0,0,0,0.02)`,
             }}
           >
             {/* ── Animated top border — subtle in light mode ── */}
@@ -290,9 +290,9 @@ export default function GlassmorphicTabBar({ onNavigate }: GlassmorphicTabBarPro
               className="absolute top-0 left-0 right-0 h-[2px]"
               style={{
                 background: isDark
-                  ? `linear-gradient(90deg, transparent 0%, rgba(16,185,129,0.5) 15%, rgba(12,107,79,0.4) 40%, rgba(16,185,129,0.6) 60%, rgba(245,158,11,0.3) 85%, transparent 100%)`
-                  : `linear-gradient(90deg, transparent 0%, rgba(9,74,54,0.3) 15%, rgba(12,107,79,0.2) 40%, rgba(9,74,54,0.35) 60%, rgba(245,158,11,0.15) 85%, transparent 100%)`,
-                boxShadow: isDark ? '0 0 12px rgba(16,185,129,0.3)' : '0 0 6px rgba(9,74,54,0.1)',
+                  ? `linear-gradient(90deg, transparent 0%, rgba(16, 61, 185,0.5) 15%, rgba(29, 92, 255,0.4) 40%, rgba(16, 61, 185,0.6) 60%, rgba(245,158,11,0.3) 85%, transparent 100%)`
+                  : `linear-gradient(90deg, transparent 0%, rgba(10, 46, 140,0.3) 15%, rgba(29, 92, 255,0.2) 40%, rgba(10, 46, 140,0.35) 60%, rgba(245,158,11,0.15) 85%, transparent 100%)`,
+                boxShadow: isDark ? '0 0 12px rgba(16, 61, 185,0.3)' : '0 0 6px rgba(10, 46, 140,0.1)',
                 animation: 'tabBorderGlow 4s ease-in-out infinite alternate',
               }}
             />
@@ -302,8 +302,8 @@ export default function GlassmorphicTabBar({ onNavigate }: GlassmorphicTabBarPro
               className="absolute inset-0 rounded-[24px] pointer-events-none overflow-hidden"
               style={{
                 backgroundImage: isDark
-                  ? `linear-gradient(105deg, transparent 35%, rgba(16,185,129,0.05) 42%, rgba(12,107,79,0.05) 48%, rgba(245,158,11,0.03) 54%, transparent 62%)`
-                  : `linear-gradient(105deg, transparent 35%, rgba(9,74,54,0.02) 42%, rgba(12,107,79,0.02) 48%, rgba(245,158,11,0.01) 54%, transparent 62%)`,
+                  ? `linear-gradient(105deg, transparent 35%, rgba(16, 61, 185,0.05) 42%, rgba(29, 92, 255,0.05) 48%, rgba(245,158,11,0.03) 54%, transparent 62%)`
+                  : `linear-gradient(105deg, transparent 35%, rgba(10, 46, 140,0.02) 42%, rgba(29, 92, 255,0.02) 48%, rgba(245,158,11,0.01) 54%, transparent 62%)`,
                 animation: 'tabShimmer 5s ease-in-out infinite',
                 backgroundSize: '250% 100%',
               }}
@@ -352,7 +352,7 @@ export default function GlassmorphicTabBar({ onNavigate }: GlassmorphicTabBarPro
           <div
             className="absolute inset-0 rounded-[22px] translate-y-[3px]"
             style={{
-              background: isDark ? 'rgba(16,185,129,0.06)' : 'rgba(9,74,54,0.04)',
+              background: isDark ? 'rgba(16, 61, 185,0.06)' : 'rgba(10, 46, 140,0.04)',
               filter: 'blur(8px)',
             }}
           />
@@ -370,8 +370,8 @@ export default function GlassmorphicTabBar({ onNavigate }: GlassmorphicTabBarPro
             `}
             style={{
               boxShadow: isDark
-                ? `0 16px 48px rgba(0,0,0,0.2), 0 6px 16px rgba(0,0,0,0.12), 0 0 0 1px rgba(16,185,129,0.06), inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -1px 0 rgba(0,0,0,0.03)`
-                : `0 16px 48px rgba(0,0,0,0.06), 0 6px 16px rgba(0,0,0,0.03), 0 0 0 1px rgba(9,74,54,0.04), inset 0 1px 0 rgba(255,255,255,0.6), inset 0 -1px 0 rgba(0,0,0,0.01)`,
+                ? `0 16px 48px rgba(0,0,0,0.2), 0 6px 16px rgba(0,0,0,0.12), 0 0 0 1px rgba(16, 61, 185,0.06), inset 0 1px 0 rgba(255,255,255,0.3), inset 0 -1px 0 rgba(0,0,0,0.03)`
+                : `0 16px 48px rgba(0,0,0,0.06), 0 6px 16px rgba(0,0,0,0.03), 0 0 0 1px rgba(10, 46, 140,0.04), inset 0 1px 0 rgba(255,255,255,0.6), inset 0 -1px 0 rgba(0,0,0,0.01)`,
             }}
           >
             {/* ── Animated border (subtle in light mode) ── */}
@@ -379,8 +379,8 @@ export default function GlassmorphicTabBar({ onNavigate }: GlassmorphicTabBarPro
               className="absolute inset-0 rounded-[22px] pointer-events-none"
               style={{
                 background: isDark
-                  ? `linear-gradient(90deg, transparent 0%, rgba(16,185,129,0.1) 20%, rgba(12,107,79,0.08) 50%, rgba(16,185,129,0.1) 80%, transparent 100%)`
-                  : `linear-gradient(90deg, transparent 0%, rgba(9,74,54,0.05) 20%, rgba(12,107,79,0.04) 50%, rgba(9,74,54,0.05) 80%, transparent 100%)`,
+                  ? `linear-gradient(90deg, transparent 0%, rgba(16, 61, 185,0.1) 20%, rgba(29, 92, 255,0.08) 50%, rgba(16, 61, 185,0.1) 80%, transparent 100%)`
+                  : `linear-gradient(90deg, transparent 0%, rgba(10, 46, 140,0.05) 20%, rgba(29, 92, 255,0.04) 50%, rgba(10, 46, 140,0.05) 80%, transparent 100%)`,
                 animation: 'tabBorderGlow 4s ease-in-out infinite alternate',
               }}
             />
@@ -390,8 +390,8 @@ export default function GlassmorphicTabBar({ onNavigate }: GlassmorphicTabBarPro
               className="absolute inset-0 rounded-[22px] pointer-events-none overflow-hidden"
               style={{
                 backgroundImage: isDark
-                  ? `linear-gradient(105deg, transparent 35%, rgba(16,185,129,0.05) 42%, rgba(12,107,79,0.05) 48%, rgba(245,158,11,0.03) 54%, transparent 62%)`
-                  : `linear-gradient(105deg, transparent 35%, rgba(9,74,54,0.02) 42%, rgba(12,107,79,0.01) 48%, rgba(245,158,11,0.01) 54%, transparent 62%)`,
+                  ? `linear-gradient(105deg, transparent 35%, rgba(16, 61, 185,0.05) 42%, rgba(29, 92, 255,0.05) 48%, rgba(245,158,11,0.03) 54%, transparent 62%)`
+                  : `linear-gradient(105deg, transparent 35%, rgba(10, 46, 140,0.02) 42%, rgba(29, 92, 255,0.01) 48%, rgba(245,158,11,0.01) 54%, transparent 62%)`,
                 animation: 'tabShimmer 5s ease-in-out infinite',
                 backgroundSize: '250% 100%',
               }}

@@ -646,7 +646,7 @@ export default function PolicyUpload({ onAnalysisComplete }: PolicyUploadProps) 
               >
                 <Button
                   onClick={handleUpload}
-                  className="flex-1 btn-ripple bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#0F1C40] text-white rounded-xl gap-2 h-11 sm:h-12 font-semibold shadow-lg shadow-[#C98A1C]/20 hover:shadow-[#C98A1C]/35 transition-all duration-300 text-sm sm:text-base"
+                  className="flex-1 btn-ripple bg-gradient-to-r from-[#38BDF8] to-[#060D1F] hover:from-[#060D1F] hover:to-[#0F1C40] text-white rounded-xl gap-2 h-11 sm:h-12 font-semibold shadow-lg shadow-[#38BDF8]/20 hover:shadow-[#38BDF8]/35 transition-all duration-300 text-sm sm:text-base"
                   size="lg"
                 >
                   <Brain className="w-4 h-4 sm:w-5 sm:h-5" />

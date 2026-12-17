@@ -274,7 +274,7 @@ export default function AIRecommendationSection() {
     <Card className="border-0 shadow-xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl">
       <CardHeader className="pb-4">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#00A9A6] to-teal-600 flex items-center justify-center shadow-lg shadow-teal-500/25">
+          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0EA5E9] to-teal-600 flex items-center justify-center shadow-lg shadow-teal-500/25">
             <Brain className="w-5 h-5 text-white" />
           </div>
           <div>
@@ -456,7 +456,7 @@ export default function AIRecommendationSection() {
           <Button
             onClick={handleSubmit}
             disabled={loading}
-            className="flex-1 bg-gradient-to-r from-[#00A9A6] to-teal-600 hover:from-[#009695] hover:to-teal-700 text-white shadow-lg shadow-teal-500/25 gap-2 h-12 text-sm font-semibold rounded-xl"
+            className="flex-1 bg-gradient-to-r from-[#0EA5E9] to-teal-600 hover:from-[#002896] hover:to-teal-700 text-white shadow-lg shadow-teal-500/25 gap-2 h-12 text-sm font-semibold rounded-xl"
           >
             {loading ? (
               <>
@@ -544,7 +544,7 @@ export default function AIRecommendationSection() {
                   <div className="mt-2 space-y-1 max-h-24 overflow-y-auto">
                     {tips.slice(0, 3).map((tip, i) => (
                       <p key={i} className="text-[11px] text-muted-foreground leading-snug flex gap-1">
-                        <ChevronRight className="w-3 h-3 shrink-0 mt-0.5 text-[#00A9A6]" />
+                        <ChevronRight className="w-3 h-3 shrink-0 mt-0.5 text-[#0EA5E9]" />
                         {tip}
                       </p>
                     ))}
@@ -644,7 +644,7 @@ export default function AIRecommendationSection() {
             {/* Hinglish Explanation */}
             <div className="space-y-1.5">
               <p className="text-xs font-medium text-foreground flex items-center gap-1">
-                <Brain className="w-3.5 h-3.5 text-[#00A9A6]" /> AI Explanation
+                <Brain className="w-3.5 h-3.5 text-[#0EA5E9]" /> AI Explanation
               </p>
               <p className="text-[11px] text-muted-foreground leading-relaxed">
                 {plan.explanation}
@@ -655,7 +655,7 @@ export default function AIRecommendationSection() {
             {plan.recommendedRiders.length > 0 && (
               <div className="space-y-2">
                 <p className="text-xs font-medium text-foreground flex items-center gap-1">
-                  <Sparkles className="w-3.5 h-3.5 text-[#00A9A6]" /> Recommended Add-ons
+                  <Sparkles className="w-3.5 h-3.5 text-[#0EA5E9]" /> Recommended Add-ons
                 </p>
                 <div className="space-y-1.5 max-h-32 overflow-y-auto">
                   {plan.recommendedRiders.slice(0, 3).map((rider) => (
@@ -663,7 +663,7 @@ export default function AIRecommendationSection() {
                       key={rider.id}
                       className="flex items-start gap-2 p-2 rounded-lg bg-teal-50/50 dark:bg-teal-950/20 border border-teal-100 dark:border-teal-900/30"
                     >
-                      <CheckCircle2 className="w-3.5 h-3.5 text-[#00A9A6] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="w-3.5 h-3.5 text-[#0EA5E9] shrink-0 mt-0.5" />
                       <div className="min-w-0">
                         <p className="text-[11px] font-semibold text-foreground">{rider.name}</p>
                         <p className="text-[10px] text-muted-foreground leading-snug mt-0.5">
@@ -707,7 +707,7 @@ export default function AIRecommendationSection() {
       return (
         <Card className="border-0 shadow-xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl">
           <CardContent className="p-8 flex flex-col items-center justify-center gap-4 min-h-[400px]">
-            <Loader2 className="w-12 h-12 text-[#00A9A6] animate-spin" />
+            <Loader2 className="w-12 h-12 text-[#0EA5E9] animate-spin" />
             <div className="text-center space-y-2">
               <p className="font-bold text-foreground">AI Soch raha hai...</p>
               <p className="text-sm text-muted-foreground">
@@ -749,8 +749,8 @@ export default function AIRecommendationSection() {
       return (
         <Card className="border-0 shadow-xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl">
           <CardContent className="p-8 flex flex-col items-center justify-center gap-4 min-h-[400px]">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#00A9A6]/20 to-teal-600/20 flex items-center justify-center">
-              <Brain className="w-8 h-8 text-[#00A9A6]" />
+            <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#0EA5E9]/20 to-teal-600/20 flex items-center justify-center">
+              <Brain className="w-8 h-8 text-[#0EA5E9]" />
             </div>
             <div className="text-center space-y-2">
               <p className="font-bold text-foreground text-lg">AI Recommendations</p>
@@ -804,7 +804,7 @@ export default function AIRecommendationSection() {
                         <span className="hidden sm:inline">{config.label}</span>
                         <span className="sm:hidden">{config.label.split(' ')[0]}</span>
                         {planCount > 0 && (
-                          <Badge className="text-[8px] px-1 py-0 bg-[#00A9A6] text-white border-0 ml-0.5">
+                          <Badge className="text-[8px] px-1 py-0 bg-[#0EA5E9] text-white border-0 ml-0.5">
                             {planCount}
                           </Badge>
                         )}

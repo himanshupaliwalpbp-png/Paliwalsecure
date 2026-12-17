@@ -59,13 +59,13 @@ function MeshVariant({ isDark, opacity }: { isDark: boolean; opacity: number }) 
   /* Dark: gold & navy glows — more visible */
   /* Light: warm cream/gold tints — very subtle, barely perceptible */
   const orbColor = isDark
-    ? `rgba(200,146,42,${opacity})`
-    : `rgba(200,146,42,${opacity * 0.45})`;
+    ? `rgba(64, 169, 232,${opacity})`
+    : `rgba(64, 169, 232,${opacity * 0.45})`;
   const navyColor = isDark
     ? `rgba(26,48,96,${opacity * 0.8})`
     : `rgba(253,240,213,${opacity * 2.0})`;  /* Gold-100 tint for light */
   const lightTint = isDark
-    ? `rgba(232,184,75,${opacity * 0.5})`
+    ? `rgba(75, 172, 232,${opacity * 0.5})`
     : `rgba(254,247,232,${opacity * 2.5})`;  /* Gold-50 tint for light */
 
   return (
@@ -165,11 +165,11 @@ function ParticlesVariant({ isDark, opacity, isMobile }: { isDark: boolean; opac
 /* ── Waves variant — Subtle wave pattern at bottom ───────────────────────── */
 function WavesVariant({ isDark, opacity }: { isDark: boolean; opacity: number }) {
   const waveColor = isDark
-    ? `rgba(200,146,42,${opacity})`
-    : `rgba(200,146,42,${opacity * 0.4})`;
+    ? `rgba(64, 169, 232,${opacity})`
+    : `rgba(64, 169, 232,${opacity * 0.4})`;
   const waveColor2 = isDark
-    ? `rgba(232,184,75,${opacity * 0.7})`
-    : `rgba(200,146,42,${opacity * 0.25})`;
+    ? `rgba(75, 172, 232,${opacity * 0.7})`
+    : `rgba(64, 169, 232,${opacity * 0.25})`;
 
   return (
     <>
@@ -208,13 +208,13 @@ function AuroraVariant({ isDark, opacity }: { isDark: boolean; opacity: number }
   /* Dark: gold/navy aurora bands — clearly visible */
   /* Light: warm cream/gold aurora bands — very subtle */
   const band1Color = isDark
-    ? `rgba(200,146,42,${opacity})`
-    : `rgba(200,146,42,${opacity * 0.35})`;
+    ? `rgba(64, 169, 232,${opacity})`
+    : `rgba(64, 169, 232,${opacity * 0.35})`;
   const band2Color = isDark
     ? `rgba(26,48,96,${opacity * 0.8})`
     : `rgba(253,240,213,${opacity * 1.5})`;
   const band3Color = isDark
-    ? `rgba(232,184,75,${opacity * 0.5})`
+    ? `rgba(75, 172, 232,${opacity * 0.5})`
     : `rgba(254,247,232,${opacity * 1.0})`;
 
   return (

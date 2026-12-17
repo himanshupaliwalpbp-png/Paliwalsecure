@@ -290,20 +290,20 @@ function EnhancedMarkdownTable({
     <div className="w-full overflow-x-auto my-6 rounded-xl border border-border/50 shadow-sm">
       <table className="w-full text-sm border-collapse" role="table">
         <thead>
-          <tr className="bg-gradient-to-r from-[#C98A1C]/10 to-[#E0A830]/10 dark:from-[#C98A1C]/20 dark:to-[#E0A830]/20">
+          <tr className="bg-gradient-to-r from-[#38BDF8]/10 to-[#45B8F0]/10 dark:from-[#38BDF8]/20 dark:to-[#45B8F0]/20">
             {headers.map((header, idx) => (
               <th
                 key={idx}
                 scope="col"
                 className={cn(
-                  'py-3.5 px-4 text-left text-xs font-bold uppercase tracking-wider whitespace-nowrap border-b-2 border-[#C98A1C]/20',
-                  isPremiumColumn(header) && 'bg-[#C98A1C]/10 dark:bg-[#C98A1C]/20 text-amber-700 dark:text-amber-300',
+                  'py-3.5 px-4 text-left text-xs font-bold uppercase tracking-wider whitespace-nowrap border-b-2 border-[#38BDF8]/20',
+                  isPremiumColumn(header) && 'bg-[#38BDF8]/10 dark:bg-[#38BDF8]/20 text-amber-700 dark:text-amber-300',
                   isCsrColumn(header) && 'text-emerald-600 dark:text-emerald-400'
                 )}
               >
                 {header}
                 {isPremiumColumn(header) && (
-                  <Badge className="ml-1.5 text-[8px] px-1 py-0 bg-[#C98A1C] text-white">
+                  <Badge className="ml-1.5 text-[8px] px-1 py-0 bg-[#38BDF8] text-white">
                     Key
                   </Badge>
                 )}
@@ -316,7 +316,7 @@ function EnhancedMarkdownTable({
             <tr
               key={rowIdx}
               className={cn(
-                'border-b border-border/30 transition-colors hover:bg-[#C98A1C]/5 dark:hover:bg-[#C98A1C]/10',
+                'border-b border-border/30 transition-colors hover:bg-[#38BDF8]/5 dark:hover:bg-[#38BDF8]/10',
                 rowIdx % 2 === 1 && 'bg-muted/5'
               )}
             >

@@ -84,15 +84,15 @@ export function AIOverviewOptimizer({
         </h2>
 
         {/* Key Takeaway Box — answer-first for AI Overviews */}
-        <Card className="border-l-4 border-l-[#C98A1C] bg-gradient-to-br from-[#C98A1C]/5 to-[#E0A830]/10 dark:from-[#C98A1C]/10 dark:to-[#E0A830]/5 mb-4">
+        <Card className="border-l-4 border-l-[#38BDF8] bg-gradient-to-br from-[#38BDF8]/5 to-[#45B8F0]/10 dark:from-[#38BDF8]/10 dark:to-[#45B8F0]/5 mb-4">
           <CardContent className="p-4 sm:p-6">
             <div className="flex items-center gap-2 mb-3">
-              <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-[#C98A1C]/10">
-                <Sparkles className="h-4 w-4 text-[#C98A1C]" />
+              <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-[#38BDF8]/10">
+                <Sparkles className="h-4 w-4 text-[#38BDF8]" />
               </div>
               <Badge
                 variant="secondary"
-                className="text-[10px] bg-[#C98A1C]/15 text-[#C98A1C] border-[#C98A1C]/30"
+                className="text-[10px] bg-[#38BDF8]/15 text-[#38BDF8] border-[#38BDF8]/30"
               >
                 Key Takeaway
               </Badge>
@@ -177,7 +177,7 @@ export function AIOverviewOptimizer({
               <Button
                 variant="ghost"
                 size="sm"
-                className="text-[#C98A1C] hover:bg-[#C98A1C]/10 gap-1"
+                className="text-[#38BDF8] hover:bg-[#38BDF8]/10 gap-1"
               >
                 <ChevronDown
                   className={cn(

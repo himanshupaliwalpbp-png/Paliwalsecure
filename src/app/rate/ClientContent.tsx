@@ -38,9 +38,9 @@ const RATING_LABELS: Record<number, string> = {
 
 const RATING_WORD_STYLES: Record<number, string> = {
   1: 'text-[#6B6250]',
-  2: 'text-[#7C867D]',
-  3: 'text-[#8A6A28]',
-  4: 'text-[#0C6B4F]',
+  2: 'text-[#7C8086]',
+  3: 'text-[#28648A]',
+  4: 'text-[#1D5CFF]',
   5: 'gradient-text',
 };
 
@@ -145,16 +145,16 @@ export default function RateClientContent() {
   return (
     <div className="relative">
       {/* ── DARK HERO ─────────────────────────────────────────────────────── */}
-      <section className="nl-dark-hero relative overflow-hidden bg-[#06140E]">
+      <section className="nl-dark-hero relative overflow-hidden bg-[#060D1F]">
         <div aria-hidden className="absolute inset-0 pointer-events-none">
-          <div className="absolute inset-0 bg-[linear-gradient(135deg,#06140E_0%,#094A36_52%,#0C1712_100%)] opacity-90" />
-          <div className="absolute -top-24 -left-16 w-72 h-72 rounded-full bg-[#0C6B4F]/30 blur-3xl" />
-          <div className="absolute top-8 -right-24 w-80 h-80 rounded-full bg-[#C98A1C]/25 blur-3xl" />
-          <div className="absolute -bottom-20 left-1/4 w-72 h-72 rounded-full bg-[#094A36]/40 blur-3xl" />
+          <div className="absolute inset-0 bg-[linear-gradient(135deg,#060D1F_0%,#0A2E8C_52%,#0A1128_100%)] opacity-90" />
+          <div className="absolute -top-24 -left-16 w-72 h-72 rounded-full bg-[#1D5CFF]/30 blur-3xl" />
+          <div className="absolute top-8 -right-24 w-80 h-80 rounded-full bg-[#38BDF8]/25 blur-3xl" />
+          <div className="absolute -bottom-20 left-1/4 w-72 h-72 rounded-full bg-[#0A2E8C]/40 blur-3xl" />
         </div>
 
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 pt-16 sm:pt-24 pb-24 sm:pb-32 text-center">
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#E8C97E]/40 bg-[#E8C97E]/10 text-[#F7E8B8] text-[0.7rem] font-bold tracking-[0.22em] uppercase">
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#A5D8FF]/40 bg-[#A5D8FF]/10 text-[#D6EBFF] text-[0.7rem] font-bold tracking-[0.22em] uppercase">
             <ShieldCheck className="w-3.5 h-3.5" />
             Paliwal Secure · Customer Rating
           </span>
@@ -171,19 +171,19 @@ export default function RateClientContent() {
 
           <div className="mt-8 flex flex-wrap justify-center gap-2.5">
             {stats && stats.totalReviews > 0 && (
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#E8C97E]/30 bg-white/5 text-[#F7E8B8] text-sm font-semibold">
-                <Star className="w-4 h-4 text-[#E8C97E] fill-[#E8C97E]" />
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#A5D8FF]/30 bg-white/5 text-[#D6EBFF] text-sm font-semibold">
+                <Star className="w-4 h-4 text-[#A5D8FF] fill-[#A5D8FF]" />
                 {stats.averageRating ? stats.averageRating.toFixed(1) : '5.0'} Average
               </span>
             )}
             {stats && stats.totalReviews > 0 && (
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#E8C97E]/30 bg-white/5 text-[#F7E8B8] text-sm font-semibold">
-                <BadgeCheck className="w-4 h-4 text-[#E8C97E]" />
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#A5D8FF]/30 bg-white/5 text-[#D6EBFF] text-sm font-semibold">
+                <BadgeCheck className="w-4 h-4 text-[#A5D8FF]" />
                 {stats.totalReviews} Genuine Ratings
               </span>
             )}
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#E8C97E]/30 bg-white/5 text-[#F7E8B8] text-sm font-semibold">
-              <Lock className="w-4 h-4 text-[#E8C97E]" />
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#A5D8FF]/30 bg-white/5 text-[#D6EBFF] text-sm font-semibold">
+              <Lock className="w-4 h-4 text-[#A5D8FF]" />
               100% Private
             </span>
           </div>
@@ -202,7 +202,7 @@ export default function RateClientContent() {
             <div className="space-y-7">
               {/* Step 1 — stars */}
               <div className="text-center">
-                <p className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-[#7C867D]">
+                <p className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-[#7C8086]">
                   Step 1 — Apni rating dein
                 </p>
                 <div
@@ -227,8 +227,8 @@ export default function RateClientContent() {
                       <Star
                         className={`w-8 h-8 sm:w-9 sm:h-9 transition-all duration-200 ${
                           i <= active
-                            ? 'text-[#C98A1C] fill-[#C98A1C] scale-110'
-                            : 'text-[#C98A1C]/30 fill-transparent'
+                            ? 'text-[#38BDF8] fill-[#38BDF8] scale-110'
+                            : 'text-[#38BDF8]/30 fill-transparent'
                         }`}
                       />
                     </motion.button>
@@ -255,7 +255,7 @@ export default function RateClientContent() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
-                        className="text-sm font-semibold text-[#7C867D]"
+                        className="text-sm font-semibold text-[#7C8086]"
                       >
                         Stars tap karke rating dein
                       </motion.p>
@@ -264,14 +264,14 @@ export default function RateClientContent() {
                 </div>
               </div>
 
-              <div className="h-px bg-gradient-to-r from-transparent via-[#C98A1C]/30 to-transparent" />
+              <div className="h-px bg-gradient-to-r from-transparent via-[#38BDF8]/30 to-transparent" />
 
               {/* Step 2 — name / city */}
               <div className="grid sm:grid-cols-2 gap-4">
                 <div className="space-y-1.5">
                   <label
                     htmlFor="rate-name"
-                    className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-[#7C867D]"
+                    className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-[#7C8086]"
                   >
                     Step 2 — Aapka naam *
                   </label>
@@ -281,14 +281,14 @@ export default function RateClientContent() {
                     onChange={(e) => setName(e.target.value)}
                     placeholder="e.g. Ramesh Sharma"
                     maxLength={60}
-                    className="h-12 border-[#C98A1C]/30 bg-white/80 focus-visible:border-[#0C6B4F]/60 focus-visible:ring-[#0C6B4F]/25"
+                    className="h-12 border-[#38BDF8]/30 bg-white/80 focus-visible:border-[#1D5CFF]/60 focus-visible:ring-[#1D5CFF]/25"
                     disabled={submitting}
                   />
                 </div>
                 <div className="space-y-1.5">
                   <label
                     htmlFor="rate-city"
-                    className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-[#7C867D]"
+                    className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-[#7C8086]"
                   >
                     City (optional)
                   </label>
@@ -298,7 +298,7 @@ export default function RateClientContent() {
                     onChange={(e) => setCity(e.target.value)}
                     placeholder="e.g. Kota"
                     maxLength={40}
-                    className="h-12 border-[#C98A1C]/30 bg-white/80 focus-visible:border-[#0C6B4F]/60 focus-visible:ring-[#0C6B4F]/25"
+                    className="h-12 border-[#38BDF8]/30 bg-white/80 focus-visible:border-[#1D5CFF]/60 focus-visible:ring-[#1D5CFF]/25"
                     disabled={submitting}
                   />
                 </div>
@@ -306,7 +306,7 @@ export default function RateClientContent() {
 
               {/* Step 3 — insurance type */}
               <div className="space-y-1.5">
-                <p className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-[#7C867D]">
+                <p className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-[#7C8086]">
                   Step 3 — Kaunsi service li thi? *
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -318,8 +318,8 @@ export default function RateClientContent() {
                       aria-pressed={insuranceType === t.value}
                       className={`min-h-11 px-4 py-2 rounded-full text-sm font-semibold border transition-all duration-200 cursor-pointer ${
                         insuranceType === t.value
-                          ? 'border-[#0C6B4F] bg-[#0C6B4F]/10 text-[#094A36] shadow-[0_4px_14px_-6px_rgba(12,107,79,0.4)]'
-                          : 'border-black/10 bg-white/70 text-[#3A463F] hover:border-[#C98A1C]/50 hover:text-[#094A36]'
+                          ? 'border-[#1D5CFF] bg-[#1D5CFF]/10 text-[#0A2E8C] shadow-[0_4px_14px_-6px_rgba(29, 92, 255,0.4)]'
+                          : 'border-black/10 bg-white/70 text-[#2A3A5C] hover:border-[#38BDF8]/50 hover:text-[#0A2E8C]'
                       }`}
                       disabled={submitting}
                     >
@@ -333,7 +333,7 @@ export default function RateClientContent() {
               <div className="space-y-1.5">
                 <label
                   htmlFor="rate-msg"
-                  className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-[#7C867D]"
+                  className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-[#7C8086]"
                 >
                   Step 4 — Apna experience likhein (optional)
                 </label>
@@ -344,14 +344,14 @@ export default function RateClientContent() {
                   placeholder="Claim settlement, premium saving, guidance — jo bhi feel hua!"
                   maxLength={600}
                   rows={4}
-                  className="border-[#C98A1C]/30 bg-white/80 focus-visible:border-[#0C6B4F]/60 focus-visible:ring-[#0C6B4F]/25"
+                  className="border-[#38BDF8]/30 bg-white/80 focus-visible:border-[#1D5CFF]/60 focus-visible:ring-[#1D5CFF]/25"
                   disabled={submitting}
                 />
               </div>
 
               {errorMsg && (
-                <div className="rounded-xl border border-[#0C6B4F]/30 bg-[#0C6B4F]/10 px-4 py-3 text-sm font-medium text-[#094A36] flex items-center gap-2">
-                  <span className="w-2 h-2 rounded-full bg-[#0C6B4F] shrink-0" />
+                <div className="rounded-xl border border-[#1D5CFF]/30 bg-[#1D5CFF]/10 px-4 py-3 text-sm font-medium text-[#0A2E8C] flex items-center gap-2">
+                  <span className="w-2 h-2 rounded-full bg-[#1D5CFF] shrink-0" />
                   {errorMsg}
                 </div>
               )}
@@ -375,7 +375,7 @@ export default function RateClientContent() {
                     </>
                   )}
                 </button>
-                <p className="flex items-center gap-1.5 text-xs text-[#7C867D] text-center sm:text-left">
+                <p className="flex items-center gap-1.5 text-xs text-[#7C8086] text-center sm:text-left">
                   <Lock className="w-3.5 h-3.5 shrink-0" />
                   Aapki rating admin approval ke baad website par dikhti hai — naam ke alawa
                   koi personal detail save nahi hoti.
@@ -385,8 +385,8 @@ export default function RateClientContent() {
           ) : (
             /* ── SUCCESS STATE ───────────────────────────────────────────── */
             <div className="text-center py-4">
-              <div className="mx-auto w-20 h-20 rounded-3xl bg-gradient-to-br from-[#E8C97E] to-[#C98A1C] flex items-center justify-center shadow-[0_14px_36px_-10px_rgba(201,138,28,0.55)]">
-                <CheckCircle2 className="w-10 h-10 text-[#06140E]" />
+              <div className="mx-auto w-20 h-20 rounded-3xl bg-gradient-to-br from-[#A5D8FF] to-[#38BDF8] flex items-center justify-center shadow-[0_14px_36px_-10px_rgba(56, 189, 248,0.55)]">
+                <CheckCircle2 className="w-10 h-10 text-[#060D1F]" />
               </div>
               <div className="mt-5 flex items-center justify-center gap-1">
                 {[1, 2, 3, 4, 5].map((i) => (
@@ -394,17 +394,17 @@ export default function RateClientContent() {
                     key={i}
                     className={`w-7 h-7 ${
                       i <= rating
-                        ? 'text-[#C98A1C] fill-[#C98A1C]'
-                        : 'text-[#C98A1C]/25 fill-transparent'
+                        ? 'text-[#38BDF8] fill-[#38BDF8]'
+                        : 'text-[#38BDF8]/25 fill-transparent'
                     }`}
                   />
                 ))}
               </div>
-              <h2 className="mt-4 text-3xl sm:text-4xl font-bold tracking-tight text-[#0D1A13]">
+              <h2 className="mt-4 text-3xl sm:text-4xl font-bold tracking-tight text-[#0D101A]">
                 Dhanyawad, {name.trim().split(' ')[0]}!
               </h2>
               <p className="mt-3 text-lg text-[#4A5A50] max-w-md mx-auto leading-relaxed">
-                Aapki <strong className="text-[#094A36]">{rating}-star rating</strong> mil gayi
+                Aapki <strong className="text-[#0A2E8C]">{rating}-star rating</strong> mil gayi
                 — jaldi hi website par live hogi (admin approval ke baad). Aapke support ke liye
                 dhanyawad!
               </p>
@@ -427,7 +427,7 @@ export default function RateClientContent() {
               <button
                 type="button"
                 onClick={reset}
-                className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#7C867D] hover:text-[#094A36] transition-colors cursor-pointer"
+                className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#7C8086] hover:text-[#0A2E8C] transition-colors cursor-pointer"
               >
                 <RotateCcw className="w-4 h-4" />
                 Ek aur rating dein
@@ -440,11 +440,11 @@ export default function RateClientContent() {
       {/* ── RECENT RATINGS ────────────────────────────────────────────────── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
         <div className="text-center mb-10">
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#C98A1C]/40 bg-[#C98A1C]/8 text-[#094A36] text-[0.7rem] font-bold tracking-[0.22em] uppercase">
-            <Star className="w-3.5 h-3.5 text-[#C98A1C] fill-[#C98A1C]" />
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#38BDF8]/40 bg-[#38BDF8]/8 text-[#0A2E8C] text-[0.7rem] font-bold tracking-[0.22em] uppercase">
+            <Star className="w-3.5 h-3.5 text-[#38BDF8] fill-[#38BDF8]" />
             Log Kya Kehte Hain
           </span>
-          <h2 className="mt-5 text-3xl sm:text-5xl font-bold tracking-tight text-[#0D1A13] leading-[1.12]">
+          <h2 className="mt-5 text-3xl sm:text-5xl font-bold tracking-tight text-[#0D101A] leading-[1.12]">
             Recent Customer{' '}
             <span className="gradient-text italic">Ratings</span>
           </h2>
@@ -456,7 +456,7 @@ export default function RateClientContent() {
         {recent.length > 0 ? (
           <ReviewsCarousel reviews={recent} />
         ) : (
-          <p className="text-center text-[#7C867D]">
+          <p className="text-center text-[#7C8086]">
             Abhi tak koi rating publish nahi hui — pehli rating aap ho sakte hain!
           </p>
         )}
@@ -464,10 +464,10 @@ export default function RateClientContent() {
 
       {/* ── CTA BAND ──────────────────────────────────────────────────────── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 pb-20 sm:pb-28">
-        <div className="relative overflow-hidden rounded-3xl bg-[#06140E] px-6 sm:px-12 py-10 sm:py-14">
+        <div className="relative overflow-hidden rounded-3xl bg-[#060D1F] px-6 sm:px-12 py-10 sm:py-14">
           <div aria-hidden className="absolute inset-0 pointer-events-none">
-            <div className="absolute inset-0 bg-[linear-gradient(135deg,#06140E_0%,#094A36_55%,#0C1712_100%)] opacity-80" />
-            <div className="absolute -top-16 -right-10 w-64 h-64 rounded-full bg-[#C98A1C]/20 blur-3xl" />
+            <div className="absolute inset-0 bg-[linear-gradient(135deg,#060D1F_0%,#0A2E8C_55%,#0A1128_100%)] opacity-80" />
+            <div className="absolute -top-16 -right-10 w-64 h-64 rounded-full bg-[#38BDF8]/20 blur-3xl" />
           </div>
           <div className="relative flex flex-col lg:flex-row items-center gap-8 text-center lg:text-left">
             <div className="flex-1">

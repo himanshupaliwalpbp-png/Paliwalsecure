@@ -29,7 +29,7 @@ export default function GlassmorphismCard({
           ? {
               y: -8,
               boxShadow:
-                '0 25px 50px -12px rgba(201, 138, 28, 0.15)',
+                '0 25px 50px -12px rgba(56, 189, 248, 0.15)',
             }
           : {}
       }
@@ -44,7 +44,7 @@ export default function GlassmorphismCard({
           shadow-xl
           transition-all duration-500
           dark:group-hover:bg-white/10 group-hover:bg-white/90
-          dark:group-hover:border-white/20 group-hover:border-[#C98A1C]/30
+          dark:group-hover:border-white/20 group-hover:border-[#38BDF8]/30
         `}
       />
 
@@ -52,7 +52,7 @@ export default function GlassmorphismCard({
       <div
         className={`
           absolute inset-0 rounded-2xl
-          bg-gradient-to-br dark:from-[#FACC15]/5 from-[#C98A1C]/5 via-transparent dark:to-[#00BFA5]/5 to-sky-200/5
+          bg-gradient-to-br dark:from-[#FACC15]/5 from-[#38BDF8]/5 via-transparent dark:to-[#0033BF]/5 to-sky-200/5
           opacity-0 group-hover:opacity-100 transition-opacity duration-500
         `}
       />
@@ -62,7 +62,7 @@ export default function GlassmorphismCard({
         {/* Icon */}
         {icon && (
           <motion.div
-            className="mb-4 text-[#C98A1C] text-4xl"
+            className="mb-4 text-[#38BDF8] text-4xl"
             whileHover={{ rotate: 10, scale: 1.1 }}
             transition={{ type: 'spring', stiffness: 200 }}
           >
@@ -71,7 +71,7 @@ export default function GlassmorphismCard({
         )}
 
         {/* Title */}
-        <h3 className="text-xl md:text-2xl font-bold dark:text-white text-slate-900 mb-2 group-hover:text-[#C98A1C] transition-colors duration-300">
+        <h3 className="text-xl md:text-2xl font-bold dark:text-white text-slate-900 mb-2 group-hover:text-[#38BDF8] transition-colors duration-300">
           {title}
         </h3>
 
@@ -87,7 +87,7 @@ export default function GlassmorphismCard({
 
         {/* Subtle bottom accent line */}
         <motion.div
-          className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-[#C98A1C] to-[#00BFA5] rounded-b-2xl"
+          className="absolute bottom-0 left-0 h-1 bg-gradient-to-r from-[#38BDF8] to-[#0033BF] rounded-b-2xl"
           initial={{ width: 0 }}
           whileHover={{ width: '100%' }}
           transition={{ duration: 0.5 }}

@@ -52,15 +52,15 @@ export default function HealthInsuranceForParentsClientContent() {
       <section className="relative overflow-hidden py-16 md:py-24">
         <div className="orb orb-1" /><div className="orb orb-2" /><div className="orb orb-3" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
-          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <Heart className="w-3.5 h-3.5 shrink-0" />
             <span>Parents Insurance Guide 2026</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
-            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{lang === 'hi' ? 'माता-पिता के लिए सर्वश्रेष्ठ' : 'Best Health Insurance'}</span>{' '}
+          <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
+            <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">{lang === 'hi' ? 'माता-पिता के लिए सर्वश्रेष्ठ' : 'Best Health Insurance'}</span>{' '}
             <span>{lang === 'hi' ? 'हेल्थ इंश्योरेंस' : 'for Parents'}</span>
           </h1>
-          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {lang === 'hi' ? 'माता-पिता के लिए सही हेल्थ इंश्योरेंस चुनना सबसे ज़रूरी निर्णय है। PED कवरेज, को-पे, वेटिंग पीरियड और नेटवर्क अस्पतालों की तुलना करें।' : 'Choosing the right health insurance for your parents is the most important decision. Compare PED coverage, co-pay, waiting periods, and network hospitals.'}
           </p>
         </div>
@@ -71,9 +71,9 @@ export default function HealthInsuranceForParentsClientContent() {
         <h2 className="text-2xl font-bold text-foreground mb-6">{lang === 'hi' ? 'माता-पिता के लिए 5 ज़रूरी टिप्स' : '5 Essential Tips for Parents\' Insurance'}</h2>
         <div className="space-y-3">
           {keyTips.map((tip, i) => (
-            <Card key={i} className="rounded-2xl border-l-4 border-l-[#C98A1C]">
+            <Card key={i} className="rounded-2xl border-l-4 border-l-[#38BDF8]">
               <CardContent className="p-4 flex items-start gap-3">
-                <CheckCircle2 className="w-5 h-5 text-[#C98A1C] shrink-0 mt-0.5" />
+                <CheckCircle2 className="w-5 h-5 text-[#38BDF8] shrink-0 mt-0.5" />
                 <p className="text-sm text-foreground">{pt(tip, lang)}</p>
               </CardContent>
             </Card>
@@ -140,7 +140,7 @@ export default function HealthInsuranceForParentsClientContent() {
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-6"><div className="p-4 bg-muted/50 rounded-2xl border border-border/50"><div className="flex items-start gap-3"><Scale className="w-5 h-5 text-muted-foreground shrink-0 mt-0.5" /><p className="text-xs text-muted-foreground leading-relaxed">{irdaiDisclaimer[lang]}</p></div></div></section>
       <AuthorBio />
 
-      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">{lang === 'hi' ? 'माता-पिता के लिए सही प्लान चुनें' : 'Choose the Right Plan for Parents'}</h2>
           <p className="text-white/70 mb-8 max-w-2xl mx-auto">{lang === 'hi' ? 'WhatsApp पर मुफ़्त सलाह प्राप्त करें।' : 'Get free personalized advice on WhatsApp.'}</p>

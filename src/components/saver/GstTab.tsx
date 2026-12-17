@@ -85,7 +85,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
       {/* ── Form ── */}
       <GlassCard className="p-6 sm:p-7" hover={false}>
         <div className="flex items-center justify-between">
-          <h3 className="font-display text-xl text-[#F5F4ED]">GST ITC Scanner</h3>
+          <h3 className="font-display text-xl text-[#F5F8FF]">GST ITC Scanner</h3>
           <Chip tone="emerald">Section 16/17(5)</Chip>
         </div>
 
@@ -102,9 +102,9 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
                 role="radio"
                 aria-checked={registered === o.v}
                 onClick={() => setRegistered(o.v)}
-                className={`min-h-[48px] rounded-xl border px-3 text-[13px] font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] ${
+                className={`min-h-[48px] rounded-xl border px-3 text-[13px] font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2] ${
                   registered === o.v
-                    ? "border-[#D4A853]/60 bg-[#D4A853]/12 text-[#E8C97E]"
+                    ? "border-[#56CCF2]/60 bg-[#56CCF2]/12 text-[#A5D8FF]"
                     : "border-white/10 bg-white/[0.03] text-[#9BA3AE] hover:border-white/25"
                 }`}
               >
@@ -135,7 +135,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
                     onClick={() => setEntries((rows) => rows.filter((_, j) => j !== i))}
                     disabled={entries.length <= 1}
                     aria-label={`Remove expense ${i + 1}`}
-                    className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/10 text-[#7A8290] transition-colors hover:border-[#12A878]/50 hover:text-[#12A878] disabled:opacity-30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#12A878]"
+                    className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-white/10 text-[#7A8290] transition-colors hover:border-[#3D7BFF]/50 hover:text-[#3D7BFF] disabled:opacity-30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3D7BFF]"
                   >
                     <Trash2 className="h-4 w-4" aria-hidden />
                   </button>
@@ -156,7 +156,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
                       type="checkbox"
                       checked={e.invoice}
                       onChange={(ev) => setEntry(i, { invoice: ev.target.checked })}
-                      className="h-4 w-4 accent-[#D4A853]"
+                      className="h-4 w-4 accent-[#56CCF2]"
                       aria-label={`Expense ${i + 1} has GST tax invoice`}
                     />
                     Tax invoice
@@ -168,7 +168,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
           <button
             type="button"
             onClick={() => setEntries((rows) => [...rows, { category: "office_supplies", amount: "", invoice: true }])}
-            className="mt-3 inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-dashed border-white/15 px-4 py-2 text-[13px] font-medium text-[#9BA3AE] transition-all hover:border-[#D4A853]/50 hover:text-[#E8C97E] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853]"
+            className="mt-3 inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-dashed border-white/15 px-4 py-2 text-[13px] font-medium text-[#9BA3AE] transition-all hover:border-[#56CCF2]/50 hover:text-[#A5D8FF] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2]"
           >
             <Plus className="h-4 w-4" aria-hidden /> Add expense
           </button>
@@ -185,15 +185,15 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
       {/* ── Results ── */}
       <div aria-live="polite">
         {error ? (
-          <GlassCard className="flex items-start gap-3 border-[#12A878]/30 p-5" hover={false}>
-            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#12A878]" aria-hidden />
-            <p className="text-sm text-[#6FDDB9]">{error}</p>
+          <GlassCard className="flex items-start gap-3 border-[#3D7BFF]/30 p-5" hover={false}>
+            <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[#3D7BFF]" aria-hidden />
+            <p className="text-sm text-[#6FD3F2]">{error}</p>
           </GlassCard>
         ) : null}
 
         {!result && !error && !loading ? (
           <GlassCard className="flex h-full min-h-[280px] flex-col items-center justify-center gap-3 p-8 text-center" hover={false}>
-            <FileCheck2 className="h-6 w-6 text-[#2DD4A8]" aria-hidden />
+            <FileCheck2 className="h-6 w-6 text-[#2AC8E8]" aria-hidden />
             <p className="max-w-sm text-sm leading-relaxed text-[#8B93A1]">
               Rent, software, supplies — see which expenses carry claimable input tax credit, which
               are blocked under 17(5), and what documents you are missing.
@@ -203,7 +203,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
 
         {loading ? (
           <GlassCard className="flex h-full min-h-[280px] items-center justify-center" hover={false}>
-            <Loader2 className="h-6 w-6 animate-spin text-[#2DD4A8]" aria-label="Scanning" />
+            <Loader2 className="h-6 w-6 animate-spin text-[#2AC8E8]" aria-label="Scanning" />
           </GlassCard>
         ) : null}
 
@@ -211,7 +211,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
           {result ? (
             <motion.div key="gst-res" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} className="space-y-5">
               <div className="saver-glass console-crown relative overflow-hidden rounded-2xl p-6 sm:p-7">
-                <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#2DD4A8]/70 to-transparent" aria-hidden />
+                <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#2AC8E8]/70 to-transparent" aria-hidden />
                 <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#8B93A1]">Potential ITC recovery</p>
                 <CountUpMoney
                   amount={result.totals.potentialItcAnnual}
@@ -220,15 +220,15 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
                 <p className="mt-1 text-sm text-[#7A8290]">per year · estimated, before conditions</p>
                 <div className="mt-5 grid grid-cols-3 gap-3 border-t border-white/[0.06] pt-4 text-center">
                   <div>
-                    <p className="font-mono text-base font-semibold tabular-nums text-[#6FDDB9]">{formatINR(result.totals.likelyEligibleItcAnnual)}</p>
+                    <p className="font-mono text-base font-semibold tabular-nums text-[#6FD3F2]">{formatINR(result.totals.likelyEligibleItcAnnual)}</p>
                     <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">likely eligible</p>
                   </div>
                   <div>
-                    <p className="font-mono text-base font-semibold tabular-nums text-[#E8C97E]">{formatINR(result.totals.requiresReviewItcAnnual)}</p>
+                    <p className="font-mono text-base font-semibold tabular-nums text-[#A5D8FF]">{formatINR(result.totals.requiresReviewItcAnnual)}</p>
                     <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">needs review</p>
                   </div>
                   <div>
-                    <p className={`font-mono text-base font-semibold tabular-nums ${result.totals.missingDocumentCount > 0 ? "text-[#6FDDB9]" : "text-[#C7CCD4]"}`}>
+                    <p className={`font-mono text-base font-semibold tabular-nums ${result.totals.missingDocumentCount > 0 ? "text-[#6FD3F2]" : "text-[#C7CCD4]"}`}>
                       {result.totals.missingDocumentCount}
                     </p>
                     <p className="text-[10px] uppercase tracking-wide text-[#6B7280]">missing docs</p>
@@ -245,20 +245,20 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
                   <div key={i} className="border-b border-white/[0.06] px-4 py-4 last:border-0">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div>
-                        <p className="text-[13px] font-semibold text-[#F5F4ED]">{it.label}</p>
+                        <p className="text-[13px] font-semibold text-[#F5F8FF]">{it.label}</p>
                         <p className="mt-0.5 font-mono text-[11px] tabular-nums text-[#7A8290]">
                           {formatINR(it.monthlyAmount)}/mo · GST {it.gstRate}% · {formatINR(it.gstPaidAnnual)}/yr paid
                         </p>
                       </div>
                       <div className="flex items-center gap-2">
                         <EligibilityBadge e={it.eligibility} />
-                        <span className={`font-mono text-[13px] font-semibold tabular-nums ${it.potentialItcAnnual > 0 ? "text-[#6FDDB9]" : "text-[#7A8290]"}`}>
+                        <span className={`font-mono text-[13px] font-semibold tabular-nums ${it.potentialItcAnnual > 0 ? "text-[#6FD3F2]" : "text-[#7A8290]"}`}>
                           {formatINR(it.potentialItcAnnual)}
                         </span>
                       </div>
                     </div>
                     {it.missingDocuments.length > 0 ? (
-                      <p className="mt-2 flex items-start gap-1.5 text-[11px] leading-relaxed text-[#D4A853]/90">
+                      <p className="mt-2 flex items-start gap-1.5 text-[11px] leading-relaxed text-[#56CCF2]/90">
                         <ShieldAlert className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden />
                         Missing: {it.missingDocuments.join(" · ")}
                       </p>
@@ -273,7 +273,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
                 <ul className="mt-3 space-y-2">
                   {result.coreConditions.map((c, i) => (
                     <li key={i} className="flex items-start gap-2 text-[12px] leading-relaxed text-[#9BA3AE]">
-                      <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[#2DD4A8]" aria-hidden />
+                      <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[#2AC8E8]" aria-hidden />
                       {c}
                     </li>
                   ))}
@@ -283,7 +283,7 @@ export default function GstTab({ onImpact }: { onImpact: (annual: number | null)
                     href={result.sourceUrl ?? "#"}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-4 inline-flex items-center gap-2 text-[12px] font-medium text-[#E8C97E] underline-offset-4 hover:underline"
+                    className="mt-4 inline-flex items-center gap-2 text-[12px] font-medium text-[#A5D8FF] underline-offset-4 hover:underline"
                   >
                     Source: {result.source} →
                   </a>

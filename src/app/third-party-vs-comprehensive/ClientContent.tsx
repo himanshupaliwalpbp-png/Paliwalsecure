@@ -34,15 +34,15 @@ export default function ThirdPartyVsComprehensiveClientContent() {
     <div className="min-h-screen">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
-      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
-          <div className="nl-eyebrow nl-eyebrow-center text-[#E8C97E]! mb-6 nl-rise nl-rise-1"><Car className="w-3.5 h-3.5 shrink-0" />Motor Insurance Guide 2026</div>
-          <h1 className="nl-h2 text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+          <div className="nl-eyebrow nl-eyebrow-center text-[#A5D8FF]! mb-6 nl-rise nl-rise-1"><Car className="w-3.5 h-3.5 shrink-0" />Motor Insurance Guide 2026</div>
+          <h1 className="nl-h2 text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
             <span className="text-red-400">{lang === 'hi' ? 'थर्ड पार्टी' : 'Third Party'}</span>{' '}
             <span className="text-white">vs</span>{' '}
-            <span className="bg-gradient-to-r from-[#6FEFC9] via-[#4FD8A8] to-[#E8C872] bg-clip-text text-transparent">{lang === 'hi' ? 'कॉम्प्रिहेंसिव' : 'Comprehensive'}</span>
+            <span className="bg-gradient-to-r from-[#7DD3FC] via-[#4FC3E8] to-[#9FD5FF] bg-clip-text text-transparent">{lang === 'hi' ? 'कॉम्प्रिहेंसिव' : 'Comprehensive'}</span>
           </h1>
-          <p className="nl-sub text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {lang === 'hi' ? 'थर्ड पार्टी या कॉम्प्रिहेंसिव कार इंश्योरेंस? कवरेज, लागत, फायदे और नुकसान की तुलना करें।' : 'Third party or comprehensive car insurance? Compare coverage, cost, pros and cons.'}
           </p>
         </div>
@@ -65,9 +65,9 @@ export default function ThirdPartyVsComprehensiveClientContent() {
               <div className="mt-4 p-3 bg-red-50 dark:bg-red-950/30 rounded-xl"><p className="text-xs text-red-700 dark:text-red-300">{lang === 'hi' ? 'केवल वहीं उपयुक्त जहाँ कार 5+ साल पुरानी हो या कम IDV हो' : 'Only suitable for 5+ year old cars or very low IDV'}</p></div>
             </CardContent>
           </Card>
-          <Card className="rounded-2xl border-2 border-[#7ED3E6]/50">
+          <Card className="rounded-2xl border-2 border-[#7DD3FC]/50">
             <CardContent className="p-6">
-              <div className="flex items-center gap-3 mb-4"><ShieldCheck className="w-8 h-8 text-[#7ED3E6]" /><h2 className="text-xl font-bold text-foreground">{lang === 'hi' ? 'कॉम्प्रिहेंसिव' : 'Comprehensive'}</h2></div>
+              <div className="flex items-center gap-3 mb-4"><ShieldCheck className="w-8 h-8 text-[#7DD3FC]" /><h2 className="text-xl font-bold text-foreground">{lang === 'hi' ? 'कॉम्प्रिहेंसिव' : 'Comprehensive'}</h2></div>
               <div className="space-y-2 text-sm">
                 <p>✅ {lang === 'hi' ? 'अपनी कार का नुकसान कवर' : 'Your car damage covered'}</p>
                 <p>✅ {lang === 'hi' ? 'तीसरे पक्ष का नुकसान कवर' : 'Third-party damage covered'}</p>
@@ -75,7 +75,7 @@ export default function ThirdPartyVsComprehensiveClientContent() {
                 <p>✅ {lang === 'hi' ? 'ज़ीरो डेप, NCB ऐड-ऑन उपलब्ध' : 'Zero dep, NCB add-ons available'}</p>
                 <p>⚠️ {lang === 'hi' ? 'थर्ड पार्टी से अधिक प्रीमियम' : 'Higher premium than third party'}</p>
               </div>
-              <div className="mt-4 p-3 bg-[#7ED3E6]/10 rounded-xl"><p className="text-xs text-[#7ED3E6]">{lang === 'hi' ? 'अधिकांश कारों के लिए अनुशंसित' : 'Recommended for most cars'}</p></div>
+              <div className="mt-4 p-3 bg-[#7DD3FC]/10 rounded-xl"><p className="text-xs text-[#7DD3FC]">{lang === 'hi' ? 'अधिकांश कारों के लिए अनुशंसित' : 'Recommended for most cars'}</p></div>
             </CardContent>
           </Card>
         </div>
@@ -87,7 +87,7 @@ export default function ThirdPartyVsComprehensiveClientContent() {
               <tr>
                 <th className="text-left p-3 font-semibold">Feature</th>
                 <th className="text-left p-3 font-semibold text-red-600">Third Party</th>
-                <th className="text-left p-3 font-semibold text-[#7ED3E6]">Comprehensive</th>
+                <th className="text-left p-3 font-semibold text-[#7DD3FC]">Comprehensive</th>
               </tr>
             </thead>
             <tbody>
@@ -106,7 +106,7 @@ export default function ThirdPartyVsComprehensiveClientContent() {
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-6"><div className="p-4 bg-muted/50 rounded-2xl border border-border/50"><div className="flex items-start gap-3"><Scale className="w-5 h-5 text-muted-foreground shrink-0 mt-0.5" /><p className="text-xs text-muted-foreground leading-relaxed">{irdaiDisclaimer[lang]}</p></div></div></section>
       <AuthorBio />
 
-      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">{lang === 'hi' ? 'सही इंश्योरेंस चुनें' : 'Choose the Right Insurance'}</h2>
           <a href={getWhatsAppCTA('Hi! I need help choosing between third party and comprehensive car insurance.')}>

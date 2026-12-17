@@ -14,8 +14,8 @@ interface Segment {
 
 const segments: Segment[] = [
   { label: 'GoNoise Deal', icon: Headphones, color: '#C2562C', link: 'https://track.vcommission.com/click?campaign_id=10320&pub_id=129419', isWin: true },
-  { label: 'Agoda 60% OFF', icon: Plane, color: '#0F8A62', link: 'https://bitli.in/oNhm9y9', isWin: true },
-  { label: 'Amazon Deal', icon: ShoppingBag, color: '#D4845A', link: 'https://amzn.to/4cHhgQT', isWin: true },
+  { label: 'Agoda 60% OFF', icon: Plane, color: '#1F7AE8', link: 'https://bitli.in/oNhm9y9', isWin: true },
+  { label: 'Amazon Deal', icon: ShoppingBag, color: '#5AA5D4', link: 'https://amzn.to/4cHhgQT', isWin: true },
   { label: 'Myntra 71% OFF', icon: Footprints, color: '#ec4899', link: 'https://bitli.in/myntra-fashion', isWin: true },
   { label: 'Free Consultation', icon: ShieldCheck, color: '#22c55e', link: 'https://wa.me/919257877312', isWin: true },
   { label: 'Try Again', icon: RotateCcw, color: '#6b7280', isWin: false },
@@ -28,7 +28,7 @@ function ConfettiEffect() {
   const [particles, setParticles] = useState<Array<{ id: number; x: number; color: string; delay: number; size: number }>>([]);
 
   useEffect(() => {
-    const colors = ['#C2562C', '#22c55e', '#D4845A', '#ec4899', '#0F8A62', '#C2562C'];
+    const colors = ['#C2562C', '#22c55e', '#5AA5D4', '#ec4899', '#1F7AE8', '#C2562C'];
     const newParticles = Array.from({ length: 50 }, (_, i) => ({
       id: i,
       x: Math.random() * 100,

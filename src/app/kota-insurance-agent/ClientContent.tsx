@@ -12,9 +12,9 @@ import {
 } from 'lucide-react';
 
 /* ─── Brand colours ─── */
-const NAVY = '#07231A';
-const DARK_NAVY = '#0C6B4F';
-const GOLD = '#F4B400';
+const NAVY = '#071426';
+const DARK_NAVY = '#1D5CFF';
+const GOLD = '#38BDF8';
 
 // ── Translation Maps ──────────────────────────────────────────────────────
 type Tr = { en: string; hi: string; hinglish: string };
@@ -231,20 +231,20 @@ export default function ClientContent() {
           </nav>
 
           {/* Badge */}
-          <div className="nl-eyebrow nl-eyebrow-center text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
             <span>{tr(pageText.hero.badge)}</span>
           </div>
 
           {/* Heading */}
-          <h1 className="nl-h2 text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+          <h1 className="nl-h2 text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
             {tr(pageText.hero.title1)}{' '}
-            <span className="bg-gradient-to-r from-[#6FEFC9] via-[#4FD8A8] to-[#E8C872] bg-clip-text text-transparent">{tr(pageText.hero.titleHighlight)}</span>
+            <span className="bg-gradient-to-r from-[#7DD3FC] via-[#4FC3E8] to-[#9FD5FF] bg-clip-text text-transparent">{tr(pageText.hero.titleHighlight)}</span>
             {' '}{tr(pageText.hero.titleSuffix)}
           </h1>
 
           {/* Description */}
-          <p className="nl-sub text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {tr(pageText.hero.description)}
           </p>
 
@@ -334,7 +334,7 @@ export default function ClientContent() {
                 <div key={i} className="glass-card p-6 hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300">
                   <div className="flex items-center gap-3 mb-3">
                     <div className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0"
-                      style={{ background: 'rgba(201,138,28,0.1)' }}>
+                      style={{ background: 'rgba(56, 189, 248,0.1)' }}>
                       <Icon className="w-5 h-5" style={{ color: GOLD }} />
                     </div>
                     <h3 className="font-bold text-foreground">{tr(item.title)}</h3>
@@ -365,8 +365,8 @@ export default function ClientContent() {
             {pageText.kotaHospitals.hospitals.map((h, i) => (
               <div key={i} className="glass-card p-5 hover:translate-y-[-2px] hover:shadow-lg transition-all duration-300 flex items-center gap-4">
                 <div className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0"
-                  style={{ background: 'rgba(14,124,123,0.1)' }}>
-                  <Stethoscope className="w-5 h-5" style={{ color: '#0E7C7B' }} />
+                  style={{ background: 'rgba(14, 43, 124,0.1)' }}>
+                  <Stethoscope className="w-5 h-5" style={{ color: '#0E2B7C' }} />
                 </div>
                 <div>
                   <h3 className="font-semibold text-foreground text-sm">{h.name}</h3>

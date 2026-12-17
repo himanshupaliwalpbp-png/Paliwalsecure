@@ -30,7 +30,7 @@ export default function IntelProtectionScore() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse 80% 60% at 70% 50%, rgba(212, 168, 83, 0.06) 0%, transparent 70%)',
+            'radial-gradient(ellipse 80% 60% at 70% 50%, rgba(86, 204, 242, 0.06) 0%, transparent 70%)',
         }}
       />
 
@@ -76,7 +76,7 @@ export default function IntelProtectionScore() {
                       width: 20,
                       height: 20,
                       borderRadius: '50%',
-                      background: 'rgba(45, 212, 168, 0.15)',
+                      background: 'rgba(45, 90, 212, 0.15)',
                       color: 'var(--color-intel-teal)',
                       display: 'inline-flex',
                       alignItems: 'center',
@@ -131,7 +131,7 @@ export default function IntelProtectionScore() {
                 className="absolute inset-0 pointer-events-none"
                 style={{
                   background:
-                    'radial-gradient(circle at center, rgba(212, 168, 83, 0.2) 0%, transparent 70%)',
+                    'radial-gradient(circle at center, rgba(86, 204, 242, 0.2) 0%, transparent 70%)',
                   borderRadius: '50%',
                   animation: 'intel-score-pulse 4s ease-in-out infinite',
                 }}
@@ -186,8 +186,8 @@ export default function IntelProtectionScore() {
               {/* Orbiting data points */}
               <OrbitingDot angle={0} color="var(--color-intel-teal)" delay={0.6} />
               <OrbitingDot angle={90} color="var(--color-intel-gold)" delay={0.7} />
-              <OrbitingDot angle={180} color="#7ED3E6" delay={0.8} />
-              <OrbitingDot angle={270} color="#6EE7B7" delay={0.9} />
+              <OrbitingDot angle={180} color="#7DD3FC" delay={0.8} />
+              <OrbitingDot angle={270} color="#67E8F9" delay={0.9} />
             </div>
           </motion.div>
         </div>

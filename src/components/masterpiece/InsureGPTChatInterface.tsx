@@ -130,9 +130,9 @@ export default function InsureGPTChatInterface({
       `}
     >
       {/* Header */}
-      <div className="dark:bg-gradient-to-r dark:from-[#C98A1C]/10 dark:to-[#00BFA5]/10 bg-gradient-to-r from-[#C98A1C]/5 to-sky-100/50 dark:border-white/10 border-slate-200/40 border-b px-6 py-4">
+      <div className="dark:bg-gradient-to-r dark:from-[#38BDF8]/10 dark:to-[#0033BF]/10 bg-gradient-to-r from-[#38BDF8]/5 to-sky-100/50 dark:border-white/10 border-slate-200/40 border-b px-6 py-4">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#E0A830] flex items-center justify-center">
+          <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#45B8F0] flex items-center justify-center">
             <MessageCircle className="w-5 h-5 text-white" />
           </div>
           <div>
@@ -163,7 +163,7 @@ export default function InsureGPTChatInterface({
                   max-w-xs px-4 py-3 rounded-lg
                   ${
                     message.type === 'user'
-                      ? 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white rounded-br-none'
+                      ? 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white rounded-br-none'
                       : 'dark:bg-white/10 bg-white/80 backdrop-blur-sm dark:text-white text-slate-800 dark:border-white/20 border-slate-200/60 border rounded-bl-none'
                   }
                 `}
@@ -192,7 +192,7 @@ export default function InsureGPTChatInterface({
                 {[0, 0.1, 0.2].map((delay, i) => (
                   <motion.div
                     key={i}
-                    className="w-2 h-2 bg-[#C98A1C] rounded-full"
+                    className="w-2 h-2 bg-[#38BDF8] rounded-full"
                     animate={{ y: [0, -8, 0] }}
                     transition={{ duration: 0.6, repeat: Infinity, delay }}
                   />
@@ -224,7 +224,7 @@ export default function InsureGPTChatInterface({
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                   onClick={() => handleQuickReply(reply)}
-                  className="text-xs px-3 py-2 rounded-full dark:bg-white/10 bg-sky-50 dark:hover:bg-[#C98A1C]/20 hover:bg-[#C98A1C]/10 dark:text-white text-slate-700 dark:border-white/20 border-slate-200/60 border dark:hover:border-[#C98A1C]/50 hover:border-[#C98A1C]/50 transition-all"
+                  className="text-xs px-3 py-2 rounded-full dark:bg-white/10 bg-sky-50 dark:hover:bg-[#38BDF8]/20 hover:bg-[#38BDF8]/10 dark:text-white text-slate-700 dark:border-white/20 border-slate-200/60 border dark:hover:border-[#38BDF8]/50 hover:border-[#38BDF8]/50 transition-all"
                 >
                   {reply.label}
                 </motion.button>
@@ -242,7 +242,7 @@ export default function InsureGPTChatInterface({
           onChange={(e) => setInputValue(e.target.value)}
           onKeyDown={(e) => e.key === 'Enter' && handleSendMessage(inputValue)}
           placeholder="Apna sawaal likho..."
-          className="flex-1 dark:bg-white/5 bg-slate-100 dark:border-white/20 border-slate-200/60 border rounded-lg px-4 py-2 dark:text-white text-slate-900 dark:placeholder-gray-500 placeholder-slate-400 focus:outline-none dark:focus:border-[#C98A1C]/50 focus:border-[#C98A1C]/50 transition-colors"
+          className="flex-1 dark:bg-white/5 bg-slate-100 dark:border-white/20 border-slate-200/60 border rounded-lg px-4 py-2 dark:text-white text-slate-900 dark:placeholder-gray-500 placeholder-slate-400 focus:outline-none dark:focus:border-[#38BDF8]/50 focus:border-[#38BDF8]/50 transition-colors"
           disabled={isLoading}
         />
         <motion.button
@@ -250,7 +250,7 @@ export default function InsureGPTChatInterface({
           whileTap={{ scale: 0.95 }}
           onClick={() => handleSendMessage(inputValue)}
           disabled={isLoading || !inputValue.trim()}
-          className="bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white px-4 py-2 rounded-lg font-semibold hover:shadow-lg hover:shadow-[#C98A1C]/50 disabled:opacity-50 transition-all"
+          className="bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white px-4 py-2 rounded-lg font-semibold hover:shadow-lg hover:shadow-[#38BDF8]/50 disabled:opacity-50 transition-all"
         >
           {isLoading ? (
             <Loader className="w-5 h-5 animate-spin" />

@@ -64,17 +64,17 @@ function StepCard({
       <motion.div
         className="relative z-10 flex items-center justify-center w-16 h-16 rounded-full mb-6"
         style={{
-          background: 'linear-gradient(135deg, #C98A1C, #C98A1C)',
-          boxShadow: '0 0 30px rgba(201,138,28,0.3), 0 4px 12px rgba(0,0,0,0.2)',
+          background: 'linear-gradient(135deg, #38BDF8, #38BDF8)',
+          boxShadow: '0 0 30px rgba(56, 189, 248,0.3), 0 4px 12px rgba(0,0,0,0.2)',
         }}
         whileHover={{
           scale: 1.08,
-          boxShadow: '0 0 40px rgba(201,138,28,0.5), 0 6px 16px rgba(0,0,0,0.3)',
+          boxShadow: '0 0 40px rgba(56, 189, 248,0.5), 0 6px 16px rgba(0,0,0,0.3)',
         }}
         transition={{ duration: 0.25 }}
       >
         <span
-          className="text-xl font-extrabold text-[#06140E] font-[family-name:var(--font-mono)]"
+          className="text-xl font-extrabold text-[#060D1F] font-[family-name:var(--font-mono)]"
           data-mono
         >
           {step.number}
@@ -83,12 +83,12 @@ function StepCard({
 
       {/* ─── Content Box (glass-card style, rounded-24px) ─── */}
       <div
-        className={`w-full p-6 sm:p-8 backdrop-blur-sm lg:backdrop-blur-xl border rounded-3xl ${isDark ? 'bg-white/[0.06] border-[rgba(201,138,28,0.22)]' : 'bg-white border-[#E5E2DB] shadow-sm'}`}
+        className={`w-full p-6 sm:p-8 backdrop-blur-sm lg:backdrop-blur-xl border rounded-3xl ${isDark ? 'bg-white/[0.06] border-[rgba(56, 189, 248,0.22)]' : 'bg-white border-[#D4DDEC] shadow-sm'}`}
       >
-        <h3 className={`text-lg sm:text-xl lg:text-xl font-bold mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
+        <h3 className={`text-lg sm:text-xl lg:text-xl font-bold mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>
           {t(step.titleKey)}
         </h3>
-        <p className={`text-sm sm:text-base lg:text-lg ${isDark ? 'text-white/90' : 'text-[#1A1A2E]/80'} leading-relaxed`}>
+        <p className={`text-sm sm:text-base lg:text-lg ${isDark ? 'text-white/90' : 'text-[#101B38]/80'} leading-relaxed`}>
           {t(step.descKey)}
         </p>
       </div>
@@ -109,8 +109,8 @@ export default function HowItWorks() {
       className="relative py-16 sm:py-20 lg:py-28 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #06140E 0%, #0F1D30 50%, #06140E 100%)'
-          : 'linear-gradient(180deg, #FAFAF8 0%, #EFF6F1 50%, #FAFAF8 100%)',
+          ? 'linear-gradient(180deg, #060D1F 0%, #0F1D30 50%, #060D1F 100%)'
+          : 'linear-gradient(180deg, #FAFBFE 0%, #EFF1F6 50%, #FAFBFE 100%)',
       }}
     >
       {/* ─── Background Glow ─── */}
@@ -118,7 +118,7 @@ export default function HowItWorks() {
         className="absolute inset-0 pointer-events-none"
         aria-hidden="true"
         style={{
-          background: 'radial-gradient(ellipse at 50% 20%, rgba(201,138,28,0.07) 0%, transparent 60%)',
+          background: 'radial-gradient(ellipse at 50% 20%, rgba(56, 189, 248,0.07) 0%, transparent 60%)',
         }}
       />
 
@@ -131,7 +131,7 @@ export default function HowItWorks() {
           transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
           <motion.h2
-            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}
+            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#060D1F]'}`}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -140,7 +140,7 @@ export default function HowItWorks() {
             {t('howItWorksNew.heading')}
           </motion.h2>
           <motion.p
-            className={`text-base sm:text-lg lg:text-xl ${isDark ? 'text-white/90' : 'text-[#1A1A2E]/80'} max-w-2xl mx-auto leading-relaxed`}
+            className={`text-base sm:text-lg lg:text-xl ${isDark ? 'text-white/90' : 'text-[#101B38]/80'} max-w-2xl mx-auto leading-relaxed`}
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -158,7 +158,7 @@ export default function HowItWorks() {
             aria-hidden="true"
             style={{
               width: '2px',
-              background: 'linear-gradient(180deg, transparent 0%, #C98A1C 20%, #C98A1C 50%, #C98A1C 80%, transparent 100%)',
+              background: 'linear-gradient(180deg, transparent 0%, #38BDF8 20%, #38BDF8 50%, #38BDF8 80%, transparent 100%)',
               opacity: 0.4,
             }}
           />
@@ -184,7 +184,7 @@ export default function HowItWorks() {
               aria-hidden="true"
               style={{
                 width: '2px',
-                background: 'linear-gradient(180deg, transparent 0%, #C98A1C 20%, #C98A1C 50%, #C98A1C 80%, transparent 100%)',
+                background: 'linear-gradient(180deg, transparent 0%, #38BDF8 20%, #38BDF8 50%, #38BDF8 80%, transparent 100%)',
                 opacity: 0.3,
               }}
             />
@@ -204,12 +204,12 @@ export default function HowItWorks() {
                 <div
                   className="relative z-10 flex-shrink-0 flex items-center justify-center w-16 h-16 rounded-full"
                   style={{
-                    background: 'linear-gradient(135deg, #C98A1C, #C98A1C)',
-                    boxShadow: '0 0 24px rgba(201,138,28,0.3), 0 4px 12px rgba(0,0,0,0.2)',
+                    background: 'linear-gradient(135deg, #38BDF8, #38BDF8)',
+                    boxShadow: '0 0 24px rgba(56, 189, 248,0.3), 0 4px 12px rgba(0,0,0,0.2)',
                   }}
                 >
                   <span
-                    className="text-xl font-extrabold text-[#06140E] font-[family-name:var(--font-mono)]"
+                    className="text-xl font-extrabold text-[#060D1F] font-[family-name:var(--font-mono)]"
                     data-mono
                   >
                     {step.number}
@@ -218,12 +218,12 @@ export default function HowItWorks() {
 
                 {/* Content Box */}
                 <div
-                  className={`flex-1 p-5 sm:p-6 backdrop-blur-sm lg:backdrop-blur-xl border rounded-3xl ${isDark ? 'bg-white/[0.06] border-[rgba(201,138,28,0.22)]' : 'bg-white border-[#E5E2DB] shadow-sm'}`}
+                  className={`flex-1 p-5 sm:p-6 backdrop-blur-sm lg:backdrop-blur-xl border rounded-3xl ${isDark ? 'bg-white/[0.06] border-[rgba(56, 189, 248,0.22)]' : 'bg-white border-[#D4DDEC] shadow-sm'}`}
                 >
-                  <h3 className={`text-lg sm:text-xl lg:text-xl font-bold mb-2 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
+                  <h3 className={`text-lg sm:text-xl lg:text-xl font-bold mb-2 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>
                     {t(step.titleKey)}
                   </h3>
-                  <p className={`text-sm sm:text-base lg:text-lg ${isDark ? 'text-white/90' : 'text-[#1A1A2E]/80'} leading-relaxed`}>
+                  <p className={`text-sm sm:text-base lg:text-lg ${isDark ? 'text-white/90' : 'text-[#101B38]/80'} leading-relaxed`}>
                     {t(step.descKey)}
                   </p>
                 </div>

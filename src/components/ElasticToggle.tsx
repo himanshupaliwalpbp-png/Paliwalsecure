@@ -26,7 +26,7 @@ export default function ElasticToggle({
       <Switch
         defaultChecked={defaultOn}
         onCheckedChange={onChange}
-        className="h-6 w-11 data-[state=checked]:bg-[#00A9A6] data-[state=unchecked]:bg-slate-300 dark:data-[state=unchecked]:bg-slate-600 shrink-0"
+        className="h-6 w-11 data-[state=checked]:bg-[#0EA5E9] data-[state=unchecked]:bg-slate-300 dark:data-[state=unchecked]:bg-slate-600 shrink-0"
       />
     </div>
   );

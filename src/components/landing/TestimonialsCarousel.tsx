@@ -9,7 +9,7 @@ import type { TestimonialData } from '@/components/ui/testimonial-cards';
 
 /* ═══════════════════════════════════════════════════════════════════════════
    TestimonialsCarousel — Real Reviews from API
-   Design: Dark Premium #06140E × Gold #C98A1C
+   Design: Dark Premium #060D1F × Gold #38BDF8
    ═══════════════════════════════════════════════════════════════════════════ */
 
 interface Review {
@@ -37,7 +37,7 @@ function AnimatedStars({ rating, delay, isDark }: { rating: number; delay: numbe
           }}
         >
           <Star
-            className={`w-4 h-4 ${i < rating ? 'fill-[#C98A1C] text-[#C98A1C]' : isDark ? 'text-white/20' : 'text-gray-300'}`}
+            className={`w-4 h-4 ${i < rating ? 'fill-[#38BDF8] text-[#38BDF8]' : isDark ? 'text-white/20' : 'text-gray-300'}`}
             aria-hidden="true"
           />
         </motion.div>
@@ -63,7 +63,7 @@ function ReviewCard({
       className={`flex-shrink-0 w-[300px] sm:w-[340px] lg:w-[380px] p-6 sm:p-8 rounded-3xl border transition-all duration-300 ${
         isDark
           ? 'glass-card'
-          : 'bg-white border-[#E5E2DB] shadow-sm hover:shadow-lg'
+          : 'bg-white border-[#D4DDEC] shadow-sm hover:shadow-lg'
       }`}
       initial={{ opacity: 0, y: 30, scale: 0.96 }}
       animate={
@@ -80,16 +80,16 @@ function ReviewCard({
       {/* Avatar + Name + Location */}
       <div className="flex items-center gap-4 mb-4">
         <div
-          className="w-14 h-14 rounded-full border-2 border-[#C98A1C] overflow-hidden flex-shrink-0 flex items-center justify-center"
+          className="w-14 h-14 rounded-full border-2 border-[#38BDF8] overflow-hidden flex-shrink-0 flex items-center justify-center"
           style={{
-            background: 'linear-gradient(135deg, rgba(201,138,28,0.2) 0%, rgba(201,138,28,0.05) 100%)',
-            boxShadow: '0 0 15px rgba(201, 138, 28, 0.25)',
+            background: 'linear-gradient(135deg, rgba(56, 189, 248,0.2) 0%, rgba(56, 189, 248,0.05) 100%)',
+            boxShadow: '0 0 15px rgba(56, 189, 248, 0.25)',
           }}
         >
-          <User className="w-6 h-6 text-[#C98A1C]" />
+          <User className="w-6 h-6 text-[#38BDF8]" />
         </div>
         <div className="min-w-0">
-          <h4 className={`font-semibold text-base truncate ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
+          <h4 className={`font-semibold text-base truncate ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>
             {review.name}
           </h4>
           {review.location && (
@@ -106,7 +106,7 @@ function ReviewCard({
       </div>
 
       {/* Review Text */}
-      <p className={`text-sm sm:text-base lg:text-lg leading-relaxed font-[family-name:var(--font-sans)] ${isDark ? 'text-white/95' : 'text-[#1A1A2E]/90'}`}>
+      <p className={`text-sm sm:text-base lg:text-lg leading-relaxed font-[family-name:var(--font-sans)] ${isDark ? 'text-white/95' : 'text-[#101B38]/90'}`}>
         &ldquo;{review.comment}&rdquo;
       </p>
     </motion.div>
@@ -173,7 +173,7 @@ export default function TestimonialsCarousel() {
     <section
       ref={sectionRef}
       className="relative py-16 sm:py-20 lg:py-24 overflow-hidden"
-      style={{ background: isDark ? '#050B18' : '#FAFAF8' }}
+      style={{ background: isDark ? '#050B18' : '#FAFBFE' }}
       dir="ltr"
     >
       {/* ─── Section Glow ─── */}
@@ -182,7 +182,7 @@ export default function TestimonialsCarousel() {
         aria-hidden="true"
         style={{
           background:
-            'radial-gradient(ellipse at 50% 30%, rgba(201,138,28,0.08) 0%, transparent 70%)',
+            'radial-gradient(ellipse at 50% 30%, rgba(56, 189, 248,0.08) 0%, transparent 70%)',
         }}
       />
 
@@ -208,7 +208,7 @@ export default function TestimonialsCarousel() {
         {loading ? (
           <div className="flex items-center justify-center py-12">
             <div className="flex items-center gap-3 text-[#B0BEC5]">
-              <div className="w-5 h-5 border-2 border-[#C98A1C]/30 border-t-[#C98A1C] rounded-full animate-spin" />
+              <div className="w-5 h-5 border-2 border-[#38BDF8]/30 border-t-[#38BDF8] rounded-full animate-spin" />
               <span className="text-sm">{t('landing.testimonials.loading')}</span>
             </div>
           </div>
@@ -266,16 +266,16 @@ export default function TestimonialsCarousel() {
                     <button
                       key={index}
                       onClick={() => handleDotClick(index)}
-                      className="relative w-3 h-3 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50"
+                      className="relative w-3 h-3 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50"
                       aria-label={`Testimonial ${index + 1}`}
                       style={{
                         background:
                           activeDot === index
-                            ? 'linear-gradient(135deg, #C98A1C, #C98A1C)'
-                            : 'rgba(201, 138, 28, 0.25)',
+                            ? 'linear-gradient(135deg, #38BDF8, #38BDF8)'
+                            : 'rgba(56, 189, 248, 0.25)',
                         boxShadow:
                           activeDot === index
-                            ? '0 0 10px rgba(201, 138, 28, 0.4)'
+                            ? '0 0 10px rgba(56, 189, 248, 0.4)'
                             : 'none',
                         transform: activeDot === index ? 'scale(1.25)' : 'scale(1)',
                       }}
@@ -293,10 +293,10 @@ export default function TestimonialsCarousel() {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.6 }}
           >
-            <div className="w-20 h-20 mx-auto mb-6 rounded-full flex items-center justify-center" style={{ background: 'rgba(201,138,28,0.1)' }}>
-              <MessageSquare className="w-8 h-8 text-[#C98A1C]" />
+            <div className="w-20 h-20 mx-auto mb-6 rounded-full flex items-center justify-center" style={{ background: 'rgba(56, 189, 248,0.1)' }}>
+              <MessageSquare className="w-8 h-8 text-[#38BDF8]" />
             </div>
-            <h3 className={`text-xl font-semibold mb-2 ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
+            <h3 className={`text-xl font-semibold mb-2 ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>
               {t('landing.testimonials.emptyTitle')}
             </h3>
             <p className={`text-sm max-w-md mx-auto mb-6 ${isDark ? 'text-[#B0BEC5]' : 'text-[#6B7280]'}`}>
@@ -304,7 +304,7 @@ export default function TestimonialsCarousel() {
             </p>
             <a
               href="/api/reviews"
-              className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-sm font-semibold bg-gradient-to-r from-[#0F1C40] to-[#162D5A] text-white border border-[#C98A1C]/40 hover:shadow-lg hover:shadow-[#C98A1C]/25 transition-all duration-200"
+              className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-sm font-semibold bg-gradient-to-r from-[#0F1C40] to-[#162D5A] text-white border border-[#38BDF8]/40 hover:shadow-lg hover:shadow-[#38BDF8]/25 transition-all duration-200"
               onClick={(e) => {
                 e.preventDefault();
                 // Scroll to bottom or open review form

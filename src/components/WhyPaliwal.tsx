@@ -64,7 +64,7 @@ export default function WhyPaliwal() {
       <div className="absolute inset-0 section-glow" />
 
       {/* Decorative orbs */}
-      <div className="absolute top-20 left-10 w-72 h-72 bg-[#C98A1C]/[0.06] rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-20 left-10 w-72 h-72 bg-[#38BDF8]/[0.06] rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-20 right-10 w-64 h-64 bg-[#162D5A]/[0.08] rounded-full blur-3xl pointer-events-none" />
 
       <div ref={ref} className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -99,8 +99,8 @@ export default function WhyPaliwal() {
                 className="group glass-card p-5 sm:p-6 flex flex-col items-center text-center gap-4"
               >
                 {/* Gold icon */}
-                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-[#C98A1C]/20 to-[#C98A1C]/5 border border-[#C98A1C]/20 flex items-center justify-center group-hover:from-[#C98A1C]/30 group-hover:border-[#C98A1C]/40 transition-all duration-300">
-                  <IconComp className="w-6 h-6 sm:w-7 sm:h-7 dark:text-[#C98A1C] text-amber-700 dark:group-hover:text-[#C98A1C] group-hover:text-amber-600 transition-colors duration-300" />
+                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-[#38BDF8]/20 to-[#38BDF8]/5 border border-[#38BDF8]/20 flex items-center justify-center group-hover:from-[#38BDF8]/30 group-hover:border-[#38BDF8]/40 transition-all duration-300">
+                  <IconComp className="w-6 h-6 sm:w-7 sm:h-7 dark:text-[#38BDF8] text-amber-700 dark:group-hover:text-[#38BDF8] group-hover:text-amber-600 transition-colors duration-300" />
                 </div>
 
                 {/* Title */}

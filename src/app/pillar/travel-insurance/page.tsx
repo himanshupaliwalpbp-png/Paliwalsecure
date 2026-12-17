@@ -22,12 +22,12 @@ export default function PillarPage() {
       
       <section className="py-16 md:py-24">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <Shield className="w-3.5 h-3.5 shrink-0" />
             <span>Pillar Guide</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">{title2}</h1>
-          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">{title2}</h1>
+          <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             India&apos;s most comprehensive {text2} guide. 4+ articles. Real IRDAI data, expert insights.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 nl-rise nl-rise-4">

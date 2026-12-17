@@ -31,7 +31,7 @@ export default function QuoteFormSection() {
           </Badge>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground dark:text-white tracking-tight">
             Instant Health Insurance{' '}
-            <span className="text-teal-700 dark:text-[#00A9A6]">Quote</span>
+            <span className="text-teal-700 dark:text-[#0EA5E9]">Quote</span>
           </h2>
           <p className="mt-3 text-sm sm:text-base text-muted-foreground">
             AI-calculated premium based on your needs — add roadside assistance with a single toggle
@@ -53,7 +53,7 @@ export default function QuoteFormSection() {
             <Card className="bg-white/80 border-slate-200/60 shadow-sm backdrop-blur-xl dark:bg-white/10 dark:border-white/20 rounded-3xl overflow-hidden">
               <CardHeader className="pb-4">
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#00A9A6] to-teal-600 flex items-center justify-center shadow-lg">
+                  <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#0EA5E9] to-teal-600 flex items-center justify-center shadow-lg">
                     <Shield className="w-6 h-6 text-white" />
                   </div>
                   <div>
@@ -72,7 +72,7 @@ export default function QuoteFormSection() {
                     'No room rent capping',
                   ].map((f, i) => (
                     <div key={i} className="flex items-center gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-teal-700 dark:text-[#00A9A6] shrink-0" />
+                      <CheckCircle2 className="w-4 h-4 text-teal-700 dark:text-[#0EA5E9] shrink-0" />
                       <span className="text-sm text-muted-foreground">{f}</span>
                     </div>
                   ))}
@@ -106,12 +106,12 @@ export default function QuoteFormSection() {
                         </motion.p>
                       </AnimatePresence>
                       {roadsideAssist && (
-                        <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-xs text-teal-700 dark:text-[#00A9A6] mt-1">
+                        <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-xs text-teal-700 dark:text-[#0EA5E9] mt-1">
                           Includes ₹199 roadside assistance
                         </motion.p>
                       )}
                     </div>
-                    <Button className="bg-gradient-to-r from-[#00A9A6] to-teal-500 hover:from-[#00A9A6] hover:to-teal-600 text-white rounded-full px-6 font-semibold shadow-lg shadow-[#00A9A6]/25">
+                    <Button className="bg-gradient-to-r from-[#0EA5E9] to-teal-500 hover:from-[#0EA5E9] hover:to-teal-600 text-white rounded-full px-6 font-semibold shadow-lg shadow-[#0EA5E9]/25">
                       Get Plan
                     </Button>
                   </div>
@@ -134,13 +134,13 @@ export default function QuoteFormSection() {
                   { label: 'GST (18%)', amount: Math.round(totalQuote * 0.18), highlight: false },
                 ].map((item, i) => (
                   <div key={i} className="flex items-center justify-between py-2 border-b border-border/30 dark:border-white/5 last:border-0">
-                    <span className={`text-sm ${item.highlight ? 'text-teal-700 dark:text-[#00A9A6] font-medium' : 'text-muted-foreground'}`}>{item.label}</span>
-                    <span className={`text-sm font-semibold ${item.highlight ? 'text-teal-700 dark:text-[#00A9A6]' : 'text-foreground dark:text-white'}`}>₹{item.amount.toLocaleString('en-IN')}</span>
+                    <span className={`text-sm ${item.highlight ? 'text-teal-700 dark:text-[#0EA5E9] font-medium' : 'text-muted-foreground'}`}>{item.label}</span>
+                    <span className={`text-sm font-semibold ${item.highlight ? 'text-teal-700 dark:text-[#0EA5E9]' : 'text-foreground dark:text-white'}`}>₹{item.amount.toLocaleString('en-IN')}</span>
                   </div>
                 ))}
                 <div className="flex items-center justify-between pt-3 border-t border-border dark:border-white/20">
                   <span className="text-base font-bold text-foreground dark:text-white">Total (incl. GST)</span>
-                  <span className="text-lg font-extrabold text-teal-700 dark:text-[#00A9A6]">₹{Math.round(totalQuote * 1.18).toLocaleString('en-IN')}</span>
+                  <span className="text-lg font-extrabold text-teal-700 dark:text-[#0EA5E9]">₹{Math.round(totalQuote * 1.18).toLocaleString('en-IN')}</span>
                 </div>
               </CardContent>
             </Card>
@@ -150,7 +150,7 @@ export default function QuoteFormSection() {
                 { icon: Car, label: 'Roadside', value: roadsideAssist ? 'Included' : 'Add ₹199' },
               ].map((info) => (
                 <Card key={info.label} className="bg-white/80 border-slate-200/60 dark:bg-white/10 dark:border-white/20 rounded-2xl p-4">
-                  <info.icon className="w-5 h-5 text-teal-700 dark:text-[#00A9A6] mb-2" />
+                  <info.icon className="w-5 h-5 text-teal-700 dark:text-[#0EA5E9] mb-2" />
                   <p className="text-xs text-muted-foreground">{info.label}</p>
                   <p className="text-sm font-semibold text-foreground dark:text-white">{info.value}</p>
                 </Card>

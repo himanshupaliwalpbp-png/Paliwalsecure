@@ -12,7 +12,7 @@ export default function CompareToggleSection() {
   const [isFamily, setIsFamily] = useState(false);
 
   const individual = { title: 'Individual Plan', price: 6200, icon: User, color: '#0A2540', features: ['Cover for 1 person', 'Sum insured up to ₹5 Lakh', 'Cashless at 8,000+ hospitals', 'Pre-existing diseases after 2 yrs', 'Free health check-up yearly'] };
-  const family = { title: 'Family Floater', subtitle: 'Self + Spouse + 2 Kids', price: 11500, icon: Users, color: '#00A9A6', features: ['Cover for 4 family members', 'Sum insured up to ₹10 Lakh (shared)', 'Cashless at 12,000+ hospitals', 'Maternity benefit included', 'Free health check-up for all', 'Child vaccination cover'] };
+  const family = { title: 'Family Floater', subtitle: 'Self + Spouse + 2 Kids', price: 11500, icon: Users, color: '#0EA5E9', features: ['Cover for 4 family members', 'Sum insured up to ₹10 Lakh (shared)', 'Cashless at 12,000+ hospitals', 'Maternity benefit included', 'Free health check-up for all', 'Child vaccination cover'] };
 
   const current = isFamily ? family : individual;
   const Icon = current.icon;
@@ -21,17 +21,17 @@ export default function CompareToggleSection() {
     <section id="compare-toggle" className="py-16 sm:py-24 bg-slate-50 dark:bg-slate-900/50 scroll-mt-16">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center max-w-2xl mx-auto mb-10">
-          <Badge className="mb-4 bg-[#0A2540]/10 text-[#0A2540] dark:bg-[#00A9A6]/20 dark:text-[#00A9A6] border-[#0A2540]/20 dark:border-[#00A9A6]/30 rounded-full px-4 py-1">
+          <Badge className="mb-4 bg-[#0A2540]/10 text-[#0A2540] dark:bg-[#0EA5E9]/20 dark:text-[#0EA5E9] border-[#0A2540]/20 dark:border-[#0EA5E9]/30 rounded-full px-4 py-1">
             <ArrowRightLeft className="w-3.5 h-3.5 mr-1" />Compare Plans
           </Badge>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground tracking-tight">
-            Compare: Individual vs <span className="text-teal-700 dark:text-[#00A9A6]">Family Floater</span>
+            Compare: Individual vs <span className="text-teal-700 dark:text-[#0EA5E9]">Family Floater</span>
           </h2>
         </motion.div>
 
         {/* Toggle Switch */}
         <div className="max-w-md mx-auto mb-10">
-          <Card className="rounded-2xl p-4 shadow-md border-2 hover:border-[#00A9A6]/30 transition-colors">
+          <Card className="rounded-2xl p-4 shadow-md border-2 hover:border-[#0EA5E9]/30 transition-colors">
             <ElasticToggle
               label={isFamily ? 'Family Floater (Self+Spouse+2 kids)' : 'Individual Plan'}
               description="Toggle to switch between plans"
@@ -80,8 +80,8 @@ export default function CompareToggleSection() {
                   ))}
                 </div>
                 {isFamily && (
-                  <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="bg-[#00A9A6]/10 rounded-xl p-3 text-center">
-                    <p className="text-xs text-teal-700 dark:text-[#00A9A6] font-medium">Just ₹{Math.round(11500 / 12).toLocaleString('en-IN')}/month — ₹{Math.round(11500 / 4).toLocaleString('en-IN')} per person/year</p>
+                  <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="bg-[#0EA5E9]/10 rounded-xl p-3 text-center">
+                    <p className="text-xs text-teal-700 dark:text-[#0EA5E9] font-medium">Just ₹{Math.round(11500 / 12).toLocaleString('en-IN')}/month — ₹{Math.round(11500 / 4).toLocaleString('en-IN')} per person/year</p>
                   </motion.div>
                 )}
                 <Button className="w-full rounded-full font-semibold text-white shadow-lg" style={{ background: `linear-gradient(135deg, ${current.color}, ${current.color}CC)` }}>
@@ -95,8 +95,8 @@ export default function CompareToggleSection() {
         {/* Quick comparison */}
         <div className="mt-10 grid grid-cols-2 gap-4 max-w-lg mx-auto">
           {[{ l: 'Individual', p: '₹6,200/yr', a: !isFamily }, { l: 'Family (4)', p: '₹11,500/yr', a: isFamily }].map((plan) => (
-            <button key={plan.l} onClick={() => setIsFamily(plan.l === 'Family (4)')} className={`p-4 rounded-2xl border-2 text-center transition-all duration-300 ${plan.a ? 'border-[#00A9A6] bg-[#00A9A6]/10 shadow-lg' : 'border-border hover:border-[#00A9A6]/30'}`}>
-              <p className={`text-sm font-semibold ${plan.a ? 'text-teal-700 dark:text-[#00A9A6]' : 'text-muted-foreground'}`}>{plan.l}</p>
+            <button key={plan.l} onClick={() => setIsFamily(plan.l === 'Family (4)')} className={`p-4 rounded-2xl border-2 text-center transition-all duration-300 ${plan.a ? 'border-[#0EA5E9] bg-[#0EA5E9]/10 shadow-lg' : 'border-border hover:border-[#0EA5E9]/30'}`}>
+              <p className={`text-sm font-semibold ${plan.a ? 'text-teal-700 dark:text-[#0EA5E9]' : 'text-muted-foreground'}`}>{plan.l}</p>
               <p className={`text-lg font-bold mt-1 ${plan.a ? '' : 'text-muted-foreground'}`}>{plan.p}</p>
             </button>
           ))}

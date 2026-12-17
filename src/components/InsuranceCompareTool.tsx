@@ -103,7 +103,7 @@ export default function InsuranceCompareTool() {
   return (
     <div className="glass-card rounded-2xl overflow-hidden">
       {/* Header */}
-      <div className="bg-gradient-to-r from-[#C98A1C] via-[#C98A1C] to-emerald-500 p-5 sm:p-6">
+      <div className="bg-gradient-to-r from-[#38BDF8] via-[#38BDF8] to-emerald-500 p-5 sm:p-6">
         <div className="flex items-center gap-3 mb-3">
           <div className="w-10 h-10 rounded-xl bg-white/20 backdrop-blur flex items-center justify-center">
             <GitCompareArrows className="w-5 h-5 text-white" />
@@ -149,14 +149,14 @@ export default function InsuranceCompareTool() {
                   transition={{ delay: idx * 0.1, duration: 0.3 }}
                   className={`relative rounded-xl border-2 overflow-hidden ${
                     isBestValue
-                      ? `border-[#C98A1C]/50 dark:border-[#C98A1C]/50 shadow-lg shadow-[#C98A1C]/10`
+                      ? `border-[#38BDF8]/50 dark:border-[#38BDF8]/50 shadow-lg shadow-[#38BDF8]/10`
                       : 'border-border/50'
                   }`}
                 >
                   {/* Best Value Badge */}
                   {isBestValue && (
                     <div className="absolute top-0 right-0 z-10">
-                      <div className="bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white text-[10px] font-extrabold px-3 py-1 rounded-bl-xl">
+                      <div className="bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white text-[10px] font-extrabold px-3 py-1 rounded-bl-xl">
                         ⭐ {labels.bestValue}
                       </div>
                     </div>

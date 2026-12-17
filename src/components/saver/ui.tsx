@@ -92,12 +92,12 @@ export function SectionHeading({
       )}
     >
       <Reveal>
-        <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#D4A853]/30 bg-[#D4A853]/[0.07] px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#E8C97E]">
+        <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#56CCF2]/30 bg-[#56CCF2]/[0.07] px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#A5D8FF]">
           {eyebrow}
         </p>
       </Reveal>
       <Reveal index={1}>
-        <h2 className="font-display text-3xl font-medium leading-[1.08] tracking-tight text-[#F5F4ED] sm:text-4xl md:text-[2.75rem]">
+        <h2 className="font-display text-3xl font-medium leading-[1.08] tracking-tight text-[#F5F8FF] sm:text-4xl md:text-[2.75rem]">
           {title}
         </h2>
       </Reveal>
@@ -139,9 +139,9 @@ export function GlassCard({
 export type ChipTone = "gold" | "emerald" | "red" | "muted";
 
 const CHIP_TONES: Record<ChipTone, string> = {
-  gold: "border-[#D4A853]/35 bg-[#D4A853]/10 text-[#E8C97E]",
-  emerald: "border-[#2DD4A8]/35 bg-[#2DD4A8]/10 text-[#6FF0C8]",
-  red: "border-[#12A878]/35 bg-[#12A878]/10 text-[#F1998F]",
+  gold: "border-[#56CCF2]/35 bg-[#56CCF2]/10 text-[#A5D8FF]",
+  emerald: "border-[#2AC8E8]/35 bg-[#2AC8E8]/10 text-[#6F91F0]",
+  red: "border-[#3D7BFF]/35 bg-[#3D7BFF]/10 text-[#F1998F]",
   muted: "border-white/12 bg-white/[0.05] text-[#9BA3AE]",
 };
 
@@ -196,7 +196,7 @@ export function FieldLabel({
 export function DisclaimerNote({ children }: { children: React.ReactNode }) {
   return (
     <p className="mt-4 flex items-start gap-2 text-[11.5px] leading-relaxed text-[#7A828E]">
-      <span aria-hidden className="mt-0.5 text-[#D4A853]/60">※</span>
+      <span aria-hidden className="mt-0.5 text-[#56CCF2]/60">※</span>
       <span>{children}</span>
     </p>
   );

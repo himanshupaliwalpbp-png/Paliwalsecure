@@ -300,11 +300,11 @@ export default function IndustryInsightsClientContent() {
         </nav>
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
-            <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-2 nl-rise nl-rise-1">
+            <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-2 nl-rise nl-rise-1">
               {pt(pageText.hero.title1)}{' '}
-              <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(pageText.hero.titleHighlight)}</span>
+              <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">{pt(pageText.hero.titleHighlight)}</span>
             </h1>
-            <p className="nl-sub dark:text-[#9DB4A8]! mt-2 max-w-2xl nl-rise nl-rise-2">{pt(pageText.hero.subtitle)}</p>
+            <p className="nl-sub dark:text-[#9FB3D1]! mt-2 max-w-2xl nl-rise nl-rise-2">{pt(pageText.hero.subtitle)}</p>
           </div>
           <Link href="/">
             <Button variant="outline" className="rounded-xl gap-2 hover:bg-primary/10 hover:text-primary hover:border-primary/30">
@@ -627,7 +627,7 @@ export default function IndustryInsightsClientContent() {
       </div>
 
       {/* ── IRDAI Disclaimer + CTA ──────────────── */}
-      <div className="mt-8 rounded-2xl p-5 text-center glass-card" style={{ border: '1px solid rgba(201,138,28,0.15)' }}>
+      <div className="mt-8 rounded-2xl p-5 text-center glass-card" style={{ border: '1px solid rgba(56, 189, 248,0.15)' }}>
         <Shield className="w-8 h-8 mx-auto mb-3 text-primary" />
         <p className="text-xs text-muted-foreground max-w-2xl mx-auto mb-4">{IRDAI_MANDATORY_DISCLAIMER}</p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">

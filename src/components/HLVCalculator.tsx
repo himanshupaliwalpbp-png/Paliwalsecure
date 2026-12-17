@@ -143,7 +143,7 @@ function SliderField({
   step,
   onChange,
   formatDisplay = formatSliderValue,
-  accentColor = '#C98A1C',
+  accentColor = '#38BDF8',
 }: SliderFieldProps) {
   return (
     <div className="space-y-3">
@@ -222,7 +222,7 @@ function BreakdownBar({ income, expenses, savings }: BreakdownBarProps) {
         {/* Savings portion */}
         <motion.div
           className="absolute top-0 h-full rounded-r-full"
-          style={{ background: 'linear-gradient(90deg, #C98A1C, #C98A1C)' }}
+          style={{ background: 'linear-gradient(90deg, #38BDF8, #38BDF8)' }}
           initial={{ width: 0, left: '0%' }}
           animate={{ width: `${savingsPct}%`, left: `${expensePct}%` }}
           transition={{ duration: 0.6, ease: 'easeOut', delay: 0.1 }}
@@ -314,7 +314,7 @@ function AgeTimeline({
                 <p className="text-xs text-muted-foreground">
                   {idx === 0 ? '≤' : ''}{bracket.maxAge} yrs
                 </p>
-                <p className="text-lg font-bold mt-1" style={{ color: isCurrentAge ? '#C98A1C' : undefined }}>
+                <p className="text-lg font-bold mt-1" style={{ color: isCurrentAge ? '#38BDF8' : undefined }}>
                   {bracket.multiplier}×
                 </p>
                 <p className="text-[10px] text-muted-foreground mt-0.5 line-clamp-2 min-h-[28px]">
@@ -520,7 +520,7 @@ export default function HLVCalculator() {
             <span className="text-white/60 text-xs sm:text-sm">×</span>
             <span className="bg-blue-400/20 text-blue-200 px-2 py-0.5 rounded-md text-xs sm:text-sm font-medium">Years to Retire</span>
             <span className="text-white/60 text-xs sm:text-sm">+</span>
-            <span className="bg-amber-400/20 text-amber-200 px-2 py-0.5 rounded-md text-xs sm:text-sm font-medium">Debts</span>
+            <span className="bg-sky-400/20 text-amber-200 px-2 py-0.5 rounded-md text-xs sm:text-sm font-medium">Debts</span>
           </motion.div>
         </div>
       </div>
@@ -554,7 +554,7 @@ export default function HLVCalculator() {
                 step={1}
                 onChange={setCurrentAge}
                 formatDisplay={(v) => `${v} years`}
-                accentColor="#C98A1C"
+                accentColor="#38BDF8"
               />
 
               {/* Annual Income Slider */}
@@ -863,7 +863,7 @@ export default function HLVCalculator() {
         <Card className="mt-6 border-border/60 shadow-lg bg-card/80 backdrop-blur-sm">
           <CardHeader>
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-amber-500 to-orange-500 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#1D5CFF] to-[#38BDF8] flex items-center justify-center">
                 <Lightbulb className="w-4 h-4 text-white" />
               </div>
               <div>

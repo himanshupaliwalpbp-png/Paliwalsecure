@@ -20,7 +20,7 @@ const features = [
     titleKey: 'landing.features.2.title',
     descKey: 'landing.features.2.desc',
     icon: Bot,
-    color: '#C98A1C',
+    color: '#38BDF8',
   },
   {
     titleKey: 'landing.features.3.title',
@@ -67,7 +67,7 @@ function FeatureCard({
       className={`group relative rounded-2xl p-6 sm:p-8 transition-all duration-300 ${
         isDark
           ? 'border-white/[0.06] hover:border-white/[0.15] backdrop-blur-xl'
-          : 'border-[#E5E2DB] hover:border-[#C98A1C]/30 bg-white shadow-sm hover:shadow-lg'
+          : 'border-[#D4DDEC] hover:border-[#38BDF8]/30 bg-white shadow-sm hover:shadow-lg'
       }`}
       style={{
         background: isDark
@@ -108,7 +108,7 @@ function FeatureCard({
       {/* Title */}
       <h3
         className={`relative z-10 text-lg sm:text-xl lg:text-2xl font-bold mb-2 font-[family-name:var(--font-heading)] ${
-          isDark ? 'text-white' : 'text-[#06140E]'
+          isDark ? 'text-white' : 'text-[#060D1F]'
         }`}
       >
         {title}
@@ -139,12 +139,12 @@ export default function FeaturesSection() {
     <section
       ref={sectionRef}
       className={`relative py-16 sm:py-20 lg:py-28 overflow-hidden ${
-        isDark ? 'bg-[#050B18]' : 'bg-[#FAFAF8]'
+        isDark ? 'bg-[#050B18]' : 'bg-[#FAFBFE]'
       }`}
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #050B18 0%, #06140E 50%, #0F1D30 100%)'
-          : 'linear-gradient(180deg, #FAFAF8 0%, #EFF6F1 50%, #FAFAF8 100%)',
+          ? 'linear-gradient(180deg, #050B18 0%, #060D1F 50%, #0F1D30 100%)'
+          : 'linear-gradient(180deg, #FAFBFE 0%, #EFF1F6 50%, #FAFBFE 100%)',
       }}
     >
       {/* Subtle background glow — mode-aware intensity */}
@@ -153,8 +153,8 @@ export default function FeaturesSection() {
         aria-hidden="true"
         style={{
           background: isDark
-            ? 'radial-gradient(ellipse at 50% 0%, rgba(201,138,28,0.06) 0%, transparent 60%)'
-            : 'radial-gradient(ellipse at 50% 0%, rgba(201,138,28,0.08) 0%, transparent 60%)',
+            ? 'radial-gradient(ellipse at 50% 0%, rgba(56, 189, 248,0.06) 0%, transparent 60%)'
+            : 'radial-gradient(ellipse at 50% 0%, rgba(56, 189, 248,0.08) 0%, transparent 60%)',
         }}
       />
 
@@ -164,8 +164,8 @@ export default function FeaturesSection() {
         aria-hidden="true"
         style={{
           backgroundImage: isDark
-            ? `linear-gradient(rgba(201,138,28,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(201,138,28,0.3) 1px, transparent 1px)`
-            : `linear-gradient(rgba(8,26,19,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(8,26,19,0.15) 1px, transparent 1px)`,
+            ? `linear-gradient(rgba(56, 189, 248,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(56, 189, 248,0.3) 1px, transparent 1px)`
+            : `linear-gradient(rgba(8, 13, 26,0.15) 1px, transparent 1px), linear-gradient(90deg, rgba(8, 13, 26,0.15) 1px, transparent 1px)`,
           backgroundSize: '60px 60px',
         }}
       />
@@ -180,7 +180,7 @@ export default function FeaturesSection() {
         >
           <motion.h2
             className={`text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${
-              isDark ? 'text-white' : 'text-[#06140E]'
+              isDark ? 'text-white' : 'text-[#060D1F]'
             }`}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

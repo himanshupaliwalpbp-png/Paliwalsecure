@@ -55,7 +55,7 @@ export default function IntelHero() {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(ellipse 60% 50% at 75% 50%, rgba(212, 168, 83, 0.08) 0%, transparent 60%)',
+            'radial-gradient(ellipse 60% 50% at 75% 50%, rgba(86, 204, 242, 0.08) 0%, transparent 60%)',
         }}
       />
 
@@ -213,8 +213,8 @@ export default function IntelHero() {
               {/* Orbiting satellite nodes — Health, Life, Motor, Home */}
               <SatelliteNode label="Health" angle={0} color="var(--color-intel-teal)" />
               <SatelliteNode label="Life" angle={90} color="var(--color-intel-gold)" />
-              <SatelliteNode label="Motor" angle={180} color="#7ED3E6" />
-              <SatelliteNode label="Home" angle={270} color="#6EE7B7" />
+              <SatelliteNode label="Motor" angle={180} color="#7DD3FC" />
+              <SatelliteNode label="Home" angle={270} color="#67E8F9" />
 
               {/* Ambient glow */}
               <div
@@ -222,7 +222,7 @@ export default function IntelHero() {
                 className="absolute inset-0 pointer-events-none"
                 style={{
                   background:
-                    'radial-gradient(circle at center, rgba(212, 168, 83, 0.15) 0%, transparent 70%)',
+                    'radial-gradient(circle at center, rgba(86, 204, 242, 0.15) 0%, transparent 70%)',
                   borderRadius: '50%',
                   animation: 'intel-score-pulse 4s ease-in-out infinite',
                 }}

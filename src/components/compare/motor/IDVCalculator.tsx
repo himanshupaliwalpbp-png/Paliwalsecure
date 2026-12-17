@@ -60,7 +60,7 @@ export function IDVCalculator({ exShowroomPrice, registrationYear }: IDVCalculat
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, ease: 'easeOut' }}
     >
-      <Card className="border-[#C98A1C]/30 dark:border-[#C98A1C]/30">
+      <Card className="border-[#38BDF8]/30 dark:border-[#38BDF8]/30">
         <CardHeader className="pb-3">
           <CardTitle className="flex items-center gap-2 text-base">
             <span className="text-lg">🚗</span>
@@ -69,11 +69,11 @@ export function IDVCalculator({ exShowroomPrice, registrationYear }: IDVCalculat
         </CardHeader>
         <CardContent className="space-y-5">
           {/* Current IDV Highlight */}
-          <div className="rounded-lg bg-gradient-to-br from-[#C98A1C]/[0.07] to-[#0C6B4F]/[0.06] dark:from-[#C98A1C]/10 dark:to-[#0C6B4F]/10 p-4 text-center">
+          <div className="rounded-lg bg-gradient-to-br from-[#38BDF8]/[0.07] to-[#1D5CFF]/[0.06] dark:from-[#38BDF8]/10 dark:to-[#1D5CFF]/10 p-4 text-center">
             <p className="text-[10px] uppercase tracking-wider text-muted-foreground mb-1">
               {t('motorCompare.yourCurrentIDV')}
             </p>
-            <p className="text-2xl sm:text-3xl font-bold text-[#094A36] dark:text-[#E8C97E]">
+            <p className="text-2xl sm:text-3xl font-bold text-[#0A2E8C] dark:text-[#A5D8FF]">
               {formatINR(currentIDV)}
             </p>
             <div className="flex items-center justify-center gap-2 mt-2">
@@ -107,21 +107,21 @@ export function IDVCalculator({ exShowroomPrice, registrationYear }: IDVCalculat
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.3, delay: idx * 0.06 }}
                     className={`relative flex items-center gap-3 py-2 pl-8 ${
-                      item.isCurrent ? 'bg-[#C98A1C]/10 dark:bg-[#C98A1C]/10 -mx-2 px-2 rounded-lg' : ''
+                      item.isCurrent ? 'bg-[#38BDF8]/10 dark:bg-[#38BDF8]/10 -mx-2 px-2 rounded-lg' : ''
                     }`}
                   >
                     {/* Timeline dot */}
                     <div
                       className={`absolute left-[11px] w-3 h-3 rounded-full border-2 ${
                         item.isCurrent
-                          ? 'bg-[#0C6B4F] border-[#E8C97E] dark:bg-[#E8C97E] dark:border-[#F7E8B8]'
+                          ? 'bg-[#1D5CFF] border-[#A5D8FF] dark:bg-[#A5D8FF] dark:border-[#D6EBFF]'
                           : 'bg-background border-muted-foreground/30'
                       }`}
                     />
 
                     {/* Age label */}
                     <span className={`text-[10px] w-10 shrink-0 ${
-                      item.isCurrent ? 'font-bold text-[#094A36] dark:text-[#E8C97E]' : 'text-muted-foreground'
+                      item.isCurrent ? 'font-bold text-[#0A2E8C] dark:text-[#A5D8FF]' : 'text-muted-foreground'
                     }`}>
                       {item.ageLabel}
                     </span>
@@ -134,15 +134,15 @@ export function IDVCalculator({ exShowroomPrice, registrationYear }: IDVCalculat
                         transition={{ duration: 0.5, delay: idx * 0.08 }}
                         className={`h-full rounded-full ${
                           item.isCurrent
-                            ? 'bg-[#0C6B4F] dark:bg-[#0C6B4F]'
-                            : 'bg-[#C98A1C]/50 dark:bg-[#C98A1C]/40'
+                            ? 'bg-[#1D5CFF] dark:bg-[#1D5CFF]'
+                            : 'bg-[#38BDF8]/50 dark:bg-[#38BDF8]/40'
                         }`}
                       />
                     </div>
 
                     {/* Value */}
                     <span className={`text-[10px] w-24 shrink-0 text-right tabular-nums ${
-                      item.isCurrent ? 'font-bold text-[#094A36] dark:text-[#E8C97E]' : 'text-muted-foreground'
+                      item.isCurrent ? 'font-bold text-[#0A2E8C] dark:text-[#A5D8FF]' : 'text-muted-foreground'
                     }`}>
                       {formatINR(item.idv)}
                     </span>

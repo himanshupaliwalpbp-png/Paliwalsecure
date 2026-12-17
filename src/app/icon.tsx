@@ -13,7 +13,7 @@ export default function Icon() {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          backgroundColor: '#07231A',
+          backgroundColor: '#071426',
           borderRadius: '6px',
         }}
       >
@@ -25,7 +25,7 @@ export default function Icon() {
             justifyContent: 'center',
             width: '22px',
             height: '26px',
-            backgroundColor: '#F4B400',
+            backgroundColor: '#38BDF8',
             borderRadius: '4px 4px 8px 8px',
             position: 'relative',
           }}
@@ -38,7 +38,7 @@ export default function Icon() {
               left: '0px',
               width: '22px',
               height: '8px',
-              backgroundColor: '#E8B82A',
+              backgroundColor: '#2A9FE8',
               borderRadius: '4px 4px 0px 0px',
               opacity: 0.3,
             }}
@@ -47,7 +47,7 @@ export default function Icon() {
             style={{
               fontSize: '11px',
               fontWeight: 'bold',
-              color: '#07231A',
+              color: '#071426',
               lineHeight: 1,
               letterSpacing: '0.5px',
             }}

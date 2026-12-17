@@ -61,7 +61,7 @@ const products: ProductData[] = [
     titleKey: 'products.special.title',
     descKey: 'products.special.desc',
     icon: Star,
-    color: '#C98A1C',
+    color: '#38BDF8',
     href: '/compare',
   },
 ];
@@ -86,7 +86,7 @@ function ProductCard({
       className="group relative flex flex-col items-center text-center p-6 sm:p-8"
       style={{
         background: isDark ? '#1a2332' : '#FFFFFF',
-        border: isDark ? '1px solid rgba(201,138,28,0.1)' : '1px solid #E5E2DB',
+        border: isDark ? '1px solid rgba(56, 189, 248,0.1)' : '1px solid #D4DDEC',
         borderRadius: '1.5rem',
         transition: 'transform 0.3s cubic-bezier(0.16,1,0.3,1), box-shadow 0.3s ease, border-color 0.3s ease',
         boxShadow: isDark ? 'none' : '0 1px 3px rgba(0,0,0,0.06)',
@@ -100,8 +100,8 @@ function ProductCard({
       }}
       whileHover={{
         y: -6,
-        borderColor: 'rgba(201,138,28,0.4)',
-        boxShadow: `0 20px 40px -10px rgba(201,138,28,0.3), 0 0 30px rgba(201,138,28,0.15)`,
+        borderColor: 'rgba(56, 189, 248,0.4)',
+        boxShadow: `0 20px 40px -10px rgba(56, 189, 248,0.3), 0 0 30px rgba(56, 189, 248,0.15)`,
       }}
     >
       {/* ─── Icon Glow Backdrop (on hover) ─── */}
@@ -117,7 +117,7 @@ function ProductCard({
       <div
         className="relative z-10 flex items-center justify-center w-24 h-24 rounded-full mb-6 transition-all duration-300"
         style={{
-          background: isDark ? '#1e293b' : '#F5F4F0',
+          background: isDark ? '#1e293b' : '#EEF1F7',
           border: `2px solid ${product.color}40`,
         }}
       >
@@ -129,12 +129,12 @@ function ProductCard({
       </div>
 
       {/* ─── Product Name ─── */}
-      <h3 className={`relative z-10 text-lg sm:text-xl lg:text-xl font-bold mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
+      <h3 className={`relative z-10 text-lg sm:text-xl lg:text-xl font-bold mb-3 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>
         {t(product.titleKey)}
       </h3>
 
       {/* ─── Description ─── */}
-      <p className={`relative z-10 text-sm sm:text-base lg:text-lg ${isDark ? 'text-white/85' : 'text-[#1A1A2E]/75'} leading-relaxed mb-5`}>
+      <p className={`relative z-10 text-sm sm:text-base lg:text-lg ${isDark ? 'text-white/85' : 'text-[#101B38]/75'} leading-relaxed mb-5`}>
         {t(product.descKey)}
       </p>
 
@@ -142,7 +142,7 @@ function ProductCard({
       <Link
         href={product.href}
         className="relative z-10 inline-flex items-center gap-1.5 text-sm font-semibold transition-all duration-300 group-hover:gap-3"
-        style={{ color: '#C98A1C' }}
+        style={{ color: '#38BDF8' }}
       >
         {t('products.learnMore')}
         <span className="transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">
@@ -166,8 +166,8 @@ export default function ProductsGrid() {
       className="relative py-16 sm:py-20 lg:py-28 overflow-hidden"
       style={{
         background: isDark
-          ? 'linear-gradient(180deg, #0F1D30 0%, #06140E 50%, #0F1D30 100%)'
-          : 'linear-gradient(180deg, #EFF6F1 0%, #FAFAF8 50%, #EFF6F1 100%)',
+          ? 'linear-gradient(180deg, #0F1D30 0%, #060D1F 50%, #0F1D30 100%)'
+          : 'linear-gradient(180deg, #EFF1F6 0%, #FAFBFE 50%, #EFF1F6 100%)',
       }}
     >
       {/* ─── Background Glow ─── */}
@@ -175,7 +175,7 @@ export default function ProductsGrid() {
         className="absolute inset-0 pointer-events-none"
         aria-hidden="true"
         style={{
-          background: 'radial-gradient(ellipse at 50% 30%, rgba(201,138,28,0.06) 0%, transparent 60%)',
+          background: 'radial-gradient(ellipse at 50% 30%, rgba(56, 189, 248,0.06) 0%, transparent 60%)',
         }}
       />
 
@@ -188,7 +188,7 @@ export default function ProductsGrid() {
           transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
         >
           <motion.h2
-            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}
+            className={`text-3xl sm:text-4xl lg:text-4xl font-extrabold mb-4 font-[family-name:var(--font-heading)] ${isDark ? 'text-white' : 'text-[#060D1F]'}`}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -197,7 +197,7 @@ export default function ProductsGrid() {
             {t('products.heading')}
           </motion.h2>
           <motion.p
-            className={`text-base sm:text-lg lg:text-xl ${isDark ? 'text-white/90' : 'text-[#1A1A2E]/80'} max-w-2xl mx-auto leading-relaxed`}
+            className={`text-base sm:text-lg lg:text-xl ${isDark ? 'text-white/90' : 'text-[#101B38]/80'} max-w-2xl mx-auto leading-relaxed`}
             initial={{ opacity: 0, y: 16 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

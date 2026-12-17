@@ -358,7 +358,7 @@ export default function ClaimSettlementPredictor() {
                     animate={{ scale: 1 }}
                     transition={{ delay: 0.3, type: 'spring' as const, stiffness: 200 }}
                     className={`text-6xl sm:text-7xl font-bold ${result.rating.color.replace('text-', 'text-')}`}
-                    style={{ color: result.score >= 90 ? '#0C6B4F' : result.score >= 75 ? '#eab308' : result.score >= 60 ? '#f97316' : '#ef4444' }}
+                    style={{ color: result.score >= 90 ? '#1D5CFF' : result.score >= 75 ? '#eab308' : result.score >= 60 ? '#f97316' : '#ef4444' }}
                   >
                     {result.score}
                   </motion.div>

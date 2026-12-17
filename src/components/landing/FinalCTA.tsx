@@ -8,7 +8,7 @@ import { useThemeAware } from '@/lib/use-theme-aware';
 
 /* ═══════════════════════════════════════════════════════════════════════════
    FinalCTA — Dramatic Call-to-Action Section
-   Design: #06140E → #162D5A gradient, Gold accent, pulse-glow
+   Design: #060D1F → #162D5A gradient, Gold accent, pulse-glow
    ═══════════════════════════════════════════════════════════════════════════ */
 
 export default function FinalCTA() {
@@ -56,7 +56,7 @@ export default function FinalCTA() {
         style={{
           background: isDark
             ? 'linear-gradient(135deg, #050B18 0%, #162D5A 50%, #050B18 100%)'
-            : 'linear-gradient(135deg, #FAFAF8 0%, #EFF6F1 50%, #FAFAF8 100%)',
+            : 'linear-gradient(135deg, #FAFBFE 0%, #EFF1F6 50%, #FAFBFE 100%)',
         }}
       />
 
@@ -76,8 +76,8 @@ export default function FinalCTA() {
         <motion.div
           className="absolute -top-20 -left-20 w-80 h-80 rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(201,138,28,0.12) 0%, transparent 70%)',
-            border: '1px solid rgba(201,138,28,0.1)',
+            background: 'radial-gradient(circle, rgba(56, 189, 248,0.12) 0%, transparent 70%)',
+            border: '1px solid rgba(56, 189, 248,0.1)',
           }}
           animate={{
             y: [0, -20, 0],
@@ -92,7 +92,7 @@ export default function FinalCTA() {
         <motion.div
           className="absolute -bottom-32 -right-32 w-96 h-96 rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(circle, rgba(201,138,28,0.1) 0%, rgba(26,48,96,0.2) 50%, transparent 70%)',
+            background: 'radial-gradient(circle, rgba(56, 189, 248,0.1) 0%, rgba(26,48,96,0.2) 50%, transparent 70%)',
             filter: 'blur(30px)',
           }}
           animate={{
@@ -123,14 +123,14 @@ export default function FinalCTA() {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
-            <span className={isDark ? 'text-white' : 'text-[#06140E]'}>{t('landing.finalCTA.heading1')}</span>
+            <span className={isDark ? 'text-white' : 'text-[#060D1F]'}>{t('landing.finalCTA.heading1')}</span>
             <br />
             <span className="gradient-text-universal italic">{t('landing.finalCTA.heading2')}</span>
           </motion.h2>
 
           {/* ─── Subtitle ─── */}
           <motion.p
-            className={`${isDark ? 'text-white/90' : 'text-[#1A1A2E]/85'} text-base sm:text-lg lg:text-2xl max-w-2xl mx-auto mb-10 leading-relaxed font-[family-name:var(--font-sans)]`}
+            className={`${isDark ? 'text-white/90' : 'text-[#101B38]/85'} text-base sm:text-lg lg:text-2xl max-w-2xl mx-auto mb-10 leading-relaxed font-[family-name:var(--font-sans)]`}
             initial={{ opacity: 0, y: 16 }}
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
             transition={{ duration: 0.6, delay: 0.2 }}
@@ -150,7 +150,7 @@ export default function FinalCTA() {
               className="absolute inset-0 -m-8 rounded-full pointer-events-none"
               aria-hidden="true"
               style={{
-                background: 'radial-gradient(ellipse at center, rgba(201,138,28,0.25) 0%, rgba(201,138,28,0.08) 40%, transparent 70%)',
+                background: 'radial-gradient(ellipse at center, rgba(56, 189, 248,0.25) 0%, rgba(56, 189, 248,0.08) 40%, transparent 70%)',
                 filter: 'blur(20px)',
               }}
             />
@@ -163,7 +163,7 @@ export default function FinalCTA() {
 
           {/* ─── Below Button Text ─── */}
           <motion.p
-            className={`mt-5 ${isDark ? 'text-white/75' : 'text-[#1A1A2E]/60'} text-sm sm:text-base font-[family-name:var(--font-sans)]`}
+            className={`mt-5 ${isDark ? 'text-white/75' : 'text-[#101B38]/60'} text-sm sm:text-base font-[family-name:var(--font-sans)]`}
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : { opacity: 0 }}
             transition={{ duration: 0.5, delay: 0.5 }}
@@ -188,7 +188,7 @@ export default function FinalCTA() {
                 className="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-medium"
                 style={{
                   background: isDark ? 'rgba(255, 255, 255, 0.05)' : 'rgba(10, 22, 40, 0.04)',
-                  border: '1px solid rgba(201, 138, 28, 0.15)',
+                  border: '1px solid rgba(56, 189, 248, 0.15)',
                   color: isDark ? 'rgba(255, 255, 255, 0.6)' : 'rgba(10, 22, 40, 0.5)',
                 }}
               >

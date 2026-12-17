@@ -51,7 +51,7 @@ const TAB_CONFIG: TabConfig[] = [
     icon: Shield,
     emoji: '\uD83D\uDEE1\uFE0F',
     gradient: 'from-emerald-500 to-teal-600',
-    accentColor: '#10b981',
+    accentColor: '#103DB9',
   },
   {
     value: 'motor',
@@ -67,7 +67,7 @@ const TAB_CONFIG: TabConfig[] = [
     icon: Plane,
     emoji: '\u2708\uFE0F',
     gradient: 'from-violet-500 to-purple-600',
-    accentColor: '#C98A1C',
+    accentColor: '#38BDF8',
   },
 ];
 

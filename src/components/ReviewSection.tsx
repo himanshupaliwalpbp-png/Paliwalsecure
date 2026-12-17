@@ -145,12 +145,12 @@ function ReviewCard({
   };
 
   return (
-    <Card className="group hover:shadow-lg transition-all duration-300 border-border/50 hover:border-[#C98A1C]/30 dark:hover:border-[#C98A1C]/40">
+    <Card className="group hover:shadow-lg transition-all duration-300 border-border/50 hover:border-[#38BDF8]/30 dark:hover:border-[#38BDF8]/40">
       <CardContent className="p-5">
         {/* Header */}
         <div className="flex items-start justify-between gap-3 mb-3">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#C98A1C] to-[#06140E] flex items-center justify-center text-white text-sm font-bold flex-shrink-0">
+            <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#38BDF8] to-[#060D1F] flex items-center justify-center text-white text-sm font-bold flex-shrink-0">
               {review.reviewerName.charAt(0).toUpperCase()}
             </div>
             <div className="min-w-0">
@@ -167,7 +167,7 @@ function ReviewCard({
           </div>
           <Badge
             variant="secondary"
-            className="text-[10px] px-2 py-0.5 flex-shrink-0 bg-[#C98A1C]/5 text-[#C98A1C] dark:bg-[#C98A1C]/20 dark:text-[#C98A1C] border-[#C98A1C]/20 dark:border-[#C98A1C]/30"
+            className="text-[10px] px-2 py-0.5 flex-shrink-0 bg-[#38BDF8]/5 text-[#38BDF8] dark:bg-[#38BDF8]/20 dark:text-[#38BDF8] border-[#38BDF8]/20 dark:border-[#38BDF8]/30"
           >
             {insuranceLabel[review.insuranceType] || review.insuranceType}
           </Badge>
@@ -191,7 +191,7 @@ function ReviewCard({
         {isLong && (
           <button
             onClick={() => setExpanded(!expanded)}
-            className="text-xs text-[#C98A1C] dark:text-[#C98A1C] hover:underline mt-1 font-medium"
+            className="text-xs text-[#38BDF8] dark:text-[#38BDF8] hover:underline mt-1 font-medium"
           >
             {expanded ? t('reviewSection.showLess') : t('reviewSection.readMore')}
           </button>
@@ -213,7 +213,7 @@ function ReviewCard({
             className={`flex items-center gap-1.5 text-xs transition-colors ${
               hasVoted
                 ? 'text-slate-400 dark:text-slate-500 cursor-not-allowed'
-                : 'text-muted-foreground hover:text-[#C98A1C] dark:hover:text-[#C98A1C]'
+                : 'text-muted-foreground hover:text-[#38BDF8] dark:hover:text-[#38BDF8]'
             }`}
           >
             <ThumbsUp className="w-3.5 h-3.5" />
@@ -506,7 +506,7 @@ export default function ReviewSection() {
   const ratingLabels = ['', t('reviewSection.poor'), t('reviewSection.fair'), t('reviewSection.good'), t('reviewSection.veryGood'), t('reviewSection.excellent')];
 
   return (
-    <section id="reviews" className="py-16 sm:py-24 lg:py-20 bg-gradient-to-b from-background via-[#C98A1C]/5 to-background dark:via-[#C98A1C]/5 scroll-mt-16">
+    <section id="reviews" className="py-16 sm:py-24 lg:py-20 bg-gradient-to-b from-background via-[#38BDF8]/5 to-background dark:via-[#38BDF8]/5 scroll-mt-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* ── Section Header ─────────────────────────────────────────────── */}
         <motion.div
@@ -516,7 +516,7 @@ export default function ReviewSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-10"
         >
-          <Badge className="mb-4 bg-[#C98A1C]/5 text-[#C98A1C] border-[#C98A1C]/20 dark:bg-[#C98A1C]/20 dark:text-[#C98A1C] dark:border-[#C98A1C]/30 rounded-full px-4 py-1">
+          <Badge className="mb-4 bg-[#38BDF8]/5 text-[#38BDF8] border-[#38BDF8]/20 dark:bg-[#38BDF8]/20 dark:text-[#38BDF8] dark:border-[#38BDF8]/30 rounded-full px-4 py-1">
             <MessageSquare className="w-3.5 h-3.5 mr-1" />
             {t('reviewSection.badge')}
           </Badge>
@@ -559,7 +559,7 @@ export default function ReviewSection() {
                     </div>
                     <Button
                       onClick={() => { setInlineFormOpen(true); setForm({ ...form, rating: 5 }); }}
-                      className="bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#C98A1C] text-white rounded-xl font-bold shadow-lg shadow-[#C98A1C]/25 gap-2 h-11 px-6 text-sm"
+                      className="bg-gradient-to-r from-[#38BDF8] to-[#060D1F] hover:from-[#060D1F] hover:to-[#38BDF8] text-white rounded-xl font-bold shadow-lg shadow-[#38BDF8]/25 gap-2 h-11 px-6 text-sm"
                     >
                       <PenLine className="w-4 h-4" />
                       {t('reviewSection.submitReview')}
@@ -596,7 +596,7 @@ export default function ReviewSection() {
                         </p>
                         <Button
                           onClick={() => { setInlineFormOpen(false); setSubmitSuccess(false); }}
-                          className="rounded-xl bg-gradient-to-r from-[#C98A1C] to-[#06140E] text-white"
+                          className="rounded-xl bg-gradient-to-r from-[#38BDF8] to-[#060D1F] text-white"
                         >
                           {t('reviewSection.done')}
                         </Button>
@@ -749,7 +749,7 @@ export default function ReviewSection() {
                           <Button
                             type="submit"
                             disabled={submitting}
-                            className="bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#C98A1C] text-white rounded-xl font-bold gap-2 shadow-lg shadow-[#C98A1C]/25 h-11 px-8"
+                            className="bg-gradient-to-r from-[#38BDF8] to-[#060D1F] hover:from-[#060D1F] hover:to-[#38BDF8] text-white rounded-xl font-bold gap-2 shadow-lg shadow-[#38BDF8]/25 h-11 px-8"
                           >
                             {submitting ? (
                               <>
@@ -892,7 +892,7 @@ export default function ReviewSection() {
               if (!open) setSubmitSuccess(false);
             }}>
               <DialogTrigger asChild>
-                <Button className="bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#C98A1C] text-white rounded-xl h-9 text-xs font-semibold shadow-lg shadow-[#C98A1C]/20 gap-1.5">
+                <Button className="bg-gradient-to-r from-[#38BDF8] to-[#060D1F] hover:from-[#060D1F] hover:to-[#38BDF8] text-white rounded-xl h-9 text-xs font-semibold shadow-lg shadow-[#38BDF8]/20 gap-1.5">
                   <PenLine className="w-3.5 h-3.5" />
                   {t('reviewSection.writeAReview')}
                 </Button>
@@ -916,7 +916,7 @@ export default function ReviewSection() {
                     </p>
                     <Button
                       onClick={() => setDialogOpen(false)}
-                      className="rounded-xl bg-gradient-to-r from-[#C98A1C] to-[#06140E] text-white"
+                      className="rounded-xl bg-gradient-to-r from-[#38BDF8] to-[#060D1F] text-white"
                     >
                       Done
                     </Button>
@@ -926,7 +926,7 @@ export default function ReviewSection() {
                   <>
                     <DialogHeader>
                       <DialogTitle className="flex items-center gap-2">
-                        <PenLine className="w-4 h-4 text-[#C98A1C]" />
+                        <PenLine className="w-4 h-4 text-[#38BDF8]" />
                         Write a Review
                       </DialogTitle>
                       <DialogDescription>
@@ -1107,7 +1107,7 @@ export default function ReviewSection() {
                       <Button
                         type="submit"
                         disabled={submitting}
-                        className="w-full bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#C98A1C] text-white rounded-xl font-semibold gap-2 shadow-lg shadow-[#C98A1C]/25"
+                        className="w-full bg-gradient-to-r from-[#38BDF8] to-[#060D1F] hover:from-[#060D1F] hover:to-[#38BDF8] text-white rounded-xl font-semibold gap-2 shadow-lg shadow-[#38BDF8]/25"
                       >
                         {submitting ? (
                           <>
@@ -1131,7 +1131,7 @@ export default function ReviewSection() {
         {/* ── Review Cards Grid ─────────────────────────────────────────────── */}
         {loading ? (
           <div className="flex items-center justify-center py-16">
-            <div className="animate-spin w-8 h-8 border-4 border-[#C98A1C]/20 border-t-[#C98A1C] rounded-full" />
+            <div className="animate-spin w-8 h-8 border-4 border-[#38BDF8]/20 border-t-[#38BDF8] rounded-full" />
           </div>
         ) : reviews.length === 0 ? (
           <Card className="border-dashed">

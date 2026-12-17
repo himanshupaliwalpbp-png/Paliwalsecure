@@ -60,8 +60,8 @@ export function ShinyButton({
           --shiny-cta-bg: #7A2E1B;
           --shiny-cta-bg-subtle: #4A1D12;
           --shiny-cta-fg: #ffffff;
-          --shiny-cta-highlight: #C98A1C;
-          --shiny-cta-highlight-subtle: #C98A1C;
+          --shiny-cta-highlight: #38BDF8;
+          --shiny-cta-highlight-subtle: #38BDF8;
           --animation: gradient-angle linear infinite;
           --duration: 3s;
           --shadow-size: 2px;
@@ -92,7 +92,7 @@ export function ShinyButton({
           box-shadow:
             inset 0 0 0 1px rgba(74, 29, 18, 0.4),
             0 2px 12px rgba(74, 29, 18, 0.35),
-            0 0 20px rgba(201, 138, 28, 0.12);
+            0 0 20px rgba(56, 189, 248, 0.12);
           transition: var(--transition);
           transition-property: --gradient-angle-offset, --gradient-percent, --gradient-shine, box-shadow;
         }
@@ -205,65 +205,65 @@ export function ShinyButton({
           --shiny-cta-bg: #7A2E1B;
           --shiny-cta-bg-subtle: #4A1D12;
           --shiny-cta-fg: #ffffff;
-          --shiny-cta-highlight: #C98A1C;
-          --shiny-cta-highlight-subtle: #C98A1C;
+          --shiny-cta-highlight: #38BDF8;
+          --shiny-cta-highlight-subtle: #38BDF8;
         }
 
         .shiny-cta-primary:is(:hover, :focus-visible):not(:disabled) {
           box-shadow:
             inset 0 0 0 1px rgba(74, 29, 18, 0.5),
             0 4px 20px rgba(74, 29, 18, 0.4),
-            0 0 30px rgba(201, 138, 28, 0.2),
-            0 0 60px rgba(201, 138, 28, 0.1);
+            0 0 30px rgba(56, 189, 248, 0.2),
+            0 0 60px rgba(56, 189, 248, 0.1);
         }
 
         /* Secondary variant — v19.1: warm ink bg + white text + gold border outline (de-blued) */
         .shiny-cta-secondary {
-          --shiny-cta-bg: #2A1A10;
-          --shiny-cta-bg-subtle: #06140E;
+          --shiny-cta-bg: #10202A;
+          --shiny-cta-bg-subtle: #060D1F;
           --shiny-cta-fg: #ffffff;
-          --shiny-cta-highlight: #C98A1C;
-          --shiny-cta-highlight-subtle: #C98A1C;
-          border: 2px solid rgba(201, 138, 28, 0.5);
+          --shiny-cta-highlight: #38BDF8;
+          --shiny-cta-highlight-subtle: #38BDF8;
+          border: 2px solid rgba(56, 189, 248, 0.5);
           box-shadow:
-            inset 0 0 0 1px rgba(42, 26, 16, 0.4),
-            0 2px 12px rgba(26, 19, 12, 0.3),
-            0 0 15px rgba(201, 138, 28, 0.1);
+            inset 0 0 0 1px rgba(16, 32, 42, 0.4),
+            0 2px 12px rgba(12, 21, 26, 0.3),
+            0 0 15px rgba(56, 189, 248, 0.1);
         }
 
         .shiny-cta-secondary:is(:hover, :focus-visible):not(:disabled) {
-          border-color: rgba(201, 138, 28, 0.8);
+          border-color: rgba(56, 189, 248, 0.8);
           box-shadow:
-            inset 0 0 0 1px rgba(42, 26, 16, 0.5),
-            0 4px 20px rgba(26, 19, 12, 0.4),
-            0 0 30px rgba(201, 138, 28, 0.2),
-            0 0 60px rgba(201, 138, 28, 0.1);
+            inset 0 0 0 1px rgba(16, 32, 42, 0.5),
+            0 4px 20px rgba(12, 21, 26, 0.4),
+            0 0 30px rgba(56, 189, 248, 0.2),
+            0 0 60px rgba(56, 189, 248, 0.1);
         }
 
         /* "Blue" variant — SAFFRON DAWN v19: sienna → maroon bg + gold highlights (de-blued) */
         .shiny-cta-blue {
-          --shiny-cta-bg: #0C6B4F;
-          --shiny-cta-bg-subtle: #094A36;
+          --shiny-cta-bg: #1D5CFF;
+          --shiny-cta-bg-subtle: #0A2E8C;
           --shiny-cta-fg: #ffffff;
-          --shiny-cta-highlight: #E8C97E;
-          --shiny-cta-highlight-subtle: #C98A1C;
+          --shiny-cta-highlight: #A5D8FF;
+          --shiny-cta-highlight-subtle: #38BDF8;
         }
 
         /* Dark variant — v19: ink bg + gold animated border (de-blued) */
         .shiny-cta-dark {
-          --shiny-cta-bg: #0C1712;
-          --shiny-cta-bg-subtle: #12201A;
+          --shiny-cta-bg: #0A1128;
+          --shiny-cta-bg-subtle: #101B33;
           --shiny-cta-fg: #ffffff;
-          --shiny-cta-highlight: #E8C97E;
-          --shiny-cta-highlight-subtle: #C98A1C;
+          --shiny-cta-highlight: #A5D8FF;
+          --shiny-cta-highlight-subtle: #38BDF8;
         }
 
         .shiny-cta-dark:is(:hover, :focus-visible):not(:disabled) {
           box-shadow:
             inset 0 0 0 1px rgba(26, 31, 39, 0.5),
             0 4px 20px rgba(0, 0, 0, 0.4),
-            0 0 30px rgba(201, 138, 28, 0.2),
-            0 0 60px rgba(201, 138, 28, 0.1);
+            0 0 30px rgba(56, 189, 248, 0.2),
+            0 0 60px rgba(56, 189, 248, 0.1);
         }
 
         @keyframes gradient-angle {

@@ -32,8 +32,8 @@ const STEPS = [
 ];
 
 const TONE_CLS: Record<"gold" | "emerald", { icon: string; num: string }> = {
-  gold: { icon: "border-[#D4A853]/30 bg-[#D4A853]/10 text-[#E8C97E]", num: "text-[#D4A853]/25" },
-  emerald: { icon: "border-[#2DD4A8]/30 bg-[#2DD4A8]/10 text-[#6FDDB9]", num: "text-[#2DD4A8]/20" },
+  gold: { icon: "border-[#56CCF2]/30 bg-[#56CCF2]/10 text-[#A5D8FF]", num: "text-[#56CCF2]/25" },
+  emerald: { icon: "border-[#2AC8E8]/30 bg-[#2AC8E8]/10 text-[#6FD3F2]", num: "text-[#2AC8E8]/20" },
 };
 
 export default function MethodSteps() {
@@ -51,7 +51,7 @@ export default function MethodSteps() {
         <div className="relative mt-14 grid gap-6 md:grid-cols-3">
           {/* connecting gradient line (desktop) */}
           <div
-            className="absolute left-[16%] right-[16%] top-[52px] hidden h-px bg-gradient-to-r from-[#D4A853]/40 via-[#2DD4A8]/40 to-[#D4A853]/40 md:block"
+            className="absolute left-[16%] right-[16%] top-[52px] hidden h-px bg-gradient-to-r from-[#56CCF2]/40 via-[#2AC8E8]/40 to-[#56CCF2]/40 md:block"
             aria-hidden
           />
           {STEPS.map((s, i) => (
@@ -63,7 +63,7 @@ export default function MethodSteps() {
                 <div className={`inline-flex h-14 w-14 items-center justify-center rounded-2xl border ${TONE_CLS[s.tone].icon}`}>
                   <s.icon className="h-6 w-6" aria-hidden />
                 </div>
-                <h3 className="mt-5 text-lg font-semibold text-[#F5F4ED]">{s.title}</h3>
+                <h3 className="mt-5 text-lg font-semibold text-[#F5F8FF]">{s.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#8B93A1]">{s.body}</p>
               </div>
             </Reveal>

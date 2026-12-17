@@ -105,18 +105,18 @@ export default function CoPayClientContent() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero */}
-      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#06140E] to-background overflow-hidden">
+      <section className="relative py-12 sm:py-20 bg-gradient-to-b from-[#060D1F] to-background overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
-          <div className="nl-eyebrow nl-eyebrow-center text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <BookOpen className="w-3.5 h-3.5 shrink-0" />
             {pt(pageText.hero.badge, lang)}
           </div>
-          <h1 className="nl-h2 text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+          <h1 className="nl-h2 text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
             {pt(pageText.hero.title1, lang)}{' '}
-            <span className="bg-gradient-to-r from-[#6FEFC9] via-[#4FD8A8] to-[#E8C872] bg-clip-text text-transparent">{pt(pageText.hero.title2, lang)}</span>{' '}
+            <span className="bg-gradient-to-r from-[#7DD3FC] via-[#4FC3E8] to-[#9FD5FF] bg-clip-text text-transparent">{pt(pageText.hero.title2, lang)}</span>{' '}
             <span>{pt(pageText.hero.subtitle, lang)}</span>
           </h1>
-          <p className="nl-sub text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {pt(pageText.hero.desc, lang)}
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4 nl-rise nl-rise-4">
@@ -132,10 +132,10 @@ export default function CoPayClientContent() {
 
       {/* Definition */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
-        <Card className="rounded-2xl border-[#C98A1C]/20">
+        <Card className="rounded-2xl border-[#38BDF8]/20">
           <CardContent className="p-6">
             <h2 className="text-2xl font-bold text-foreground mb-4 flex items-center gap-2">
-              <Info className="w-6 h-6 text-[#C98A1C]" />
+              <Info className="w-6 h-6 text-[#38BDF8]" />
               {pt(pageText.definition.heading, lang)}
             </h2>
             <p className="text-muted-foreground leading-relaxed">{pt(pageText.definition.content, lang)}</p>
@@ -261,9 +261,9 @@ export default function CoPayClientContent() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {relatedLinks.map((link) => (
             <Link key={link.slug} href={link.slug} className="group">
-              <Card className="rounded-2xl h-full hover:border-[#C98A1C]/50 transition-colors">
+              <Card className="rounded-2xl h-full hover:border-[#38BDF8]/50 transition-colors">
                 <CardContent className="p-4 flex items-center gap-3">
-                  <ArrowRight className="w-4 h-4 text-[#C98A1C] group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="w-4 h-4 text-[#38BDF8] group-hover:translate-x-1 transition-transform" />
                   <span className="text-sm font-medium text-foreground">{pt(link.title, lang)}</span>
                 </CardContent>
               </Card>
@@ -273,11 +273,11 @@ export default function CoPayClientContent() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
             {pt(pageText.cta.heading1, lang)}{' '}
-            <span className="text-[#7ED3E6]">{pt(pageText.cta.heading2, lang)}</span>
+            <span className="text-[#7DD3FC]">{pt(pageText.cta.heading2, lang)}</span>
           </h2>
           <p className="text-white/70 mb-8 max-w-2xl mx-auto">{pt(pageText.cta.desc, lang)}</p>
           <a href={getWhatsAppCTA('Hi! I need help with co-pay in health insurance.')}>

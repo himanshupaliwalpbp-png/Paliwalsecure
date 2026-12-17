@@ -89,8 +89,8 @@ const CATEGORIES: CategoryData[] = [
     severity: 'urgent',
     colorFrom: 'from-emerald-500',
     colorTo: 'to-green-600',
-    ringColor: '#10b981',
-    ringBg: 'rgba(16, 185, 129, 0.12)',
+    ringColor: '#103DB9',
+    ringBg: 'rgba(16, 61, 185, 0.12)',
     iconBg: 'bg-emerald-100 dark:bg-emerald-950/40',
     iconColor: 'text-emerald-600 dark:text-emerald-400',
     descriptionEn: 'Life cover is severely insufficient. Your family could face financial hardship.',
@@ -131,7 +131,7 @@ const CATEGORIES: CategoryData[] = [
     severity: 'low',
     colorFrom: 'from-violet-500',
     colorTo: 'to-purple-600',
-    ringColor: '#C98A1C',
+    ringColor: '#38BDF8',
     ringBg: 'rgba(139, 92, 246, 0.12)',
     iconBg: 'bg-violet-100 dark:bg-violet-950/40',
     iconColor: 'text-violet-600 dark:text-violet-400',
@@ -148,7 +148,7 @@ const ANALYSIS_DURATION = 2000; // 2 seconds simulated loading
 // ============================================================================
 
 function getScoreColor(score: number): string {
-  if (score >= 80) return '#10b981'; // emerald
+  if (score >= 80) return '#103DB9'; // emerald
   if (score >= 50) return '#f59e0b'; // amber
   return '#ef4444'; // red
 }
@@ -517,7 +517,7 @@ export default function CoverageScoreAI({ onGetRecommendations, onAskInsureGPT }
             transition={{ duration: 0.5 }}
             className="flex items-center justify-center gap-2"
           >
-            <Badge className="badge-shimmer bg-gradient-to-r from-[#C98A1C] to-[#06140E] text-white border-0 text-xs font-semibold px-3 py-1">
+            <Badge className="badge-shimmer bg-gradient-to-r from-[#38BDF8] to-[#060D1F] text-white border-0 text-xs font-semibold px-3 py-1">
               <Brain className="w-3.5 h-3.5 mr-1" />
               AI Analysis
             </Badge>
@@ -555,8 +555,8 @@ export default function CoverageScoreAI({ onGetRecommendations, onAskInsureGPT }
             >
               {/* Decorative shield */}
               <div className="relative">
-                <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-br from-[#C98A1C]/10 to-[#06140E]/10 flex items-center justify-center">
-                  <Shield className="w-12 h-12 sm:w-14 sm:h-14 text-[#C98A1C]/60" />
+                <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-br from-[#38BDF8]/10 to-[#060D1F]/10 flex items-center justify-center">
+                  <Shield className="w-12 h-12 sm:w-14 sm:h-14 text-[#38BDF8]/60" />
                 </div>
                 <div className="absolute -top-1 -right-1 w-7 h-7 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 flex items-center justify-center shadow-lg">
                   <Brain className="w-3.5 h-3.5 text-white" />
@@ -575,7 +575,7 @@ export default function CoverageScoreAI({ onGetRecommendations, onAskInsureGPT }
 
               <Button
                 onClick={handleAnalyze}
-                className="bg-gradient-to-r from-[#C98A1C] via-[#06140E] to-[#0F1C40] hover:from-[#06140E] hover:via-[#0F1C40] hover:to-[#0F1C40] text-white rounded-xl h-12 sm:h-13 px-6 sm:px-8 text-base font-semibold gap-2 shadow-lg shadow-[#C98A1C]/20 hover:shadow-[#C98A1C]/30 transition-all duration-300"
+                className="bg-gradient-to-r from-[#38BDF8] via-[#060D1F] to-[#0F1C40] hover:from-[#060D1F] hover:via-[#0F1C40] hover:to-[#0F1C40] text-white rounded-xl h-12 sm:h-13 px-6 sm:px-8 text-base font-semibold gap-2 shadow-lg shadow-[#38BDF8]/20 hover:shadow-[#38BDF8]/30 transition-all duration-300"
               >
                 <Brain className="w-5 h-5" />
                 {analyzeButtonText}
@@ -707,7 +707,7 @@ export default function CoverageScoreAI({ onGetRecommendations, onAskInsureGPT }
               >
                 <Button
                   onClick={onGetRecommendations}
-                  className="bg-gradient-to-r from-[#C98A1C] to-[#06140E] hover:from-[#06140E] hover:to-[#0F1C40] text-white rounded-xl h-12 px-6 sm:px-8 text-base font-semibold gap-2 shadow-lg shadow-[#C98A1C]/20 w-full sm:w-auto"
+                  className="bg-gradient-to-r from-[#38BDF8] to-[#060D1F] hover:from-[#060D1F] hover:to-[#0F1C40] text-white rounded-xl h-12 px-6 sm:px-8 text-base font-semibold gap-2 shadow-lg shadow-[#38BDF8]/20 w-full sm:w-auto"
                 >
                   <TrendingUp className="w-4 h-4" />
                   {recButtonLabel}
@@ -716,7 +716,7 @@ export default function CoverageScoreAI({ onGetRecommendations, onAskInsureGPT }
                 <Button
                   onClick={onAskInsureGPT}
                   variant="outline"
-                  className="rounded-xl h-12 px-6 sm:px-8 text-base font-semibold gap-2 border-[#C98A1C]/40 text-[#C98A1C] dark:text-[#C98A1C] hover:bg-[#C98A1C]/10 dark:hover:bg-[#C98A1C]/20 w-full sm:w-auto"
+                  className="rounded-xl h-12 px-6 sm:px-8 text-base font-semibold gap-2 border-[#38BDF8]/40 text-[#38BDF8] dark:text-[#38BDF8] hover:bg-[#38BDF8]/10 dark:hover:bg-[#38BDF8]/20 w-full sm:w-auto"
                 >
                   <Brain className="w-4 h-4" />
                   {askGPTLabel}

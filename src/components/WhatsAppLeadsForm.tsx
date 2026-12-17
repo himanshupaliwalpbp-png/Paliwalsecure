@@ -35,7 +35,7 @@ const insuranceTypeKeys = [
 // ── Trust Indicators (keys for i18n lookup) ─────────────────────────────────
 const trustIndicatorKeys = [
   { icon: Users, labelKey: 'whatsappForm.trust.500families', color: 'text-[#1E40AF]' },
-  { icon: ShieldCheck, labelKey: 'whatsappForm.trust.irdaiCertified', color: 'text-[#0D9488]' },
+  { icon: ShieldCheck, labelKey: 'whatsappForm.trust.irdaiCertified', color: 'text-[#0891B2]' },
   { icon: Zap, labelKey: 'whatsappForm.trust.freeConsultation', color: 'text-[#D97706]' },
   { icon: CheckCircle2, labelKey: 'whatsappForm.trust.irdaiPOSP', color: 'text-[#1E40AF]' },
 ];
@@ -122,9 +122,9 @@ export default function WhatsAppLeadsForm() {
             {t('whatsappForm.badge')}
           </Badge>
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground tracking-tight">
-            <span className="text-[#0D9488]">{t('whatsappForm.headingHighlight')}</span>{' '}{t('whatsappForm.headingAfter')}
+            <span className="text-[#0891B2]">{t('whatsappForm.headingHighlight')}</span>{' '}{t('whatsappForm.headingAfter')}
           </h2>
-          <p className="mt-3 text-base sm:text-lg font-semibold text-[#0D9488] dark:text-emerald-400">
+          <p className="mt-3 text-base sm:text-lg font-semibold text-[#0891B2] dark:text-emerald-400">
             {t('whatsappForm.subheading')}
           </p>
           <p className="mt-2 text-sm sm:text-base text-muted-foreground">

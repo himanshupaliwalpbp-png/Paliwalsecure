@@ -7,7 +7,7 @@ import { useThemeAware } from '@/lib/use-theme-aware';
 
 /* ═══════════════════════════════════════════════════════════════════════════
    TrustBadgesSection — Trust & Credibility Badges
-   Design: #06140E bg, Gold #C98A1C icons with glow pulse
+   Design: #060D1F bg, Gold #38BDF8 icons with glow pulse
    ═══════════════════════════════════════════════════════════════════════════ */
 
 interface BadgeData {
@@ -48,10 +48,10 @@ const badges: BadgeData[] = [
 const glowPulseStyle = `
   @keyframes badgeGlow {
     0%, 100% {
-      filter: drop-shadow(0 0 6px rgba(201, 138, 28, 0.3));
+      filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.3));
     }
     50% {
-      filter: drop-shadow(0 0 16px rgba(201, 138, 28, 0.6)) drop-shadow(0 0 30px rgba(201, 138, 28, 0.2));
+      filter: drop-shadow(0 0 16px rgba(56, 189, 248, 0.6)) drop-shadow(0 0 30px rgba(56, 189, 248, 0.2));
     }
   }
 `;
@@ -88,25 +88,25 @@ function BadgeItem({
       <motion.div
         className="flex items-center justify-center w-20 h-20 rounded-2xl mb-1"
         style={{
-          background: 'rgba(201, 138, 28, 0.08)',
-          border: '1px solid rgba(201, 138, 28, 0.2)',
+          background: 'rgba(56, 189, 248, 0.08)',
+          border: '1px solid rgba(56, 189, 248, 0.2)',
           animation: 'badgeGlow 2s ease-in-out infinite',
         }}
       >
         <Icon
           className="w-10 h-10"
-          style={{ color: '#C98A1C' }}
+          style={{ color: '#38BDF8' }}
           aria-hidden="true"
         />
       </motion.div>
 
       {/* ─── Title ─── */}
-      <h3 className={`font-semibold text-sm sm:text-base lg:text-xl font-[family-name:var(--font-sans)] ${isDark ? 'text-white' : 'text-[#06140E]'}`}>
+      <h3 className={`font-semibold text-sm sm:text-base lg:text-xl font-[family-name:var(--font-sans)] ${isDark ? 'text-white' : 'text-[#060D1F]'}`}>
         {t(badge.titleKey)}
       </h3>
 
       {/* ─── Subtitle ─── */}
-      <p className={`text-xs sm:text-sm max-w-[200px] font-[family-name:var(--font-sans)] ${isDark ? 'text-white/85' : 'text-[#1A1A2E]/70'}`}>
+      <p className={`text-xs sm:text-sm max-w-[200px] font-[family-name:var(--font-sans)] ${isDark ? 'text-white/85' : 'text-[#101B38]/70'}`}>
         {t(badge.subtitleKey)}
       </p>
     </motion.div>
@@ -125,7 +125,7 @@ export default function TrustBadgesSection() {
     <section
       ref={sectionRef}
       className="relative py-16 sm:py-20 lg:py-[100px] px-5 sm:px-10 lg:px-[40px]"
-      style={{ background: isDark ? '#06140E' : '#FAFAF8' }}
+      style={{ background: isDark ? '#060D1F' : '#FAFBFE' }}
       dir="ltr"
     >
       {/* ─── Inject glow keyframes ─── */}
@@ -137,7 +137,7 @@ export default function TrustBadgesSection() {
         aria-hidden="true"
         style={{
           background:
-            'radial-gradient(ellipse at 50% 50%, rgba(201,138,28,0.04) 0%, transparent 70%)',
+            'radial-gradient(ellipse at 50% 50%, rgba(56, 189, 248,0.04) 0%, transparent 70%)',
         }}
       />
 

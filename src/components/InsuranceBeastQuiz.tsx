@@ -246,9 +246,9 @@ const DEFAULT_DEALS: Record<string, AffiliateDeal> = {
     link: "https://myntr.it/OuSsbCW",
     buttonText: "🛍️ Shop Myntra Now →",
     commission: "30 Days Return Policy · Minimum 70% OFF On Work Wear",
-    borderColor: "border-l-[#0C6B4F]",
-    bgColor: "bg-[#E0F1E8] dark:bg-[#0E2A20]/30",
-    btnBg: "bg-[#0C6B4F] hover:bg-[#094A36]",
+    borderColor: "border-l-[#1D5CFF]",
+    bgColor: "bg-[#E3F0FF] dark:bg-[#0E152A]/30",
+    btnBg: "bg-[#1D5CFF] hover:bg-[#0A2E8C]",
   },
   mamaearth: {
     title: "🌿 Mamaearth – Buy 1 Get 1 Free + Flat 5% Off",
@@ -257,9 +257,9 @@ const DEFAULT_DEALS: Record<string, AffiliateDeal> = {
     link: "https://bitli.in/2ogsvNh",
     buttonText: "🌿 Shop Mamaearth →",
     commission: "Use Code: OMG for Buy 1 Get 1 Free · Flat 5% Off on Prepaid Orders",
-    borderColor: "border-l-[#2D6A4F]",
-    bgColor: "bg-[#E3F2EC] dark:bg-[#0E2A29]/30",
-    btnBg: "bg-[#2D6A4F] hover:bg-[#0F5A44]",
+    borderColor: "border-l-[#2451B8]",
+    bgColor: "bg-[#E3F0FC] dark:bg-[#0E152A]/30",
+    btnBg: "bg-[#2451B8] hover:bg-[#1245C7]",
   },
 };
 
@@ -358,7 +358,7 @@ function CircularTimer({ timeLeft, maxTime }: { timeLeft: number; maxTime: numbe
           cy={radius}
         />
         <circle
-          stroke={isLow ? '#9B2C2C' : '#0C6B4F'}
+          stroke={isLow ? '#9B2C2C' : '#1D5CFF'}
           fill="transparent"
           strokeWidth={stroke}
           strokeDasharray={`${circumference} ${circumference}`}
@@ -370,10 +370,10 @@ function CircularTimer({ timeLeft, maxTime }: { timeLeft: number; maxTime: numbe
         />
       </svg>
       <div className="absolute flex flex-col items-center justify-center">
-        <span className={`text-lg font-display font-medium tabular-nums ${isLow ? 'text-[#9B2C2C]' : 'text-[#0C1712]'}`}>
+        <span className={`text-lg font-display font-medium tabular-nums ${isLow ? 'text-[#9B2C2C]' : 'text-[#0A1128]'}`}>
           {timeLeft}
         </span>
-        <span className="text-[8px] text-[#68756D] uppercase tracking-wider">sec</span>
+        <span className="text-[8px] text-[#5A6B85] uppercase tracking-wider">sec</span>
       </div>
     </div>
   );
@@ -687,10 +687,10 @@ export default function InsuranceBeastQuiz() {
 
   // ── Score Badge ──
   const getScoreBadge = () => {
-    if (percentScore < 40) return { icon: 'beginner', title: isHindi ? 'इंश्योरेंस बिगिनर' : isEnglish ? 'Insurance Beginner' : 'Insurance Beginner', color: 'bg-[#0C6B4F]' };
-    if (percentScore < 61) return { icon: 'aware', title: isHindi ? 'इंश्योरेंस अवेयर' : isEnglish ? 'Insurance Aware' : 'Insurance Aware', color: 'bg-[#094A36]' };
-    if (percentScore < 81) return { icon: 'smart', title: isHindi ? 'इंश्योरेंस स्मार्ट' : isEnglish ? 'Insurance Smart' : 'Insurance Smart', color: 'bg-[#0F5A44]' };
-    return { icon: 'pro', title: isHindi ? 'इंश्योरेंस प्रो' : isEnglish ? 'Insurance Pro' : 'Insurance Pro', color: 'bg-[#0C1712]' };
+    if (percentScore < 40) return { icon: 'beginner', title: isHindi ? 'इंश्योरेंस बिगिनर' : isEnglish ? 'Insurance Beginner' : 'Insurance Beginner', color: 'bg-[#1D5CFF]' };
+    if (percentScore < 61) return { icon: 'aware', title: isHindi ? 'इंश्योरेंस अवेयर' : isEnglish ? 'Insurance Aware' : 'Insurance Aware', color: 'bg-[#0A2E8C]' };
+    if (percentScore < 81) return { icon: 'smart', title: isHindi ? 'इंश्योरेंस स्मार्ट' : isEnglish ? 'Insurance Smart' : 'Insurance Smart', color: 'bg-[#1245C7]' };
+    return { icon: 'pro', title: isHindi ? 'इंश्योरेंस प्रो' : isEnglish ? 'Insurance Pro' : 'Insurance Pro', color: 'bg-[#0A1128]' };
   };
 
   const scoreBadge = getScoreBadge();
@@ -705,12 +705,12 @@ export default function InsuranceBeastQuiz() {
     <section
       id="insurance-beast-quiz"
       dir="ltr"
-      className="relative py-24 overflow-hidden scroll-mt-16 bg-[#F5F4ED]"
+      className="relative py-24 overflow-hidden scroll-mt-16 bg-[#F5F8FF]"
     >
       {/* Background */}
       <div className="absolute inset-0" />
-      <div className="absolute top-1/4 left-[10%] w-64 h-64 bg-[#E0F1E8]/40 rounded-full blur-3xl" />
-      <div className="absolute bottom-1/4 right-[10%] w-80 h-80 bg-[#E3F2EC]/40 rounded-full blur-3xl" />
+      <div className="absolute top-1/4 left-[10%] w-64 h-64 bg-[#E3F0FF]/40 rounded-full blur-3xl" />
+      <div className="absolute bottom-1/4 right-[10%] w-80 h-80 bg-[#E3F0FC]/40 rounded-full blur-3xl" />
 
       <div className="relative max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
         <AnimatePresence mode="wait">
@@ -736,25 +736,25 @@ export default function InsuranceBeastQuiz() {
                 }}
                 transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
               >
-                <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-full bg-[#0C1712] flex items-center justify-center shadow-2xl shadow-[#0C1712]/30 mx-auto">
-                  <Shield className="w-14 h-14 sm:w-18 sm:h-18 text-[#F5F4ED]" />
+                <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-full bg-[#0A1128] flex items-center justify-center shadow-2xl shadow-[#0A1128]/30 mx-auto">
+                  <Shield className="w-14 h-14 sm:w-18 sm:h-18 text-[#F5F8FF]" />
                 </div>
               </motion.div>
 
-              <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6">
+              <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6">
                 <Zap className="w-3.5 h-3.5 shrink-0" />
                 <span>{isHindi ? 'बीमा बीस्ट – इंश्योरेंस IQ टेस्ट' : isEnglish ? 'Bima Beast – Insurance IQ Test' : 'Bima Beast – Insurance IQ Test'}</span>
               </div>
 
-              <h2 className="nl-h2 dark:text-[#F5F4ED]! mb-6">
+              <h2 className="nl-h2 dark:text-[#F5F8FF]! mb-6">
                 {isHindi ? 'इंश्योरेंस' : 'Insurance'}{' '}
-                <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">
+                <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">
                   Beast
                 </span>{' '}
                 {isHindi ? 'क्विज़' : 'Quiz'}
               </h2>
 
-              <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8">
+              <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8">
                 {isHindi ? 'अपना इंश्योरेंस IQ टेस्ट करो' : isEnglish ? 'Test Your Insurance IQ' : 'Apna Insurance IQ Test Karo'}
               </p>
 
@@ -768,7 +768,7 @@ export default function InsuranceBeastQuiz() {
                   <Button
                     onClick={() => startQuiz('singleMix')}
                     size="lg"
-                    className="btn-stripe w-full justify-center h-12 px-8 text-base shadow-lg hover:bg-[#0C6B4F]"
+                    className="btn-stripe w-full justify-center h-12 px-8 text-base shadow-lg hover:bg-[#1D5CFF]"
                   >
                     <Zap className="w-4 h-4" /> {isHindi ? 'सिंगल मिक्स (5 सवाल – तेज़)' : isEnglish ? 'Single Mix (5 Questions – Quick)' : 'Single Mix (5 Sawaal – Quick)'}
                   </Button>
@@ -778,7 +778,7 @@ export default function InsuranceBeastQuiz() {
                   <Button
                     onClick={() => startQuiz('fullMix')}
                     size="lg"
-                    className="btn-stripe w-full justify-center h-12 px-8 text-base shadow-lg hover:bg-[#0C6B4F]"
+                    className="btn-stripe w-full justify-center h-12 px-8 text-base shadow-lg hover:bg-[#1D5CFF]"
                   >
                     <RotateCcw className="w-4 h-4" /> {isHindi ? 'फुल मिक्स (10 सवाल)' : isEnglish ? 'Full Mix (10 Questions)' : 'Full Mix (10 Sawaal)'}
                   </Button>
@@ -799,7 +799,7 @@ export default function InsuranceBeastQuiz() {
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
                       onClick={() => startQuiz(cat.mode)}
-                      className="flex items-center gap-1.5 px-4 py-2 rounded-full border border-[rgba(12,23,18,0.08)] bg-white text-[#0C1712] text-sm font-medium hover:bg-[#E0F1E8] hover:border-[#0C6B4F] transition-all duration-200"
+                      className="flex items-center gap-1.5 px-4 py-2 rounded-full border border-[rgba(10, 17, 40,0.08)] bg-white text-[#0A1128] text-sm font-medium hover:bg-[#E3F0FF] hover:border-[#1D5CFF] transition-all duration-200"
                     >
                       <CatIcon className="w-4 h-4" />
                       {cat.label}
@@ -812,9 +812,9 @@ export default function InsuranceBeastQuiz() {
               {/* Badges display */}
               {earnedBadges.length > 0 && (
                 <div className="mt-6 flex flex-wrap items-center justify-center gap-2">
-                  <span className="text-xs text-[#68756D] font-medium flex items-center gap-1"><Trophy className="w-3 h-3" /> {isHindi ? 'आपके बैज:' : isEnglish ? 'Your Badges:' : 'Aapke Badges:'}</span>
+                  <span className="text-xs text-[#5A6B85] font-medium flex items-center gap-1"><Trophy className="w-3 h-3" /> {isHindi ? 'आपके बैज:' : isEnglish ? 'Your Badges:' : 'Aapke Badges:'}</span>
                   {earnedBadges.map((badge, i) => (
-                    <Badge key={i} className="bg-[#E0F1E8] text-[#094A36] border border-[#0C6B4F]/30 rounded-full px-2.5 py-0.5 text-xs">
+                    <Badge key={i} className="bg-[#E3F0FF] text-[#0A2E8C] border border-[#1D5CFF]/30 rounded-full px-2.5 py-0.5 text-xs">
                       {badge}
                     </Badge>
                   ))}
@@ -835,13 +835,13 @@ export default function InsuranceBeastQuiz() {
             >
               {/* Progress Bar */}
               <div className="mb-6">
-                <div className="flex items-center justify-between text-xs text-[#68756D] mb-2">
+                <div className="flex items-center justify-between text-xs text-[#5A6B85] mb-2">
                   <span>{isHindi ? `सवाल ${currentIndex + 1} / ${currentQuestions.length}` : isEnglish ? `Question ${currentIndex + 1} / ${currentQuestions.length}` : `Sawaal ${currentIndex + 1} / ${currentQuestions.length}`}</span>
                   <span>{Math.round(progress)}% {isHindi ? 'पूरा' : isEnglish ? 'complete' : 'poora'}</span>
                 </div>
                 <div className="h-2 bg-border rounded-full overflow-hidden">
                   <motion.div
-                    className="h-full bg-[#0C6B4F] rounded-full"
+                    className="h-full bg-[#1D5CFF] rounded-full"
                     initial={{ width: 0 }}
                     animate={{ width: `${progress}%` }}
                     transition={{ duration: 0.5 }}
@@ -858,20 +858,20 @@ export default function InsuranceBeastQuiz() {
                   exit={{ opacity: 0, x: -60 }}
                   transition={{ duration: 0.3 }}
                 >
-                  <Card className="bg-white border border-[rgba(12,23,18,0.08)] rounded-2xl shadow-premium">
+                  <Card className="bg-white border border-[rgba(10, 17, 40,0.08)] rounded-2xl shadow-premium">
                     <CardContent className="pt-6 space-y-4">
                       {/* Question Header with Timer */}
                       <div className="flex items-start gap-3 sm:gap-4">
                         <div className="flex-1">
                           <div className="flex items-center gap-2 mb-2">
-                            <span className="w-8 h-8 rounded-full bg-[#E0F1E8] text-[#094A36] flex items-center justify-center text-sm font-display font-medium shrink-0">
+                            <span className="w-8 h-8 rounded-full bg-[#E3F0FF] text-[#0A2E8C] flex items-center justify-center text-sm font-display font-medium shrink-0">
                               {currentIndex + 1}
                             </span>
-                            <p className="text-[#0C1712] text-lg sm:text-xl font-display font-medium leading-snug">
+                            <p className="text-[#0A1128] text-lg sm:text-xl font-display font-medium leading-snug">
                               {currentQ.text}
                             </p>
                           </div>
-                          <Badge className="mt-1 bg-white text-[#68756D] border border-[rgba(12,23,18,0.08)] rounded-full text-[10px]">
+                          <Badge className="mt-1 bg-white text-[#5A6B85] border border-[rgba(10, 17, 40,0.08)] rounded-full text-[10px]">
                             {currentQ.category === 'health' ? <Heart className="w-3 h-3 mr-1" /> :
                              currentQ.category === 'motor' ? <Car className="w-3 h-3 mr-1" /> :
                              currentQ.category === 'life' ? <ShieldCheck className="w-3 h-3 mr-1" /> :
@@ -905,19 +905,19 @@ export default function InsuranceBeastQuiz() {
                               disabled={selectedOption !== null}
                               className={`w-full text-left p-4 rounded-2xl border-2 transition-all duration-200 min-h-[48px] ${
                                 showCorrect
-                                  ? 'border-[#0F5A44] bg-[#E3F2EC] text-[#0C1712]'
+                                  ? 'border-[#1245C7] bg-[#E3F0FC] text-[#0A1128]'
                                   : showWrong
-                                  ? 'border-[#9B2C2C] bg-[#9B2C2C]/10 text-[#0C1712]'
+                                  ? 'border-[#9B2C2C] bg-[#9B2C2C]/10 text-[#0A1128]'
                                   : isSelected
-                                  ? 'bg-[#E0F1E8] border-[#0C6B4F] text-[#094A36]'
-                                  : 'border-[rgba(12,23,18,0.08)] bg-white text-[#0C1712] hover:border-[#0C1712]'
+                                  ? 'bg-[#E3F0FF] border-[#1D5CFF] text-[#0A2E8C]'
+                                  : 'border-[rgba(10, 17, 40,0.08)] bg-white text-[#0A1128] hover:border-[#0A1128]'
                               } ${selectedOption !== null && !isSelected && !showCorrect ? 'opacity-50' : ''}`}
                             >
                               <div className="flex items-center gap-3">
                                 <span className={`w-7 h-7 rounded-full border flex items-center justify-center text-xs font-display font-medium shrink-0 ${
-                                  showCorrect ? 'border-[#0F5A44] text-[#0F5A44]' :
+                                  showCorrect ? 'border-[#1245C7] text-[#1245C7]' :
                                   showWrong ? 'border-[#9B2C2C] text-[#9B2C2C]' :
-                                  'border-[rgba(12,23,18,0.08)]'
+                                  'border-[rgba(10, 17, 40,0.08)]'
                                 }`}>
                                   {showCorrect ? <CheckCircle2 className="w-4 h-4" /> :
                                    showWrong ? <XCircle className="w-4 h-4" /> :
@@ -937,7 +937,7 @@ export default function InsuranceBeastQuiz() {
                           animate={{ opacity: 1, y: 0 }}
                           className={`text-center text-sm font-medium py-2 px-4 rounded-xl ${
                             selectedOption !== null && currentQ && selectedOption === currentQ.correct
-                              ? 'bg-[#E3F2EC] text-[#0F5A44]'
+                              ? 'bg-[#E3F0FC] text-[#1245C7]'
                               : 'bg-[#9B2C2C]/10 text-[#9B2C2C]'
                           }`}
                         >
@@ -958,10 +958,10 @@ export default function InsuranceBeastQuiz() {
                     key={i}
                     className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${
                       i < currentIndex
-                        ? userAnswers[i]?.isCorrect ? 'bg-[#0F5A44]' : 'bg-[#9B2C2C]'
+                        ? userAnswers[i]?.isCorrect ? 'bg-[#1245C7]' : 'bg-[#9B2C2C]'
                         : i === currentIndex
-                        ? 'bg-[#0C6B4F]/60 scale-125'
-                        : 'bg-[rgba(12,23,18,0.08)]'
+                        ? 'bg-[#1D5CFF]/60 scale-125'
+                        : 'bg-[rgba(10, 17, 40,0.08)]'
                     }`}
                   />
                 ))}
@@ -981,7 +981,7 @@ export default function InsuranceBeastQuiz() {
               transition={{ duration: 0.5 }}
               className="text-center"
             >
-              <Card className="bg-white border border-[rgba(12,23,18,0.08)] rounded-2xl shadow-premium">
+              <Card className="bg-white border border-[rgba(10, 17, 40,0.08)] rounded-2xl shadow-premium">
                 <CardContent className="pt-8 pb-8 space-y-6">
                   {/* Icon */}
                   <motion.div
@@ -989,8 +989,8 @@ export default function InsuranceBeastQuiz() {
                     animate={{ scale: 1 }}
                     transition={{ delay: 0.2, type: 'spring', stiffness: 200 }}
                   >
-                    <div className="w-20 h-20 rounded-full bg-[#E0F1E8] border border-[#0C6B4F]/30 flex items-center justify-center mx-auto">
-                      <Trophy className="w-10 h-10 text-[#0C6B4F]" />
+                    <div className="w-20 h-20 rounded-full bg-[#E3F0FF] border border-[#1D5CFF]/30 flex items-center justify-center mx-auto">
+                      <Trophy className="w-10 h-10 text-[#1D5CFF]" />
                     </div>
                   </motion.div>
 
@@ -999,10 +999,10 @@ export default function InsuranceBeastQuiz() {
                     animate={{ opacity: 1 }}
                     transition={{ delay: 0.4 }}
                   >
-                    <h3 className="text-2xl sm:text-3xl font-display font-medium text-[#0C1712]">
+                    <h3 className="text-2xl sm:text-3xl font-display font-medium text-[#0A1128]">
                       {isHindi ? 'क्विज़ पूरा!' : isEnglish ? 'Quiz Complete!' : 'Quiz Complete!'}
                     </h3>
-                    <p className="mt-2 text-[#68756D]">
+                    <p className="mt-2 text-[#5A6B85]">
                       {isHindi ? 'स्कोर देखने के लिए जानकारी भरें' : isEnglish ? 'Fill in your info to see your score' : 'Score dekhne ke liye info bharein'}
                     </p>
                   </motion.div>
@@ -1015,7 +1015,7 @@ export default function InsuranceBeastQuiz() {
                     className="space-y-4 max-w-sm mx-auto"
                   >
                     <div className="space-y-2 text-left">
-                      <label className="text-sm text-[#68756D] font-medium flex items-center gap-1.5">
+                      <label className="text-sm text-[#5A6B85] font-medium flex items-center gap-1.5">
                         <User className="w-3.5 h-3.5" />
                         {isHindi ? 'पूरा नाम *' : isEnglish ? 'Full Name *' : 'Poora Naam *'}
                       </label>
@@ -1023,12 +1023,12 @@ export default function InsuranceBeastQuiz() {
                         value={leadName}
                         onChange={(e) => setLeadName(e.target.value)}
                         placeholder={isHindi ? 'अपना नाम डालो' : isEnglish ? 'Enter your name' : 'Apna naam daalo'}
-                        className="bg-white border-[rgba(12,23,18,0.08)] text-[#0C1712] placeholder:text-[#68756D] focus-visible:border-[#0C6B4F] focus-visible:ring-[#0C6B4F]/30 h-11"
+                        className="bg-white border-[rgba(10, 17, 40,0.08)] text-[#0A1128] placeholder:text-[#5A6B85] focus-visible:border-[#1D5CFF] focus-visible:ring-[#1D5CFF]/30 h-11"
                       />
                     </div>
 
                     <div className="space-y-2 text-left">
-                      <label className="text-sm text-[#68756D] font-medium flex items-center gap-1.5">
+                      <label className="text-sm text-[#5A6B85] font-medium flex items-center gap-1.5">
                         <MapPin className="w-3.5 h-3.5" />
                         {isHindi ? 'शहर *' : isEnglish ? 'City *' : 'Sheher *'}
                       </label>
@@ -1036,19 +1036,19 @@ export default function InsuranceBeastQuiz() {
                         value={leadCity}
                         onChange={(e) => setLeadCity(e.target.value)}
                         placeholder={isHindi ? 'अपना शहर डालो' : isEnglish ? 'Enter your city' : 'Apna sheher daalo'}
-                        className="bg-white border-[rgba(12,23,18,0.08)] text-[#0C1712] placeholder:text-[#68756D] focus-visible:border-[#0C6B4F] focus-visible:ring-[#0C6B4F]/30 h-11"
+                        className="bg-white border-[rgba(10, 17, 40,0.08)] text-[#0A1128] placeholder:text-[#5A6B85] focus-visible:border-[#1D5CFF] focus-visible:ring-[#1D5CFF]/30 h-11"
                       />
                     </div>
 
                     <div className="space-y-2 text-left">
-                      <label className="text-sm text-[#68756D] font-medium flex items-center gap-1.5">
+                      <label className="text-sm text-[#5A6B85] font-medium flex items-center gap-1.5">
                         <Shield className="w-3.5 h-3.5" />
                         {isHindi ? 'इंश्योरेंस में दिलचस्पी' : isEnglish ? 'Insurance Interest' : 'Insurance Interest'}
                       </label>
                       <select
                         value={leadInterest}
                         onChange={(e) => setLeadInterest(e.target.value)}
-                        className="w-full h-11 rounded-xl bg-white border border-[rgba(12,23,18,0.08)] text-[#0C1712] px-3 text-sm focus:outline-none focus:border-[#0C6B4F]"
+                        className="w-full h-11 rounded-xl bg-white border border-[rgba(10, 17, 40,0.08)] text-[#0A1128] px-3 text-sm focus:outline-none focus:border-[#1D5CFF]"
                       >
                         <option value="Health">{isHindi ? 'हेल्थ इंश्योरेंस' : 'Health Insurance'}</option>
                         <option value="Motor">{isHindi ? 'मोटर इंश्योरेंस' : 'Motor Insurance'}</option>
@@ -1061,14 +1061,14 @@ export default function InsuranceBeastQuiz() {
                     <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
                       <Button
                         onClick={handleLeadSubmit}
-                        className="btn-stripe w-full justify-center h-11 text-base shadow-lg hover:bg-[#0C6B4F]"
+                        className="btn-stripe w-full justify-center h-11 text-base shadow-lg hover:bg-[#1D5CFF]"
                       >
                         {isHindi ? 'स्कोर देखो' : isEnglish ? 'See Score' : 'Score Dekho'} <ChevronRight className="w-4 h-4" />
                       </Button>
                     </motion.div>
                   </motion.div>
 
-                  <p className="text-xs text-[#68756D]">
+                  <p className="text-xs text-[#5A6B85]">
                     <Shield className="w-3 h-3 inline mr-1" /> {isHindi ? 'आपका डेटा सुरक्षित है। कोई स्पैम नहीं।' : isEnglish ? 'Your data is safe. No spam.' : 'Aapka data safe hai. Koi spam nahi.'}
                   </p>
                 </CardContent>
@@ -1089,7 +1089,7 @@ export default function InsuranceBeastQuiz() {
               className="space-y-6"
             >
               {/* Score Card */}
-              <Card className="bg-white border border-[rgba(12,23,18,0.08)] rounded-2xl shadow-premium">
+              <Card className="bg-white border border-[rgba(10, 17, 40,0.08)] rounded-2xl shadow-premium">
                 <CardContent className="pt-8 pb-8 space-y-6 text-center">
                   {/* Score Display */}
                   <motion.div
@@ -1097,16 +1097,16 @@ export default function InsuranceBeastQuiz() {
                     animate={{ scale: 1 }}
                     transition={{ delay: 0.2, type: 'spring', stiffness: 200 }}
                   >
-                    <div className="w-32 h-32 sm:w-40 sm:h-40 rounded-full border-4 border-[#0C6B4F]/30 flex items-center justify-center relative overflow-hidden mx-auto">
+                    <div className="w-32 h-32 sm:w-40 sm:h-40 rounded-full border-4 border-[#1D5CFF]/30 flex items-center justify-center relative overflow-hidden mx-auto">
                       <motion.div
                         initial={{ height: 0 }}
                         animate={{ height: `${percentScore}%` }}
                         transition={{ delay: 0.5, duration: 1 }}
-                        className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#0C6B4F]/20 to-transparent"
+                        className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#1D5CFF]/20 to-transparent"
                       />
                       <div className="relative z-10">
-                        <p className="text-4xl sm:text-5xl font-display font-medium text-[#0C1712] tabular-nums">{percentScore}</p>
-                        <p className="text-xs text-[#68756D]">/ 100</p>
+                        <p className="text-4xl sm:text-5xl font-display font-medium text-[#0A1128] tabular-nums">{percentScore}</p>
+                        <p className="text-xs text-[#5A6B85]">/ 100</p>
                       </div>
                     </div>
                   </motion.div>
@@ -1117,11 +1117,11 @@ export default function InsuranceBeastQuiz() {
                     animate={{ opacity: 1 }}
                     transition={{ delay: 0.6 }}
                   >
-                    <Badge className={`${scoreBadge.color} text-[#F5F4ED] border-0 rounded-full px-4 py-1 text-sm font-semibold`}>
+                    <Badge className={`${scoreBadge.color} text-[#F5F8FF] border-0 rounded-full px-4 py-1 text-sm font-semibold`}>
                       {scoreBadge.title}
                     </Badge>
 
-                    <p className="mt-3 text-base sm:text-lg font-medium text-[#3A463F]">
+                    <p className="mt-3 text-base sm:text-lg font-medium text-[#2A3A5C]">
                       {isHindi ? `${currentModeName} में आपका स्कोर: ${userScore}/${currentQuestions.length} सही` : isEnglish ? `Your score in ${currentModeName}: ${userScore}/${currentQuestions.length} correct` : `${currentModeName} mein aapka score: ${userScore}/${currentQuestions.length} sahi`}
                     </p>
                   </motion.div>
@@ -1144,9 +1144,9 @@ export default function InsuranceBeastQuiz() {
                       transition={{ delay: 1 }}
                       className="flex flex-wrap justify-center gap-2"
                     >
-                      <span className="text-xs text-[#68756D] w-full flex items-center justify-center gap-1"><Trophy className="w-3 h-3" /> {isHindi ? 'आपके बैज:' : isEnglish ? 'Your Badges:' : 'Aapke Badges:'}</span>
+                      <span className="text-xs text-[#5A6B85] w-full flex items-center justify-center gap-1"><Trophy className="w-3 h-3" /> {isHindi ? 'आपके बैज:' : isEnglish ? 'Your Badges:' : 'Aapke Badges:'}</span>
                       {earnedBadges.map((badge, i) => (
-                        <Badge key={i} className="bg-[#E0F1E8] text-[#094A36] border border-[#0C6B4F]/30 rounded-full px-2.5 py-0.5 text-xs">
+                        <Badge key={i} className="bg-[#E3F0FF] text-[#0A2E8C] border border-[#1D5CFF]/30 rounded-full px-2.5 py-0.5 text-xs">
                           {badge}
                         </Badge>
                       ))}
@@ -1158,22 +1158,22 @@ export default function InsuranceBeastQuiz() {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     transition={{ delay: 1.1 }}
-                    className="bg-white/80 rounded-2xl p-4 max-w-sm mx-auto border border-[rgba(12,23,18,0.08)]"
+                    className="bg-white/80 rounded-2xl p-4 max-w-sm mx-auto border border-[rgba(10, 17, 40,0.08)]"
                   >
-                    <p className="text-xs text-[#68756D] mb-1"><BookOpen className="w-3 h-3 inline mr-1" /> {isHindi ? 'यूनिक क्विज़ कोड' : isEnglish ? 'Unique Quiz Code' : 'Quiz Code'}</p>
-                    <p className="text-xl font-mono font-medium text-[#0C6B4F] tabular-nums">{generatedCode}</p>
+                    <p className="text-xs text-[#5A6B85] mb-1"><BookOpen className="w-3 h-3 inline mr-1" /> {isHindi ? 'यूनिक क्विज़ कोड' : isEnglish ? 'Unique Quiz Code' : 'Quiz Code'}</p>
+                    <p className="text-xl font-mono font-medium text-[#1D5CFF] tabular-nums">{generatedCode}</p>
                     <div className="flex items-center justify-center gap-2 mt-2">
                       <Button
                         onClick={handleCopyCode}
                         size="sm"
                         variant="outline"
-                        className="border-[#0C6B4F]/30 text-[#0C6B4F] hover:bg-[#E0F1E8] rounded-full gap-1 text-xs"
+                        className="border-[#1D5CFF]/30 text-[#1D5CFF] hover:bg-[#E3F0FF] rounded-full gap-1 text-xs"
                       >
                         {codeCopied ? <CheckCircle2 className="w-3 h-3" /> : <Copy className="w-3 h-3" />}
                         {codeCopied ? (isHindi ? 'कॉपी हुआ!' : isEnglish ? 'Copied!' : 'Copied!') : (isHindi ? 'कोड कॉपी करो' : isEnglish ? 'Copy Code' : 'Copy Code')}
                       </Button>
                     </div>
-                    <p className="text-[10px] text-[#68756D] mt-2">
+                    <p className="text-[10px] text-[#5A6B85] mt-2">
                       <span className="flex items-center gap-1"><CheckCircle2 className="w-3 h-3" /> {isHindi ? 'तब तक मान्य:' : 'Valid till:'} {new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toLocaleDateString()}</span>
                     </p>
                   </motion.div>
@@ -1187,7 +1187,7 @@ export default function InsuranceBeastQuiz() {
                     <Button
                       onClick={() => setPhase('review')}
                       variant="outline"
-                      className="border-[rgba(12,23,18,0.08)] text-[#0C1712] hover:bg-[#E0F1E8] hover:text-[#0C1712] rounded-full gap-2"
+                      className="border-[rgba(10, 17, 40,0.08)] text-[#0A1128] hover:bg-[#E3F0FF] hover:text-[#0A1128] rounded-full gap-2"
                     >
                       <BookOpen className="w-4 h-4" />
                       {isHindi ? 'जवाब देखें' : isEnglish ? 'Review Answers' : 'Review Answers'}
@@ -1203,7 +1203,7 @@ export default function InsuranceBeastQuiz() {
                     <Button
                       onClick={resetQuiz}
                       variant="outline"
-                      className="border-[rgba(12,23,18,0.08)] text-[#0C1712] hover:bg-[#E0F1E8] hover:text-[#0C1712] rounded-full gap-2"
+                      className="border-[rgba(10, 17, 40,0.08)] text-[#0A1128] hover:bg-[#E3F0FF] hover:text-[#0A1128] rounded-full gap-2"
                     >
                       <RotateCcw className="w-4 h-4" />
                       {isHindi ? 'फिर से खेलो' : isEnglish ? 'Play Again' : 'Phir Se Khelo'}
@@ -1224,16 +1224,16 @@ export default function InsuranceBeastQuiz() {
               >
                 {/* Exclusive Deals Header */}
                 <div className="text-center">
-                  <h3 className="text-2xl font-display font-medium text-[#0C1712] flex items-center gap-2"><Sparkles className="w-5 h-5 text-[#0C6B4F]" /> {isHindi ? 'आपके लिए खास ऑफ़र!' : isEnglish ? 'Special Offers For You!' : 'Special Offers For You!'}</h3>
-                  <p className="text-[#68756D] text-sm mt-1">{isHindi ? 'क्विज़ पूरा — इन खास डील्स का मज़ा लो!' : isEnglish ? 'Quiz complete — enjoy these exclusive deals!' : 'Quiz poora — in deals ka maza lo!'}</p>
+                  <h3 className="text-2xl font-display font-medium text-[#0A1128] flex items-center gap-2"><Sparkles className="w-5 h-5 text-[#1D5CFF]" /> {isHindi ? 'आपके लिए खास ऑफ़र!' : isEnglish ? 'Special Offers For You!' : 'Special Offers For You!'}</h3>
+                  <p className="text-[#5A6B85] text-sm mt-1">{isHindi ? 'क्विज़ पूरा — इन खास डील्स का मज़ा लो!' : isEnglish ? 'Quiz complete — enjoy these exclusive deals!' : 'Quiz poora — in deals ka maza lo!'}</p>
                 </div>
 
                 {/* Myntra Deal */}
-                <Card className={`bg-white border border-[rgba(12,23,18,0.08)] rounded-2xl overflow-hidden border-l-4 ${myntra.borderColor}`}>
+                <Card className={`bg-white border border-[rgba(10, 17, 40,0.08)] rounded-2xl overflow-hidden border-l-4 ${myntra.borderColor}`}>
                   <CardContent className="p-5">
-                    <h4 className="text-[#0C1712] font-display font-medium text-base">{myntra.title}</h4>
-                    <p className="text-[#0C6B4F] font-semibold text-sm mt-1">{myntra.offer}</p>
-                    <p className="text-[#68756D] text-xs mt-2">{myntra.description}</p>
+                    <h4 className="text-[#0A1128] font-display font-medium text-base">{myntra.title}</h4>
+                    <p className="text-[#1D5CFF] font-semibold text-sm mt-1">{myntra.offer}</p>
+                    <p className="text-[#5A6B85] text-xs mt-2">{myntra.description}</p>
                     <div className="flex items-center gap-3 mt-3">
                       <a href={myntra.link} target="_blank" rel="noopener noreferrer">
                         <Button size="sm" className={`${myntra.btnBg} text-white rounded-full gap-1 text-xs`}>
@@ -1241,16 +1241,16 @@ export default function InsuranceBeastQuiz() {
                         </Button>
                       </a>
                     </div>
-                    <p className="text-[10px] text-[#68756D] mt-2">{myntra.commission}</p>
+                    <p className="text-[10px] text-[#5A6B85] mt-2">{myntra.commission}</p>
                   </CardContent>
                 </Card>
 
                 {/* Mamaearth Deal */}
-                <Card className={`bg-white border border-[rgba(12,23,18,0.08)] rounded-2xl overflow-hidden border-l-4 ${mamaearth.borderColor}`}>
+                <Card className={`bg-white border border-[rgba(10, 17, 40,0.08)] rounded-2xl overflow-hidden border-l-4 ${mamaearth.borderColor}`}>
                   <CardContent className="p-5">
-                    <h4 className="text-[#0C1712] font-display font-medium text-base">{mamaearth.title}</h4>
-                    <p className="text-[#2D6A4F] font-semibold text-sm mt-1">{mamaearth.offer}</p>
-                    <p className="text-[#68756D] text-xs mt-2">{mamaearth.description}</p>
+                    <h4 className="text-[#0A1128] font-display font-medium text-base">{mamaearth.title}</h4>
+                    <p className="text-[#2451B8] font-semibold text-sm mt-1">{mamaearth.offer}</p>
+                    <p className="text-[#5A6B85] text-xs mt-2">{mamaearth.description}</p>
                     <div className="flex items-center gap-3 mt-3">
                       <a href={mamaearth.link} target="_blank" rel="noopener noreferrer">
                         <Button size="sm" className={`${mamaearth.btnBg} text-white rounded-full gap-1 text-xs`}>
@@ -1258,7 +1258,7 @@ export default function InsuranceBeastQuiz() {
                         </Button>
                       </a>
                     </div>
-                    <p className="text-[10px] text-[#68756D] mt-2">{mamaearth.commission}</p>
+                    <p className="text-[10px] text-[#5A6B85] mt-2">{mamaearth.commission}</p>
                   </CardContent>
                 </Card>
 
@@ -1289,11 +1289,11 @@ export default function InsuranceBeastQuiz() {
               className="space-y-4"
             >
               <div className="flex items-center justify-between mb-4">
-                <h3 className="text-2xl font-display font-medium text-[#0C1712] flex items-center gap-2"><BookOpen className="w-5 h-5 text-[#0C6B4F]" /> {isHindi ? 'जवाब रिव्यू' : isEnglish ? 'Answer Review' : 'Jawab Review'}</h3>
+                <h3 className="text-2xl font-display font-medium text-[#0A1128] flex items-center gap-2"><BookOpen className="w-5 h-5 text-[#1D5CFF]" /> {isHindi ? 'जवाब रिव्यू' : isEnglish ? 'Answer Review' : 'Jawab Review'}</h3>
                 <Button
                   onClick={() => setPhase('result')}
                   variant="outline"
-                  className="border-[rgba(12,23,18,0.08)] text-[#68756D] hover:bg-[#E0F1E8] hover:text-[#0C1712] rounded-full gap-2 text-sm"
+                  className="border-[rgba(10, 17, 40,0.08)] text-[#5A6B85] hover:bg-[#E3F0FF] hover:text-[#0A1128] rounded-full gap-2 text-sm"
                 >
                   ← {isHindi ? 'परिणामों पर वापस' : isEnglish ? 'Back to Results' : 'Results par wapas'}
                 </Button>
@@ -1306,22 +1306,22 @@ export default function InsuranceBeastQuiz() {
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: i * 0.05 }}
                 >
-                  <Card className={`border-l-4 ${answer.isCorrect ? 'border-l-[#0F5A44] bg-[#E3F2EC]/40' : 'border-l-[#9B2C2C] bg-[#9B2C2C]/5'} border border-[rgba(12,23,18,0.08)] rounded-2xl`}>
+                  <Card className={`border-l-4 ${answer.isCorrect ? 'border-l-[#1245C7] bg-[#E3F0FC]/40' : 'border-l-[#9B2C2C] bg-[#9B2C2C]/5'} border border-[rgba(10, 17, 40,0.08)] rounded-2xl`}>
                     <CardContent className="p-4 space-y-2">
                       <div className="flex items-start gap-2">
                         <span className={`w-6 h-6 rounded-full flex items-center justify-center text-xs font-display font-medium shrink-0 ${
-                          answer.isCorrect ? 'bg-[#E3F2EC] text-[#0F5A44]' : 'bg-[#9B2C2C]/10 text-[#9B2C2C]'
+                          answer.isCorrect ? 'bg-[#E3F0FC] text-[#1245C7]' : 'bg-[#9B2C2C]/10 text-[#9B2C2C]'
                         }`}>
                           {answer.isCorrect ? <CheckCircle2 className="w-4 h-4" /> : <XCircle className="w-4 h-4" />}
                         </span>
-                        <p className="text-[#0C1712] text-sm font-medium">{answer.qText}</p>
+                        <p className="text-[#0A1128] text-sm font-medium">{answer.qText}</p>
                       </div>
                       <div className="ml-8 space-y-1">
-                        <p className={`text-xs ${answer.isCorrect ? 'text-[#0F5A44]' : 'text-[#9B2C2C]'}`}>
+                        <p className={`text-xs ${answer.isCorrect ? 'text-[#1245C7]' : 'text-[#9B2C2C]'}`}>
                           {isHindi ? 'आपका जवाब' : isEnglish ? 'Your answer' : 'Your answer'}: {answer.selected}
                         </p>
                         {!answer.isCorrect && (
-                          <p className="text-xs text-[#0F5A44]">
+                          <p className="text-xs text-[#1245C7]">
                             {isHindi ? 'सही जवाब' : isEnglish ? 'Correct answer' : 'Correct answer'}: {answer.correctAns}
                           </p>
                         )}
@@ -1333,7 +1333,7 @@ export default function InsuranceBeastQuiz() {
 
               <Button
                 onClick={() => setPhase('result')}
-                className="btn-stripe w-full justify-center h-11 text-base shadow-lg mt-4 hover:bg-[#0C6B4F]"
+                className="btn-stripe w-full justify-center h-11 text-base shadow-lg mt-4 hover:bg-[#1D5CFF]"
               >
                 ← {isHindi ? 'परिणामों पर वापस' : isEnglish ? 'Back to Results' : 'Back to Results'}
               </Button>
@@ -1343,7 +1343,7 @@ export default function InsuranceBeastQuiz() {
         </AnimatePresence>
 
         {/* Footer */}
-        <p className="text-center text-[10px] text-[#68756D] mt-8">
+        <p className="text-center text-[10px] text-[#5A6B85] mt-8">
           <Zap className="w-3 h-3 inline" /> {isHindi ? 'केवल शैक्षिक क्विज़। कोई कैशबैक नहीं। एफ़िलिएट डील्स तीसरे पक्ष की हैं।' : isEnglish ? 'Educational quiz only. No cashback. Affiliate deals are from third parties.' : 'Educational quiz only. No cashback. Affiliate deals are from third parties.'}
         </p>
       </div>

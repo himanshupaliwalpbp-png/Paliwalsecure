@@ -32,9 +32,9 @@ function TickerStat({ stat }: { stat: (typeof TICKER_STATS)[number] }) {
           {stat.label}
         </span>
       </div>
-      <div className="mt-1 font-mono text-3xl font-semibold tabular-nums text-[#2DD4A8] sm:text-[2.1rem]">
+      <div className="mt-1 font-mono text-3xl font-semibold tabular-nums text-[#2AC8E8] sm:text-[2.1rem]">
         ₹{stat.amount.toLocaleString("en-IN")}
-        <span className="text-sm text-[#6FDDB9]">/yr</span>
+        <span className="text-sm text-[#6FD3F2]">/yr</span>
       </div>
       <p className="mt-1 text-xs text-[#7A8290]">{stat.note}</p>
     </motion.div>
@@ -60,11 +60,11 @@ export default function SaverHero() {
       {/* backdrop layers */}
       <div className="saver-grid-bg absolute inset-0" aria-hidden />
       <div
-        className="absolute -top-32 left-[8%] h-80 w-80 rounded-full bg-[#D4A853]/14 blur-[110px]"
+        className="absolute -top-32 left-[8%] h-80 w-80 rounded-full bg-[#56CCF2]/14 blur-[110px]"
         aria-hidden
       />
       <div
-        className="absolute right-[4%] top-24 h-72 w-72 rounded-full bg-[#2DD4A8]/10 blur-[100px]"
+        className="absolute right-[4%] top-24 h-72 w-72 rounded-full bg-[#2AC8E8]/10 blur-[100px]"
         aria-hidden
       />
       {/* oversized decorative ₹ glyph */}
@@ -83,7 +83,7 @@ export default function SaverHero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.21, 0.47, 0.32, 0.98] }}
           >
-            <span className="inline-flex items-center gap-2 rounded-full border border-[#D4A853]/35 bg-[#D4A853]/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.22em] text-[#E8C97E]">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#56CCF2]/35 bg-[#56CCF2]/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.22em] text-[#A5D8FF]">
               <ShieldCheck className="h-3.5 w-3.5" aria-hidden />
               Paliwal Saver · 100% Legal
             </span>
@@ -94,7 +94,7 @@ export default function SaverHero() {
             initial={reduced ? { opacity: 1 } : { opacity: 0, y: 26 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.08, ease: [0.21, 0.47, 0.32, 0.98] }}
-            className="mt-6 font-display text-[2.6rem] leading-[1.05] tracking-tight text-[#F5F4ED] sm:text-6xl lg:text-[4.2rem]"
+            className="mt-6 font-display text-[2.6rem] leading-[1.05] tracking-tight text-[#F5F8FF] sm:text-6xl lg:text-[4.2rem]"
           >
             How much business money can you{" "}
             <em className="saver-gold-text font-semibold italic">legally</em> save?
@@ -108,7 +108,7 @@ export default function SaverHero() {
           >
             RBI, NPCI &amp; Income-Tax rules — decoded into plain language for Indian small
             businesses. Every rupee we show you is backed by an official rule, a source link
-            and a verification date. <span className="text-[#E8C97E]">Zero tax evasion. Ever.</span>
+            and a verification date. <span className="text-[#A5D8FF]">Zero tax evasion. Ever.</span>
           </motion.p>
 
           <motion.div
@@ -149,20 +149,20 @@ export default function SaverHero() {
         >
           <div className="saver-glass relative overflow-hidden rounded-3xl p-6 sm:p-8">
             <div
-              className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#D4A853]/60 to-transparent"
+              className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#56CCF2]/60 to-transparent"
               aria-hidden
             />
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2.5">
                 <span className="relative flex h-2.5 w-2.5" aria-hidden>
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#2DD4A8] opacity-60" />
-                  <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#2DD4A8]" />
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#2AC8E8] opacity-60" />
+                  <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#2AC8E8]" />
                 </span>
                 <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#9BA3AE]">
                   Rule Engine Live
                 </span>
               </div>
-              <Sparkles className="h-4 w-4 text-[#D4A853]" aria-hidden />
+              <Sparkles className="h-4 w-4 text-[#56CCF2]" aria-hidden />
             </div>
 
             <div className="mt-6 min-h-[132px]">
@@ -180,7 +180,7 @@ export default function SaverHero() {
                 { v: "0", l: "Evasion routes" },
               ].map((s) => (
                 <div key={s.l}>
-                  <div className="font-mono text-xl font-semibold tabular-nums text-[#F5F4ED]">{s.v}</div>
+                  <div className="font-mono text-xl font-semibold tabular-nums text-[#F5F8FF]">{s.v}</div>
                   <div className="mt-0.5 text-[10px] uppercase tracking-[0.14em] text-[#7A8290]">{s.l}</div>
                 </div>
               ))}
@@ -193,7 +193,7 @@ export default function SaverHero() {
             transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
             className="saver-glass absolute -bottom-5 -left-4 hidden items-center gap-2 rounded-xl px-4 py-2.5 sm:flex"
           >
-            <ShieldCheck className="h-4 w-4 text-[#2DD4A8]" aria-hidden />
+            <ShieldCheck className="h-4 w-4 text-[#2AC8E8]" aria-hidden />
             <span className="text-xs font-medium text-[#C7CCD4]">Sourced · Dated · Verifiable</span>
           </motion.div>
         </motion.div>
@@ -205,7 +205,7 @@ export default function SaverHero() {
         initial={reduced ? { opacity: 1 } : { opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.1 }}
-        className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-1.5 text-[#7A8290] transition-colors hover:text-[#E8C97E] lg:flex"
+        className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-1.5 text-[#7A8290] transition-colors hover:text-[#A5D8FF] lg:flex"
         aria-label="Scroll to savings search"
       >
         <span className="text-[10px] font-semibold uppercase tracking-[0.24em]">Explore</span>

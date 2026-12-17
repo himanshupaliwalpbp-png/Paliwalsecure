@@ -172,7 +172,7 @@ export default function MotorCalculator() {
       <Card className="w-full bg-white/90 dark:bg-white/10 border-slate-200 dark:border-white/10 backdrop-blur-sm">
         <CardHeader>
           <CardTitle className="flex items-center gap-2 text-slate-800 dark:text-white">
-            <Calculator className="h-5 w-5 text-teal-700 dark:text-[#00A9A6]" />
+            <Calculator className="h-5 w-5 text-teal-700 dark:text-[#0EA5E9]" />
             {isHindi ? 'मोटर इंश्योरेंस प्रीमियम कैलकुलेटर' : 'Motor Insurance Premium Calculator'}
           </CardTitle>
           <CardDescription className="text-slate-500 dark:text-slate-400">
@@ -186,7 +186,7 @@ export default function MotorCalculator() {
               type="button"
               variant={vehicleType === 'car' ? 'default' : 'outline'}
               onClick={() => setVehicleType('car')}
-              className={`flex-1 ${vehicleType === 'car' ? 'bg-teal-700 hover:bg-teal-800 dark:bg-[#00A9A6] dark:hover:bg-[#009090]' : 'border-slate-300 dark:border-white/20'}`}
+              className={`flex-1 ${vehicleType === 'car' ? 'bg-teal-700 hover:bg-teal-800 dark:bg-[#0EA5E9] dark:hover:bg-[#002690]' : 'border-slate-300 dark:border-white/20'}`}
             >
               <Car className="h-4 w-4 mr-2" /> Car
             </Button>
@@ -194,7 +194,7 @@ export default function MotorCalculator() {
               type="button"
               variant={vehicleType === 'bike' ? 'default' : 'outline'}
               onClick={() => setVehicleType('bike')}
-              className={`flex-1 ${vehicleType === 'bike' ? 'bg-teal-700 hover:bg-teal-800 dark:bg-[#00A9A6] dark:hover:bg-[#009090]' : 'border-slate-300 dark:border-white/20'}`}
+              className={`flex-1 ${vehicleType === 'bike' ? 'bg-teal-700 hover:bg-teal-800 dark:bg-[#0EA5E9] dark:hover:bg-[#002690]' : 'border-slate-300 dark:border-white/20'}`}
             >
               <Bike className="h-4 w-4 mr-2" /> Bike
             </Button>
@@ -308,7 +308,7 @@ export default function MotorCalculator() {
 
           <Button
             onClick={calculate}
-            className="w-full bg-teal-700 hover:bg-teal-800 dark:bg-[#00A9A6] dark:hover:bg-[#009090] text-white font-semibold"
+            className="w-full bg-teal-700 hover:bg-teal-800 dark:bg-[#0EA5E9] dark:hover:bg-[#002690] text-white font-semibold"
           >
             {isHindi ? 'प्रीमियम कैलकुलेट करें' : 'Calculate Premium'}
           </Button>
@@ -340,7 +340,7 @@ export default function MotorCalculator() {
                   <span className="text-slate-600 dark:text-slate-400">GST (18%):</span>
                   <span className="text-slate-700 dark:text-slate-300">₹{formatINR(result.gst)}</span>
                   <span className="font-bold text-slate-800 dark:text-white text-base">Total Premium:</span>
-                  <span className="font-bold text-teal-700 dark:text-[#00A9A6] text-lg">₹{formatINR(result.total)}</span>
+                  <span className="font-bold text-teal-700 dark:text-[#0EA5E9] text-lg">₹{formatINR(result.total)}</span>
                 </div>
 
                 <div className="mt-2 text-xs text-slate-500 dark:text-slate-400 flex items-start gap-1">

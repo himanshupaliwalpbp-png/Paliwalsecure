@@ -53,7 +53,7 @@ function TapRipple({ active }: { active: boolean }) {
         <motion.span
           className="absolute inset-0 rounded-xl"
           style={{
-            background: 'radial-gradient(circle at center, rgba(201,138,28,0.10) 0%, transparent 70%)',
+            background: 'radial-gradient(circle at center, rgba(56, 189, 248,0.10) 0%, transparent 70%)',
           }}
           initial={{ scale: 0, opacity: 0.6 }}
           animate={{ scale: 1.6, opacity: 0 }}
@@ -171,15 +171,15 @@ export default function MobileBottomNav() {
           className="relative flex items-center justify-between rounded-2xl px-1.5 py-2 shadow-2xl"
           style={{
             background: 'linear-gradient(135deg, #0A0A0C 0%, #141416 50%, #0E0E10 100%)',
-            border: '1px solid rgba(201, 138, 28, 0.20)',
-            boxShadow: '0 8px 32px rgba(0, 0, 0, 0.8), 0 0 12px rgba(201, 138, 28, 0.10), inset 0 1px 0 rgba(255,255,255,0.05)',
+            border: '1px solid rgba(56, 189, 248, 0.20)',
+            boxShadow: '0 8px 32px rgba(0, 0, 0, 0.8), 0 0 12px rgba(56, 189, 248, 0.10), inset 0 1px 0 rgba(255,255,255,0.05)',
           }}
         >
           {/* ─── Gold Top Accent Line ─── */}
           <div
             className="absolute top-0 left-4 right-4 h-px rounded-full"
             style={{
-              background: 'linear-gradient(90deg, transparent, rgba(201, 138, 28, 0.35), rgba(212, 162, 76, 0.40), rgba(201, 138, 28, 0.35), transparent)',
+              background: 'linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.35), rgba(76, 160, 212, 0.40), rgba(56, 189, 248, 0.35), transparent)',
             }}
           />
 
@@ -189,9 +189,9 @@ export default function MobileBottomNav() {
             transition={{ type: 'spring', stiffness: 400, damping: 30 }}
             className="absolute top-1.5 bottom-1.5 rounded-xl z-0"
             style={{
-              background: 'linear-gradient(135deg, rgba(201, 138, 28, 0.18) 0%, rgba(201, 138, 28, 0.06) 100%)',
-              border: '1px solid rgba(201, 138, 28, 0.25)',
-              boxShadow: '0 0 8px rgba(201, 138, 28, 0.12), inset 0 1px 0 rgba(255,255,255,0.04), inset 0 0 8px rgba(232,201,122,0.04)',
+              background: 'linear-gradient(135deg, rgba(56, 189, 248, 0.18) 0%, rgba(56, 189, 248, 0.06) 100%)',
+              border: '1px solid rgba(56, 189, 248, 0.25)',
+              boxShadow: '0 0 8px rgba(56, 189, 248, 0.12), inset 0 1px 0 rgba(255,255,255,0.04), inset 0 0 8px rgba(122, 190, 232,0.04)',
             }}
           />
 
@@ -236,7 +236,7 @@ export default function MobileBottomNav() {
                     <motion.div
                       className="absolute inset-0 rounded-full"
                       style={{
-                        background: `radial-gradient(circle, rgba(201,138,28,0.20) 0%, rgba(232,201,122,0.06) 40%, rgba(201,138,28,0.04) 60%, transparent 80%)`,
+                        background: `radial-gradient(circle, rgba(56, 189, 248,0.20) 0%, rgba(122, 190, 232,0.06) 40%, rgba(56, 189, 248,0.04) 60%, transparent 80%)`,
                         width: 44,
                         height: 44,
                         left: '50%',
@@ -254,10 +254,10 @@ export default function MobileBottomNav() {
                     size={isActive ? 22 : 19}
                     style={{
                       color: isActive
-                        ? (item.color || '#C98A1C')
+                        ? (item.color || '#38BDF8')
                         : 'rgba(255,255,255,0.55)',
                       filter: isActive
-                        ? `drop-shadow(0 0 4px rgba(201,138,28,0.35)) drop-shadow(0 0 1px rgba(255,255,255,0.15))`
+                        ? `drop-shadow(0 0 4px rgba(56, 189, 248,0.35)) drop-shadow(0 0 1px rgba(255,255,255,0.15))`
                         : 'none',
                       transition: 'color 0.2s, filter 0.2s',
                     }}
@@ -270,13 +270,13 @@ export default function MobileBottomNav() {
                   animate={{
                     fontSize: isActive ? 10 : 9,
                     color: isActive
-                      ? (item.color || '#C98A1C')
+                      ? (item.color || '#38BDF8')
                       : 'rgba(255,255,255,0.50)',
                   }}
                   transition={{ duration: 0.2 }}
                   style={{
                     textShadow: isActive
-                      ? `0 0 4px ${item.color || 'rgba(201,138,28,0.20)'}`
+                      ? `0 0 4px ${item.color || 'rgba(56, 189, 248,0.20)'}`
                       : 'none',
                   }}
                 >
@@ -288,8 +288,8 @@ export default function MobileBottomNav() {
                   <motion.div
                     className="absolute -bottom-0.5 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full"
                     style={{
-                      background: item.color || '#C98A1C',
-                      boxShadow: `0 0 4px ${item.color || 'rgba(201,138,28,0.30)'}`,
+                      background: item.color || '#38BDF8',
+                      boxShadow: `0 0 4px ${item.color || 'rgba(56, 189, 248,0.30)'}`,
                     }}
                     initial={{ scale: 0, opacity: 0 }}
                     animate={{ scale: 1, opacity: 1 }}
@@ -309,7 +309,7 @@ export default function MobileBottomNav() {
         <div
           className="absolute -bottom-3 left-1/2 -translate-x-1/2 w-[70%] h-3 rounded-full pointer-events-none"
           style={{
-            background: 'radial-gradient(ellipse at center, rgba(201,138,28,0.04) 0%, rgba(201,138,28,0.01) 50%, transparent 80%)',
+            background: 'radial-gradient(ellipse at center, rgba(56, 189, 248,0.04) 0%, rgba(56, 189, 248,0.01) 50%, transparent 80%)',
             filter: 'blur(10px)',
           }}
           aria-hidden="true"

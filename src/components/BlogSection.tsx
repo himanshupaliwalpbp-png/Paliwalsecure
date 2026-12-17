@@ -44,10 +44,10 @@ const categoryConfig: Record<string, {
     badgeBorder: 'border-violet-200 dark:border-violet-800/50',
   },
   'Motor Insurance': {
-    gradient: 'from-amber-500 to-orange-500',
-    badgeBg: 'bg-amber-50 dark:bg-amber-950/40',
-    badgeText: 'text-amber-700 dark:text-amber-300',
-    badgeBorder: 'border-amber-200 dark:border-amber-800/50',
+    gradient: 'from-[#1D5CFF] to-[#38BDF8]',
+    badgeBg: 'bg-sky-50 dark:bg-sky-950/40',
+    badgeText: 'text-[#1245C7] dark:text-sky-300',
+    badgeBorder: 'border-sky-200 dark:border-sky-800/50',
   },
   'Tax Saving': {
     gradient: 'from-emerald-500 to-green-500',
@@ -56,10 +56,10 @@ const categoryConfig: Record<string, {
     badgeBorder: 'border-emerald-200 dark:border-emerald-800/50',
   },
   'Claims Guide': {
-    gradient: 'from-[#C98A1C] to-[#E0A830]',
-    badgeBg: 'bg-amber-50 dark:bg-amber-950/40',
-    badgeText: 'text-amber-700 dark:text-amber-300',
-    badgeBorder: 'border-amber-200 dark:border-amber-800/50',
+    gradient: 'from-[#38BDF8] to-[#45B8F0]',
+    badgeBg: 'bg-sky-50 dark:bg-sky-950/40',
+    badgeText: 'text-[#1245C7] dark:text-sky-300',
+    badgeBorder: 'border-sky-200 dark:border-sky-800/50',
   },
   'Travel Insurance': {
     gradient: 'from-sky-500 to-blue-500',
@@ -74,10 +74,10 @@ const categoryConfig: Record<string, {
     badgeBorder: 'border-orange-200 dark:border-orange-800/50',
   },
   'Insurance Basics': {
-    gradient: 'from-[#C98A1C] to-[#E0A830]',
-    badgeBg: 'bg-amber-50 dark:bg-amber-950/40',
-    badgeText: 'text-amber-700 dark:text-amber-300',
-    badgeBorder: 'border-amber-200 dark:border-amber-800/50',
+    gradient: 'from-[#38BDF8] to-[#45B8F0]',
+    badgeBg: 'bg-sky-50 dark:bg-sky-950/40',
+    badgeText: 'text-[#1245C7] dark:text-sky-300',
+    badgeBorder: 'border-sky-200 dark:border-sky-800/50',
   },
   'EV Insurance': {
     gradient: 'from-lime-500 to-green-500',
@@ -171,7 +171,7 @@ export default function BlogSection() {
           transition={{ duration: 0.5 }}
           className="text-center max-w-3xl mx-auto mb-8 sm:mb-10"
         >
-          <Badge className="mb-4 bg-amber-50 text-amber-700 border-amber-200 dark:bg-amber-950/50 dark:text-amber-300 dark:border-amber-800 rounded-full px-4 py-1">
+          <Badge className="mb-4 bg-sky-50 text-[#1245C7] border-sky-200 dark:bg-sky-950/50 dark:text-sky-300 dark:border-sky-800 rounded-full px-4 py-1">
             <Brain className="w-3.5 h-3.5 mr-1" />
             {t('blog.badge')}
           </Badge>
@@ -232,7 +232,7 @@ export default function BlogSection() {
               return (
                 <motion.div key={post.slug} variants={staggerItem} whileHover={{ y: -6 }}>
                   <Link href={`/blog/${post.slug}`} className="block h-full group cursor-pointer">
-                    <Card className="h-full rounded-2xl overflow-hidden hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 border-border/50 group-hover:border-[#C98A1C]/30 dark:group-hover:border-[#C98A1C]/30 flex flex-col">
+                    <Card className="h-full rounded-2xl overflow-hidden hover:shadow-xl hover:shadow-primary/10 transition-all duration-300 border-border/50 group-hover:border-[#38BDF8]/30 dark:group-hover:border-[#38BDF8]/30 flex flex-col">
                       {/* Category Gradient Bar */}
                       <div className={`h-1.5 bg-gradient-to-r ${config.gradient}`} />
 
@@ -250,7 +250,7 @@ export default function BlogSection() {
                         </Badge>
 
                         {/* Title */}
-                        <h3 className="text-base sm:text-lg font-bold text-foreground leading-snug mb-2 line-clamp-2 group-hover:text-[#C98A1C] dark:group-hover:text-[#C98A1C] transition-colors duration-200 overflow-hidden">
+                        <h3 className="text-base sm:text-lg font-bold text-foreground leading-snug mb-2 line-clamp-2 group-hover:text-[#38BDF8] dark:group-hover:text-[#38BDF8] transition-colors duration-200 overflow-hidden">
                           {getBlogText(post.title, post.titleHindi, post.titleHinglish, language)}
                         </h3>
 
@@ -265,18 +265,18 @@ export default function BlogSection() {
                         {/* Meta: Read Time + Date — More prominent */}
                         <div className="flex items-center gap-2 text-xs font-medium text-muted-foreground/80 mb-3">
                           <span className="flex items-center gap-1 bg-muted/60 dark:bg-muted/40 rounded-full px-2 py-0.5">
-                            <Clock className="w-3 h-3 text-[#C98A1C] dark:text-[#C98A1C]" />
+                            <Clock className="w-3 h-3 text-[#38BDF8] dark:text-[#38BDF8]" />
                             {post.readTime.replace(/\s*min read\s*/i, '')} {t('blog.readTime')}
                           </span>
                           <span className="flex items-center gap-1 bg-muted/60 dark:bg-muted/40 rounded-full px-2 py-0.5">
-                            <Calendar className="w-3 h-3 text-[#C98A1C] dark:text-[#C98A1C]" />
+                            <Calendar className="w-3 h-3 text-[#38BDF8] dark:text-[#38BDF8]" />
                             {new Date(post.date).toLocaleDateString(language === 'hi' ? 'hi-IN' : 'en-IN', {timeZone: 'Asia/Kolkata',  month: 'short', year: 'numeric' })}
                           </span>
                         </div>
 
                         {/* Read More Link */}
                         <div className="flex items-center justify-between pt-3 border-t border-border/40">
-                          <span className="text-sm font-semibold text-[#C98A1C] dark:text-[#C98A1C] flex items-center gap-1.5 group-hover:gap-2.5 transition-all duration-300">
+                          <span className="text-sm font-semibold text-[#38BDF8] dark:text-[#38BDF8] flex items-center gap-1.5 group-hover:gap-2.5 transition-all duration-300">
                             {t('blog.readArticle')}
                             <ArrowRight className="w-4 h-4" />
                           </span>
@@ -313,7 +313,7 @@ export default function BlogSection() {
         >
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 px-8 py-3 rounded-full font-semibold bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-white shadow-lg shadow-[#C98A1C]/20 hover:shadow-[#C98A1C]/40 hover:-translate-y-0.5 transition-all duration-200 min-h-[44px]"
+            className="inline-flex items-center gap-2 px-8 py-3 rounded-full font-semibold bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-white shadow-lg shadow-[#38BDF8]/20 hover:shadow-[#38BDF8]/40 hover:-translate-y-0.5 transition-all duration-200 min-h-[44px]"
           >
             {t('blog.viewAllArticles').replace('{count}', String(totalCount))}
             <ArrowRight className="w-4 h-4" />

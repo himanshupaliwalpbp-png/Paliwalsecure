@@ -189,14 +189,14 @@ export default function TravelInsuranceClientContent() {
       <section className="relative overflow-hidden py-16 md:py-24">
         <div className="orb orb-1" /><div className="orb orb-2" /><div className="orb orb-3" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 py-6 text-center">
-          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse shrink-0" />
             <span>{pt(t.hero.badge, language)}</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
-            {pt(t.hero.title1, language)} <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{pt(t.hero.title2, language)}</span> {pt(t.hero.titleSuffix, language)}
+          <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
+            {pt(t.hero.title1, language)} <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">{pt(t.hero.title2, language)}</span> {pt(t.hero.titleSuffix, language)}
           </h1>
-          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">{pt(t.hero.desc, language)}</p>
+          <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">{pt(t.hero.desc, language)}</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 nl-rise nl-rise-4">
             <Link href="/free-audit"><ShinyButton variant="blue"><span>{pt(t.hero.ctaCompare, language)}</span></ShinyButton></Link>
             <a href="https://wa.me/919257877312?text=Hi%2C%20I%20need%20help%20with%20travel%20insurance" target="_blank" rel="noopener noreferrer"><ShinyButton variant="secondary"><span>{pt(t.hero.ctaWhatsApp, language)}</span></ShinyButton></a>

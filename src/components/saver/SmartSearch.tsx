@@ -52,19 +52,19 @@ function ToolCard({ tool, onOpen }: { tool: ToolMeta; onOpen: (tab: "payments" |
     <button
       type="button"
       onClick={() => onOpen(target.tab)}
-      className="saver-glass saver-glass-hover group flex h-full flex-col items-start rounded-2xl border-white/[0.1] p-5 text-left transition-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4A853] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0C1712] hover:-translate-y-1"
+      className="saver-glass saver-glass-hover group flex h-full flex-col items-start rounded-2xl border-white/[0.1] p-5 text-left transition-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56CCF2] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A1128] hover:-translate-y-1"
     >
       <div className="flex w-full items-center justify-between gap-3">
         <Chip tone={CATEGORY_TONE[tool.category]} className="px-3 py-1.5 text-[11px]">{CATEGORY_LABEL[tool.category]}</Chip>
         {target.tab ? (
-          <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#D4A853]/80 transition-colors group-hover:text-[#E8C97E]">
+          <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#56CCF2]/80 transition-colors group-hover:text-[#A5D8FF]">
             Open →
           </span>
         ) : (
           <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-[#6B7280]">Free</span>
         )}
       </div>
-      <h3 className="mt-3.5 text-[15px] font-semibold leading-snug text-[#F5F4ED]">{tool.title}</h3>
+      <h3 className="mt-3.5 text-[15px] font-semibold leading-snug text-[#F5F8FF]">{tool.title}</h3>
       <p className="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-[#8B93A1]">{tool.description}</p>
       <span className="mt-auto pt-3.5 text-[11px] font-medium text-[#7A8290]">{target.blurb}</span>
     </button>
@@ -131,8 +131,8 @@ export default function SmartSearch({ onOpenTool }: { onOpenTool: (tab: "payment
             <Reveal>
               <GlassCard className="col-span-full p-8 text-center" hover={false}>
                 <p className="text-sm text-[#9BA3AE]">
-                  No tool matches “{query}”. Try <button type="button" onClick={() => { setQuery("UPI"); inputRef.current?.focus(); }} className="font-semibold text-[#E8C97E] underline underline-offset-4">“UPI fees”</button> or{" "}
-                  <button type="button" onClick={() => { setQuery("44AD"); inputRef.current?.focus(); }} className="font-semibold text-[#E8C97E] underline underline-offset-4">“44AD”</button>.
+                  No tool matches “{query}”. Try <button type="button" onClick={() => { setQuery("UPI"); inputRef.current?.focus(); }} className="font-semibold text-[#A5D8FF] underline underline-offset-4">“UPI fees”</button> or{" "}
+                  <button type="button" onClick={() => { setQuery("44AD"); inputRef.current?.focus(); }} className="font-semibold text-[#A5D8FF] underline underline-offset-4">“44AD”</button>.
                 </p>
               </GlassCard>
             </Reveal>

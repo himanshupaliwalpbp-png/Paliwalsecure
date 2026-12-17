@@ -31,9 +31,9 @@ const LiquidButton: React.FC<LiquidButtonProps> = ({
   const buttonRef = useRef<HTMLButtonElement>(null);
 
   const variantStyles = {
-    primary: 'bg-gradient-to-r from-[#C98A1C] to-[#E0A830] text-[#06140E] hover:shadow-lg hover:shadow-[#C98A1C]/40',
-    secondary: 'bg-[#162D5A] text-white border border-[#C98A1C]/30 hover:border-[#C98A1C]',
-    ghost: 'bg-transparent text-[#C98A1C] border border-[#C98A1C]/50 hover:bg-[#C98A1C]/10',
+    primary: 'bg-gradient-to-r from-[#38BDF8] to-[#45B8F0] text-[#060D1F] hover:shadow-lg hover:shadow-[#38BDF8]/40',
+    secondary: 'bg-[#162D5A] text-white border border-[#38BDF8]/30 hover:border-[#38BDF8]',
+    ghost: 'bg-transparent text-[#38BDF8] border border-[#38BDF8]/50 hover:bg-[#38BDF8]/10',
   };
 
   const sizeStyles = {
@@ -53,7 +53,7 @@ const LiquidButton: React.FC<LiquidButtonProps> = ({
       whileTap={{ scale: 0.98 }}
       className={`
         relative font-semibold rounded-lg transition-all duration-300
-        focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C98A1C]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background
+        focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background
         ${variantStyles[variant]} ${sizeStyles[size]} ${className}
         ${disabled ? 'opacity-50 cursor-not-allowed' : 'cursor-pointer'}
       `}

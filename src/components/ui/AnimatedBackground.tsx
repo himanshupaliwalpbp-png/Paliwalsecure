@@ -36,7 +36,7 @@ const orbs: OrbConfig[] = [
     x: '65%',
     y: '10%',
     darkColor: 'rgba(14,18,32,0.03)',        // Subtle ink for dark mode
-    lightColor: 'rgba(6,20,15,0.02)',        // Very subtle ink for light
+    lightColor: 'rgba(6, 10, 20,0.02)',        // Very subtle ink for light
     duration: 55,
     delay: -8,
     opacity: 0.03,
@@ -46,7 +46,7 @@ const orbs: OrbConfig[] = [
     size: 350,
     x: '50%',
     y: '80%',
-    darkColor: 'rgba(212,132,90,0.04)',       // Faint sienna glow at bottom
+    darkColor: 'rgba(90, 165, 212,0.04)',       // Faint sienna glow at bottom
     lightColor: 'rgba(194,86,44,0.02)',        // Very subtle sienna for light
     duration: 65,
     delay: -12,

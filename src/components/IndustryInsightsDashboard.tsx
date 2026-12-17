@@ -96,8 +96,8 @@ const penetrationData = [
 const segmentData = [
   { name: 'Health', value: 40.9, color: '#ef4444' },
   { name: 'Motor', value: 31.7, color: '#f59e0b' },
-  { name: 'Life', value: 15.2, color: '#C98A1C' },
-  { name: 'Others', value: 12.2, color: '#C98A1C' },
+  { name: 'Life', value: 15.2, color: '#38BDF8' },
+  { name: 'Others', value: 12.2, color: '#38BDF8' },
 ];
 
 // ── Custom Tooltip for GWP ───────────────────────────────
@@ -248,8 +248,8 @@ export default function IndustryInsightsDashboard() {
                     <AreaChart data={gwpProjectionData} margin={{ top: 10, right: 20, left: 0, bottom: 5 }}>
                       <defs>
                         <linearGradient id="gwpGradient" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="5%" stopColor="#14b8a6" stopOpacity={0.4} />
-                          <stop offset="95%" stopColor="#14b8a6" stopOpacity={0.05} />
+                          <stop offset="5%" stopColor="#1440B8" stopOpacity={0.4} />
+                          <stop offset="95%" stopColor="#1440B8" stopOpacity={0.05} />
                         </linearGradient>
                       </defs>
                       <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" opacity={0.3} />
@@ -270,11 +270,11 @@ export default function IndustryInsightsDashboard() {
                       <Area
                         type="monotone"
                         dataKey="gwp"
-                        stroke="#14b8a6"
+                        stroke="#1440B8"
                         strokeWidth={3}
                         fill="url(#gwpGradient)"
-                        dot={{ r: 5, strokeWidth: 2, fill: '#fff', stroke: '#14b8a6' }}
-                        activeDot={{ r: 7, strokeWidth: 2, stroke: '#14b8a6' }}
+                        dot={{ r: 5, strokeWidth: 2, fill: '#fff', stroke: '#1440B8' }}
+                        activeDot={{ r: 7, strokeWidth: 2, stroke: '#1440B8' }}
                       />
                     </AreaChart>
                   </ResponsiveContainer>
@@ -354,7 +354,7 @@ export default function IndustryInsightsDashboard() {
                         yAxisId="density"
                         dataKey="density"
                         name="Density (USD)"
-                        fill="#C98A1C"
+                        fill="#38BDF8"
                         radius={[6, 6, 0, 0]}
                         barSize={40}
                       />

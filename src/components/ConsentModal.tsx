@@ -141,7 +141,7 @@ export default function ConsentModal() {
               WebkitBackdropFilter: 'blur(24px) saturate(1.4)',
               boxShadow: isDark
                 ? '0 -12px 48px -12px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255,255,255,0.08) inset'
-                : '0 -12px 48px -12px rgba(20, 15, 10, 0.18), 0 0 0 1px rgba(6,20,15,0.06) inset',
+                : '0 -12px 48px -12px rgba(20, 15, 10, 0.18), 0 0 0 1px rgba(6, 10, 20,0.06) inset',
             }}
           >
             {/* Top accent line — subtle gold */}
@@ -149,8 +149,8 @@ export default function ConsentModal() {
               className="h-[2px] w-full"
               style={{
                 background: isDark
-                  ? 'linear-gradient(90deg, transparent, #E8C872, transparent)'
-                  : 'linear-gradient(90deg, transparent, #C98A1C, transparent)',
+                  ? 'linear-gradient(90deg, transparent, #9FD5FF, transparent)'
+                  : 'linear-gradient(90deg, transparent, #38BDF8, transparent)',
               }}
             />
 
@@ -161,12 +161,12 @@ export default function ConsentModal() {
                   className="flex-shrink-0 flex items-center justify-center w-9 h-9 rounded-lg"
                   style={{
                     backgroundColor: isDark
-                      ? 'rgba(232, 200, 114, 0.12)'
-                      : 'rgba(201, 138, 28, 0.08)',
+                      ? 'rgba(159, 213, 255, 0.12)'
+                      : 'rgba(56, 189, 248, 0.08)',
                   }}
                 >
                   <ShieldIcon
-                    className={isDark ? 'text-[#E8C872]' : 'text-[#C98A1C]'}
+                    className={isDark ? 'text-[#9FD5FF]' : 'text-[#38BDF8]'}
                   />
                 </div>
                 <div className="flex-1 min-w-0">
@@ -181,7 +181,7 @@ export default function ConsentModal() {
                   <p
                     className="text-[12px] sm:text-[13px] leading-relaxed"
                     style={{
-                      color: isDark ? '#9DB4A8' : '#3F4A5A',
+                      color: isDark ? '#9FB3D1' : '#3F4A5A',
                       fontFamily:
                         'var(--font-sans), Inter, system-ui, sans-serif',
                     }}
@@ -192,7 +192,7 @@ export default function ConsentModal() {
                       href="/privacy-policy"
                       className="font-semibold underline underline-offset-2 decoration-current"
                       style={{
-                        color: isDark ? '#E8C872' : '#C98A1C',
+                        color: isDark ? '#9FD5FF' : '#38BDF8',
                       }}
                     >
                       Privacy Policy
@@ -252,7 +252,7 @@ export default function ConsentModal() {
             aria-label="Data consent declined banner"
           >
             <ShieldIcon
-              className={`flex-shrink-0 w-4 h-4 ${isDark ? 'text-[#E8C872]' : 'text-[#C98A1C]'}`}
+              className={`flex-shrink-0 w-4 h-4 ${isDark ? 'text-[#9FD5FF]' : 'text-[#38BDF8]'}`}
             />
             <p
               className="text-xs sm:text-sm flex-1"
@@ -265,7 +265,7 @@ export default function ConsentModal() {
                 href="/privacy-policy"
                 className="font-semibold underline underline-offset-2 decoration-current"
                 style={{
-                  color: isDark ? '#E8C872' : '#C98A1C',
+                  color: isDark ? '#9FD5FF' : '#38BDF8',
                 }}
               >
                 Privacy Policy →

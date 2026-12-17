@@ -43,16 +43,16 @@ export default function OneCroreTermClientContent() {
       <section className="relative overflow-hidden py-16 md:py-24">
         <div className="orb orb-1" /><div className="orb orb-2" /><div className="orb orb-3" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
-          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#E8C97E]! mb-6 nl-rise nl-rise-1">
+          <div className="nl-eyebrow nl-eyebrow-center dark:text-[#A5D8FF]! mb-6 nl-rise nl-rise-1">
             <IndianRupee className="w-3.5 h-3.5 shrink-0" />
             <span>Term Insurance 2026</span>
           </div>
-          <h1 className="nl-h2 dark:text-[#F5F4ED]! mb-6 nl-rise nl-rise-2">
+          <h1 className="nl-h2 dark:text-[#F5F8FF]! mb-6 nl-rise nl-rise-2">
             <span>₹1 Crore</span>{' '}
-            <span className="bg-gradient-to-r from-[#0C6B4F] via-[#0F8A62] to-[#C98A1C] bg-clip-text text-transparent dark:from-[#6FEFC9] dark:via-[#4FD8A8] dark:to-[#E8C872]">{lang === 'hi' ? 'टर्म इंश्योरेंस' : 'Term Insurance'}</span>{' '}
+            <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">{lang === 'hi' ? 'टर्म इंश्योरेंस' : 'Term Insurance'}</span>{' '}
             <span>{lang === 'hi' ? 'पर्याप्त है?' : 'Is It Enough?'}</span>
           </h1>
-          <p className="nl-sub dark:text-[#9DB4A8]! mx-auto mb-8 nl-rise nl-rise-3">
+          <p className="nl-sub dark:text-[#9FB3D1]! mx-auto mb-8 nl-rise nl-rise-3">
             {lang === 'hi' ? '₹1 करोड़ का टर्म इंश्योरेंस पर्याप्त है या नहीं? प्रीमियम तुलना, कवरेज कैलकुलेटर, और विशेषज्ञ सलाह।' : 'Is ₹1 Crore term insurance enough? Premium comparison, coverage calculator, and expert advice.'}
           </p>
         </div>
@@ -88,23 +88,23 @@ export default function OneCroreTermClientContent() {
 
       {/* Coverage Calculator */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
-        <h2 className="text-2xl font-bold text-foreground mb-8 flex items-center gap-3"><Calculator className="w-7 h-7 text-[#C98A1C]" />{lang === 'hi' ? 'कितना कवर चाहिए?' : 'How Much Cover Do You Need?'}</h2>
-        <Card className="rounded-2xl border-[#C98A1C]/20">
+        <h2 className="text-2xl font-bold text-foreground mb-8 flex items-center gap-3"><Calculator className="w-7 h-7 text-[#38BDF8]" />{lang === 'hi' ? 'कितना कवर चाहिए?' : 'How Much Cover Do You Need?'}</h2>
+        <Card className="rounded-2xl border-[#38BDF8]/20">
           <CardContent className="p-6">
             <div className="space-y-4">
               <div className="grid sm:grid-cols-2 gap-4">
                 <div className="p-4 bg-muted/50 rounded-xl text-center">
                   <p className="text-xs text-muted-foreground mb-1">{lang === 'hi' ? 'वार्षिक आय' : 'Annual Income'}</p>
-                  <p className="text-2xl font-extrabold text-[#C98A1C]">₹10L</p>
+                  <p className="text-2xl font-extrabold text-[#38BDF8]">₹10L</p>
                 </div>
                 <div className="p-4 bg-muted/50 rounded-xl text-center">
                   <p className="text-xs text-muted-foreground mb-1">{lang === 'hi' ? 'ऋण' : 'Loans'}</p>
                   <p className="text-2xl font-extrabold text-red-500">₹30L</p>
                 </div>
               </div>
-              <div className="p-4 bg-[#C98A1C]/10 rounded-xl text-center">
+              <div className="p-4 bg-[#38BDF8]/10 rounded-xl text-center">
                 <p className="text-sm text-muted-foreground mb-1">{lang === 'hi' ? 'अनुशंसित कवरेज' : 'Recommended Cover'}</p>
-                <p className="text-3xl font-extrabold text-[#C98A1C]">₹1.3 - ₹1.8 Crore</p>
+                <p className="text-3xl font-extrabold text-[#38BDF8]">₹1.3 - ₹1.8 Crore</p>
                 <p className="text-xs text-muted-foreground mt-1">10-15× Income + Loans</p>
               </div>
             </div>
@@ -128,7 +128,7 @@ export default function OneCroreTermClientContent() {
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-6"><div className="p-4 bg-muted/50 rounded-2xl border border-border/50"><div className="flex items-start gap-3"><Scale className="w-5 h-5 text-muted-foreground shrink-0 mt-0.5" /><p className="text-xs text-muted-foreground leading-relaxed">{irdaiDisclaimer[lang]}</p></div></div></section>
       <AuthorBio />
 
-      <section className="py-16 bg-gradient-to-b from-[#06140E] to-background">
+      <section className="py-16 bg-gradient-to-b from-[#060D1F] to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">{lang === 'hi' ? 'सही कवरेज चुनें' : 'Choose the Right Coverage'}</h2>
           <a href={getWhatsAppCTA('Hi! I need help choosing the right term insurance coverage amount.')}>
