@@ -157,10 +157,20 @@ function ReviewCard({ review, index }: { review: Review; index: number }) {
 
   const insuranceLabel: Record<string, string> = {
     health: 'Health',
+    term: 'Term',
     life: 'Life',
     motor: 'Motor',
+    'motor-car': 'Car',
+    'motor-bike': 'Bike',
     travel: 'Travel',
     home: 'Home',
+    'critical-illness': 'Critical Illness',
+    'personal-accident': 'Personal Accident',
+    pension: 'Pension',
+    corporate: 'Corporate',
+    fire: 'Fire / Marine',
+    crop: 'Crop',
+    other: 'Other',
   };
 
   return (
@@ -456,10 +466,10 @@ export default function ReviewsSection() {
                     className="text-lg sm:text-xl font-bold dark:text-white text-slate-900"
                     style={{ fontFamily: 'var(--font-heading)' }}
                   >
-                    Apna Review Delein
+                    Apna Review Dein
                   </h3>
                   <p className="text-xs dark:text-white/50 text-slate-500">
-                    Aapka honest feedback 700M+ Indians ki madad karta hai 🇮🇳
+                    Aapka honest feedback dusre customers ko sahi insurance chunne me madad karta hai
                   </p>
                 </div>
               </div>

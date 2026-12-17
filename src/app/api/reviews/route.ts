@@ -209,7 +209,7 @@ export async function GET(request: NextRequest) {
       {
         id: "demo-1",
         productName: "Family Health Optima",
-        insuranceType: "HEALTH",
+        insuranceType: "health",
         rating: 5,
         title: "Claim settled in 6 days, cashless",
         body: "Himanshu ji ne plan samjhaya, hospital me cashless ho gaya — 6 din me settlement. Bahut satisfaction.",
@@ -223,7 +223,7 @@ export async function GET(request: NextRequest) {
       {
         id: "demo-2",
         productName: "Car Secure Plus",
-        insuranceType: "MOTOR",
+        insuranceType: "motor-car",
         rating: 5,
         title: "Renewal saved ₹4,200 with NCB",
         body: "Paliwal Secure AI compared 12 insurers and kept my no-claim bonus intact. Zero-dep add-on bhi mila.",
@@ -237,7 +237,7 @@ export async function GET(request: NextRequest) {
       {
         id: "demo-3",
         productName: "Term Life Shield",
-        insuranceType: "LIFE",
+        insuranceType: "term",
         rating: 5,
         title: "₹1 Cr cover at ₹642/month",
         body: "InsureGPT ne 3 plans compare kiye, medical bhi ghar pe hua. Complete peace of mind.",
@@ -251,7 +251,7 @@ export async function GET(request: NextRequest) {
       {
         id: "demo-4",
         productName: "Health Senior Care",
-        insuranceType: "HEALTH",
+        insuranceType: "health",
         rating: 5,
         title: "Parents ke liye perfect advice",
         body: "Parents (62, 58) ke pre-existing conditions ke saath sahi plan mila — waiting periods clearly bataye.",
@@ -265,7 +265,7 @@ export async function GET(request: NextRequest) {
       {
         id: "demo-5",
         productName: "Bike Comprehensive",
-        insuranceType: "MOTOR",
+        insuranceType: "motor-car",
         rating: 4,
         title: "Fast renewal, good price",
         body: "5 minute me renewal, premium bhi kam mila previous insurer se comparison karke.",
@@ -279,7 +279,7 @@ export async function GET(request: NextRequest) {
       {
         id: "demo-6",
         productName: "Family Floater Care",
-        insuranceType: "HEALTH",
+        insuranceType: "health",
         rating: 5,
         title: "80D tax saving + full cover",
         body: "Health insurance se ₹25,000 tax bhi bacha aur family cover bhi complete. Best consultation.",

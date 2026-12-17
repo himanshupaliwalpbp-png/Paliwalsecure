@@ -44,12 +44,23 @@ export function getAdminFromRequest(
 }
 
 // ── Valid insurance types ────────────────────────────────────────────────
+// Keep in sync with INSURANCE_TYPES in src/components/ReviewsSection.tsx
 export const VALID_INSURANCE_TYPES = [
   "health",
+  "term",
   "life",
   "motor",
+  "motor-car",
+  "motor-bike",
   "travel",
   "home",
+  "critical-illness",
+  "personal-accident",
+  "pension",
+  "corporate",
+  "fire",
+  "crop",
+  "other",
 ] as const;
 
 export type InsuranceType = (typeof VALID_INSURANCE_TYPES)[number];
