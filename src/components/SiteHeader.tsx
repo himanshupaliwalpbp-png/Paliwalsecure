@@ -61,6 +61,7 @@ function HinglishToggleButton() {
   // light-text (dark-mode) variant for readable contrast.
   const isLight = false;
   void resolvedTheme;
+  const currentIndex = LANG_CYCLE.findIndex((l) => l.value === language);
   const nextIndex = (currentIndex + 1) % LANG_CYCLE.length;
 
   const handleCycle = useCallback(() => {
