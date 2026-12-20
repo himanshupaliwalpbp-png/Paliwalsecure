@@ -351,6 +351,19 @@
   font-family: var(--font-grotesk), var(--font-heading), sans-serif !important;
 }
 
+/* Hinglish is the site default and sets html[lang="hi"] — the legacy
+   :lang(hi) rule then forced Noto Serif Devanagari's LATIN glyphs on every
+   string, which is what kept the site looking old-serif. Latin-first stacks
+   with Devanagari as glyph-fallback: Latin renders in the modern brand fonts,
+   actual Hindi glyphs still get Noto Serif Devanagari. */
+[lang="hi"], .hindi-text, :lang(hi) {
+  font-family: var(--font-body), 'Inter Tight', var(--font-devanagari), sans-serif !important;
+}
+h1:lang(hi), h2:lang(hi), h3:lang(hi), .font-display:lang(hi),
+.nx-headline:lang(hi), .nx-headline-accent:lang(hi), .nx-stat-value:lang(hi) {
+  font-family: var(--font-grotesk), var(--font-heading), var(--font-devanagari), sans-serif !important;
+}
+
 /* ── 2. Midnight canvas ─────────────────────────────────────────────────── */
 html, body {
   background-color: var(--nx-canvas) !important;
