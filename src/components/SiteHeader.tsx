@@ -77,7 +77,7 @@ function HinglishToggleButton() {
       className={`group relative flex items-center gap-1.5 h-8 px-3 rounded-full text-xs font-semibold transition-all duration-300 border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D5CFF]/40 focus-visible:ring-offset-1 ${
         isLight
           ? 'bg-[#F5F8FF] border-[rgba(10, 17, 40,0.08)] text-[#2A3A5C] hover:border-[rgba(10, 17, 40,0.16)] hover:text-[#0A1128]'
-          : 'bg-white/[0.04] border-[rgba(245, 248, 255,0.10)] text-[#5A6B85] hover:bg-white/[0.08] hover:border-[rgba(245, 248, 255,0.20)] hover:text-[#F5F8FF]'
+          : 'bg-white/[0.04] border-[rgba(245, 248, 255,0.10)] text-[#A7B7D6] hover:bg-white/[0.08] hover:border-[rgba(245, 248, 255,0.20)] hover:text-[#F5F8FF]'
       }`}
       aria-label={`Language: ${currentLabel}. Click to switch.`}
     >
@@ -320,7 +320,7 @@ export default function SiteHeader() {
                   <span className="text-accent-gradient">Secure</span>
                 </span>
                 <span className={`text-[10px] font-medium tracking-[0.08em] uppercase leading-tight transition-colors duration-300 pr-[0.08em] whitespace-nowrap ${
-                  isLight ? 'text-[#5A6B85]' : 'text-[#5A6B85]'
+                  isLight ? 'text-[#A7B7D6]' : 'text-[#A7B7D6]'
                 }`}>
                   Financial Intelligence
                 </span>
@@ -345,7 +345,7 @@ export default function SiteHeader() {
                     className={`relative flex items-center gap-1.5 px-3 py-1.5 text-[13px] font-medium rounded-lg transition-all duration-200 whitespace-nowrap ${
                       isLight
                         ? 'text-[#2A3A5C] hover:text-[#0A1128]'
-                        : 'text-[#5A6B85] hover:text-[#F5F8FF]'
+                        : 'text-[#A7B7D6] hover:text-[#F5F8FF]'
                     }`}
                   >
                     <LinkIcon className="w-3.5 h-3.5 shrink-0 opacity-50" />
@@ -369,7 +369,7 @@ export default function SiteHeader() {
                           : 'font-medium text-[#A5D8FF] hover:text-[#F5F8FF] hover:bg-[#56CCF2]/10'
                         : isLight
                           ? 'font-medium text-[#2A3A5C] hover:text-[#0A1128] hover:bg-[#E3F0FF]/60'
-                          : 'font-medium text-[#5A6B85] hover:text-[#F5F8FF] hover:bg-white/[0.05]'
+                          : 'font-medium text-[#A7B7D6] hover:text-[#F5F8FF] hover:bg-white/[0.05]'
                   }`}
                   aria-current={active ? 'page' : undefined}
                 >
@@ -475,7 +475,7 @@ export default function SiteHeader() {
               className={`xl:hidden flex items-center justify-center w-9 h-9 rounded-lg transition-all duration-200 ${
                 isLight
                   ? 'text-[#2A3A5C] hover:text-[#0A1128] hover:bg-[#E3F0FF]'
-                  : 'text-[#5A6B85] hover:text-[#F5F8FF] hover:bg-white/[0.05]'
+                  : 'text-[#A7B7D6] hover:text-[#F5F8FF] hover:bg-white/[0.05]'
               }`}
               onClick={() => setSheetOpen(true)}
               aria-label={t('v2.header.openMenu')}
@@ -514,7 +514,7 @@ export default function SiteHeader() {
                   <span className="text-accent-gradient">Secure</span>
                 </span>
                 <div className={`text-[10px] font-medium tracking-[0.08em] uppercase pr-[0.08em] whitespace-nowrap ${
-                  isLight ? 'text-[#5A6B85]' : 'text-[#5A6B85]'
+                  isLight ? 'text-[#A7B7D6]' : 'text-[#A7B7D6]'
                 }`}>
                   Financial Intelligence
                 </div>
@@ -545,7 +545,7 @@ export default function SiteHeader() {
                         className={`flex items-center w-full px-3 py-2.5 text-sm font-medium rounded-xl transition-all duration-200 gap-3 min-h-[44px] ${
                           isLight
                             ? 'text-[#2A3A5C] hover:text-[#0A1128] hover:bg-[#E3F0FF]/60'
-                            : 'text-[#5A6B85] hover:text-[#F5F8FF] hover:bg-white/[0.04]'
+                            : 'text-[#A7B7D6] hover:text-[#F5F8FF] hover:bg-white/[0.04]'
                         }`}
                       >
                         <span className={`flex items-center justify-center w-8 h-8 rounded-lg transition-colors duration-200 ${
@@ -581,7 +581,7 @@ export default function SiteHeader() {
                               : 'text-[#A5D8FF] hover:text-[#F5F8FF] hover:bg-[#56CCF2]/10 font-semibold'
                             : isLight
                               ? 'text-[#2A3A5C] hover:text-[#0A1128] hover:bg-[#E3F0FF]/60'
-                              : 'text-[#5A6B85] hover:text-[#F5F8FF] hover:bg-white/[0.04]'
+                              : 'text-[#A7B7D6] hover:text-[#F5F8FF] hover:bg-white/[0.04]'
                       }`}
                       aria-current={active ? 'page' : undefined}
                     >
@@ -671,7 +671,7 @@ export default function SiteHeader() {
                   className={`flex items-center w-full px-3 py-2.5 text-sm font-medium rounded-xl transition-all duration-200 gap-3 min-h-[44px] ${
                     isLight
                       ? 'text-[#2A3A5C] hover:text-[#1245C7] hover:bg-[#E3F0FC]/60'
-                      : 'text-[#5A6B85] hover:text-[#F5F8FF] hover:bg-white/[0.04]'
+                      : 'text-[#A7B7D6] hover:text-[#F5F8FF] hover:bg-white/[0.04]'
                   }`}
                 >
                   <span className={`flex items-center justify-center w-8 h-8 rounded-lg ${
@@ -691,8 +691,8 @@ export default function SiteHeader() {
           }`}>
             {/* Language Toggle + Theme Toggle */}
             <div className="flex items-center gap-2.5">
-              <Globe className={`w-4 h-4 ${isLight ? 'text-[#5A6B85]' : 'text-[#5A6B85]'}`} />
-              <span className={`text-xs font-medium ${isLight ? 'text-[#5A6B85]' : 'text-[#5A6B85]'}`}>{t('insureGPT.language')}</span>
+              <Globe className={`w-4 h-4 ${isLight ? 'text-[#A7B7D6]' : 'text-[#A7B7D6]'}`} />
+              <span className={`text-xs font-medium ${isLight ? 'text-[#A7B7D6]' : 'text-[#A7B7D6]'}`}>{t('insureGPT.language')}</span>
               <div className="ml-auto flex items-center gap-2">
                 <HinglishToggleButton />
                 <SkyToggle />
