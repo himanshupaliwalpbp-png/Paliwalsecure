@@ -9,8 +9,10 @@ import "./newlook-v19.css";
 import "./newlook-v20.css";
 /* MALACHITE VAULT v21 */
 import "./newlook-v21.css";
-/* AZURE PULSE v22 — "THE NEW BLUE WEBSITE" (imported last, wins cascade) */
+/* AZURE PULSE v22 — "THE NEW BLUE WEBSITE" */
 import "./newlook-v22.css";
+/* v23 — "MIDNIGHT NEXUS" (imported last, wins cascade: dark electric hero + nav) */
+import "./newlook-v23.css";
 import { Toaster } from "@/components/ui/toaster";
 import { SafeThemeProvider } from "@/lib/safe-theme-provider";
 import { ScrollProgress } from "@/components/ScrollProgress";

@@ -57,9 +57,10 @@ function HinglishToggleButton() {
     () => true,
     () => false,
   );
-  const isLight = mounted && resolvedTheme === 'light';
-
-  const currentIndex = LANG_CYCLE.findIndex((l) => l.value === language);
+  // v23 MIDNIGHT NEXUS: header sits on the midnight canvas — always use the
+  // light-text (dark-mode) variant for readable contrast.
+  const isLight = false;
+  void resolvedTheme;
   const nextIndex = (currentIndex + 1) % LANG_CYCLE.length;
 
   const handleCycle = useCallback(() => {
@@ -208,9 +209,8 @@ export default function SiteHeader() {
   const pathname = usePathname();
   const { t } = useLanguage();
   const { resolvedTheme } = useSafeTheme();
-  const isLight = mounted && resolvedTheme === 'light';
-
-  // Track scroll position with threshold for subtle state change
+  const isLight = false;
+  void resolvedTheme; // v23 MIDNIGHT NEXUS: header always uses light-text variant
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 16);
     window.addEventListener('scroll', handleScroll, { passive: true });

@@ -24,7 +24,7 @@ import { SafeRender } from '@/components/SafeRender';
    ═══════════════════════════════════════════════════════════════════════════ */
 
 // ── Eager: Above-fold (visible on first paint) ──────────────────────────────
-import HeroAdvisor from '@/components/home/HeroAdvisor';
+import HeroNexus from '@/components/home/HeroNexus';
 
 // ── Lazy: Below-fold ────────────────────────────────────────────────────────
 const InsurerLogoMarquee = dynamic(() => import('@/components/home/InsurerLogoMarquee'), {
@@ -82,20 +82,20 @@ const HomeCTASection = dynamic(() => import('@/components/home/HomeCTASection'),
 export default function Home() {
   return (
     <main className="flex-1">
-      {/* 1. Hero with Quick Adviser form panel */}
-      <SafeRender name="HeroAdvisor" fallback={
-        <section className="min-h-[90vh] flex items-center justify-center">
+      {/* 1. Hero — v23 MIDNIGHT NEXUS: centered AI Adviser console (dark electric-blue) */}
+      <SafeRender name="HeroNexus" fallback={
+        <section className="min-h-[90vh] flex items-center justify-center bg-[#03081C]">
           <div className="text-center space-y-4 px-4">
-            <h1 className="nl-h2 dark:text-[#F5F8FF]!">
-              Insurance <span className="bg-gradient-to-r from-[#1D5CFF] via-[#1F7AE8] to-[#38BDF8] bg-clip-text text-transparent dark:from-[#7DD3FC] dark:via-[#4FC3E8] dark:to-[#9FD5FF]">Intelligence</span> for Modern India
+            <h1 className="nx-headline">
+              Insurance <span className="nx-headline-accent">Intelligence</span> for Modern India
             </h1>
-            <p className="nl-sub dark:text-[#9FB3D1]! max-w-xl mx-auto">
+            <p className="nx-sub max-w-xl mx-auto">
               Get a personalised plan from 51+ insurers in 30 seconds — no spam, no pushy agents, IRDAI-registered.
             </p>
           </div>
         </section>
       }>
-        <HeroAdvisor />
+        <HeroNexus />
       </SafeRender>
 
       {/* 2. Insurer logo marquee */}

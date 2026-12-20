@@ -1,0 +1,326 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   v23 — "MIDNIGHT NEXUS" — the new dark electric-blue identity (imported
+   last in layout.tsx, wins the cascade over v19–v22 layers)
+
+   Canvas      #03081C → #050B24 midnight with aurora glow orbs
+   Accent      electric #2E6BFF → sky #38BDF8 → ice-cyan #7DE3FF
+   Ink         #F5F8FF (headlines) · #A7B7D6 (body) · #7C8DB5 (muted)
+   Motion      orb drift · grid pan · headline shimmer · console breathing
+               glow · chip float · scroll cue bounce · ticker swap
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Keyframes ─────────────────────────────────────────────────────────────── */
+
+@keyframes nx-orb-drift-a {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(60px, -40px) scale(1.15); }
+  66% { transform: translate(-30px, 30px) scale(0.95); }
+}
+@keyframes nx-orb-drift-b {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  40% { transform: translate(-70px, 50px) scale(1.1); }
+  70% { transform: translate(40px, -30px) scale(0.9); }
+}
+@keyframes nx-orb-drift-c {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.55; }
+  50% { transform: translate(50px, 60px) scale(1.2); opacity: 0.8; }
+}
+@keyframes nx-grid-pan {
+  from { background-position: 0 0; }
+  to { background-position: 56px 56px; }
+}
+@keyframes nx-shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+@keyframes nx-console-glow {
+  0%, 100% { box-shadow: 0 0 42px -10px rgba(46, 107, 255, 0.45), 0 30px 60px -30px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(245, 248, 255, 0.08); }
+  50% { box-shadow: 0 0 58px -8px rgba(56, 189, 248, 0.55), 0 30px 60px -30px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(245, 248, 255, 0.1); }
+}
+@keyframes nx-ticker-in {
+  from { opacity: 0; transform: translateY(6px); filter: blur(3px); }
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+@keyframes nx-pulse-dot {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.55); }
+  70% { box-shadow: 0 0 0 7px rgba(52, 211, 153, 0); }
+}
+@keyframes nx-btn-sheen {
+  0% { transform: translateX(-130%) skewX(-18deg); }
+  100% { transform: translateX(230%) skewX(-18deg); }
+}
+
+/* ── Hero canvas ───────────────────────────────────────────────────────────── */
+
+.nx-hero {
+  position: relative;
+  background:
+    radial-gradient(120% 90% at 50% 0%, #0A1638 0%, #050B24 46%, #03081C 100%);
+  color: #F5F8FF;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+}
+
+/* Aurora glow orbs */
+.nx-orbs { position: absolute; inset: 0; overflow: hidden; z-index: -1; }
+.nx-orb { position: absolute; border-radius: 9999px; filter: blur(90px); will-change: transform; }
+.nx-orb-a {
+  width: 560px; height: 560px; top: -180px; left: -140px;
+  background: radial-gradient(circle, rgba(46, 107, 255, 0.42), transparent 65%);
+  animation: nx-orb-drift-a 24s ease-in-out infinite;
+}
+.nx-orb-b {
+  width: 480px; height: 480px; bottom: -160px; right: -120px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.32), transparent 65%);
+  animation: nx-orb-drift-b 30s ease-in-out infinite;
+}
+.nx-orb-c {
+  width: 420px; height: 420px; top: 30%; left: 56%;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.2), transparent 65%);
+  animation: nx-orb-drift-c 26s ease-in-out infinite;
+}
+
+/* Blueprint grid */
+.nx-grid {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(125, 227, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(125, 227, 255, 0.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+  animation: nx-grid-pan 12s linear infinite;
+  mask-image: radial-gradient(85% 70% at 50% 30%, black 30%, transparent 100%);
+  -webkit-mask-image: radial-gradient(85% 70% at 50% 30%, black 30%, transparent 100%);
+}
+
+/* Top spotlight */
+.nx-spotlight {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(46% 34% at 50% 0%, rgba(56, 189, 248, 0.16), transparent 70%);
+}
+
+/* Film grain */
+.nx-grain {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0.5;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+}
+
+/* ── Live ticker ───────────────────────────────────────────────────────────── */
+
+.nx-ticker {
+  display: inline-flex; align-items: center;
+  gap: 0.65rem;
+  padding: 0.45rem 1rem;
+  border-radius: 9999px;
+  background: rgba(10, 21, 51, 0.65);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-size: 0.78rem;
+  color: #A7B7D6;
+  font-family: var(--font-body, inherit);
+}
+.nx-ticker-dot {
+  width: 7px; height: 7px; border-radius: 9999px;
+  background: #34D399;
+  animation: nx-pulse-dot 2s ease-out infinite;
+  flex-shrink: 0;
+}
+.nx-ticker-text { animation: nx-ticker-in 0.45s cubic-bezier(0.16, 1, 0.3, 1); display: inline-block; }
+
+/* ── Headline + subtext ────────────────────────────────────────────────────── */
+
+.nx-headline {
+  font-family: var(--font-display, inherit);
+  font-weight: 600;
+  font-size: clamp(2.5rem, 7vw, 4.6rem);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  color: #F5F8FF;
+  text-wrap: balance;
+}
+.nx-headline-accent {
+  background: linear-gradient(100deg, #7DE3FF 0%, #38BDF8 30%, #2E6BFF 55%, #7DE3FF 90%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: nx-shimmer 7s linear infinite;
+}
+.nx-sub {
+  font-family: var(--font-body, inherit);
+  font-size: clamp(0.95rem, 1.6vw, 1.1rem);
+  line-height: 1.7;
+  color: #A7B7D6;
+  text-wrap: pretty;
+}
+
+/* ── AI Adviser console ────────────────────────────────────────────────────── */
+
+.nx-console {
+  position: relative;
+  border-radius: 1.25rem;
+  background: linear-gradient(165deg, rgba(13, 26, 58, 0.92), rgba(6, 13, 34, 0.96));
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  overflow: hidden;
+  animation: nx-console-glow 6s ease-in-out infinite;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+/* Top hairline beacon */
+.nx-console::before {
+  content: '';
+  position: absolute; top: 0; left: 12%; right: 12%; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(125, 227, 255, 0.8), transparent);
+  z-index: 1;
+}
+.nx-console-card {
+  border-radius: 1.25rem;
+  background: linear-gradient(165deg, rgba(13, 26, 58, 0.92), rgba(6, 13, 34, 0.96));
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  animation: nx-console-glow 6s ease-in-out infinite;
+}
+
+.nx-hairline-b { border-bottom: 1px solid rgba(245, 248, 255, 0.09); }
+.nx-hairline-t { border-top: 1px solid rgba(245, 248, 255, 0.09); }
+
+/* Inputs — electric underline */
+.nx-input:focus {
+  border-color: #38BDF8 !important;
+  box-shadow: 0 6px 18px -8px rgba(56, 189, 248, 0.55);
+}
+
+/* Budget slider — cyan on midnight */
+.nx-slider [data-slot='slider-track'] { background: rgba(245, 248, 255, 0.12); }
+.nx-slider [data-slot='slider-range'] { background: linear-gradient(90deg, #2E6BFF, #38BDF8); }
+.nx-slider [data-slot='slider-thumb'] {
+  background: #38BDF8;
+  border-color: #7DE3FF;
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.8);
+}
+
+/* ── Buttons ───────────────────────────────────────────────────────────────── */
+
+.nx-btn-primary {
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.7rem 1.6rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, #2E6BFF 0%, #0A2E8C 100%);
+  color: #F5F8FF;
+  font-size: 0.875rem; font-weight: 600;
+  font-family: var(--font-body, inherit);
+  border: 1px solid rgba(125, 227, 255, 0.45);
+  box-shadow: 0 0 22px -6px rgba(46, 107, 255, 0.75);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+  overflow: hidden;
+  cursor: pointer;
+}
+.nx-btn-primary::after {
+  content: '';
+  position: absolute; top: 0; bottom: 0; width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(245, 248, 255, 0.35), transparent);
+  transform: translateX(-130%) skewX(-18deg);
+}
+.nx-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 34px -6px rgba(56, 189, 248, 0.85);
+}
+.nx-btn-primary:hover::after { animation: nx-btn-sheen 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
+.nx-btn-primary:active { transform: translateY(0); }
+
+.nx-btn-ghost {
+  position: relative;
+  display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 0.85rem;
+  background: rgba(10, 21, 51, 0.5);
+  color: #A7B7D6;
+  font-weight: 500;
+  font-family: var(--font-body, inherit);
+  border: 1px solid rgba(245, 248, 255, 0.14);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+.nx-btn-ghost:hover {
+  border-color: rgba(56, 189, 248, 0.5);
+  color: #F5F8FF;
+  box-shadow: inset 0 0 24px -12px rgba(56, 189, 248, 0.5);
+}
+
+/* ── Floating bento chips ──────────────────────────────────────────────────── */
+
+.nx-chip {
+  padding: 0.8rem 1.1rem;
+  border-radius: 1rem;
+  background: rgba(10, 21, 51, 0.75);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 18px 44px -18px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(245, 248, 255, 0.07);
+  animation: nx-console-glow 7s ease-in-out infinite;
+}
+
+/* ── Trust rail ────────────────────────────────────────────────────────────── */
+
+.nx-trust-pill {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: 9999px;
+  font-size: 0.72rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: #7DE3FF;
+  background: rgba(46, 107, 255, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  font-family: var(--font-body, inherit);
+}
+
+.nx-stat {
+  text-align: center;
+  padding: 1rem 0.5rem;
+  border-radius: 1rem;
+  background: rgba(10, 21, 51, 0.45);
+  border: 1px solid rgba(245, 248, 255, 0.07);
+  transition: border-color 0.3s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.nx-stat:hover { border-color: rgba(56, 189, 248, 0.4); transform: translateY(-2px); }
+.nx-stat-value {
+  font-family: var(--font-display, inherit);
+  font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+  font-weight: 600; letter-spacing: -0.02em;
+  color: #F5F8FF;
+  font-variant-numeric: tabular-nums;
+}
+.nx-stat-value em { font-style: normal; }
+.nx-stat-label {
+  margin-top: 0.2rem;
+  font-size: 0.7rem; font-weight: 500;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: #7C8DB5;
+  font-family: var(--font-body, inherit);
+}
+
+/* ── Dark glass header (v23 flips the sticky nav midnight) ──────────────────── */
+
+.nl-nav {
+  background: rgba(4, 9, 28, 0.82) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.14) !important;
+}
+
+/* ── Global electric touches ──────────────────────────────────────────────── */
+
+::selection { background: rgba(46, 107, 255, 0.85); color: #F5F8FF; }
+
+/* ── Accessibility: reduced motion ─────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  .nx-orb-a, .nx-orb-b, .nx-orb-c, .nx-grid, .nx-headline-accent,
+  .nx-console, .nx-console-card, .nx-chip, .nx-ticker-dot { animation: none !important; }
+}
+
+/* ── Dark-mode safety (site already dark-compatible; canvas constant) ─────── */
+
+.dark .nx-hero { background: radial-gradient(120% 90% at 50% 0%, #0A1638 0%, #050B24 46%, #03081C 100%); }
