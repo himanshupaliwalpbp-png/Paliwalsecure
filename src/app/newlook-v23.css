@@ -324,3 +324,222 @@
 /* ── Dark-mode safety (site already dark-compatible; canvas constant) ─────── */
 
 .dark .nx-hero { background: radial-gradient(120% 90% at 50% 0%, #0A1638 0%, #050B24 46%, #03081C 100%); }
+
+/* ═════════════════════════════════════════════════════════════════════════════
+   v23.1 — FULL MIDNIGHT EXTENSION
+   The hero went NEXUS dark; now the entire site follows. Every light canvas,
+   white card and navy ink below flips to the midnight system. Additive-only
+   CSS — zero data, tool or AI logic touched.
+   ═════════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --nx-canvas: #03081C;
+  --nx-panel: rgba(13, 26, 58, 0.55);
+  --nx-panel-2: rgba(10, 21, 51, 0.65);
+  --nx-ink: #F5F8FF;
+  --nx-body-ink: #A7B7D6;
+  --nx-muted: #7C8DB5;
+  --nx-line: rgba(245, 248, 255, 0.09);
+  --nx-tint: rgba(46, 107, 255, 0.14);
+  --nx-sky-tint: rgba(56, 189, 248, 0.12);
+}
+
+/* ── 1. Identity font — Space Grotesk carries the whole brand now ────────── */
+.font-display,
+.nx-headline,
+.nx-stat-value {
+  font-family: var(--font-grotesk), var(--font-heading), sans-serif !important;
+}
+
+/* ── 2. Midnight canvas ─────────────────────────────────────────────────── */
+html, body {
+  background-color: var(--nx-canvas) !important;
+}
+body {
+  color: var(--nx-body-ink);
+}
+/* light section canvases dissolve into the night */
+.bg-\[\#F5F8FF\], .bg-\[\#E3F0FF\], .bg-\[\#E3F0FC\], .bg-\[\#E6F2FF\], .bg-\[\#EAEEF6\],
+.bg-\[\#FAFBFE\], .bg-\[\#F8FAFC\], .bg-\[\#EEF1F7\], .bg-\[\#EDF1FB\], .bg-\[\#EFF6FF\],
+.bg-\[\#FFFEFA\], .bg-\[\#FDF9F0\], .bg-\[\#FDF0D5\], .bg-\[\#FEF7E8\], .bg-\[\#F8DDD2\],
+.bg-\[\#DCE3EF\], .bg-\[\#D8E8FF\], .bg-\[\#FBF3DD\] {
+  background-color: transparent !important;
+}
+.bg-white, .bg-slate-50, .bg-gray-50, .bg-gray-100, .bg-slate-100 {
+  background-color: var(--nx-panel) !important;
+}
+.bg-blue-50, .bg-slate-200 {
+  background-color: var(--nx-tint) !important;
+}
+.bg-amber-50 {
+  background-color: rgba(245, 158, 11, 0.10) !important;
+}
+/* warm cream AI-chat bubbles → midnight glass */
+.bg-\[\#F4EED3\] {
+  background-color: var(--nx-panel-2) !important;
+}
+/* amber wash gradient wrapper (reviews canvas) */
+.bg-gradient-to-b.from-amber-50\/50 {
+  background-image: none !important;
+  background-color: transparent !important;
+}
+
+/* ── 3. Ink system ───────────────────────────────────────────────────────── */
+.text-\[\#0A1128\], .text-\[\#060D1F\], .text-\[\#2A3A5C\], .text-\[\#101B33\],
+.text-\[\#0F162A\], .text-\[\#1A2337\],
+.text-slate-900, .text-slate-800, .text-gray-900, .text-gray-800 {
+  color: var(--nx-ink) !important;
+}
+.text-\[\#5A6B85\], .text-\[\#8A96A8\], .text-\[\#9BA3AE\], .text-\[\#6B7280\],
+.text-\[\#3D4F78\], .text-\[\#46588A\], .text-\[\#2E3D5F\],
+.text-slate-600, .text-slate-500, .text-slate-700, .text-gray-600, .text-gray-700 {
+  color: var(--nx-body-ink) !important;
+}
+.text-\[\#1D5CFF\], .text-\[\#3D7BFF\], .text-\[\#2451B8\], .text-\[\#1245C7\],
+.text-\[\#0A2E8C\], .text-\[\#124B6E\], .text-\[\#0B5888\], .text-\[\#1C567A\],
+.text-\[\#12527A\], .text-\[\#224F6B\], .text-\[\#28648A\],
+.text-blue-600, .text-blue-700 {
+  color: #8FC6FF !important;
+}
+.text-\[\#081221\], .text-\[\#0A0F1A\], .text-\[\#081428\], .text-\[\#081D2A\],
+.text-\[\#060B1E\], .text-\[\#0D101A\] {
+  color: var(--nx-ink) !important;
+}
+.text-\[\#4A5A50\], .text-\[\#6B6250\] {
+  color: var(--nx-body-ink) !important;
+}
+.text-amber-900, .text-amber-800, .text-amber-700 {
+  color: #F2DFA8 !important;
+}
+
+/* ── 4. Hairlines & dividers ─────────────────────────────────────────────── */
+.border-slate-100, .border-slate-200, .border-slate-300, .border-gray-200,
+.border-\[\#E3F0FF\], .border-\[\#E3F0FC\], .border-\[\#EAEEF6\], .border-\[\#F0F4FA\],
+.border-\[\#D8E8FF\], .border-\[\#E6F2FF\] {
+  border-color: var(--nx-line) !important;
+}
+.border-amber-200, .border-amber-300 {
+  border-color: rgba(245, 158, 11, 0.30) !important;
+}
+.border-\[\#F5F8FF\], .border-\[\#D6EBFF\], .border-\[\#EFF2F8\] {
+  border-color: var(--nx-line) !important;
+}
+.border-blue-100, .border-blue-200 {
+  border-color: rgba(56, 189, 248, 0.22) !important;
+}
+
+/* ── 5. Interactive states ───────────────────────────────────────────────── */
+.hover\:bg-slate-50:hover, .hover\:bg-gray-50:hover, .hover\:bg-white:hover {
+  background-color: rgba(56, 189, 248, 0.10) !important;
+}
+.hover\:bg-blue-50:hover {
+  background-color: rgba(46, 107, 255, 0.22) !important;
+}
+
+/* ── 6. Forms — dark glass fields ────────────────────────────────────────── */
+input, textarea, select { color-scheme: dark; }
+input.bg-white, textarea.bg-white, select.bg-white,
+input.bg-\[\#F5F8FF\], textarea.bg-\[\#F5F8FF\], select.bg-\[\#F5F8FF\],
+input.bg-\[\#FAFBFE\], textarea.bg-\[\#FAFBFE\] {
+  background-color: rgba(10, 21, 51, 0.6) !important;
+  color: var(--nx-ink) !important;
+  border-color: var(--nx-line) !important;
+}
+input::placeholder, textarea::placeholder { color: var(--nx-muted) !important; opacity: 1; }
+
+/* ── 7. Tables (comparison matrix, blog tables) ──────────────────────────── */
+th.bg-white, th.bg-slate-50, th.bg-\[\#E3F0FF\], th.bg-\[\#F5F8FF\] {
+  background-color: rgba(10, 21, 51, 0.75) !important;
+  color: var(--nx-sky, #7DE3FF);
+}
+table { color-scheme: dark; }
+
+/* ── 8. Tailwind prose (blog articles) ───────────────────────────────────── */
+.prose {
+  --tw-prose-body: #A7B7D6;
+  --tw-prose-headings: #F5F8FF;
+  --tw-prose-lead: #C7D5EF;
+  --tw-prose-bold: #F5F8FF;
+  --tw-prose-counters: #7DE3FF;
+  --tw-prose-bullets: #38BDF8;
+  --tw-prose-hr: rgba(245, 248, 255, 0.12);
+  --tw-prose-quotes: #F5F8FF;
+  --tw-prose-quote-borders: #2E6BFF;
+  --tw-prose-captions: #7C8DB5;
+  --tw-prose-code: #7DE3FF;
+  --tw-prose-pre-code: #E2E8F0;
+  --tw-prose-pre-bg: rgba(6, 13, 34, 0.85);
+  --tw-prose-th-borders: rgba(245, 248, 255, 0.18);
+  --tw-prose-td-borders: rgba(245, 248, 255, 0.09);
+  --tw-prose-invert-body: #A7B7D6;
+  --tw-prose-invert-headings: #F5F8FF;
+}
+
+/* ── 9. Quiz option surfaces ─────────────────────────────────────────────── */
+/* InsuranceBeastQuiz + comparison selected/hover chips read on midnight */
+.bg-\[\#E3F0FC\] {
+  background-color: var(--nx-sky-tint) !important;
+}
+
+/* ── 10. Misc surfaces ───────────────────────────────────────────────────── */
+.bg-\[rgba\(245,_248,_255,_0\.15\)\] {
+  background-color: rgba(245, 248, 255, 0.08) !important;
+}
+/* translucent light-chip variants (arbitrary-value + opacity suffix) */
+.bg-\[\#E3F0FF\]\/60, .bg-\[\#E3F0FF\]\/40, .bg-\[\#E3F0FF\]\/30,
+.bg-\[\#E6F2FF\]\/60, .bg-\[\#E6F2FF\]\/40 {
+  background-color: rgba(46, 107, 255, 0.16) !important;
+}
+.bg-\[\#F4EED3\]\/70, .bg-\[\#F4EED3\]\/60, .bg-\[\#F4EED3\]\/50,
+.bg-\[\#FBF3DD\]\/60, .bg-\[\#FBF3DD\]\/40 {
+  background-color: rgba(46, 107, 255, 0.10) !important;
+}
+/* glass elevation for floating chips that sat on light canvases */
+.nx-elevate {
+  background: var(--nx-panel-2);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 1rem;
+}
+
+/* ── 11. Motion safety for the extension ─────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .nx-elevate { animation: none !important; }
+}
+
+/* ── 12. Legacy dark-surface harmony — midnight brand corrections ──────────
+   Older .dark rules were tuned for the rare toggle (neutral #1A1A1A cards,
+   white sheets, maroon CTA tails). With dark as the brand default they all
+   read on the midnight canvas now. */
+.dark .premium-btn-primary {
+  background: linear-gradient(135deg, #3D7BFF 0%, #1D5CFF 45%, #0A2E8C 100%) !important;
+  box-shadow:
+    0 1px 2px rgba(2, 6, 18, 0.4),
+    0 10px 26px -10px rgba(46, 107, 255, 0.65),
+    inset 0 1px 0 rgba(245, 248, 255, 0.2) !important;
+}
+.dark .btn-stripe {
+  background: linear-gradient(135deg, #3D7BFF 0%, #1D5CFF 45%, #0A2E8C 100%) !important;
+  color: #F5F8FF !important;
+  box-shadow: 0 10px 26px -10px rgba(46, 107, 255, 0.6) !important;
+}
+.dark .btn-stripe:hover {
+  box-shadow: 0 14px 34px -10px rgba(56, 189, 248, 0.5) !important;
+}
+.dark .premium-card {
+  background: linear-gradient(165deg, rgba(13, 26, 58, 0.92), rgba(6, 13, 34, 0.96)) !important;
+  border-color: rgba(56, 189, 248, 0.18) !important;
+}
+.dark .premium-card-maroon { border-top-color: #2E6BFF !important; }
+.dark .glass-card-universal,
+.dark .glass-card-gold-glow,
+.dark .glass-card-premium,
+.dark .glass-liquid {
+  background: rgba(10, 21, 51, 0.78) !important;
+  border-color: rgba(56, 189, 248, 0.18) !important;
+  box-shadow: 0 18px 44px -18px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(245, 248, 255, 0.06) !important;
+}
+.dark .sheet-menu-premium,
+.dark .sheet-menu-dark,
+.dark .bg-satin-graphite {
+  background: rgba(4, 9, 28, 0.96) !important;
+}

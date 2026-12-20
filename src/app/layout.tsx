@@ -377,12 +377,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               } catch(e) {}
               try {
                 var theme = localStorage.getItem('theme');
-                if (theme === 'dark') {
+                // v23 MIDNIGHT NEXUS — dark is the brand default; only an
+                // explicit 'light' choice (via the header toggle) keeps the sun
+                if (theme !== 'light') {
                   document.documentElement.classList.add('dark');
                 }
-                // Light mode is default — no class needed
               } catch(e) {
-                // Default to light mode (no class)
+                // No localStorage — midnight is the default
+                document.documentElement.classList.add('dark');
               }
             `,
           }}
