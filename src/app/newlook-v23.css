@@ -556,3 +556,105 @@ table { color-scheme: dark; }
 .dark .bg-satin-graphite {
   background: rgba(4, 9, 28, 0.96) !important;
 }
+
+/* ── 13. CONTRAST HARDENING (v23.2) — full-site audit fixes ────────────────
+   Automated WCAG sweep flagged: dim muted ink (#5A6B85 ≈3.2:1), dark red
+   (#C53030 ≈3.4:1), v22 eyebrow blue #1245C7 (2.4:1), white-on-sky/green
+   chips (1.5-3.1:1), brown-on-sky Instagram pill (2.1:1), and inline-styled
+   light-theme blues on midnight. All fixed at theme layer — zero logic. */
+.dark { --muted-foreground: #96A9CE; --destructive: #FF7A7A; }
+
+/* Section eyebrows — v22 left them #1245C7 (2.4:1 on midnight) */
+.nl-eyebrow { color: #8FC6FF !important; }
+
+/* Variant (sm:/md:/hover:) blue text utilities — exact-class override above
+   misses responsive variants; attribute substring catches all of them */
+.dark [class*="text-[#1245C7]"],
+.dark [class*="text-[#2451B8]"],
+.dark [class*="text-[#1D5CFF]"],
+.dark [class*="text-[#0A2E8C]"] {
+  color: #8FC6FF !important;
+}
+
+/* Inline-styled light-theme blue TEXT (offers cards, score labels).
+   Position-safe patterns: ^="color:" or ";color:" — so "background-color:#X"
+   (which CONTAINS "color:#X") never matches. */
+.dark [style^="color:#2451B8"], .dark [style*=";color:#2451B8"],
+.dark [style^="color:#1245C7"], .dark [style*=";color:#1245C7"] {
+  color: #9FC4FF !important;
+}
+
+/* Inline-styled electric blue text (quiz labels) — #1D5CFF 3.8:1 */
+.dark [style^="color:#1D5CFF"], .dark [style*=";color:#1D5CFF"] {
+  color: #8FC6FF !important;
+}
+
+/* Solid blue chip surfaces (inline + class) — journey number circles,
+   tier badges: white text always — must out-rank the blue-flip rules above */
+.dark [style*="background:#1D5CFF"], .dark [style*="background-color:#1D5CFF"],
+.dark [style*="background:#1245C7"], .dark [style*="background-color:#1245C7"],
+.dark [style*="background:#2451B8"], .dark [style*="background-color:#2451B8"],
+.dark .bg-\[\#1D5CFF\],
+.dark .bg-\[\#1245C7\],
+.dark .bg-\[\#2451B8\] {
+  color: #F5F8FF !important;
+}
+
+/* Contact "pre-filled message" label family (#2E437D = 2.1:1) */
+.dark [class*="text-[#2E437D]"],
+.dark [style^="color:#2E437D"], .dark [style*=";color:#2E437D"] {
+  color: #9FC1FF !important;
+}
+
+/* Instagram pill: brown text (#5A2814) on sky gradient = 2.1:1 → sky-ink 7+:1 */
+.dark a[style*="rgb(90, 40, 20)"], .dark a[style*="#5A2814"] {
+  color: #06203A !important;
+}
+
+/* Light-sky surfaces must keep DARK ink (§3 flip must not whiten them) */
+.dark .bg-\[\#9FD5FF\].text-\[\#0A1128\] { color: #0A1128 !important; }
+.dark .bg-\[\#38BDF8\].text-white,
+.dark .bg-sky-400.text-white {
+  color: #06203A !important;
+}
+.dark .bg-\[\#38BDF8\] .text-white { color: #06203A !important; }
+
+/* WhatsApp light green (#25D366): white text = 2.0:1 → deep forest ink */
+.dark .bg-\[\#25D366\].text-white,
+.dark .bg-\[\#25D366\] .text-white {
+  color: #052E1D !important;
+}
+
+/* Emerald CTA: white on #059669 = 3.8:1 → deepen surface, keep white */
+.dark .bg-emerald-600,
+.dark .bg-\[\#059669\] {
+  background-color: #047857 !important;
+}
+
+/* Tailwind blue/red-600 pills carrying dark ink text (smoker toggles) */
+.dark .bg-blue-600 { color: #F5F8FF !important; }
+.dark .bg-red-600 { color: #F5F8FF !important; }
+
+/* Electric CTA gradient: deepen start so white text clears 4.5:1 everywhere */
+.dark .btn-stripe,
+.dark .premium-btn-primary {
+  background: linear-gradient(135deg, #1D5CFF 0%, #1647D6 50%, #0A2E8C 100%) !important;
+}
+
+/* Logo/brand gradient text — dark stops were 3.8:1 at small sizes; lighten */
+.dark .text-accent-gradient {
+  background: linear-gradient(135deg, #7DB4FF 0%, #38BDF8 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+}
+
+/* Inline-styled brand chip surfaces — white text → dark ink on bright fills.
+   Match both shorthand and longhand forms. */
+.dark [style*="background:#25D366"], .dark [style*="background-color:#25D366"] { color: #052E1D !important; }
+.dark [style*="background:#2E9BD6"], .dark [style*="background-color:#2E9BD6"] { color: #06203A !important; }
+.dark [style*="background:#38BDF8"], .dark [style*="background-color:#38BDF8"] { color: #06203A !important; }
+
+/* AI console suggestion pills — old bright gradient start → deepen for 4.5:1 */
+.dark [class*="linear-gradient(135deg,#3D7BFF"] {
+  background: linear-gradient(135deg, #1D5CFF 0%, #1647D6 50%, #081428 100%) !important;
+}
